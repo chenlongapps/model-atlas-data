@@ -40,7 +40,7 @@ context = 1_048_576
 # https://huggingface.co/thinkingmachines/Inkling-2-Small/blob/2ad1157016e1aac77b6ff1b770e7c05229403134/config.json
 # Maximum output and all sampling controls are not fully documented as model-wide
 # facts; omit rather than adopt provider settings or an unverified upstream cap.
-output = 131072
+output = 262144
 
 [[weights]]
 label = "Hugging Face (NVFP4)"
