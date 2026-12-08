@@ -5,11 +5,12 @@
 # https://www.minimax.io/news/minimaxm1). Structured output is a host capability, so it
 # is not set on the lab file.
 schema = 2
-name = "MiniMax Text 01 (MiniMax)"
+name = "MiniMax-Text-01"
 description = "MiniMax model for chat, coding, office work, and agentic tasks"
 family = "minimax"
-open_weights = false
+open_weights = true
 release_date = "2025-01-15"
+license = "MiniMax Model License"
 
 [modalities]
 input = ["text"]
@@ -25,3 +26,7 @@ top_k = false
 [limit]
 context = 1_000_000
 output = 131_072
+
+[[weights]]
+label = "Hugging Face"
+url = "https://huggingface.co/MiniMaxAI/MiniMax-Text-01"
