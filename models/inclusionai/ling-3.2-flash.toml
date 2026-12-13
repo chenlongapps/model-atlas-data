@@ -14,8 +14,9 @@ schema = 2
 name = "Ling 3.2 Flash"
 description = "Native multimodal MoE model with 560B total and 25B active parameters for complex visual understanding, multimodal agents, 3D interaction, and medical imaging"
 family = "ling-flash"
-open_weights = false
+open_weights = true
 release_date = "2026-11-05"
+license = "MIT"
 
 [modalities]
 input = ["text", "image", "video"]
@@ -31,3 +32,12 @@ top_k = true
 [limit]
 context = 1_000_000
 output = 32_768
+
+[[weights]]
+label = "Hugging Face"
+url = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+
+[[links]]
+label = "Model card"
+url = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+type = "model_card"
