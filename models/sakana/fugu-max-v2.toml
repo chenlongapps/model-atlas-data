@@ -1,0 +1,32 @@
+# Context and image input: https://github.com/SakanaAI/fugu/blob/main/configs/files/fugu.json
+# Temperature and top_p are ignored.
+schema = 2
+name = "Fugu Max v2"
+description = "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use"
+family = "fugu-max"
+open_weights = false
+release_date = "2026-12-15"
+
+[modalities]
+input = ["text", "image", "application/pdf"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = true }
+reasoning = { supported = true }
+temperature = false
+top_p = false
+top_k = false
+
+[limit]
+context = 1_000_000
+
+[[links]]
+label = "Official release announcement"
+url = "https://sakana.ai/sakana-code-release/"
+type = "announcement"
+
+[[links]]
+label = "Official model documentation"
+url = "https://console.sakana.ai/models?model=fugu"
+type = "docs"
