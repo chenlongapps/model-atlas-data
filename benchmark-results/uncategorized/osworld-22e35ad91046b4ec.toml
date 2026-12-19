@@ -74,6 +74,18 @@ source = "https://www.anthropic.com/claude-opus-5-system-card"
 version = "2.0"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-5"
+[unranked.result]
+name = "OSWorld"
+score = 44.33
+dataset = "108 tasks"
+effort = "Max"
+metric = "binary task completion rate"
+source = "https://osworld-v2.xlang.ai/"
+variant = "batch tool; 500-step budget"
+version = "osworld-v2.1"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-5-5"
 [unranked.result]
 name = "OSWorld"
@@ -140,6 +152,18 @@ dataset = "108 real-world workflows"
 effort = "Max"
 harness = "Meta common internal framework"
 metric = "mean partial score"
+source = "https://research.meta.ai/blog/muse-ember"
+version = "osworld-v2.1"
+
+[[unranked]]
+model_id = "meta/muse-ember-1.0"
+[unranked.result]
+name = "OSWorld"
+score = 33.8
+dataset = "108 real-world workflows"
+effort = "Max"
+harness = "Meta common internal framework"
+metric = "binary task completion rate"
 source = "https://research.meta.ai/blog/muse-ember"
 version = "osworld-v2.1"
 
@@ -228,6 +252,16 @@ variant = "max effort"
 version = "osworld-v2.1"
 
 [[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "OSWorld"
+score = 34.3
+metric = "binary task completion rate"
+source = "https://research.meta.ai/static/muse-wonder-model-card"
+variant = "max effort; source labels this binary completion rate"
+version = "osworld-v2.1"
+
+[[unranked]]
 model_id = "meta/muse-wonder-full"
 [unranked.result]
 name = "OSWorld"
@@ -235,6 +269,16 @@ score = 78.4
 metric = "mean partial score"
 source = "https://research.meta.ai/static/muse-wonder-model-card"
 variant = "max effort"
+version = "osworld-v2.1"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "OSWorld"
+score = 39.4
+metric = "binary task completion rate"
+source = "https://research.meta.ai/static/muse-wonder-model-card"
+variant = "max effort; source labels this binary completion rate"
 version = "osworld-v2.1"
 
 [[unranked]]
@@ -276,6 +320,18 @@ dataset = "V2-Offline (v2026.08.08)"
 metric = "partial score"
 source = "https://openai.com/index/gpt-6-astra/"
 version = "2.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "OSWorld"
+score = 34.3
+dataset = "108 real-world workflows"
+effort = "Max"
+harness = "Common internal framework"
+metric = "binary task completion rate"
+source = "https://dev.meta.ai/resources/blog/build-with-muse-wonder"
+version = "osworld-v2.1"
 
 [[unranked]]
 model_id = "openai/gpt-6-sol"

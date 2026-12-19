@@ -13,6 +13,30 @@ source = "https://qwen.ai/blog?id=qwen3.7"
 version = "2.0"
 
 [[unranked]]
+model_id = "alibaba/qwen3.7-max"
+[unranked.result]
+name = "Terminal-Bench"
+score = "2% (rounded display)"
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/qwen3-8-max-vs-qwen3-7-max"
+variant = "pass@1 across three repeats; maximum 500 agent steps; rounded integer display"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "alibaba/qwen3.8-2.4t-a95b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 11
+dataset = "all 66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/qwen3-8-2-4t-a95b-vs-step-3-7-flash"
+variant = "pass@1 averaged over three repeats per task"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-27b"
 [unranked.result]
 name = "Terminal-Bench"
@@ -46,6 +70,44 @@ variant = "5h timeout"
 version = "2.1"
 
 [[unranked]]
+model_id = "alibaba/qwen3.8-max"
+[unranked.result]
+name = "Terminal-Bench"
+score = 19
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/qwen3-8-max-vs-qwen3-8-max-0803"
+variant = "three repeats; per-task pass@1; averaged result"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "alibaba/qwen3.8-max"
+[unranked.result]
+name = "Terminal-Bench"
+score = 34.34
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/models/alibaba_qwen3.8-max"
+variant = "single run; per-task pass@1; infrastructure/provider errors retried; 8h task limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "alibaba/qwen3.8-max"
+[unranked.result]
+name = "Terminal-Bench"
+score = 34.343
+cost = 10.633329
+cost_unit = "USD/test"
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-max-0902"
 [unranked.result]
 name = "Terminal-Bench"
@@ -61,11 +123,55 @@ variant = "Mean of three pass@1 runs; 500 agent-step limit; upstream task timeou
 version = "4.0.0"
 
 [[unranked]]
+model_id = "alibaba/qwen3.8-max-0902"
+[unranked.result]
+name = "Terminal-Bench"
+score = 38.889
+cost = 12.146852
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Full (66 tasks)"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "alibaba/qwen4-max"
 [unranked.result]
 name = "Terminal-Bench"
 score = 48.5
 source = "https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ"
+version = "4.0"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Terminal-Bench"
+score = 48.4848484848485
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/qwen4-max"
+variant = "mean of three pass@1 runs; 500 agent-step limit; upstream task timeouts and sandbox resources; no context compaction"
+version = "4.0"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Terminal-Bench"
+score = 48.485
+cost = 3.901598
+cost_source = "https://www.vals.ai/_astro/modelCardView.DNtJLY5o.js"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/models/alibaba_qwen4-max"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
 version = "4.0"
 
 [[unranked]]
@@ -100,6 +206,21 @@ name = "Terminal-Bench"
 score = 42.0
 metric = "accuracy"
 source = "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 41.414
+cost = 30.339756
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
 version = "4.0.0"
 
 [[unranked]]
@@ -196,12 +317,148 @@ variant = "95% confidence interval"
 version = "4.0.0"
 
 [[unranked]]
+model_id = "anthropic/claude-fable-5-1"
+[unranked.result]
+name = "Terminal-Bench"
+score = 58.081
+cost = 17.175337
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; per-task pass@1"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 54.5454545454545
+cost = 4.339918517524423
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "Low"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-low"
+variant = "Default Fallback; pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 55.050505050505
+cost = 5.251012275091596
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "Medium"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-medium"
+variant = "Default Fallback; pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.5959595959596
+cost = 13.468788577499403
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "High"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-high"
+variant = "Default Fallback; pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 61.6161616161616
+cost = 20.8121385936618
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh"
+variant = "Default Fallback; pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.5959595959596
+cost = 31.589769302212897
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/claude-fable-5-2"
+variant = "Default Fallback; pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 65.152
+cost = 14.564414
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.D_ldiP5A.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); eight-hour task limit; no step or cost limit; published score includes server-side Opus 4.8 / Opus 5 fallbacks"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 58.586
+dataset = "66 tasks"
+effort = "High"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/refusal_fallback.qAdZ62_N.js"
+variant = "avg@3 (mean of three pass@1 runs); fallback-assisted tasks scored as failures; post-hoc rescoring, not a rerun"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "anthropic/claude-haiku-5-5"
 [unranked.result]
 name = "Terminal-Bench"
 score = 39.2
 metric = "score"
 source = "https://www.anthropic.com/claude-haiku-5-5"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 36.364
+cost = 3.117464
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://vals-ai.com/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
 version = "4.0.0"
 
 [[unranked]]
@@ -284,6 +541,94 @@ source = "https://www.anthropic.com/news/claude-opus-4-8"
 version = "2.1"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-8"
+[unranked.result]
+name = "Terminal-Bench"
+score = "23.6% ± 3.6%"
+cost = 6481.26
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
+cost_unit = "USD/evaluation"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Claude Code"
+metric = "task resolution rate"
+source = "https://www.tbench.ai/?filters=%7B%22sets%22:%7B%22agent_display%22:%5B%22Claude+Code%22%5D%7D%7D"
+variant = "95% confidence interval"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-8"
+[unranked.result]
+name = "Terminal-Bench"
+score = "22% (rounded display)"
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/claude-opus-4-8-vs-claude-opus-4-7"
+variant = "pass@1 averaged across three repeats; 500-step limit; rounded integer display"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-8"
+[unranked.result]
+name = "Terminal-Bench"
+score = 23.232
+cost = 17.140717
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 53.535
+cost = 18.596913
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; each run pass@1"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 66.36
+effort = "Xhigh"
+harness = "Claude Code --bare"
+metric = "task resolution rate"
+source = "https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf"
+variant = "production safeguards with fallback; 5 trials per task (330 runs)"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 65.152
+cost = 13.198632
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "anthropic/claude-sonnet-4-6"
 [unranked.result]
 name = "Terminal-Bench"
@@ -317,6 +662,82 @@ source = "https://www.anthropic.com/news/claude-sonnet-5"
 version = "2.1"
 
 [[unranked]]
+model_id = "anthropic/claude-sonnet-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 14
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-vs-claude-sonnet-4-6"
+variant = "pass@1; averaged over 3 repeats per task; maximum 500 agent steps; Artificial Analysis run"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 10.606
+cost = 26.04996
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 70.6
+metric = "task resolution rate"
+source = "https://www.anthropic.com/claude-sonnet-5-5"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 64.141
+cost = 16.513006
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (three runs, each pass@1)"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "arcee-ai/trinity-large-thinking"
+[unranked.result]
+name = "Terminal-Bench"
+score = "1%"
+dataset = "Terminal-Bench 4.0 (66 tasks; average of three repeats per task)"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/trinity-large-thinking-vs-claude-sonnet-4-6-adaptive"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "cohere/command-a-plus-05-2026"
+[unranked.result]
+name = "Terminal-Bench"
+score = 1
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gemini-3-8-flash-vs-command-a-plus"
+variant = "pass@1 averaged over 3 repeats"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash"
 [unranked.result]
 name = "Terminal-Bench"
@@ -335,6 +756,22 @@ metric = "pass@1"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
 variant = "max"
 version = "2.1"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4-flash-0731"
+[unranked.result]
+name = "Terminal-Bench"
+score = 18.687
+cost = 0.766472
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "average@3; per-run pass@1"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4-flash-vision-exp"
@@ -369,6 +806,21 @@ variant = "preview checkpoint; max effort"
 version = "2.0"
 
 [[unranked]]
+model_id = "deepseek/deepseek-v4-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 11.111
+cost = 3.452522
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-pro-0813"
 [unranked.result]
 name = "Terminal-Bench"
@@ -378,6 +830,22 @@ metric = "score"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
 variant = "max effort"
 version = "2.1"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4-pro-0813"
+[unranked.result]
+name = "Terminal-Bench"
+score = 14.141
+cost = 3.311817
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; each run pass@1; three runs; ±1 standard error"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4.1-flash"
@@ -490,6 +958,61 @@ variant = "reasoning_effort=100"
 version = "2.1"
 
 [[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 19.697
+cost = 0.499473
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Terminal-Bench"
+score = 42.3
+harness = "Claude Code"
+metric = "task resolution rate"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Terminal-Bench"
+score = 31.818
+cost = 0.539359
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "fireworks/ember-1"
+[unranked.result]
+name = "Terminal-Bench"
+score = 20.707
+cost = 19.484094
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (three full runs; each run pass@1)"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "google/gemini-3.1-pro-preview"
 [unranked.result]
 name = "Terminal-Bench"
@@ -512,6 +1035,21 @@ variant = "high"
 version = "2.1"
 
 [[unranked]]
+model_id = "google/gemini-3.1-pro-preview"
+[unranked.result]
+name = "Terminal-Bench"
+score = 2.525
+cost = 4.111957
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "google/gemini-3.5-flash"
 [unranked.result]
 name = "Terminal-Bench"
@@ -520,6 +1058,21 @@ harness = "Terminus-2"
 metric = "success rate"
 source = "https://deepmind.google/models/model-cards/gemini-3-5-flash/"
 version = "2.1"
+
+[[unranked]]
+model_id = "google/gemini-3.5-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 6.061
+cost = 5.981757
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "google/gemini-3.5-flash-lite"
@@ -553,6 +1106,22 @@ source = "https://deepmind.google/models/model-cards/gemini-3-7-flash/"
 version = "2.1"
 
 [[unranked]]
+model_id = "google/gemini-3.7-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 12.121
+cost = 8.705677
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; each run pass@1; 3 runs; ±1 standard error"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "google/gemini-3.8-flash"
 [unranked.result]
 name = "Terminal-Bench"
@@ -572,6 +1141,64 @@ source = "https://blog.google/innovation-and-ai/models-and-research/gemini-model
 version = "4.0.0"
 
 [[unranked]]
+model_id = "google/gemini-3.8-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 19.697
+cost = 8.64749
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/models/google_gemini-3.8-flash"
+variant = "avg@3; reported ±2.31 standard error; no step or cost limit; 8-hour task timeout"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Terminal-Bench"
+score = 57.576
+cost = 17.63994
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0 (66 tasks); reported ±2.31 percentage points"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; each run pass@1"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Terminal-Bench"
+score = 57.4
+effort = "High"
+metric = "task resolution rate"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+variant = "Google self-computed; pass@1; repeat count and harness not specified"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Terminal-Bench"
+score = 63.131
+cost = 7.452059
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "google/gemini-4-hydrogen"
 [unranked.result]
 name = "Terminal-Bench"
@@ -582,6 +1209,21 @@ metric = "cheating-adjusted accuracy"
 source = "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
 variant = "Google self-computed; Average Reward over 5 attempts per task"
 version = "4.1"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Terminal-Bench"
+score = 54.04
+cost = 7.562172
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.B2-ATImw.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0"
 
 [[unranked]]
 model_id = "google/gemini-4-neon"
@@ -595,6 +1237,34 @@ variant = "Evaluated by Artificial Analysis; reported by Google"
 version = "4.1"
 
 [[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Terminal-Bench"
+score = 63.6363636363636
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gemini-4-neon"
+variant = "Artificial Analysis; mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Terminal-Bench"
+score = 61.616
+cost = 6.421364
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.Ch7cIsrW.json"
+variant = "Vals AI; mean of three pass@1 runs; 8-hour task limit; no step or cost limit"
+version = "4.0"
+
+[[unranked]]
 model_id = "google/gemini-flash-latest"
 [unranked.result]
 name = "Terminal-Bench"
@@ -604,6 +1274,37 @@ harness = "Mini-SWE-agent"
 metric = "accuracy"
 source = "https://www.vals.ai/benchmarks/terminal-bench-4"
 variant = "avg@3; each run pass@1; 3 runs; ±1 standard error"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "inception/mercury-2.5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0
+cost = 0.368017
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 3.03
+cost = 0.421803
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0 (66 tasks), Vals AI evaluation"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; mean of 3 full pass@1 runs; 8-hour agent time limit per task"
 version = "4.0.0"
 
 [[unranked]]
@@ -619,6 +1320,28 @@ variant = "3 repeats per task"
 version = "4.0.0"
 
 [[unranked]]
+model_id = "inclusionai/ling-3.1-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 46.03
+dataset = "harborframework/terminal-bench"
+harness = "LingCode"
+metric = "task resolution rate"
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash/discussions/6/files"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.1-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 33
+dataset = "Artificial Analysis Terminal-Bench 4.0 (66 tasks)"
+harness = "mini-swe-agent (pass@1 averaged over three repeats)"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/reflection-beam-vs-ling-3-1-flash"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "meituan/longcat-2.0"
 [unranked.result]
 name = "Terminal-Bench"
@@ -627,6 +1350,18 @@ date = "2026-06-30"
 metric = "success rate"
 source = "https://github.com/meituan-longcat/longcat-2.0"
 version = "2.1"
+
+[[unranked]]
+model_id = "meituan/longcat-2.0"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gpt-6-astra-low-vs-longcat-2-0"
+variant = "pass@1; averaged over 3 repeats per task; maximum 500 agent steps; Artificial Analysis run"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "meta/muse-ember-1.0"
@@ -642,6 +1377,52 @@ variant = "Artificial Analysis run; launch scorecard uses each model's best publ
 version = "4.0.0"
 
 [[unranked]]
+model_id = "meta/muse-ember-1.0"
+[unranked.result]
+name = "Terminal-Bench"
+score = 40.9090909090909
+cost = 0.26582015270981807
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/muse-ember"
+variant = "pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-ember-1.0"
+[unranked.result]
+name = "Terminal-Bench"
+score = 35.3535353535354
+cost = 0.22196078406884848
+cost_unit = "USD/task"
+dataset = "66 tasks"
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/muse-ember-xhigh"
+variant = "pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-ember-1.0"
+[unranked.result]
+name = "Terminal-Bench"
+score = 39.394
+cost = 0.218381
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.D_ldiP5A.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); eight-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "meta/muse-glimmer-30b"
 [unranked.result]
 name = "Terminal-Bench"
@@ -651,6 +1432,22 @@ metric = "success rate"
 source = "https://huggingface.co/meta-models/Muse-Glimmer-30B"
 variant = "with terminus2"
 version = "2.1"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-30b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 1.0
+cost = 0.2824037170303031
+cost_source = "https://artificialanalysis.ai/models/muse-glimmer"
+cost_unit = "USD/task"
+dataset = "Terminal-Bench 4.0 (66 tasks)"
+effort = "High"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/muse-glimmer-vs-hy3"
+variant = "Artificial Analysis independent run; pass@1 averaged over 3 repeats"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "meta/muse-spark-1.1"
@@ -672,6 +1469,33 @@ metric = "pass@1"
 source = "https://research.meta.ai/blog/introducing-muse-spark-1-3"
 variant = "xhigh effort"
 version = "2.1"
+
+[[unranked]]
+model_id = "meta/muse-spark-1.2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 7
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/muse-spark-1-3-vs-muse-spark-1-2"
+variant = "pass@1; three repeats per task"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-spark-1.2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 6.061
+cost = 4.135537
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "meta/muse-spark-1.3"
@@ -714,6 +1538,68 @@ variant = "mean of 3 repeats per task"
 version = "4.0.0"
 
 [[unranked]]
+model_id = "meta/muse-spark-1.3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 24.747
+cost = 6.654565
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-spark-1.3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 10.606
+cost = 7.036467
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Terminal-Bench"
+score = 6.566
+cost = 7.264062
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0, 66 tasks (Vals AI evaluation)"
+effort = "Xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals-ai.com/benchmarks/terminal-bench-4"
+variant = "Vals AI run; reported ±0.51"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Terminal-Bench"
+score = 8
+cost = 4.656965702348483
+cost_source = "https://artificialanalysis.ai/models/muse-spark-open"
+cost_unit = "USD/task"
+dataset = "Terminal-Bench 4.0 (Artificial Analysis evaluation)"
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/muse-spark-open-vs-gpt-6-1-sol-high"
+variant = "Artificial Analysis run; displayed rounded to integer percent"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "Terminal-Bench"
@@ -735,6 +1621,22 @@ variant = "max effort; Artificial Analysis Terminal-Bench 4.0-AA"
 version = "4.0.0"
 
 [[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Terminal-Bench"
+score = 49.495
+cost = 14.657694
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0 (66 tasks); reported ±2.20 percentage points"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/models/meta_muse-wonder"
+variant = "Vals AI independent run; source labels score accuracy; avg@3 (each run pass@1)"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "meta/muse-wonder-full"
 [unranked.result]
 name = "Terminal-Bench"
@@ -743,6 +1645,22 @@ harness = "mini-swe-agent"
 metric = "accuracy"
 source = "https://research.meta.ai/static/muse-wonder-model-card"
 variant = "max effort; Artificial Analysis Terminal-Bench 4.0-AA"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Terminal-Bench"
+score = 58.081
+cost = 10.528007
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0 (66 tasks); reported ±3.31 percentage points"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/models/meta_muse-wonder-full"
+variant = "Vals AI independent run; source labels score accuracy; avg@3 (each run pass@1)"
 version = "4.0.0"
 
 [[unranked]]
@@ -773,6 +1691,129 @@ date = "2026-06-01"
 metric = "success rate"
 source = "https://www.minimax.io/blog/minimax-m3"
 version = "2.1"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3"
+[unranked.result]
+name = "Terminal-Bench"
+score = "2% (rounded display)"
+cost = 3.0398771584794297
+cost_source = "https://artificialanalysis.ai/models/minimax-m3"
+cost_unit = "USD/task"
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/glm-5-3-flash-vs-minimax-m3"
+variant = "pass@1 averaged over three repeats; Artificial Analysis page displays a rounded integer; exact unrounded score not exposed; 500-step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 1.01
+cost = 7.229497
+cost_unit = "USD/test"
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 38.1
+dataset = "terminal-bench/terminal-bench@4.0.0 (66 tasks)"
+harness = "Codex 0.149.1"
+metric = "task resolution rate"
+source = "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 25.253
+cost = 0.734722
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Terminal-Bench"
+score = 28.3
+metric = "task resolution rate"
+source = "https://mistral.ai/news/mistral-large-4/"
+variant = "public preview"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Terminal-Bench"
+score = 27.778
+cost = 5.180898
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://vals-ai.com/benchmarks/terminal-bench-4"
+variant = "avg@3 (3 runs; pass@1 each)"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4-1t-a52b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 26.263
+cost = 2.728364
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "mistral/mistral-medium-2604"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/step-5-vs-mistral-medium-3-5"
+variant = "pass@1 averaged over three repeats"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "mistral/mistral-medium-3-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0
+cost = 1.7048494182799918
+cost_source = "https://artificialanalysis.ai/models/mistral-medium-3-5"
+cost_unit = "USD/task"
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/step-5-vs-mistral-medium-3-5"
+variant = "pass@1 averaged over three repeats"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "moonshotai/kimi-k2.6"
@@ -809,6 +1850,62 @@ variant = "max effort"
 version = "2.1"
 
 [[unranked]]
+model_id = "moonshotai/kimi-k3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 17.172
+cost = 12.478176
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; pass@1 per run; mean of three runs"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 65.7
+effort = "Max"
+harness = "Claude-Code"
+metric = "task resolution rate"
+source = "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+variant = "Moonshot AI evaluation; temperature=1.0; top_p=0.95"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 67
+dataset = "all 66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/articles/kimi-k3-1-pro-launch-benchmarks"
+variant = "pass@1 averaged over three repeats"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 63.636
+cost = 4.56894
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "full 66-task set"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "mean of three pass@1 runs"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "nvidia/nemotron-3-ultra-550b-a55b"
 [unranked.result]
 name = "Terminal-Bench"
@@ -828,6 +1925,22 @@ metric = "accuracy"
 source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
 variant = "BF16; reasoning"
 version = "2.1"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0
+cost = 0.862751
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0, 66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "Vals AI Baseten-hosted evaluation; reported ±0.00"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "openai/gpt-5.4"
@@ -871,6 +1984,21 @@ metric = "accuracy"
 source = "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/"
 variant = "reasoning effort xhigh"
 version = "2.0"
+
+[[unranked]]
+model_id = "openai/gpt-5.4-mini"
+[unranked.result]
+name = "Terminal-Bench"
+score = 2.525
+cost = 1.438224
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "openai/gpt-5.4-nano"
@@ -948,6 +2076,37 @@ source = "https://openai.com/index/gpt-5-6/"
 version = "2.1"
 
 [[unranked]]
+model_id = "openai/gpt-5.6-luna"
+[unranked.result]
+name = "Terminal-Bench"
+score = 17.3
+cost = 346.67
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
+cost_unit = "USD/evaluation"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Codex"
+metric = "task resolution rate"
+source = "https://www.tbench.ai/?efforts=all&version=4.0"
+variant = "95% CI ±2.8 percentage points"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-5.6-luna"
+[unranked.result]
+name = "Terminal-Bench"
+score = 11.616
+cost = 0.731646
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "openai/gpt-5.6-sol"
 [unranked.result]
 name = "Terminal-Bench"
@@ -956,6 +2115,37 @@ date = "2026-07-09"
 metric = "success rate"
 source = "https://openai.com/index/gpt-5-6/"
 version = "2.1"
+
+[[unranked]]
+model_id = "openai/gpt-5.6-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 37.3
+cost = 2541.7
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
+cost_unit = "USD/evaluation"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Codex"
+metric = "task resolution rate"
+source = "https://www.tbench.ai/?efforts=all&version=4.0"
+variant = "95% CI ±3.8 percentage points"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-5.6-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 37.879
+cost = 7.983597
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "openai/gpt-5.6-terra"
@@ -968,6 +2158,158 @@ source = "https://openai.com/index/gpt-5-6/"
 version = "2.1"
 
 [[unranked]]
+model_id = "openai/gpt-5.6-terra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 21.5
+cost = 1733.52
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
+cost_unit = "USD/evaluation"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Codex"
+metric = "task resolution rate"
+source = "https://www.tbench.ai/?efforts=all&version=4.0"
+variant = "95% CI ±3.3 percentage points"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-5.6-terra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 22.727
+cost = 5.602118
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 57.9
+metric = "task resolution rate"
+source = "https://openai.com/index/gpt-6-astra/"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.0909090909091
+cost = 8.498119471851334
+cost_source = "https://artificialanalysis.ai/models/gpt-6-astra"
+cost_unit = "USD/task"
+dataset = "Full (66 tasks)"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/releases/gpt-6-astra"
+variant = "pass@1 averaged over 3 repeats; 500-step limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.5959595959596
+cost = 5.855482520522051
+cost_source = "https://artificialanalysis.ai/models/gpt-6-astra-xhigh"
+cost_unit = "USD/task"
+dataset = "Full (66 tasks)"
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/releases/gpt-6-astra"
+variant = "pass@1 averaged over 3 repeats; 500-step limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 54.040404040404
+cost = 4.0469926217499435
+cost_source = "https://artificialanalysis.ai/models/gpt-6-astra-high"
+cost_unit = "USD/task"
+dataset = "Full (66 tasks)"
+effort = "High"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/releases/gpt-6-astra"
+variant = "pass@1 averaged over 3 repeats; 500-step limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 49.4949494949495
+cost = 4.430107637760555
+cost_source = "https://artificialanalysis.ai/models/gpt-6-astra-medium"
+cost_unit = "USD/task"
+dataset = "Full (66 tasks)"
+effort = "Medium"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/releases/gpt-6-astra"
+variant = "pass@1 averaged over 3 repeats; 500-step limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 41.9191919191919
+cost = 2.2485580260976215
+cost_source = "https://artificialanalysis.ai/models/gpt-6-astra-low"
+cost_unit = "USD/task"
+dataset = "Full (66 tasks)"
+effort = "Low"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/releases/gpt-6-astra"
+variant = "pass@1 averaged over 3 repeats; 500-step limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.596
+cost = 9.584259
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Full (66 tasks)"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-luna"
+[unranked.result]
+name = "Terminal-Bench"
+score = 13.636
+cost = 0.354726
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (three full runs; each run scored pass@1)"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "openai/gpt-6-sol"
 [unranked.result]
 name = "Terminal-Bench"
@@ -976,6 +2318,336 @@ effort = "Max"
 metric = "accuracy"
 source = "https://www.vals.ai/models/openai_gpt-6-sol"
 version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 44.444
+cost = 5.79322
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 across three runs; each run pass@1; reported ±3.54"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 58.2
+cost = 634.24
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
+cost_unit = "USD/evaluation"
+dataset = "all 66 tasks"
+effort = "Max"
+harness = "Codex"
+metric = "task resolution rate"
+source = "https://www.tbench.ai/?efforts=all&version=4.0"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 55.051
+cost = 1.72496
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "all 66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; three full runs, each run scored pass@1"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 56
+cost = 1.8227634618325743
+cost_source = "https://artificialanalysis.ai/models/gpt-6-1-sol"
+cost_unit = "USD/task"
+dataset = "all 66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-vs-gpt-6-sol"
+variant = "pass@1 averaged over three repeats; 500 agent step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 54
+cost = 1.0259491542428139
+cost_source = "https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh"
+cost_unit = "USD/task"
+dataset = "all 66 tasks"
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-xhigh-vs-gpt-6-sol-low"
+variant = "pass@1 averaged over three repeats; 500 agent step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 52
+cost = 0.8281767981765117
+cost_source = "https://artificialanalysis.ai/models/gpt-6-1-sol-high"
+cost_unit = "USD/task"
+dataset = "all 66 tasks"
+effort = "High"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-high-vs-gpt-6-1-sol-low"
+variant = "pass@1 averaged over three repeats; 500 agent step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 48
+cost = 0.6137554705459501
+cost_source = "https://artificialanalysis.ai/models/gpt-6-1-sol-medium"
+cost_unit = "USD/task"
+dataset = "all 66 tasks"
+effort = "Medium"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-medium-vs-gpt-6-sol-medium"
+variant = "pass@1 averaged over three repeats; 500 agent step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 31
+cost = 0.3829418451399688
+cost_source = "https://artificialanalysis.ai/models/gpt-6-1-sol-low"
+cost_unit = "USD/task"
+dataset = "all 66 tasks"
+effort = "Low"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-low-vs-gpt-6-1-sol-xhigh"
+variant = "pass@1 averaged over three repeats; 500 agent step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 50.3
+effort = "Maximum reasoning effort"
+metric = "task resolution rate"
+source = "https://openai.com/index/introducing-gpt-6-1-terra/"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 55.6
+cost = 1.4853125323157166
+cost_source = "https://artificialanalysis.ai/models/gpt-6-1-terra"
+cost_unit = "USD/task"
+dataset = "all 66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/releases/comparisons/gpt-6-1-terra-vs-gpt-6-astra"
+variant = "pass@1 averaged over three repeats"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 49.495
+cost = 2.15663
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 64.1414141414141
+dataset = "66 tasks"
+effort = "max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-astra"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 64.1414141414141
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-astra"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 60.1010101010101
+dataset = "66 tasks"
+effort = "high"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-astra"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 58.5858585858586
+dataset = "66 tasks"
+effort = "medium"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-astra"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 51.010101010101
+dataset = "66 tasks"
+effort = "low"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-astra"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Terminal-Bench"
+score = 63.131
+cost = 4.690668
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.RnX0f5kq.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "mean of three pass@1 runs; eight-hour task limit; no step or cost limit"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 60.1010101010101
+dataset = "66 tasks"
+effort = "max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-sol"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 56.0606060606061
+dataset = "66 tasks"
+effort = "xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-sol"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 58.5858585858586
+dataset = "66 tasks"
+effort = "high"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-sol"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 56.0606060606061
+dataset = "66 tasks"
+effort = "medium"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-sol"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 37.8787878787879
+dataset = "66 tasks"
+effort = "low"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/gpt-6-2-sol"
+variant = "mean of three pass@1 runs; 500-step cap; upstream task timeouts"
+version = "4.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Terminal-Bench"
+score = 60.606
+cost = 1.127386
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.RnX0f5kq.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "mean of three pass@1 runs; eight-hour task limit; no step or cost limit"
+version = "4.0"
 
 [[unranked]]
 model_id = "poolside/laguna-xs-2.1"
@@ -1000,6 +2672,30 @@ variant = "BF16"
 version = "2.1"
 
 [[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 3.0
+dataset = "harborframework/terminal-bench"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B/blob/main/.eval_results/terminal-bench-4.0.yaml"
+variant = "pass@1 averaged over 3 repeats"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 4.04
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "stepfun/step-3.7-flash"
 [unranked.result]
 name = "Terminal-Bench"
@@ -1008,6 +2704,31 @@ date = "2026-05-29"
 metric = "success rate"
 source = "https://static.stepfun.com/blog/step-3.7-flash/"
 version = "2.1"
+
+[[unranked]]
+model_id = "stepfun/step-5-preview"
+[unranked.result]
+name = "Terminal-Bench"
+score = 33.3
+dataset = "all 66 tasks"
+metric = "task resolution rate"
+source = "https://huggingface.co/datasets/harborframework/terminal-bench?eval_result=stepfun-ai/Step-5-Preview&leaderboard_task_id=terminalbench_4"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "stepfun/step-5-preview"
+[unranked.result]
+name = "Terminal-Bench"
+score = 31.818
+cost = 3.113224
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "all 66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; three full runs, each run scored pass@1; reported ±2.62 percentage points"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "tencent/hy3"
@@ -1021,6 +2742,18 @@ variant = "highest reasoning effort; 4h timeout; 500 episodes"
 version = "2.1"
 
 [[unranked]]
+model_id = "tencent/hy3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 1
+dataset = "66 tasks"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/hy3-non-reasoning-vs-hy3"
+variant = "pass@1; average of 3 repeats per task; maximum 500 agent steps; upstream task timeouts"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "tencent/hy4"
 [unranked.result]
 name = "Terminal-Bench"
@@ -1029,6 +2762,20 @@ harness = "Claude Code"
 metric = "score"
 source = "https://hy.tencent.ai/research/hy4?langVersion=en"
 variant = "highest available reasoning setting; up to 500 turns; 13-hour task limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Terminal-Bench"
+score = 39.394
+cost = 1.280113
+cost_unit = "USD/test"
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
 version = "4.0.0"
 
 [[unranked]]
@@ -1045,6 +2792,119 @@ variant = "up to 500 turns; 13-hour timeout per trial; 16 CPUs; 32 GB RAM; three
 version = "4.0"
 
 [[unranked]]
+model_id = "tencent/hy4-preview"
+[unranked.result]
+name = "Terminal-Bench"
+score = 8.081
+cost = 3.07266
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Full (66 tasks)"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling"
+[unranked.result]
+name = "Terminal-Bench"
+score = 1
+cost = 2.5820625258588943
+cost_source = "https://artificialanalysis.ai/models/inkling"
+cost_unit = "USD/task"
+dataset = "Terminal-Bench 4.0 (66 tasks)"
+effort = "Xhigh"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/inkling-vs-gpt-5-6-sol-xhigh"
+variant = "AA independent evaluation; pass@1 averaged over three repeats per task; 500-step cap"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0.505
+cost = 2.495998
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "Terminal-Bench 4.0 (66 tasks)"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://vals-ai.com/models/thinkingmachines_inkling"
+variant = "Vals AI avg@3; pass@1 per run; reported ±0.51; 8-hour task timeout"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Terminal-Bench"
+score = 12.626
+cost = 8.218043
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CfJg38mV.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Terminal-Bench"
+score = 13.1313131313131
+cost = 2.4766515872666672
+cost_unit = "USD/task"
+dataset = "Terminal-Bench 4.0 (66 tasks)"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/inkling-2-small"
+variant = "AA independent evaluation; pass@1 averaged over three repeats per task; 500-step cap; no context compaction or summarization"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-small"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0
+cost = 0.321679
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; per-run pass@1"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "unbiased/pareto"
+[unranked.result]
+name = "Terminal-Bench"
+score = 50.8
+date = "2026-10-01"
+metric = "task resolution rate"
+source = "https://unbiased.ai/blog/pareto-26-10-preview/"
+variant = "Pareto 26.10 preview; preliminary October 1 run"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "upstage/solar-mini4"
+[unranked.result]
+name = "Terminal-Bench"
+score = 1.0
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/articles/korean-ai-lab-upstage-releases-solar-mini-4"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "xai/grok-4.5"
 [unranked.result]
 name = "Terminal-Bench"
@@ -1053,6 +2913,64 @@ date = "2026-07-08"
 metric = "success rate"
 source = "https://x.ai/news/grok-4-5"
 version = "2.1"
+
+[[unranked]]
+model_id = "xai/grok-4.5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 12.4
+cost = 2094.11
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
+cost_unit = "USD/evaluation"
+dataset = "66 tasks"
+effort = "High"
+harness = "Grok Build"
+metric = "task resolution rate"
+source = "https://www.tbench.ai/?efforts=all&version=4.0"
+variant = "95% CI: 9.8%–15.0%"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "xai/grok-4.5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 8.586
+cost = 5.51917
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "xai/grok-4.6"
+[unranked.result]
+name = "Terminal-Bench"
+score = 20.3
+dataset = "66 tasks"
+effort = "High"
+metric = "task resolution rate"
+source = "https://x.ai/news/grok-4-7"
+variant = "high effort"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "xai/grok-4.6"
+[unranked.result]
+name = "Terminal-Bench"
+score = 17.172
+cost = 5.062449
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "High"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "xai/grok-4.7"
@@ -1078,6 +2996,21 @@ harness = "mini-swe-agent"
 metric = "pass@1"
 source = "https://artificialanalysis.ai/models/comparisons/grok-4-7-vs-grok-4-6"
 variant = "averaged over 3 repeats"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "xai/grok-4.7"
+[unranked.result]
+name = "Terminal-Bench"
+score = 28.788
+cost = 18.011582
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Xhigh"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
 version = "4.0.0"
 
 [[unranked]]
@@ -1110,6 +3043,30 @@ variant = "MiMo-V2.5 Pro comparison column"
 version = "2.1"
 
 [[unranked]]
+model_id = "xiaomi/mimo-v2.5-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 0.505
+cost = 0.23303
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks; 3 runs per task (avg@3)"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/models/xiaomi_mimo-v2.5-pro"
+variant = "Vals AI; pass@1; temperature 1; top_p 0.95; top_k default; max output 128,000"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "xiaomi/mimo-v2.6-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 28.8
+metric = "task resolution rate"
+source = "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "xiaomi/mimo-v2.6-flash"
 [unranked.result]
 name = "Terminal-Bench"
@@ -1117,6 +3074,30 @@ score = 87.6
 metric = "score"
 source = "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
 version = "2.1"
+
+[[unranked]]
+model_id = "xiaomi/mimo-v2.6-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 24.242
+cost = 0.211804
+cost_unit = "USD/test"
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
+model_id = "xiaomi/mimo-v2.6-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 34.9
+metric = "task resolution rate"
+source = "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
+variant = "MiMo-V2.6 Pro comparison column"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "xiaomi/mimo-v2.6-pro"
@@ -1129,6 +3110,20 @@ variant = "MiMo-V2.6 Pro comparison column"
 version = "2.1"
 
 [[unranked]]
+model_id = "xiaomi/mimo-v2.6-pro"
+[unranked.result]
+name = "Terminal-Bench"
+score = 31.313
+cost = 0.456609
+cost_unit = "USD/test"
+dataset = "66 tasks"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "zhipuai/glm-5.1"
 [unranked.result]
 name = "Terminal-Bench"
@@ -1137,6 +3132,17 @@ harness = "Claude Code"
 metric = "pass@1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
 version = "2.1"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.1"
+[unranked.result]
+name = "Terminal-Bench"
+score = "2%"
+dataset = "Terminal-Bench 4.0 (66 tasks)"
+harness = "mini-swe-agent; Artificial Analysis evaluation"
+metric = "task resolution rate"
+source = "https://artificialanalysis.ai/models/comparisons/glm-5-1-vs-gpt-5-1-codex-mini"
+version = "4.0.0"
 
 [[unranked]]
 model_id = "zhipuai/glm-5.2"
@@ -1196,6 +3202,22 @@ variant = "average over three repeats"
 version = "4.0.0"
 
 [[unranked]]
+model_id = "zhipuai/glm-5.3"
+[unranked.result]
+name = "Terminal-Bench"
+score = 38.889
+cost = 9.37436
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "Mini-SWE-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3 (mean of three pass@1 runs); 8-hour task limit; no step or cost limit"
+version = "4.0.0"
+
+[[unranked]]
 model_id = "zhipuai/glm-5.3-flash"
 [unranked.result]
 name = "Terminal-Bench"
@@ -1205,3 +3227,19 @@ metric = "pass@1"
 source = "https://huggingface.co/zai-org/GLM-5.3-Flash"
 variant = "max effort"
 version = "2.1"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.3-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 37.374
+cost = 1.219907
+cost_source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+cost_unit = "USD/test"
+dataset = "66 tasks"
+effort = "Max"
+harness = "mini-swe-agent"
+metric = "task resolution rate"
+source = "https://www.vals.ai/benchmarks/terminal-bench-4"
+variant = "avg@3; each run pass@1"
+version = "4.0.0"
