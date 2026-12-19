@@ -18,7 +18,7 @@ input = ["text", "image/png", "image/jpeg", "image/webp", "image/heic", "image/h
 output = ["text", "image/png", "image/jpeg"]
 
 [capabilities]
-tools = { supported = true }
+tools = { supported = false }
 reasoning = { supported = true }
 temperature = true
 top_p = true
