@@ -12,7 +12,7 @@ open_weights = false
 release_date = "2026-09-01"
 
 [modalities]
-input = ["audio/wav", "audio/mpeg", "audio/flac", "audio/mp4", "audio/ogg", "audio/webm", "audio/aac"]
+input = ["audio/wav", "audio/ogg", "audio/pcm"]
 output = ["text"]
 
 [capabilities]
