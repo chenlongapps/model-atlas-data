@@ -11,6 +11,7 @@ description = "Speech-to-text model for recordings up to 8 hours with word-level
 family = "gemini-transcribe"
 open_weights = false
 release_date = "2026-12-10"
+knowledge = "2025-01"
 
 [modalities]
 input = ["audio/wav", "audio/mp3", "audio/aiff", "audio/aac", "audio/ogg", "audio/flac", "audio/mpeg", "audio/m4a", "audio/l16", "audio/opus", "audio/alaw", "audio/mulaw", "audio/webm"]
