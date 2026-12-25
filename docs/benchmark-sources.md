@@ -16,6 +16,18 @@
 
 原始比例与百分数只在来源、指标及单位已明确时精确换算单位；不从界面整数反推精确值，不转换不同评分指标。AA 成本可能使用当前定价及缓存口径，不自动视为评测日账单；GDP.pdf 的 AA 成本不含裁判、PDF 处理及 OCR。
 
+## AA Index 自动同步
+
+工作流 [Sync Artificial Analysis Intelligence Index](../.github/workflows/sync-artificial-analysis.yml) 默认关闭。先确认有权按 [AA 条款](https://artificialanalysis.ai/terms-of-use) 自动获取数据并将成绩和成本发布到仓库。工作流需要向默认分支写入的权限。
+
+1. 将工作流合入默认分支。在 GitHub → Settings → Secrets and variables → Actions → Variables 中添加仓库变量 `AA_SYNC_ENABLED`，值设为 `true` 即开启定时任务。删除变量或改为 `false` 可暂停。
+2. 在 Actions 中选择该工作流，从默认分支手动运行。默认勾选 `preview`，仅在临时检出目录中更新、构建和校验；查看 Summary 中的变更、冲突和跳过项。取消勾选会提交通过校验的变更。
+3. 每日 UTC 02:43（北京时间 10:43）自动运行。有变化时，提交模型源文件和生成的成绩汇总。原始快照保存在 runner 临时目录中，不提交。分支保护或并发推送导致失败时，处理权限或重新运行，不强推。
+
+同步范围限已有模型的 Index 总分及每项加权任务成本。以本地 5.0.1 和目标版本中已核实的单一配置链接为起点，核对模型名称、档位和变体。新模型、未知或多义链接、条件不一致的记录需人工核实。保留历史版本，不删除缺失数据，不导入零成本。已标明整数精度的官方摘要可用同一配置、舍入相符的精确分数补齐。其他同版分数冲突保留原值并报告。
+
+上游新增无关字段可继续同步。若主数据集、总分、加权成本解析失败，检查[下载器](../.agents/skills/sync-artificial-analysis/scripts/download_artificial_analysis_scores.py)及其离线测试。若官方标题、快照格式或配置结构变化，检查[导入脚本](../scripts/sync_artificial_analysis.py)及[测试](../tests/test_sync_artificial_analysis.py)。Index 升版须核对官方方法、按仓库规则确认新定义及翻译，再更新脚本引用和匹配范围。工作流不会自行改写代码或将旧分数改标为新版。
+
 ## 必须分开的评测条件
 
 | 评测 | 已知边界 |

@@ -60,3 +60,53 @@ top_k = false
 [limit]
 context = 1_048_576
 output = 65_536
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 55.3116012239496
+source = "https://artificialanalysis.ai/models/gemini-helium"
+cost = 3.798397103544624
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 50.0758202059422
+source = "https://artificialanalysis.ai/models/gemini-helium-high"
+cost = 2.251174174930164
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 25.1091515509855
+source = "https://artificialanalysis.ai/models/gemini-helium-low"
+cost = 0.2093064343202253
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+score = 39.9245351842949
+source = "https://artificialanalysis.ai/models/gemini-helium-medium"
+cost = 0.9090321491124984
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Minimal"
+score = 20.878648602724
+source = "https://artificialanalysis.ai/models/gemini-helium-minimal"
+cost = 0.14992334719473382
+cost_unit = "USD/weighted task"

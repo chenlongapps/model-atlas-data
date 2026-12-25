@@ -31,3 +31,23 @@ output = 384_000
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 39.5650351114304
+source = "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+cost = 1.1724037547535622
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 37.4344274081691
+source = "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high"
+cost = 1.1384999229271155
+cost_unit = "USD/weighted task"

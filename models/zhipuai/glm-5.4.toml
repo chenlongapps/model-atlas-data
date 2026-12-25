@@ -27,3 +27,23 @@ top_k = true
 [limit]
 context = 1_000_000
 output = 131_072
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 37.1729820912623
+source = "https://artificialanalysis.ai/models/glm-5-4"
+cost = 6.573412508875547
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 26.548212711893
+source = "https://artificialanalysis.ai/models/glm-5-4-low"
+cost = 3.428590556072309
+cost_unit = "USD/weighted task"

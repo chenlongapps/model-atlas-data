@@ -1080,3 +1080,43 @@ harness = "Antigravity CLI"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1922.24
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 59.3904493611637
+source = "https://artificialanalysis.ai/models/gemini-4-neon"
+cost = 7.544093036382087
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 56.8318463351923
+source = "https://artificialanalysis.ai/models/gemini-4-neon-high"
+cost = 4.3636853556481725
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 38.7964784032115
+source = "https://artificialanalysis.ai/models/gemini-4-neon-low"
+cost = 1.0164353217586686
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+score = 50.5078511325897
+source = "https://artificialanalysis.ai/models/gemini-4-neon-medium"
+cost = 2.1792960661412897
+cost_unit = "USD/weighted task"

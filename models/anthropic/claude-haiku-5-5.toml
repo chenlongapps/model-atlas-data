@@ -294,3 +294,53 @@ harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 952.47
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 34.1524263353636
+source = "https://artificialanalysis.ai/models/claude-haiku-5-5"
+cost = 2.2750983224542622
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 26.2634377735964
+source = "https://artificialanalysis.ai/models/claude-haiku-5-5-high"
+cost = 0.8364541133045714
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 17.1695616775473
+source = "https://artificialanalysis.ai/models/claude-haiku-5-5-low"
+cost = 0.18442353256215013
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+score = 22.1049688065803
+source = "https://artificialanalysis.ai/models/claude-haiku-5-5-medium"
+cost = 0.46256959898253514
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 31.206458614232
+source = "https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh"
+cost = 1.3288692979632148
+cost_unit = "USD/weighted task"

@@ -31,3 +31,12 @@ top_k = true
 context = 1_000_000
 input = 1_000_000
 output = 65_536
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 36.5511156943619
+source = "https://artificialanalysis.ai/models/step-5"
+cost = 1.897017643364982
+cost_unit = "USD/weighted task"

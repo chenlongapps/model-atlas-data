@@ -194,3 +194,13 @@ harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1086.66
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 43.1575362954712
+source = "https://artificialanalysis.ai/models/kimi-k3-1-pro"
+cost = 4.552916161504331
+cost_unit = "USD/weighted task"

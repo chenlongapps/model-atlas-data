@@ -234,3 +234,33 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 3683.287146
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 34.3925547933829
+source = "https://artificialanalysis.ai/models/grok-4-7"
+cost = 16.07420288410139
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 33.6937905364694
+source = "https://artificialanalysis.ai/models/grok-4-7-high"
+cost = 13.132143712540891
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 27.884776826714
+source = "https://artificialanalysis.ai/models/grok-4-7-low"
+cost = 4.37789523687117
+cost_unit = "USD/weighted task"

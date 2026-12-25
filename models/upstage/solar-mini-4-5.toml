@@ -27,3 +27,12 @@ top_k = false
 [limit]
 context = 524_288
 output = 131_072
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 22.7560738813961
+source = "https://artificialanalysis.ai/models/solar-mini-4-5"
+cost = 1.0947637891702389
+cost_unit = "USD/weighted task"

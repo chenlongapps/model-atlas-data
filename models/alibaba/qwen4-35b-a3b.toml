@@ -31,3 +31,23 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 23.9683373004586
+source = "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+cost = 0.688185489113255
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+variant = "Non-reasoning"
+score = 14.0167244654815
+source = "https://artificialanalysis.ai/models/qwen4-35b-a3b-non-reasoning"
+cost = 0.9310505176068025
+cost_unit = "USD/weighted task"

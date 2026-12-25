@@ -129,3 +129,13 @@ harness = "mini-swe-agent"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 167.29
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 12.5096467208245
+source = "https://artificialanalysis.ai/models/nemotron-3-5-super-vl"
+cost = 0.8784209068694265
+cost_unit = "USD/weighted task"

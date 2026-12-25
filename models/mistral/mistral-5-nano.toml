@@ -36,3 +36,13 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 33.5236430325685
+source = "https://artificialanalysis.ai/models/mistral-5-0-nano"
+cost = 0.5667236506824219
+cost_unit = "USD/weighted task"

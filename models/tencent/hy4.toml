@@ -354,3 +354,12 @@ harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 347.6
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 32.2165328078716
+source = "https://artificialanalysis.ai/models/tencent-hy4"
+cost = 1.1883478037488475
+cost_unit = "USD/weighted task"

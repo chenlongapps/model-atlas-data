@@ -367,3 +367,58 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 4718.65
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+variant = "Default Fallback"
+score = 55.1326026904028
+source = "https://artificialanalysis.ai/models/claude-opus-5-5"
+cost = 12.222114525505985
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+variant = "Default Fallback"
+score = 47.6419973115874
+source = "https://artificialanalysis.ai/models/claude-opus-5-5-high"
+cost = 4.166621663755001
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+variant = "Default Fallback"
+score = 31.7665146569328
+source = "https://artificialanalysis.ai/models/claude-opus-5-5-low"
+cost = 1.1643154296254485
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+variant = "Default Fallback"
+score = 44.7075793419515
+source = "https://artificialanalysis.ai/models/claude-opus-5-5-medium"
+cost = 2.911699442759619
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+variant = "Default Fallback"
+score = 53.5729037882185
+source = "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh"
+cost = 7.398021526556972
+cost_unit = "USD/weighted task"

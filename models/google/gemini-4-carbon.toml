@@ -133,3 +133,33 @@ harness = "Antigravity CLI"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1358.25
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 55.3158529821156
+source = "https://artificialanalysis.ai/models/gemini-4-carbon"
+cost = 8.746133994511503
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 50.2886005279265
+source = "https://artificialanalysis.ai/models/gemini-4-carbon-low"
+cost = 8.050356256834489
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+score = 53.4660820958358
+source = "https://artificialanalysis.ai/models/gemini-4-carbon-medium"
+cost = 7.446190836291928
+cost_unit = "USD/weighted task"

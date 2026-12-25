@@ -330,3 +330,12 @@ harness = "mini-swe-agent"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 220.96
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 15.3987763518086
+source = "https://artificialanalysis.ai/models/reflection-beam"
+cost = 0.501297745044219
+cost_unit = "USD/weighted task"

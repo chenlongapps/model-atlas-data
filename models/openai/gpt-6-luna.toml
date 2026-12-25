@@ -226,3 +226,63 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 72.14
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 24.3862418614957
+source = "https://artificialanalysis.ai/models/gpt-6-luna"
+cost = 0.27399220513206035
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 18.7714935364878
+source = "https://artificialanalysis.ai/models/gpt-6-luna-high"
+cost = 0.10592468312255197
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 8.92492523894711
+source = "https://artificialanalysis.ai/models/gpt-6-luna-low"
+cost = 0.00483402428209745
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+score = 16.2768997184439
+source = "https://artificialanalysis.ai/models/gpt-6-luna-medium"
+cost = 0.052368066757022366
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+variant = "Non-reasoning"
+score = 8.99641589286335
+source = "https://artificialanalysis.ai/models/gpt-6-luna-non-reasoning"
+cost = 0.15768393902615832
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 20.5705904258077
+source = "https://artificialanalysis.ai/models/gpt-6-luna-xhigh"
+cost = 0.16002329633276635
+cost_unit = "USD/weighted task"

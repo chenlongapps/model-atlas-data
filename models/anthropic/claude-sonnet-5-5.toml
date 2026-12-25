@@ -314,3 +314,58 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 7333.64
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+variant = "Default Fallback"
+score = 52.2018477095094
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-5"
+cost = 12.243871259266061
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+variant = "Default Fallback"
+score = 37.6668881691849
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-5-high"
+cost = 1.9795951107128391
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+variant = "Default Fallback"
+score = 23.0915454560917
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-5-low"
+cost = 0.6284054090739423
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+variant = "Default Fallback"
+score = 27.8701246680907
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-5-medium"
+cost = 0.9412243220212245
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+variant = "Default Fallback"
+score = 46.3952173084171
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh"
+cost = 4.941123474378326
+cost_unit = "USD/weighted task"

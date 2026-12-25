@@ -279,3 +279,23 @@ harness = "Muse Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 2452.31
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 40.3102676643246
+source = "https://artificialanalysis.ai/models/muse-wonder"
+cost = 8.31856955625944
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 36.7372685996199
+source = "https://artificialanalysis.ai/models/muse-wonder-high"
+cost = 5.636612955189533
+cost_unit = "USD/weighted task"

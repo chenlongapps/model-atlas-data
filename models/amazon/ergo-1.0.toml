@@ -33,3 +33,12 @@ output = 131_072
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/Amazon-FMR/Ergo"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 35.0742516666963
+source = "https://artificialanalysis.ai/models/amazon-ergo"
+cost = 2.1539456936012806
+cost_unit = "USD/weighted task"

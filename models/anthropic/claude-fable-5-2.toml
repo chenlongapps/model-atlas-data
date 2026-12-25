@@ -432,6 +432,17 @@ cost_unit = "USD/weighted task"
 source = "https://artificialanalysis.ai/models/claude-fable-5-2"
 
 [[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 61.8857992847575
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+variant = "Default Fallback"
+source = "https://artificialanalysis.ai/models/claude-fable-5-2"
+cost = 32.67072707296444
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
 name = "Terminal-Bench"
 score = 59.5959595959596
 metric = "task resolution rate"
@@ -1197,3 +1208,47 @@ harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 16492.76
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+variant = "Default Fallback"
+score = 58.0533971742478
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-high"
+cost = 11.003059116911079
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+variant = "Default Fallback"
+score = 50.6421645700685
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-low"
+cost = 3.740068716829696
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+variant = "Default Fallback"
+score = 53.638650087941
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-medium"
+cost = 4.574961487742199
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+variant = "Default Fallback"
+score = 59.0355135616159
+source = "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh"
+cost = 18.222788377117062
+cost_unit = "USD/weighted task"

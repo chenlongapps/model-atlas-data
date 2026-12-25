@@ -36,3 +36,23 @@ top_k = false
 [limit]
 context = 1_000_000
 output = 262_144
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 43.3937687997794
+source = "https://artificialanalysis.ai/models/minimax-m4"
+cost = 1.7981760513305751
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+score = 37.8277340231236
+source = "https://artificialanalysis.ai/models/minimax-m4-low"
+cost = 1.1946641904733912
+cost_unit = "USD/weighted task"

@@ -25,3 +25,33 @@ top_k = false
 [limit]
 context = 1_048_576
 output = 524_288
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 37.3731626783421
+source = "https://artificialanalysis.ai/models/muse-ember-1-1"
+cost = 0.09319105074058048
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+score = 33.7883294287895
+source = "https://artificialanalysis.ai/models/muse-ember-1-1-high"
+cost = 0.06599346195657242
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+score = 35.7025840551655
+source = "https://artificialanalysis.ai/models/muse-ember-1-1-xhigh"
+cost = 0.0799973250734626
+cost_unit = "USD/weighted task"

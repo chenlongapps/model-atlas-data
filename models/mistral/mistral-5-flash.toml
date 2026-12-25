@@ -36,3 +36,13 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+score = 36.7367742815907
+source = "https://artificialanalysis.ai/models/mistral-5-0-flash"
+cost = 0.9659074401496406
+cost_unit = "USD/weighted task"
