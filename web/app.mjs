@@ -1,5 +1,6 @@
-import { modelLab, modelLogo, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, description, loadData } from './data.mjs';
+import { modelLab, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, description, loadData } from './data.mjs';
 import { messages, resolveLanguage, descriptionLocale } from './i18n.mjs';
+import { createModelLogo } from './logo.mjs';
 import { createSelect } from './select.mjs';
 import { renderModalities } from './modalities.mjs';
 import { createBenchmarkChart } from './chart.mjs';
@@ -64,9 +65,10 @@ function badge(value) {
   return el('span', { class: `pill${value === true ? ' open' : ''}` }, value === true ? T.open : value === false ? T.closed : T.unknown);
 }
 function labLabel(id) {
-  const lab = modelLab(id), resource = modelLogo(data?.logos, id);
-  const logo = resource && el('img', { class: 'lab-logo', alt: '', width: '20', height: '20', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: event => event.currentTarget.remove(), src: resource.url, style: `background: ${resource.background}` });
-  return el('span', { class: 'lab-label' }, logo, lab);
+  const lab = modelLab(id);
+  return el('span', { class: 'lab-label' }, createModelLogo(data?.logos, id, {
+    missingLabel: T.logoUnavailable
+  }), lab);
 }
 function heading(title, intro, count) {
   return el('div', { class: 'page-heading' }, el('h1', {}, title), el('span', { class: 'count' }, count), el('p', { class: 'sr-only' }, intro));

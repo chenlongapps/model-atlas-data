@@ -2,7 +2,7 @@
 
 本清单记录人工联网核验的证据和缺口；不把模型文件或指标数据复制到文档。缺失条目留空，不推断或伪造标志。核验基线：2026-12-25，原始默认分支 `80aa72043096fa079fabf50292c5c504c52e1d9f`。
 
-本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 62，独立品牌资源 22（不含共享机构标志），模型覆盖 409；实际文件 93。
+本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 63，独立品牌资源 23（不含共享机构标志），模型覆盖 414；实际文件 95。
 
 图标许可不等同于商标许可。每项均以真实已核验文件为准；组织/品牌映射详见 logos.toml。
 
@@ -331,13 +331,13 @@
 
 ## `levanto` (2 个版本)
 - 官网：https://levanto.ai/；身份依据：https://levanto.ai/model。
-- 机构 Logo：缺失。官方网站确认 Levanto Labs 的 Sage 系列；尚未查得清晰官方授权图形资源。
+- 机构 Logo：`levanto`。复核 OpenClaw MIT 项目中真实 Levanto favicon 蓝色首字母图形（512px 原图），有官方标识出处记录；仅用于描述性识别。https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/extensions/ACTIVITY_ICON_SOURCES.md
 - 家族 `levanto-sage`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://levanto.ai/model。
 
 ## `lightonai` (3 个版本)
 - 官网：https://www.lighton.ai/；身份依据：https://github.com/lightonai/LightOnOCR。
-- 机构 Logo：缺失。实际检查官方 Apache-2.0 项目 https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/README.md 。LightOnOCR-3 官方 logo.png 为 1540×1021 带背景的横向宣传图，24/32/48px 不可辨读；32×32 viewer favicon 非高清独立模型标志。均不提交，不放大或裁切。
-- 家族 `lightonocr`：无已核实独立 Logo；按可用机构标志回退。现有官方名为 logo 的图片是带背景及文字的宣传图（小尺寸实际不可辨读），不能裁切或冒充独立图形。；依据：https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/docs/lightonocr3_logo.png。
+- 机构 Logo：缺失。实际检查官方 Apache-2.0 项目 https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/README.md 。LightOnOCR-3 官方 logo.png 为 1540×1021 带背景的横向宣传图，24/32/48px 不可辨读；32×32 viewer favicon 非高清独立模型标志。机构标识仍未确认。从原官方项目 Apache-2.0 仓库复核 32px favicon 在 Web 20px 正常可辨，按原尺寸收录为 LightOnOCR 模型家族标识，不放大或裁切。
+- 家族 `lightonocr`：`lightonocr`：使用官方项目原始 32px favicon；不可将其冒充 LightOn 机构 Logo。现有官方名为 logo 的图片是带背景及文字的宣传图（小尺寸实际不可辨读），不能裁切或冒充独立图形。；依据：https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/docs/lightonocr3_logo.png。
 
 ## `lightricks` (1 个版本)
 - 官网：https://www.lightricks.com/；身份依据：https://www.lightricks.com/about。
@@ -454,7 +454,7 @@
 
 ## `nace-ai` (6 个版本)
 - 官网：https://www.nace.ai/；身份依据：https://www.nace.ai/drex。
-- 机构 Logo：缺失。Drex 机构与模型品牌确认；官方模型许可明确不授予 Nace/Drex 商标与 Logo 使用权（归属说明例外），官网请求 429；暂不转存，授权待确认。
+- 机构 Logo：缺失。Drex 机构与模型品牌确认；二轮已找到官方 MIT 仓库 https://github.com/nace-ai/open-webui-nace/tree/709cc2a582457e7796c9801f35091e492a85d7a0/docs/assets 中真实黑白 SVG，但 https://www.nace.ai/policies/terms-of-service 第 10 节限制 Nace/Drex 名称和 Logo 使用须许可（实际调用服务的应用例外），且模型许可仅授予归属说明所需用途。未确认本目录符合，暂不复制；Web 以中性缩写占位。
 - 家族 `drex`：无已核实独立 Logo；按可用机构标志回退。独立标识及其再分发授权未核实。；依据：https://huggingface.co/nace-ai/drex-v2.0/blob/main/LICENSE。
 
 ## `nex-agi` (1 个版本)

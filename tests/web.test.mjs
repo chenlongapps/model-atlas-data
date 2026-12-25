@@ -67,6 +67,38 @@ test('lab and model logo URLs are exact, local and safely fall back', () => {
   assert.equal(modelLogo(logos, 'anthropic/claude'), null);
 });
 
+test('missing or failed model logos render a consistent neutral placeholder', async () => {
+  const { logoInitials, createModelLogo } = await import('../web/logo.mjs');
+  const oldDocument = globalThis.document;
+  globalThis.document = { createElement(tag) {
+    return {
+      tag, attrs: {}, listeners: {},
+      setAttribute(name, value) { this.attrs[name] = value; },
+      addEventListener(name, callback) { this.listeners[name] = callback; },
+      replaceWith(node) { this.replacement = node; },
+    };
+  } };
+  const index = {schema_version: 1, logos: {verified: {file: 'logos/verified.svg'}}, models: {'lab/ok': 'verified', 'nace-ai/drex': null}};
+  try {
+    assert.equal(logoInitials('nace-ai'), 'NA');
+    assert.equal(logoInitials('anthropic'), 'AN');
+    assert.equal(logoInitials(''), '?');
+    const missing = createModelLogo(index, 'nace-ai/drex', {missingLabel: '暂无 Logo'});
+    assert.equal(missing.tag, 'span');
+    assert.equal(missing.className, 'lab-logo lab-logo-fallback');
+    assert.equal(missing.textContent, 'NA');
+    assert.equal(missing.attrs.title, '暂无 Logo');
+    assert.equal(missing.attrs.src, undefined);
+    assert.equal(createModelLogo(null, 'anthropic/claude').textContent, 'AN');
+    const image = createModelLogo(index, 'lab/ok');
+    assert.equal(image.tag, 'img');
+    assert.equal(image.attrs.src, './logos/verified.svg');
+    image.listeners.error();
+    assert.equal(image.replacement.textContent, 'LA');
+    assert.equal(image.replacement.className, 'lab-logo lab-logo-fallback');
+  } finally { globalThis.document = oldDocument; }
+});
+
 test('model IDs and encoded hash routes round-trip safely', () => {
   assert.equal(modelLab('lab/A'), 'lab');
   assert.equal(routeFor('models', 'lab/A'), '#/models/lab%2FA');

@@ -85,6 +85,7 @@ tbody tr:hover { background: var(--surface); }
 .sub { display: block; margin-top: .15rem; color: var(--tertiary); overflow-wrap: anywhere; }
 .lab-label { display: inline-flex; align-items: center; gap: .5rem; }
 .lab-logo { display: block; flex: none; width: 20px; height: 20px; object-fit: contain; background: #fff; border-radius: .2rem; }
+.lab-logo-fallback { display: inline-grid; place-items: center; background: var(--surface); border: 1px solid var(--border); color: var(--secondary); font: 600 9px/1 var(--font-mono); letter-spacing: -.04em; }
 .pill { display: inline-block; padding: .1rem .4rem; border: 1px solid var(--border); border-radius: .2rem; font-size: .75rem; color: var(--secondary); white-space: nowrap; }
 .pill.open { color: var(--text); }
 .modalities { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; }

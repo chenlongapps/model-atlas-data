@@ -64,7 +64,7 @@ JSON 字段：
 | overrides | 人工指定的完整模型 ID → 资源 ID |
 | models | 所有模型稳定 ID → 最终资源 ID 或 null |
 
-Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退至文字；图表不再请求第三方 Logo 服务。Android 可直接解析 models 和 logos；选择 dark/light 变体后按相对路径加载。只有存在可核验的官方变体才提供，单色标识若与背景对比不足，使用原色和适当中性底色或文字占位。
+Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退至带提示的中性机构缩写占位（非真实品牌图标）；图表不再请求第三方 Logo 服务。Android 可直接解析 models 和 logos；选择 dark/light 变体后按相对路径加载。只有存在可核验的官方变体才提供，单色标识若与背景对比不足，使用原色和适当中性底色或文字占位。
 
 `manifest.json` 的 `logo_files` 包含 logo 索引、所有资产和版权说明文件的 SHA-256/size；`logo_version` 是规范化 logo_files 对象的 SHA-256。它们与现有 v1 的 files/data_version 并列，**不改变旧 Android 严格文件清单和数据版本算法**。Logo-only 修改不会强迫旧客户端重新下载模型和 Benchmark。
 
