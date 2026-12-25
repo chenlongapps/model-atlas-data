@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>Pixilab — pixel scatter / nucleus (5×5, center cluster + 4 corner satellites)</title>
+  <!-- 5×5 grid, 32px cells, 12px gutters, margin 24. The lab IS the centre — a
+       3-cell plus cluster — and four satellite pixels at the diagonal corners
+       represent the spawning products (Lens, Timbre, Music, Image — pick your
+       four). Reads as "core radiating outward". Iris purple #7C5CFF for
+       cohesion with the iris/aperture marks; satellites tinted with the timbre
+       palette so the umbrella feels colourful without losing the mark. -->
+
+  <!-- row 0 (y=24) — corner satellites in mixer rose / orchid -->
+  <rect x="24"  y="24"  width="32" height="32" rx="4" fill="#FF5C7C" fill-opacity="0.9"/>
+  <rect x="200" y="24"  width="32" height="32" rx="4" fill="#FFD75C" fill-opacity="0.9"/>
+
+  <!-- row 1 (y=68) — top arm of nucleus -->
+  <rect x="112" y="68"  width="32" height="32" rx="4" fill="#7C5CFF" fill-opacity="0.85"/>
+
+  <!-- row 2 (y=112) — nucleus arms + pupil -->
+  <rect x="68"  y="112" width="32" height="32" rx="4" fill="#7C5CFF" fill-opacity="0.85"/>
+  <rect x="112" y="112" width="32" height="32" rx="4" fill="#7C5CFF"/>
+  <rect x="156" y="112" width="32" height="32" rx="4" fill="#7C5CFF" fill-opacity="0.85"/>
+
+  <!-- row 3 (y=156) — bottom arm of nucleus -->
+  <rect x="112" y="156" width="32" height="32" rx="4" fill="#7C5CFF" fill-opacity="0.85"/>
+
+  <!-- row 4 (y=200) — corner satellites in mint / sky -->
+  <rect x="24"  y="200" width="32" height="32" rx="4" fill="#6FE5A3" fill-opacity="0.9"/>
+  <rect x="200" y="200" width="32" height="32" rx="4" fill="#5CD7FF" fill-opacity="0.9"/>
+</svg>

@@ -26,7 +26,7 @@ python3 scripts/preview.py   # 本地网页预览
 | `models/<lab>/<model-id>.toml` | 一个模型一个文件，包含该模型的原始成绩 |
 | `benchmarks/` | 评测定义，不重复维护成绩 |
 | `benchmark-results/` | 自动生成并随仓库提交，按定义 ID 或未分类评测名称汇总成绩 |
-| `logos/`、`logos.toml` | 机构/模型品牌 Logo、来源许可及精确映射 |
+| `logos/`、`logos.toml` | 机构/模型品牌 Logo、来源、许可状态及精确映射（授权未确认标记 UNCONFIRMED；明确禁止的排除） |
 | `i18n/` | 模型和评测描述的翻译 |
 | `scripts/`、`tests/` | 校验、构建、同步及测试 |
 | `web/` | Web Explorer 静态网页 |
