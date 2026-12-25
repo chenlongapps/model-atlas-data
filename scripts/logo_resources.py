@@ -1,0 +1,245 @@
+"""Deterministic, offline logo validation and publication. No fetching or fuzzy matching."""
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import struct
+import tomllib
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as ET
+import zlib
+
+ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+SVG_NS = "http://www.w3.org/2000/svg"
+XLINK_NS = "http://www.w3.org/1999/xlink"
+MAX_BYTES = 4 * 1024 * 1024
+ELEMENTS = set("""svg g path rect circle ellipse line polyline polygon defs
+linearGradient radialGradient stop clipPath mask pattern use symbol title desc
+text tspan metadata filter feBlend feFlood feGaussianBlur feColorMatrix
+feOffset feComposite""".split())
+ATTRIBUTES = set("""id class aria-label aria-hidden role viewBox width height x y x1 x2 y1 y2
+cx cy r rx ry fx fy d points transform fill fill-rule fill-opacity stroke
+stroke-opacity stroke-width stroke-linecap stroke-linejoin stroke-miterlimit
+stroke-dasharray stroke-dashoffset opacity clip-rule clip-path clipPathUnits
+mask maskUnits maskContentUnits patternUnits patternContentUnits patternTransform
+gradientUnits gradientTransform spreadMethod offset stop-color stop-opacity
+preserveAspectRatio shape-rendering color-interpolation-filters filter filterUnits
+primitiveUnits flood-color flood-opacity stdDeviation in in2 result type values
+operator k1 k2 k3 k4 dx dy style version color vector-effect
+font-size font-family font-weight text-anchor dominant-baseline enable-background""".split())
+STYLE_PROPERTIES = set("""fill fill-rule fill-opacity stroke stroke-opacity stroke-width
+stroke-linecap stroke-linejoin opacity clip-rule clip-path mask filter
+stop-color stop-opacity color display visibility overflow flex flex-shrink
+line-height width height shape-rendering mask-type mix-blend-mode""".split())
+URL_PATTERN = re.compile(r"url\s*\(\s*['\"]?(#[a-zA-Z0-9_.:-]+)['\"]?\s*\)", re.I)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def nonempty(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def https(value):
+    if not nonempty(value):
+        return False
+    url = urlsplit(value)
+    return url.scheme == "https" and bool(url.hostname) and not url.username and not url.password
+
+
+def validate_svg(data):
+    # Never allow active content, entity expansion, stylesheet processing,
+    # external images/fonts/links or namespace extensions.
+    try:
+        decoded = data.decode("utf-8-sig")
+    except UnicodeDecodeError as error:
+        raise ValueError("SVG: UTF-8 required") from error
+    require(not re.search(r"<!\s*(?:DOCTYPE|ENTITY)", decoded, re.I),
+            "SVG: DTD/entity declaration prohibited")
+    require(not re.search(r"<\?(?!xml\s)", decoded, re.I), "SVG: processing instruction prohibited")
+    try:
+        tree = ET.fromstring(data)
+    except ET.ParseError as error:
+        raise ValueError(f"SVG: invalid XML: {error}") from error
+    require(tree.tag == f"{{{SVG_NS}}}svg", "SVG: expected svg namespace")
+    vb = tree.get("viewBox")
+    require(nonempty(vb), "SVG: missing viewBox")
+    try:
+        bounds = [float(x) for x in re.split(r"[\s,]+", vb.strip())]
+    except ValueError:
+        bounds = []
+    require(len(bounds) == 4 and all(math.isfinite(x) for x in bounds)
+            and bounds[2] > 0 and bounds[3] > 0, "SVG: invalid viewBox")
+    ids, references = set(), set()
+    for node in tree.iter():
+        require(node.tag.startswith(f"{{{SVG_NS}}}") and
+                node.tag.split("}", 1)[1] in ELEMENTS,
+                f"SVG: prohibited element {node.tag}")
+        for key, value in node.attrib.items():
+            if key == "id":
+                require(value not in ids, "SVG: duplicate ID")
+                ids.add(value)
+            require(not key.lower().split("}")[-1].startswith("on"), "SVG: event handler prohibited")
+            if key in ("href", f"{{{XLINK_NS}}}href"):
+                require(re.fullmatch(r"#[a-zA-Z0-9_.:-]+", value) is not None,
+                        "SVG: only local href references allowed")
+                references.add(value[1:])
+                continue
+            require(key in ATTRIBUTES, f"SVG: prohibited attribute {key}")
+            if key == "style":
+                for declaration in value.split(";"):
+                    if not declaration.strip():
+                        continue
+                    prop, sep, _ = declaration.partition(":")
+                    require(sep and prop.strip().lower() in STYLE_PROPERTIES,
+                            f"SVG: prohibited CSS property {prop}")
+                require(not re.search(r"image-set\s*\(|expression\s*\(", value, re.I),
+                        "SVG: prohibited CSS function")
+            require(not re.search(r"[\\@]|(?:https?|data|javascript|file):|//", value, re.I),
+                    "SVG: external/encoded reference prohibited")
+            for match in URL_PATTERN.finditer(value):
+                references.add(match.group(1)[1:])
+            require(not re.search(r"url\s*\(", URL_PATTERN.sub("", value), re.I),
+                    "SVG: external CSS URL prohibited")
+    require(references <= ids, "SVG: unresolved local reference")
+    require(any(n.tag.split("}")[-1] in {"path", "rect", "circle", "ellipse", "line",
+                    "polyline", "polygon", "text", "use"} for n in tree.iter()),
+            "SVG: no drawable content")
+
+
+def validate_png(data):
+    require(data[:8] == b"\x89PNG\r\n\x1a\n", "PNG: invalid signature")
+    offset, first, has_data = 8, True, False
+    while offset + 12 <= len(data):
+        length = struct.unpack_from(">I", data, offset)[0]
+        tag = data[offset + 4:offset + 8]
+        end = offset + 8 + length
+        require(end + 4 <= len(data), "PNG: truncated chunk")
+        payload = data[offset + 8:end]
+        require(zlib.crc32(tag + payload) == struct.unpack_from(">I", data, end)[0],
+                "PNG: bad chunk CRC")
+        if first:
+            require(tag == b"IHDR" and length == 13, "PNG: invalid header")
+            width, height = struct.unpack_from(">II", payload)
+            require(24 <= width <= 4096 and 24 <= height <= 4096, "PNG: invalid dimensions")
+            first = False
+        elif tag == b"IDAT":
+            has_data = True
+        elif tag == b"acTL":
+            raise ValueError("PNG: animated image prohibited")
+        if tag == b"IEND":
+            require(length == 0 and has_data and end + 4 == len(data), "PNG: invalid ending")
+            return
+        offset = end + 4
+    raise ValueError("PNG: missing IEND")
+
+
+def load(root, models):
+    """Return (index, relative file bytes); optional only for legacy/test source trees."""
+    spec, directory = root / "logos.toml", root / "logos"
+    require(not spec.is_symlink() and not directory.is_symlink(), "logos: symlinks prohibited")
+    if not spec.exists():
+        require(not directory.exists(), "logos/: missing logos.toml")
+        return None, {}
+    require(spec.is_file() and directory.is_dir(), "logos: expected TOML and asset directory")
+    with spec.open("rb") as stream:
+        data = tomllib.load(stream)
+    require(not data.keys() - {"logos", "labs", "families", "models"},
+            "logos.toml: unknown section")
+    tables = {key: data.get(key, {}) for key in ("logos", "labs", "families", "models")}
+    require(all(isinstance(value, dict) for value in tables.values()), "logos.toml: expected tables")
+    logos, labs, families, overrides = (tables[k] for k in ("logos", "labs", "families", "models"))
+    files, hashes = {}, {}
+    index = {}
+    for identifier, asset in sorted(logos.items()):
+        require(ID.fullmatch(identifier) is not None and isinstance(asset, dict), f"invalid logo ID: {identifier}")
+        required = {"name", "file", "website", "source", "license", "license_url"}
+        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources", "preferred_background"}),
+                f"{identifier}: missing/unknown metadata")
+        require(all(nonempty(asset[k]) for k in required), f"{identifier}: invalid metadata")
+        require(all(https(asset[k]) for k in ("website", "source", "license_url")), f"{identifier}: invalid HTTPS URL")
+        if "notes" in asset:
+            require(nonempty(asset["notes"]), f"{identifier}: invalid notes")
+        if "preferred_background" in asset:
+            require(asset["preferred_background"] in ("light", "dark"), f"{identifier}: invalid contrast hint")
+        variants = asset.get("variants", {})
+        require(isinstance(variants, dict) and not variants.keys() - {"dark", "light", "monochrome"},
+                f"{identifier}: invalid variants")
+        variant_sources = asset.get("variant_sources", {})
+        require(isinstance(variant_sources, dict) and variant_sources.keys() <= variants.keys()
+                and all(https(v) for v in variant_sources.values()), f"{identifier}: invalid variant sources")
+        for variant, file in [("default", asset["file"]), *variants.items()]:
+            stem = identifier if variant == "default" else f"{identifier}-{variant}"
+            require(isinstance(file, str) and file in {f"{stem}.svg", f"{stem}.png"},
+                    f"{identifier}: invalid filename {file!r}")
+            path = directory / file
+            require(path.is_file() and not path.is_symlink(), f"{identifier}: missing/symlink file {file}")
+            content = path.read_bytes()
+            require(0 < len(content) <= MAX_BYTES, f"{file}: invalid size")
+            try:
+                (validate_svg if path.suffix == ".svg" else validate_png)(content)
+            except ValueError as error:
+                raise ValueError(f"{file}: {error}") from error
+            digest = hashlib.sha256(content).hexdigest()
+            require(digest not in hashes, f"{file}: duplicate asset {hashes.get(digest)}")
+            hashes[digest] = file
+            relative = f"logos/{file}"
+            require(relative not in files, f"{file}: duplicate filename")
+            files[relative] = content
+        index[identifier] = {**asset, "file": f"logos/{asset['file']}"}
+        if variants:
+            index[identifier]["variants"] = {k: f"logos/{v}" for k, v in variants.items()}
+    actual = {f"logos/{path.name}" for path in directory.iterdir()}
+    require(actual == files.keys(), f"logos: unreferenced or invalid assets {sorted(actual - files.keys())}")
+    valid_labs = {key.split("/", 1)[0] for key in models}
+    valid_families = {f"{key.split('/', 1)[0]}/{model['family']}" for key, model in models.items()
+                      if isinstance(model.get("family"), str) and model["family"]}
+    used = set()
+    for mapping, valid, label in [(labs, valid_labs, "labs"), (families, valid_families, "families"),
+                                  (overrides, models.keys(), "models")]:
+        for key, identifier in mapping.items():
+            require(key in valid, f"{label}: unknown identity {key}")
+            require(isinstance(identifier, str) and identifier in logos, f"{label}.{key}: unknown logo")
+            used.add(identifier)
+    require(used == logos.keys(), f"logos: unreferenced resource IDs {sorted(logos.keys() - used)}")
+    resolved = {}
+    for key, model in models.items():
+        lab = key.split("/", 1)[0]
+        resolved[key] = overrides.get(key, families.get(f"{lab}/{model.get('family', '')}", labs.get(lab)))
+    notice = root / "LICENSE.logos"
+    if logos or notice.exists() or notice.is_symlink():
+        require(not notice.is_symlink() and notice.is_file(), "unsafe logo license notice")
+        content = notice.read_bytes()
+        require(0 < len(content) <= MAX_BYTES, "invalid logo license notice")
+        content.decode("utf-8")
+        files["LICENSE.logos"] = content
+    return {"schema_version": 1, "logos": index, "labs": labs, "families": families,
+            "overrides": overrides, "models": resolved}, files
+
+
+def output_files(root, output):
+    """Manifest validation: published assets must exactly match built index and source bytes."""
+    spec = root / "logos.toml"
+    model_path = output / "models.json"
+    if not spec.exists():
+        require(not (output / "logos.json").exists() and not (output / "logos").exists() and not (output / "LICENSE.logos").exists(),
+                "unexpected logo output without source")
+        return {}
+    models = json.loads(model_path.read_text(encoding="utf-8"))
+    index, files = load(root, models)
+    files["logos.json"] = (json.dumps(index, ensure_ascii=False, allow_nan=False,
+                                    sort_keys=True, indent=2) + "\n").encode("utf-8")
+    directory = output / "logos"
+    require(not directory.is_symlink() and directory.is_dir(), "missing/unsafe logo output directory")
+    require({f"logos/{p.name}" for p in directory.iterdir()} == {name for name in files if name.startswith("logos/")},
+            "logo output file set mismatch")
+    for name, content in files.items():
+        target = output / name
+        require(target.is_file() and not target.is_symlink() and target.read_bytes() == content,
+                f"{name}: missing, unsafe or mismatched logo output")
+    return {name: {"sha256": hashlib.sha256(content).hexdigest(), "size": len(content)}
+            for name, content in sorted(files.items())}

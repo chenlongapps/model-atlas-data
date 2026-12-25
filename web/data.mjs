@@ -3,10 +3,27 @@ export function modelLab(id) {
   return id.split('/')[0];
 }
 
-export function labLogoUrl(lab) {
-  // Match the model-path slug validation; never let data change the host or path.
-  return typeof lab === 'string' && /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(lab)
-    ? `https://models.dev/logos/${lab}.svg` : null;
+// Only build-resolved local paths. No provider logo service or inferred names.
+function localLogo(index, id, theme = 'light') {
+  if (index?.schema_version !== 1 || typeof id !== 'string' ||
+      !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) || !Object.hasOwn(index.logos || {}, id)) return null;
+  const asset = index.logos[id];
+  if (!asset || typeof asset !== 'object') return null;
+  const variant = theme === 'dark' ? asset.variants?.dark : asset.variants?.light;
+  const path = variant || asset.file;
+  const expected = variant ? `${id}-${theme}` : id;
+  if (path !== `logos/${expected}.svg` && path !== `logos/${expected}.png`) return null;
+  return { url: `./${path}`, background: (variant ? theme : asset.preferred_background) === 'dark' ? '#111' : '#fff' };
+}
+
+export function modelLogo(index, modelId, theme = 'light') {
+  return typeof modelId === 'string' && Object.hasOwn(index?.models || {}, modelId)
+    ? localLogo(index, index.models[modelId], theme) : null;
+}
+
+export function labLogoUrl(lab, index) {
+  return typeof lab === 'string' && Object.hasOwn(index?.labs || {}, lab)
+    ? localLogo(index, index.labs[lab])?.url ?? null : null;
 }
 
 export function routeFor(kind, id) {
@@ -115,9 +132,10 @@ export async function loadData(fetcher = fetch) {
     if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
     return response.json();
   }
-  const [models, benchmarks, locale, manifest] = await Promise.all([
+  const [models, benchmarks, locale, manifest, logos] = await Promise.all([
     json('./models.json'), json('./benchmarks.json'),
     json('./i18n/zh-CN.json').catch(() => ({})), json('./manifest.json').catch(() => null),
+    json('./logos.json').catch(() => null),
   ]);
-  return { models, benchmarks, locale, manifest, index: buildIndex(models, benchmarks) };
+  return { models, benchmarks, locale, manifest, logos, index: buildIndex(models, benchmarks) };
 }

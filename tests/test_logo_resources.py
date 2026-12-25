@@ -1,0 +1,171 @@
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import struct
+import zlib
+import tempfile
+import unittest
+
+from scripts.build import build
+from scripts.logo_resources import load, validate_svg, validate_png
+from scripts.manifest import create_manifest
+
+SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#112233" d="M0 0h24v24H0Z"/></svg>'
+SPEC = '''
+[logos.lab]
+name = "Lab"
+file = "lab.svg"
+source = "https://example.org/logo.svg"
+website = "https://example.org"
+license = "MIT"
+license_url = "https://example.org/license"
+[logos.brand]
+name = "Brand"
+file = "brand.svg"
+source = "https://example.org/brand.svg"
+website = "https://example.org"
+license = "MIT"
+license_url = "https://example.org/license"
+[logos.brand.variants]
+dark = "brand-dark.svg"
+[labs]
+lab = "lab"
+[families]
+"lab/brand-family" = "brand"
+[models]
+"lab/explicit" = "lab"
+'''
+
+
+class LogoTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name) / "repo"
+        self.out = Path(temporary.name) / "out"
+        for key, family in [("lab/explicit","brand-family"), ("lab/normal","brand-family"),
+                            ("lab/unknown","brand-family-v2"), ("other/missing",None)]:
+            self.write(self.root / f"models/{key}.toml",
+                       f'schema = 2\nname = "{key}"\n' + (f'family = "{family}"\n' if family else ""))
+        self.write(self.root / "logos.toml", SPEC)
+        self.write(self.root / "logos/lab.svg", SVG)
+        self.write(self.root / "logos/brand.svg", SVG.replace(b"#112233", b"#334455"))
+        self.write(self.root / "logos/brand-dark.svg", SVG.replace(b"#112233", b"#ffffff"))
+        self.write(self.root / "LICENSE.models-dev", "fixture")
+        self.write(self.root / "LICENSE.logos", "fixture assets notice")
+
+    @staticmethod
+    def write(path, value):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if isinstance(value, str):
+            path.write_text(value, encoding="utf-8")
+        else:
+            path.write_bytes(value)
+
+    def build(self):
+        return build(self.root, self.out, write_results=False)
+
+    def test_precedence_exact_matching_and_missing(self):
+        self.build()
+        output = json.loads((self.out / "logos.json").read_text())
+        self.assertEqual(output["models"], {"lab/explicit": "lab", "lab/normal": "brand",
+                                            "lab/unknown": "lab", "other/missing": None})
+        self.assertEqual(output["logos"]["brand"]["file"], "logos/brand.svg")
+        self.assertEqual(output["logos"]["brand"]["variants"], {"dark":"logos/brand-dark.svg"})
+        self.assertEqual((self.out / "logos/lab.svg").read_bytes(), SVG)
+        self.assertNotIn("logo", json.loads((self.out / "models.json").read_text())["lab/normal"])
+
+    def test_invalid_mapping_and_missing_assets(self):
+        spec = self.root / "logos.toml"
+        spec.write_text(SPEC.replace('"lab/brand-family"', '"lab/nonexistent"'))
+        with self.assertRaisesRegex(ValueError, "unknown identity"):
+            self.build()
+        spec.write_text(SPEC)
+        (self.root / "logos/brand.svg").unlink()
+        with self.assertRaisesRegex(ValueError, "missing/symlink"):
+            self.build()
+
+    def test_duplicate_and_unreferenced_and_symlink(self):
+        logo = self.root / "logos/brand.svg"
+        logo.write_bytes(SVG)
+        with self.assertRaisesRegex(ValueError, "duplicate asset"):
+            self.build()
+        logo.write_bytes(SVG.replace(b"#112233", b"#334455"))
+        junk = self.root / "logos/junk.svg"
+        junk.write_bytes(SVG)
+        with self.assertRaisesRegex(ValueError, "unreferenced"):
+            self.build()
+        junk.unlink()
+        logo.unlink()
+        logo.symlink_to(self.root / "logos/lab.svg")
+        with self.assertRaisesRegex(ValueError, "symlink"):
+            self.build()
+
+    def test_active_and_external_svg_content_is_rejected(self):
+        cases = [b'<script>alert(1)</script>', b'<foreignObject/>',
+                 b'<path onclick="alert(1)"/>', b'<use href="https://example.org/a.svg#x"/>',
+                 b'<path style="fill:url(https://example.org/a)"/>', b'<image href="a.png"/>',
+                 b'<path style="background-image:image-set(\'a.png\')"/>',
+                 b'<path fill="url(#missing)"/>']
+        for case in cases:
+            with self.subTest(case=case), self.assertRaises(ValueError):
+                validate_svg(SVG.replace(b"</svg>", case + b"</svg>"))
+        with self.assertRaises(ValueError):
+            validate_svg(b'<!DOCTYPE svg [<!ENTITY x "a">]>' + SVG)
+        with self.assertRaises(ValueError):
+            validate_svg(SVG.decode().encode("utf-16"))
+        validate_svg(SVG.replace(b'<path fill="#112233"', b'<defs><linearGradient id="a"><stop stop-color="#fff"/></linearGradient></defs><path fill="url(#a)"'))
+
+    def test_png_integrity_and_dimensions(self):
+        def chunk(tag, contents):
+            return struct.pack(">I", len(contents)) + tag + contents + struct.pack(">I", zlib.crc32(tag + contents))
+        header = struct.pack(">IIBBBBB", 24, 24, 8, 6, 0, 0, 0)
+        pixels = b"".join(b"\x00" + b"\x12\x34\x56\xff" * 24 for _ in range(24))
+        data = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(pixels)) + chunk(b"IEND", b"")
+        validate_png(data)
+        with self.assertRaisesRegex(ValueError, "truncated|missing"):
+            validate_png(data[:-4])
+        with self.assertRaisesRegex(ValueError, "CRC"):
+            validate_png(data[:-1] + bytes([data[-1] ^ 1]))
+        with self.assertRaisesRegex(ValueError, "dimensions"):
+            validate_png(data[:8] + chunk(b"IHDR", struct.pack(">IIBBBBB", 1, 1, 8, 6, 0, 0, 0)) + data[33:])
+
+    def test_contrast_hint_and_invalid_value(self):
+        spec = self.root / "logos.toml"
+        spec.write_text(SPEC.replace('name = "Lab"', 'name = "Lab"\npreferred_background = "light"'))
+        self.build()
+        self.assertEqual(json.loads((self.out / "logos.json").read_text())["logos"]["lab"]["preferred_background"], "light")
+        spec.write_text(spec.read_text().replace('preferred_background = "light"', 'preferred_background = "blue"'))
+        with self.assertRaisesRegex(ValueError, "contrast hint"):
+            self.build()
+
+    def test_artifact_validation_and_old_manifest_compatibility(self):
+        self.build()
+        self.write(self.out / "LICENSE.models-dev", "fixture")
+        def git(*args):
+            subprocess.run(["git", *args], cwd=self.root, check=True, capture_output=True)
+        git("init", "-q")
+        git("add", ".")
+        git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "fixture")
+        manifest = create_manifest(self.root, self.out)
+        self.assertEqual(set(manifest["files"]), {"models.json", "benchmarks.json", "LICENSE.models-dev"})
+        self.assertEqual(set(manifest["logo_files"]), {"logos.json","logos/lab.svg","logos/brand.svg","logos/brand-dark.svg","LICENSE.logos"})
+        canonical = json.dumps(manifest["logo_files"], ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+        self.assertEqual(manifest["logo_version"], "sha256:" + hashlib.sha256(canonical).hexdigest())
+        (self.out / "logos/lab.svg").write_bytes(b"tampered")
+        with self.assertRaisesRegex(ValueError, "mismatched"):
+            create_manifest(self.root, self.out)
+
+    def test_stale_asset_refused_before_replacing_output(self):
+        self.build()
+        stale = self.out / "logos/old.svg"
+        self.write(stale, SVG)
+        old = (self.out / "models.json").read_bytes()
+        with self.assertRaisesRegex(ValueError, "stale logo output"):
+            self.build()
+        self.assertEqual(old, (self.out / "models.json").read_bytes())
+
+
+if __name__ == "__main__":
+    unittest.main()

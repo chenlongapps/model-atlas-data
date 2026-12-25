@@ -4,6 +4,8 @@
 
 | 文档 | 用途 |
 | --- | --- |
+| [机构与模型品牌 Logo](logos.md) | 静态资源、映射、许可与维护 |
+| [Logo 核验清单](logo-coverage.md) | 按机构记录证据、覆盖及待补原因 |
 | [数据规范](data-format.md) | 模型、参数量、成绩、成本、定义、汇总与本地化 |
 | [开发与校验](development.md) | 环境、测试、TOML / JSON 构建及检查边界 |
 | [网页与发布](publishing.md) | 本地预览、图表解读、Pages 部署及 manifest |
@@ -16,6 +18,6 @@
 ## 维护约定
 
 - 新增规则写入对应专题，不另建重复规范；操作流程以仓库脚本和工作流为准。
-- 不在文档中维护模型总数、成绩副本、覆盖率或执行流水，这些内容容易过期；例外是 [参数量收集状态](model-parameters-status.md)，其清单和覆盖率由 `scripts/parameters_status.py` 从 TOML 生成，可用 `--check` 校验。
+- 不在文档中维护模型总数、成绩副本、覆盖率或执行流水，这些内容容易过期；例外是持续更新的 [Logo 核验清单](logo-coverage.md) 和 [参数量收集状态](model-parameters-status.md)，其清单和覆盖率由 `scripts/parameters_status.py` 从 TOML 生成，可用 `--check` 校验。
 - 修改数据前先阅读 [AGENTS.md](../AGENTS.md)；未知字段省略，不为消除警告编造数据或新增定义。
 - 临时采集报告不再单独保留；仍有影响的结论汇入专题或待核实事项，历史详情通过 Git 查询。

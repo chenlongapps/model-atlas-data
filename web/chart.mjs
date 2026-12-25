@@ -1,4 +1,4 @@
-import { routeFor, labLogoUrl, sortBenchmarkResults } from './data.mjs';
+import { routeFor, modelLogo, sortBenchmarkResults } from './data.mjs';
 import { createSelect } from './select.mjs';
 import { costOptions, defaultChartAxis, chartPoints, conditionKey, comparisonGroups, scoreDomain, frontierUnavailable, paretoFront, median, numericDomain, axisTicks, formatTick, costAxis, formatCostTick, placeLabels, labColor, hasBenchmarkCost } from './chart-data.mjs';
 
@@ -33,7 +33,7 @@ const pointLabels = points => [...new Map(points.map(point => [modelLabel(point)
 
 // A self-contained card: it never mutates source entries or filters the raw table.
 // Only its small preference object survives page/language re-renders.
-export function createBenchmarkChart({ id, definition, entries, models, manifest, language, T, state = {} }) {
+export function createBenchmarkChart({ id, definition, entries, models, manifest, logos, language, T, state = {} }) {
   const units = costOptions(entries);
   const missingCostCount = entries.filter(({ result }) => Number.isFinite(result.score) && !hasBenchmarkCost(result)).length;
   if (!['score', 'cost', 'release'].includes(state.axis)) state.axis = defaultChartAxis(entries);
@@ -195,11 +195,12 @@ export function createBenchmarkChart({ id, definition, entries, models, manifest
       element.append(svg('text', { class: `chart-bar-score${scoreInside ? ' is-inside' : ''}`, x: cx, y: scoreY, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: `font-size: ${Math.min(22, (barWidth - 8) / (score.length * 0.62))}px${scoreInside && point.lab === 'openai' ? '; fill: var(--bg)' : ''}` }, score));
       const logoY = bottom + 18;
       const fallback = svg('text', { class: 'chart-bar-logo-fallback', x: cx, y: logoY + 17, 'text-anchor': 'middle' }, point.lab.slice(0, 2).toUpperCase());
-      const logoUrl = labLogoUrl(point.lab);
-      if (logoUrl) {
-        const logo = svg('image', { href: logoUrl, x: cx - 12, y: logoY, width: 24, height: 24, 'aria-hidden': 'true' });
-        logo.addEventListener('error', () => logo.replaceWith(fallback));
-        element.append(svg('rect', { x: cx - 12, y: logoY, width: 24, height: 24, rx: 3, fill: '#fff', 'aria-hidden': 'true' }), logo);
+      const resource = modelLogo(logos, point.modelId);
+      if (resource) {
+        const logo = svg('image', { href: resource.url, x: cx - 12, y: logoY, width: 24, height: 24, 'aria-hidden': 'true' });
+        const plate = svg('rect', { x: cx - 12, y: logoY, width: 24, height: 24, rx: 3, fill: resource.background, 'aria-hidden': 'true' });
+        logo.addEventListener('error', () => { plate.remove(); logo.replaceWith(fallback); });
+        element.append(plate, logo);
       } else element.append(fallback);
       const name = svg('text', { class: 'chart-bar-name', transform: `translate(${cx + 4} ${bottom + 62}) rotate(-60)`, 'text-anchor': 'end' });
       // Wrap before rotating so long model names remain readable, not clipped.

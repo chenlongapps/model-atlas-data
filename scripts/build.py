@@ -12,9 +12,10 @@ import tomllib
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import benchmark_results
+    from . import benchmark_results, logo_resources
 else:
     import benchmark_results
+    import logo_resources
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -244,6 +245,9 @@ def build(root, output, *, write_results=True):
     documents = {Path("models.json"): models, Path("benchmarks.json"): definitions,
                  Path(benchmark_results.JSON_FILE): results}
     documents.update({Path("i18n") / f"{language}.json": data for language, data in locales.items()})
+    logo_index, logo_files = logo_resources.load(root, models)
+    if logo_index is not None:
+        documents[Path("logos.json")] = logo_index
     # Serialize everything before touching existing output. Reject TOML dates and NaN/Infinity
     # rather than silently changing their types or emitting nonstandard JSON.
     serialized = {}
@@ -261,7 +265,16 @@ def build(root, output, *, write_results=True):
     # Refuse stale language artifacts instead of silently publishing them or deleting files.
     for path in sorted((output / "i18n").glob("*.json")):
         require(path.relative_to(output) in documents, f"{path}: 无对应语言源文件，请先移走旧产物。")
-    for path in documents:
+    logo_dir = output / "logos"
+    require(not logo_dir.is_symlink(), f"{logo_dir}: symlink not allowed")
+    require(not logo_dir.exists() or logo_dir.is_dir(), f"{logo_dir}: expected a directory")
+    # Obsolete generated assets are refused, never silently published.
+    for path in logo_dir.glob("*"):
+        require(path.relative_to(output).as_posix() in logo_files, f"{path}: stale logo output; use a clean output directory")
+    if logo_index is None:
+        require(not (output / "logos.json").exists(), "stale logos.json")
+    serialized.update({Path(path): content for path, content in logo_files.items()})
+    for path in serialized:
         target = output / path
         require(not target.is_symlink(), f"{target}: symlink not allowed")
         require(not target.exists() or target.is_file(), f"{target}: expected a file")
@@ -290,7 +303,10 @@ def build(root, output, *, write_results=True):
             for path, content in files.items():
                 temporary = stage / path
                 temporary.parent.mkdir(parents=True, exist_ok=True)
-                temporary.write_text(content, encoding="utf-8", newline="\n")
+                if isinstance(content, bytes):
+                    temporary.write_bytes(content)
+                else:
+                    temporary.write_text(content, encoding="utf-8", newline="\n")
                 replacements.append((temporary, destination / path))
         # Remove obsolete names before installing replacements, including case-only renames.
         for path in sorted(stale_results):
@@ -298,6 +314,8 @@ def build(root, output, *, write_results=True):
         for temporary, target in replacements:
             target.parent.mkdir(parents=True, exist_ok=True)
             temporary.replace(target)
+    if logo_index is not None:
+        logo_dir.mkdir(exist_ok=True)
     return len(models), len(definitions), len(locales), warnings
 
 

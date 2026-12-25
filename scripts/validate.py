@@ -6,10 +6,11 @@ import sys
 import tomllib
 
 if __package__:
-    from . import benchmark_results
+    from . import benchmark_results, logo_resources
     from .build import load_sources
 else:
     import benchmark_results
+    import logo_resources
     from build import load_sources
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +24,8 @@ def main(root: Path = ROOT, *, check_results=False) -> int:
         for path in (root / directory).rglob("*.toml")
         if path.is_file()
     )
+    if (root / "logos.toml").exists():
+        files.append(root / "logos.toml")
     if not files:
         print(f"未找到 TOML 文件（{', '.join(DATA_DIRS)}）。", file=sys.stderr)
         return 1
@@ -39,6 +42,14 @@ def main(root: Path = ROOT, *, check_results=False) -> int:
     print(f"检查 {len(files)} 个 TOML 文件：成功 {len(files) - failed}，失败 {failed}。")
     if failed:
         return 1
+    if (root / "logos.toml").exists() or (root / "logos").exists():
+        try:
+            models, _, _ = load_sources(root)
+            logo_resources.load(root, models)
+        except (OSError, ValueError, TypeError) as error:
+            print(f"Logo 校验失败：{error}", file=sys.stderr)
+            return 1
+        print("Logo 校验通过。")
     if check_results:
         try:
             models, definitions, _ = load_sources(root)

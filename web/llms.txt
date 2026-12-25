@@ -21,11 +21,14 @@ When using the data:
 - [Simplified Chinese descriptions](https://chenlongapps.github.io/model-atlas-data/i18n/zh-CN.json): Translations under `model.descriptions` (model IDs) and `benchmark.description` (definition IDs). Missing translations fall back to the original descriptions in the Web Explorer.
 - [Release manifest](https://chenlongapps.github.io/model-atlas-data/manifest.json): Data version, source Git commit, publication-package generation time, and file sizes and SHA-256 hashes. This time is not an evaluation date. Website assets, including llms.txt, are outside the data manifest and its data version.
 
+- [Model brand logos](https://chenlongapps.github.io/model-atlas-data/logos.json): exact model ID to resolved logo ID or null, local asset paths, lab/family mappings, source and license metadata. Manifest logo_files and logo_version are separate from legacy data_version.
+
 ## Documentation
 
 - [README](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/README.md): Project overview, quick start, data endpoints, and documentation links.
 - [Documentation index](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/docs/README.md): Topic-based documentation navigation.
 - [Data conventions](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/docs/data-format.md): Model identity, parameter counts, benchmark extensions, definition matching, and localization.
+- [Logo resources](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/docs/logos.md): static logo mappings, provenance, licensing, and fallback.
 - [Development and validation](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/docs/development.md): Tests, generated TOML and JSON, and validation limits.
 - [Web and publishing](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/docs/publishing.md): Local preview, chart interpretation, GitHub Pages, and release manifests.
 - [Models.dev synchronization](https://raw.githubusercontent.com/chenlongapps/model-atlas-data/main/docs/models-dev-sync.md): Import scope, protected descriptions, translation, and write safeguards.

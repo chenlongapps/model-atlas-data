@@ -29,7 +29,7 @@ git diff --check
 
 | 检查 | 覆盖内容 | 不覆盖内容 |
 | --- | --- | --- |
-| `validate.py` | 递归解析 `models/`、`benchmarks/`、`benchmark-results/`、`i18n/` 的 TOML，报告位置与成功/失败数量 | Schema、字段语义、成绩真实性 |
+| `validate.py` | 递归解析 `models/`、`benchmarks/`、`benchmark-results/`、`i18n/` 的 TOML 与 logos.toml（存在时），报告位置与成功/失败数量 | Schema、字段语义、成绩真实性 |
 | `validate.py --check-results` | 语法检查后，重新计算 TOML 汇总并核对文件清单、字段和排序，报告缺失、过期或改动的生成文件 | 实验条件与成绩来源的人工复核 |
 | `build.py` | 路径、`schema = 2`、主要字段类型、成绩必填项与重复/冲突、URL 格式、定义必填项及唯一 ID、本地化结构和键引用 | 完整上游 Schema、联网核验来源、翻译语义、许可授权 |
 | 单元测试 | 脚本及网页行为的回归检查 | 所有模型资料或评测条件的人工审核 |
@@ -53,6 +53,9 @@ dist/
   models.json              # { "<lab>/<model-id>": { ...模型字段... } }
   benchmarks.json          # { "<benchmark-id>": { ...定义字段... } }
   benchmark-results.json   # { "benchmarks": { ... }, "uncategorized": { ... } }
+  logos.json               # 静态图标索引与最终模型映射
+  logos/                   # 本地 SVG / PNG
+  LICENSE.logos            # 素材版权与许可说明
   i18n/
     zh-CN.json       # 保留原本地化表结构
 ```
@@ -71,6 +74,8 @@ python3 /path/to/model-atlas-data/scripts/build.py \
 ```
 
 `--output` 只指定 JSON 目录。全部校验、序列化和临时文件写入成功后，构建逐文件原子替换产物。替换阶段 I/O 故障可能留下部分更新，修复后可重跑。已无对应源文件的旧 `i18n/*.json` 须手动移走。正式发布使用全新目录，见[发布说明](publishing.md)。
+
+Logo 校验及手工预览要求见 [Logo 规范](logos.md)。已有输出目录内的陈旧或多余 Logo 文件须移走后重建。
 
 ## 修改后报告
 

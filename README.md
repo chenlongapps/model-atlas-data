@@ -26,6 +26,7 @@ python3 scripts/preview.py   # 本地网页预览
 | `models/<lab>/<model-id>.toml` | 一个模型一个文件，包含该模型的原始成绩 |
 | `benchmarks/` | 评测定义，不重复维护成绩 |
 | `benchmark-results/` | 自动生成并随仓库提交，按定义 ID 或未分类评测名称汇总成绩 |
+| `logos/`、`logos.toml` | 机构/模型品牌 Logo、来源许可及精确映射 |
 | `i18n/` | 模型和评测描述的翻译 |
 | `scripts/`、`tests/` | 校验、构建、同步及测试 |
 | `web/` | Web Explorer 静态网页 |
@@ -43,12 +44,15 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 | [benchmarks.json](https://chenlongapps.github.io/model-atlas-data/benchmarks.json) | 评测 ID → 定义 |
 | [benchmark-results.json](https://chenlongapps.github.io/model-atlas-data/benchmark-results.json) | 评测 ID → 按分数排列的成绩，含未分类评测 |
 | [i18n/zh-CN.json](https://chenlongapps.github.io/model-atlas-data/i18n/zh-CN.json) | 简体中文描述 |
+| [logos.json](https://chenlongapps.github.io/model-atlas-data/logos.json) | Logo 资源索引、机构/家族映射及每个模型已解析的资源 ID |
 | [manifest.json](https://chenlongapps.github.io/model-atlas-data/manifest.json) | 数据版本、Git 提交、发布包生成时间及文件哈希 |
 | [llms.txt](https://chenlongapps.github.io/model-atlas-data/llms.txt) | 面向 AI 的数据导航 |
 
 - 缺失值表示未知，不是零或默认配置；不同模型版本、指标、数据集、档位及 Harness 不自动可比。
 - 按名称、版本和指标关联定义。每个已定义评测的 `results` 按分数排列。未能唯一匹配定义的成绩按原名放入 `uncategorized`，沿用原有顺序。格式和排序规则见[成绩汇总](docs/data-format.md#benchmark-成绩汇总)。
 - 构建检查不证明来源真实性或许可。Models.dev 的 [MIT 声明](LICENSE.models-dev)不覆盖第三方评测数据及模型权重，分发前须核对[许可与待核实事项](docs/review-notes.md)。
+
+Logo 文件随静态发布包提供，无需依赖第三方图标服务；详见 [Logo 资源规范](docs/logos.md)。
 
 ## 维护数据
 
