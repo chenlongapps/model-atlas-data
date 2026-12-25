@@ -34,3 +34,58 @@ type = "docs"
 label = "System card"
 url = "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
 type = "model_card"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+variant = "Default Fallback"
+score = 65.2297308162856
+source = "https://artificialanalysis.ai/models/claude-opus-5-6"
+cost = 11.535681983331163
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+variant = "Default Fallback"
+score = 62.0567375476528
+source = "https://artificialanalysis.ai/models/claude-opus-5-6-xhigh"
+cost = 3.4765093825899216
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+variant = "Default Fallback"
+score = 61.2017898455013
+source = "https://artificialanalysis.ai/models/claude-opus-5-6-high"
+cost = 2.198452817470491
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+variant = "Default Fallback"
+score = 58.9123694324357
+source = "https://artificialanalysis.ai/models/claude-opus-5-6-medium"
+cost = 1.6224370061720166
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+variant = "Default Fallback"
+score = 58.7071304407288
+source = "https://artificialanalysis.ai/models/claude-opus-5-6-low"
+cost = 1.4431539012653907
+cost_unit = "USD/weighted task"

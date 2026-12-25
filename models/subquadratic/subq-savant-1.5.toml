@@ -31,3 +31,12 @@ top_k = false
 [limit]
 context = 4_194_304
 output = 4_194_304
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 37.5222702669219
+source = "https://artificialanalysis.ai/models/subq-savant-1-5"
+cost = 0.9187870275905776
+cost_unit = "USD/weighted task"

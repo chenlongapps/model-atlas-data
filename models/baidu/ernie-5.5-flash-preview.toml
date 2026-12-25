@@ -27,3 +27,12 @@ output = 1_048_576
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+score = 28.9112183936716
+source = "https://artificialanalysis.ai/models/ernie-5-5-flash"
+cost = 1.15384897440872
+cost_unit = "USD/weighted task"

@@ -24,3 +24,58 @@ top_k = false
 [limit]
 context = 1_000_000
 output = 128_000
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Max"
+variant = "Default Fallback"
+score = 59.3083817933741
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+cost = 7.961836977947741
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Xhigh"
+variant = "Default Fallback"
+score = 57.3980468690018
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-6-xhigh"
+cost = 2.8417085663521866
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "High"
+variant = "Default Fallback"
+score = 54.2498241094267
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-6-high"
+cost = 1.4245657091622699
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Medium"
+variant = "Default Fallback"
+score = 49.0657375386896
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-6-medium"
+cost = 0.7409643101756117
+cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+metric = "index score"
+version = "5.1.1"
+effort = "Low"
+variant = "Default Fallback"
+score = 45.9235210984581
+source = "https://artificialanalysis.ai/models/claude-sonnet-5-6-low"
+cost = 0.5561813470750244
+cost_unit = "USD/weighted task"
