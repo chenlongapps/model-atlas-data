@@ -22,7 +22,15 @@
 
 同步范围限已有模型的 Index 总分及每项加权任务成本。以本地 5.0.1 和目标版本中已核实的单一配置链接为起点，核对模型名称、档位和变体。新模型、未知或多义链接、条件不一致的记录需人工核实。保留历史版本，不删除缺失数据，不导入零成本。已标明整数精度的官方摘要可用同一配置、舍入相符的精确分数补齐。其他同版分数冲突保留原值并报告。
 
-上游新增无关字段可继续同步。若主数据集、总分、加权成本解析失败，检查[下载器](../.agents/skills/sync-artificial-analysis/scripts/download_artificial_analysis_scores.py)及其离线测试。若官方标题、快照格式或配置结构变化，检查[导入脚本](../scripts/sync_artificial_analysis.py)及[测试](../tests/test_sync_artificial_analysis.py)。Index 升版须核对官方方法、按仓库规则确认新定义及翻译，再更新脚本引用和匹配范围。
+统一使用 [benchmark-sync](../.agents/skills/benchmark-sync/SKILL.md) 处理 AA 快照。仓库不再提供下载器。已有获准使用的 TOML 快照和对应的官方 Index 页面 HTML 时，可在仓库根目录预览（Python 3.11+，需 `tomlkit`）：
+
+```sh
+python3 -B scripts/sync_artificial_analysis.py snapshot.toml index.html
+```
+
+将示例路径替换为实际文件。脚本要求 `[snapshot]` 格式版本为 1、来源为 `https://artificialanalysis.ai/models`、成本单位为 `USD/weighted task`，且带时区的 `downloaded_at` 距当前不足一小时。页面标题须匹配脚本指定的本地定义。旧快照可按 [AA 核验规则](../.agents/skills/benchmark-sync/references/leaderboards.md#artificial-analysis-intelligence-index) 人工比对，不修改时间或补造元数据。`--apply` 会写入全部计划变更，预览时勿加。
+
+若官方标题、快照格式或配置结构变化，检查[导入脚本](../scripts/sync_artificial_analysis.py)及[测试](../tests/test_sync_artificial_analysis.py)。Index 升版须核对官方方法、按仓库规则确认新定义及翻译，再更新脚本引用和匹配范围。
 
 ## 必须分开的评测条件
 
