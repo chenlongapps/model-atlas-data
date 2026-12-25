@@ -1177,3 +1177,14 @@ harness = "Codex"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1409.14
 cost_unit = "USD/evaluation"
+
+# Vals Index v2.3: Vals id "openai/gpt-6.2-astra"; provider = OpenAI; stderr = 1.189; max_output_tokens = 128000.
+[[benchmarks]]
+name = "Vals Index"
+score = 66.909
+cost = 10.660345
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "max"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

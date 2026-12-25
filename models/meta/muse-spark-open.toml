@@ -293,3 +293,15 @@ metric = "index score"
 version = "5.0.1"
 effort = "Xhigh"
 source = "https://artificialanalysis.ai/models/muse-spark-open"
+
+# Vals Index v2.3: Vals id "meta/muse-spark-open"; provider = Together AI; stderr = 1.147; max_output_tokens = 131072.
+[[benchmarks]]
+name = "Vals Index"
+score = 45.579
+cost = 4.745458
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "xhigh"
+variant = "Together AI provider"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

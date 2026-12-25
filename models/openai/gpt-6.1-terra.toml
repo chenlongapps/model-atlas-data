@@ -248,3 +248,14 @@ score = 41.0686596540158
 source = "https://artificialanalysis.ai/models/gpt-6-1-terra-xhigh"
 cost = 0.459187080196894
 cost_unit = "USD/weighted task"
+
+# Vals Index v2.3: Vals id "openai/gpt-6.1-terra"; provider = OpenAI; stderr = 1.057; max_output_tokens = 128000.
+[[benchmarks]]
+name = "Vals Index"
+score = 59.837
+cost = 2.933699
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "max"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

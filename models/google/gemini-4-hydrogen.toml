@@ -399,3 +399,14 @@ score = 36.3880762802963
 source = "https://artificialanalysis.ai/models/gemini-4-hydrogen-medium"
 cost = 0.9497006705232149
 cost_unit = "USD/weighted task"
+
+# Vals Index v2.3: Vals id "google/gemini-4-hydrogen"; provider = Google; stderr = 1.171; max_output_tokens = 1048576.
+[[benchmarks]]
+name = "Vals Index"
+score = 67.295
+cost = 7.691248
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "xhigh"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

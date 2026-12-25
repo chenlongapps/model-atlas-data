@@ -102,3 +102,14 @@ harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 3719.35
 cost_unit = "USD/evaluation"
+
+# Vals Index v2.3: Vals id "anthropic/claude-opus-5-6"; provider = Anthropic; stderr = 1.223; max_output_tokens = 128000; effort from compute_effort.
+[[benchmarks]]
+name = "Vals Index"
+score = 70.032
+cost = 10.976276
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "high"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

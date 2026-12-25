@@ -56,3 +56,14 @@ score = 37.8277340231236
 source = "https://artificialanalysis.ai/models/minimax-m4-low"
 cost = 1.1946641904733912
 cost_unit = "USD/weighted task"
+
+# Vals Index v2.3: Vals id "minimax/MiniMax-M4"; provider = MiniMax; stderr = 1.278; max_output_tokens = 262144; effort from compute_effort.
+[[benchmarks]]
+name = "Vals Index"
+score = 61.896
+cost = 2.349712
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "max"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

@@ -339,3 +339,11 @@ score = 15.3987763518086
 source = "https://artificialanalysis.ai/models/reflection-beam"
 cost = 0.501297745044219
 cost_unit = "USD/weighted task"
+
+# Vals Index v2.3: Vals id "reflection/Beam-1.0"; provider = Reflection; stderr = 1.075; max_output_tokens = 131072; effort from compute_effort.
+[[benchmarks]]
+name = "Vals Index"
+score = 41.653
+metric = "performance score"
+version = "2.3"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

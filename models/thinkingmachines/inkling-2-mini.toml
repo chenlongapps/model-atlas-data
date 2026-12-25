@@ -55,3 +55,14 @@ score = 19.0080106895478
 source = "https://artificialanalysis.ai/models/inkling-2-mini"
 cost = 0.7198458871027982
 cost_unit = "USD/weighted task"
+
+# Vals Index v2.3: Vals id "thinkingmachines/inkling-2-mini"; provider = Thinkingmachines; stderr = 1.186; max_output_tokens = 1024000.
+[[benchmarks]]
+name = "Vals Index"
+score = 44.104
+cost = 3.196745
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "0.99"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

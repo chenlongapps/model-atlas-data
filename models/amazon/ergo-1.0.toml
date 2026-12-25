@@ -55,3 +55,15 @@ harness = "mini-swe-agent"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1708.88
 cost_unit = "USD/evaluation"
+
+# Vals Index v2.3: Vals id "amazon/ergo-1.0"; provider = Bedrock; stderr = 1.299; max_output_tokens = 131072.
+[[benchmarks]]
+name = "Vals Index"
+score = 56.589
+cost = 2.177857
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "max"
+variant = "Amazon Bedrock"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"

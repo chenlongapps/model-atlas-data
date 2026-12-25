@@ -163,3 +163,14 @@ score = 53.4660820958358
 source = "https://artificialanalysis.ai/models/gemini-4-carbon-medium"
 cost = 7.446190836291928
 cost_unit = "USD/weighted task"
+
+# Vals Index v2.3: Vals id "google/gemini-4-carbon"; provider = Google; stderr = 1.161; max_output_tokens = 1048576.
+[[benchmarks]]
+name = "Vals Index"
+score = 69.273
+cost = 10.505345
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "high"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
