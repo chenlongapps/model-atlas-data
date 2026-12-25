@@ -871,7 +871,33 @@ license = "MIT (OpenClaw repository artwork; underlying trademarks reserved)"
 license_url = "https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/LICENSE"
 notes = "OpenClaw 来源清单明确为 Levanto 官网 favicon 使用的首字母图形，保留官方蓝色和原项目 512×512 画布，未裁切、改色或重绘；仅作 Levanto Labs 发布机构识别。出处 https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/extensions/ACTIVITY_ICON_SOURCES.md"
 
+[logos.stepfun]
+name = "StepFun AI"
+file = "stepfun.png"
+website = "https://www.stepfun.com/"
+source = "https://github.com/stepfun-ai/Step-5-Preview/blob/d2da53fbabb701723fdf20371bff959ddbebfd20/assets/stepfun-logo.png"
+license = "StepFun Model License 1.0 (official model documentation; origin identification only)"
+license_url = "https://github.com/stepfun-ai/Step-5-Preview/blob/d2da53fbabb701723fdf20371bff959ddbebfd20/LICENSE"
+notes = "官方 Step 5 Preview README 明确标记 StepFun logo；§1 明确包含 model documentation 的分发权，§3 仅允许描述模型来源的合理惯常品牌使用，不暗示背书。官方 Step 3.5 Flash Apache-2.0 文档亦展示同一机构符号的旧彩色版本（https://github.com/stepfun-ai/Step-3.5-Flash/blob/21d85a5f6c291f3f138da0bc09979af43345251a/assets/stepfun-1.png）。采用较新的官方黑白 PNG 原件，1080×1197 RGBA，图案不重绘、不改色；仅映射 StepFun 实际研发机构，不授予其他商标使用权。"
+preferred_background = "light"
+
+[logos.aya]
+name = "Aya"
+file = "aya.png"
+website = "https://cohere.com/research/aya"
+source = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/d2c0416f28227a593592b67e180dfa9347741ef5/frontend/public/JCA616_Aya_logo_blue_AYA_logo.png"
+license = "Apache-2.0 (Aya open-science project artwork); trademark rights reserved"
+license_url = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/d2c0416f28227a593592b67e180dfa9347741ef5/LICENSE"
+notes = "Aya 开放科学项目官方社区标志，项目 README 明确面向 Aya 模型研发数据标注；Cohere Labs 官网确认 Tiny Aya、Aya Vision、Aya Expanse 同属 Aya 研究计划。保留原始 1251×1251 RGBA PNG 蓝、白两个版本，依 Apache-2.0 第6节仅作合理来源识别，不作为 Cohere 企业标志或其他模型家族 Logo，不暗示背书。"
+
+[logos.aya.variants]
+dark = "aya-dark.png"
+
+[logos.aya.variant_sources]
+dark = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/d2c0416f28227a593592b67e180dfa9347741ef5/frontend/public/JCA616_Aya_logo_White_AYA_logo.png"
+
 [labs]
+stepfun = "stepfun"
 levanto = "levanto"
 "abacusai" = "abacusai"
 "ai21" = "ai21"
@@ -937,6 +963,9 @@ levanto = "levanto"
 "zhipuai" = "zhipuai"
 
 [families]
+"cohere/aya" = "aya"
+"cohere/aya-tiny" = "aya"
+"cohere/aya-vision" = "aya"
 "lightonai/lightonocr" = "lightonocr"
 "alibaba/wan" = "wan"
 "baidu/ernie" = "ernie"

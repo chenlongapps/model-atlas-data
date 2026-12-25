@@ -2,7 +2,7 @@
 
 本清单记录人工联网核验的证据和缺口；不把模型文件或指标数据复制到文档。缺失条目留空，不推断或伪造标志。核验基线：2026-12-25，原始默认分支 `80aa72043096fa079fabf50292c5c504c52e1d9f`。
 
-本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 63，独立品牌资源 23（不含共享机构标志），模型覆盖 414；实际文件 95。
+本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 64，独立品牌资源 24（不含共享机构标志），模型覆盖 430；实际文件 98。
 
 图标许可不等同于商标许可。每项均以真实已核验文件为准；组织/品牌映射详见 logos.toml。
 
@@ -165,7 +165,7 @@
 ## `cohere` (38 个版本)
 - 官网：https://cohere.com/；身份依据：https://cohere.com/blog/reimagined-brand。
 - 机构 Logo：缺失。授权待确认：官方 terms-of-use 第9节要求书面同意使用其 Solution 中 Logo；新闻中心提供媒体包，但未证明资源库再分发许可，保留待审。https://cohere.com/terms-of-use ; https://cohere.com/newsroom
-- 家族 `aya`, `aya-tiny`, `aya-vision`：无已核实独立 Logo；按可用机构标志回退。Aya 有独立品牌标识；官方 Aya 页面核实；许可待确认，未提交 Lobe Aya。；依据：https://cohere.com/research/aya。
+- 家族 `aya`, `aya-tiny`, `aya-vision`：`aya`。Aya 开放科学社区的原版蓝白两种透明图形已核实，Apache-2.0 项目：https://github.com/Cohere-Labs-Community/aya-annotations-ui/tree/d2c0416f28227a593592b67e180dfa9347741ef5/frontend/public；Cohere Labs 官网确认三者均属 Aya 系列。仅用于模型来源识别，不替代 Cohere 机构标记。
 - 家族 `cohere-embed`, `cohere-embed-fast`, `cohere-embed-light`, `cohere-embed-pro`：无已核实独立 Logo；按可用机构标志回退。Embed 模型系列，未找到独立可再分发品牌标志。；依据：https://cohere.com/embed。
 - 家族 `cohere-rerank`, `cohere-rerank-fast`, `cohere-rerank-pro`：无已核实独立 Logo；按可用机构标志回退。Rerank 模型系列，未找到独立可再分发品牌标志。；依据：https://cohere.com/rerank。
 - 家族 `cohere-transcribe`, `cohere-transcribe-nano`：无已核实独立 Logo；按可用机构标志回退。Transcribe 模型系列，未找到独立可再分发品牌标志。；依据：https://cohere.com/transcribe。
@@ -679,7 +679,7 @@
 
 ## `stepfun` (8 个版本)
 - 官网：https://www.stepfun.com/；身份依据：https://www.stepfun.com/about。
-- 机构 Logo：缺失。授权待确认：Lobe Icons 有官方外观图标，然而 https://chat.stepfun.com/legal/terms §8.4 明确要求书面同意才可展示公司标识，暂不分发。
+- 机构 Logo：`stepfun`。二次查证已取得 StepFun 自身新版模型文档中明确标记的 PNG（https://github.com/stepfun-ai/Step-5-Preview/blob/d2da53fbabb701723fdf20371bff959ddbebfd20/assets/stepfun-logo.png）。同仓库的 StepFun Model License 1.0 §1 覆盖模型文档，§3 允许描述模型来源的合理惯常商标使用；Step 3.5 Flash 官方 Apache-2.0 文档也使用同形标识，仅限真实研发来源标注。保留原始图形，不视为通用商标许可。
 - 家族 `step`, `step-audio`, `step-flash`, `step-vision`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://www.stepfun.com/about。
 
 ## `subquadratic` (4 个版本)
@@ -843,3 +843,7 @@
 - 家族 `glm-tts`：无已核实独立 Logo；按可用机构标志回退。官方 GLM-TTS 仓库已核查，未确认独立品牌图形。；依据：https://github.com/zai-org/GLM-TTS。
 - 家族 `glm-turbo`：无已核实独立 Logo；按可用机构标志回退。GLM 的 Turbo 型号，未确认独立图形。；依据：https://huggingface.co/zai-org。
 - 家族 `glmv`, `glmv-flash`, `glmv-turbo`：`glm-v`。官方 GLM-V 仓库核实同一模型品牌图形。；依据：https://github.com/zai-org/GLM-V。
+
+## 二次补齐核验（2026-12-25）
+
+用户提供的 [model-atlas-logo](https://github.com/chenlongapps/model-atlas-logo/tree/eb982131836cbe723cd17dcc78aab23f8917c480) 仓库只有 ModelAtlas 自有应用图标、字标与设计参考，默认分支以外未发现其他分支或 Tag；没有可用于第三方模型机构的品牌素材。不能将 ModelAtlas 自身 Logo 当成模型 Logo。Cohere 新闻中心提供的实际媒体包已下载核验，含当前官方 RGB/单色 SVG 和 PNG，但归档无许可说明，尚不能确认独立资源库再分发范围。DeepSeek 官方 Harness 品牌使用讨论 #2309 尚未获官方答复。Mistral-common 官方源码内为旧版标识，不能替代新版品牌；Vibe 是独立开发工具。MiniMax Code 公开授权清单仅包括其产品字标及相关文档，不等于模型机构标记授权。其余明确禁止或仍未确认授权的资源继续保持缺失，未采用服务商标识或其他模型的图形。
