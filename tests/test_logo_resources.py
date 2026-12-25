@@ -2,11 +2,13 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import struct
+import zlib
 import tempfile
 import unittest
 
 from scripts.build import build
-from scripts.logo_resources import load, validate_svg
+from scripts.logo_resources import load, validate_svg, validate_png
 from scripts.manifest import create_manifest
 
 SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#112233" d="M0 0h24v24H0Z"/></svg>'
@@ -114,6 +116,29 @@ class LogoTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_svg(SVG.decode().encode("utf-16"))
         validate_svg(SVG.replace(b'<path fill="#112233"', b'<defs><linearGradient id="a"><stop stop-color="#fff"/></linearGradient></defs><path fill="url(#a)"'))
+
+    def test_png_integrity_and_dimensions(self):
+        def chunk(tag, contents):
+            return struct.pack(">I", len(contents)) + tag + contents + struct.pack(">I", zlib.crc32(tag + contents))
+        header = struct.pack(">IIBBBBB", 24, 24, 8, 6, 0, 0, 0)
+        pixels = b"".join(b"\x00" + b"\x12\x34\x56\xff" * 24 for _ in range(24))
+        data = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(pixels)) + chunk(b"IEND", b"")
+        validate_png(data)
+        with self.assertRaisesRegex(ValueError, "truncated|missing"):
+            validate_png(data[:-4])
+        with self.assertRaisesRegex(ValueError, "CRC"):
+            validate_png(data[:-1] + bytes([data[-1] ^ 1]))
+        with self.assertRaisesRegex(ValueError, "dimensions"):
+            validate_png(data[:8] + chunk(b"IHDR", struct.pack(">IIBBBBB", 1, 1, 8, 6, 0, 0, 0)) + data[33:])
+
+    def test_contrast_hint_and_invalid_value(self):
+        spec = self.root / "logos.toml"
+        spec.write_text(SPEC.replace('name = "Lab"', 'name = "Lab"\npreferred_background = "light"'))
+        self.build()
+        self.assertEqual(json.loads((self.out / "logos.json").read_text())["logos"]["lab"]["preferred_background"], "light")
+        spec.write_text(spec.read_text().replace('preferred_background = "light"', 'preferred_background = "blue"'))
+        with self.assertRaisesRegex(ValueError, "contrast hint"):
+            self.build()
 
     def test_artifact_validation_and_old_manifest_compatibility(self):
         self.build()

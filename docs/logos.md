@@ -34,7 +34,7 @@ example = "example"
 "example/specific-model" = "example"
 ```
 
-如无变体则省略 variants。变体文件采用 `<id>-dark.svg`、`<id>-light.png` 或 `<id>-monochrome.svg` 等，元数据 notes 记录具体变体的实际下载地址和适用条件；variant_sources 可为每个变体提供精确来源 URL。logo 不可用时客户端无需读取其他第三方图标服务。
+如无变体则省略 variants。变体文件采用 `<id>-dark.svg`、`<id>-light.png` 或 `<id>-monochrome.svg` 等，元数据 notes 记录具体变体的实际下载地址和适用条件；variant_sources 可为每个变体提供精确来源 URL。`preferred_background` 是默认素材实际小尺寸渲染观察的对比度提示（light/dark），不是强制改色；客户端选择官方深浅变体优先，否则使用此提示的中性底色。logo 不可用时客户端无需读取其他第三方图标服务。
 
 ## 发布和使用
 
@@ -46,9 +46,10 @@ const index = await fetch(new URL("logos.json", base)).then(r => {
   if (!r.ok) throw new Error("logo index unavailable");
   return r.json();
 });
-const id = index.models["example/specific-model"];
+const id = index.models["google/gemma-4-31b-it"];
 const asset = id ? index.logos[id] : null;
 const src = asset ? new URL(asset.variants?.dark ?? asset.file, base).href : null;
+// For a single-color mark without a matching variant, use asset.preferred_background.
 // src 为 null 时展示客户端原有文字占位；img 加载失败亦应回退。
 ```
 

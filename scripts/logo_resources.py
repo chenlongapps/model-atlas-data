@@ -158,12 +158,14 @@ def load(root, models):
     for identifier, asset in sorted(logos.items()):
         require(ID.fullmatch(identifier) is not None and isinstance(asset, dict), f"invalid logo ID: {identifier}")
         required = {"name", "file", "website", "source", "license", "license_url"}
-        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources"}),
+        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources", "preferred_background"}),
                 f"{identifier}: missing/unknown metadata")
         require(all(nonempty(asset[k]) for k in required), f"{identifier}: invalid metadata")
         require(all(https(asset[k]) for k in ("website", "source", "license_url")), f"{identifier}: invalid HTTPS URL")
         if "notes" in asset:
             require(nonempty(asset["notes"]), f"{identifier}: invalid notes")
+        if "preferred_background" in asset:
+            require(asset["preferred_background"] in ("light", "dark"), f"{identifier}: invalid contrast hint")
         variants = asset.get("variants", {})
         require(isinstance(variants, dict) and not variants.keys() - {"dark", "light", "monochrome"},
                 f"{identifier}: invalid variants")
