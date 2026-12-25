@@ -12,6 +12,7 @@ family = "orion-plus"
 description = "Substrate AI's efficient Orion chat and vision model for high-volume, latency-sensitive work: chat, classification and extraction"
 open_weights = false
 release_date = "2026-09-22"
+last_updated = "2026-12-18"
 
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp", "image/gif"]
@@ -25,5 +26,5 @@ top_p = true
 top_k = true
 
 [limit]
-context = 262_144
+context = 1048576
 output = 32_768

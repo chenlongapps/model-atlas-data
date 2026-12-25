@@ -10,8 +10,9 @@ schema = 2
 name = "GLM-5.4"
 description = "Multimodal GLM flagship model for coding, agents, and complex project delivery"
 family = "glm"
-open_weights = false
+open_weights = true
 release_date = "2026-11-23"
+license = "GLM-5.4 License"
 
 [modalities]
 input = ["text", "image/jpeg", "image/png", "video/mp4", "video/x-matroska", "video/quicktime", "application/pdf"]
@@ -27,6 +28,10 @@ top_k = true
 [limit]
 context = 1_000_000
 output = 131_072
+
+[[weights]]
+label = "Hugging Face"
+url = "https://huggingface.co/zai-org/GLM-5.4"
 
 [[benchmarks]]
 name = "Artificial Analysis Intelligence Index"

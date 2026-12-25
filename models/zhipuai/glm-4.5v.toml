@@ -9,6 +9,7 @@ family = "glmv"
 open_weights = true
 knowledge = "2025-04"
 release_date = "2025-08-11"
+license = "MIT"
 
 [metadata.modelatlas.parameters]
 total_billion = 107.71093312
@@ -28,7 +29,7 @@ top_p = true
 top_k = true
 
 [limit]
-context = 64_000
+context = 65536
 output = 16_384
 
 [[weights]]

@@ -10,6 +10,7 @@ description = "Open streaming speech recognition model for 40 language-locales"
 family = "nemotron-asr"
 open_weights = true
 release_date = "2026-08"
+license = "OpenMDW-1.1"
 
 [metadata.modelatlas.parameters]
 total_billion = 0.6
@@ -33,4 +34,4 @@ output = 0
 
 [[weights]]
 label = "Hugging Face"
-url = "https://huggingface.co/nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"
+url = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"

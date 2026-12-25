@@ -35,9 +35,16 @@ context = 131_072
 output = 131_072
 
 [[weights]]
-label = "Hugging Face"
+label = "Hugging Face (BF16)"
 url = "https://huggingface.co/meta-models/Muse-Glimmer-30B"
 
+[[weights]]
+label = "Hugging Face (GGUF)"
+url = "https://huggingface.co/meta-models/Muse-Glimmer-30B-GGUF"
+
+[[weights]]
+label = "Hugging Face (ExecuTorch)"
+url = "https://huggingface.co/meta-models/Muse-Glimmer-30B-ExecuTorch-PTE"
 [[links]]
 label = "Announcement"
 url = "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"
@@ -50,7 +57,7 @@ type = "model_card"
 
 [[links]]
 label = "Developer docs"
-url = "https://developer.meta.com/ai/models/muse-glimmer/"
+url = "https://dev.meta.ai/docs/muse-glimmer"
 type = "docs"
 
 [[benchmarks]]
