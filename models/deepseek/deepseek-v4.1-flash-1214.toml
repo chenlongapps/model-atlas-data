@@ -51,3 +51,16 @@ score = 37.4344274081691
 source = "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high"
 cost = 1.1384999229271155
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 3.61 percentage points; 11,018,701,104 total tokens across 330 trials.
+score = 56.97
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "max"
+harness = "Claude Code"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 68.69
+cost_unit = "USD/evaluation"

@@ -79,3 +79,16 @@ score = 45.9235210984581
 source = "https://artificialanalysis.ai/models/claude-sonnet-5-6-low"
 cost = 0.5561813470750244
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 2.66 percentage points; 3,954,549,662 total tokens across 330 trials.
+score = 69.39
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "max"
+harness = "Claude Code"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 1671
+cost_unit = "USD/evaluation"

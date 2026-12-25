@@ -89,3 +89,16 @@ score = 58.7071304407288
 source = "https://artificialanalysis.ai/models/claude-opus-5-6-low"
 cost = 1.4431539012653907
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 2.34 percentage points; 4,299,903,485 total tokens across 330 trials.
+score = 70.3
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "max"
+harness = "Claude Code"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 3719.35
+cost_unit = "USD/evaluation"

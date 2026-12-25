@@ -441,3 +441,16 @@ score = 39.4395314368925
 source = "https://artificialanalysis.ai/models/qwen4-max"
 cost = 3.649755797589678
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 3.54 percentage points; 11,615,741,597 total tokens across 330 trials.
+score = 45.15
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "xhigh"
+harness = "mini-swe-agent"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 1286.52
+cost_unit = "USD/evaluation"

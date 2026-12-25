@@ -55,3 +55,16 @@ score = 35.7025840551655
 source = "https://artificialanalysis.ai/models/muse-ember-1-1-xhigh"
 cost = 0.0799973250734626
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 3.64 percentage points; 4,913,332,346 total tokens across 330 trials.
+score = 47.27
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "xhigh"
+harness = "Muse Code"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 33.55
+cost_unit = "USD/evaluation"

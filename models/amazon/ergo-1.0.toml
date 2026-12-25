@@ -42,3 +42,16 @@ score = 35.0742516666963
 source = "https://artificialanalysis.ai/models/amazon-ergo"
 cost = 2.1539456936012806
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 3.80 percentage points; 25,091,995,650 total tokens across 330 trials.
+score = 33.94
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "max"
+harness = "mini-swe-agent"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 1708.88
+cost_unit = "USD/evaluation"

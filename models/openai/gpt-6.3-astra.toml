@@ -87,3 +87,16 @@ score = 58.9294033955331
 source = "https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh"
 cost = 3.3755261975051627
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 2.10 percentage points; 1,473,532,586 total tokens across 330 trials.
+score = 68.18
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "max"
+harness = "Codex"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 1653.02
+cost_unit = "USD/evaluation"

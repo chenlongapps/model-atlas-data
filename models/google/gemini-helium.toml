@@ -111,3 +111,16 @@ score = 20.878648602724
 source = "https://artificialanalysis.ai/models/gemini-helium-minimal"
 cost = 0.14992334719473382
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+# Official 4.1 leaderboard: 95% CI half-width 3.39 percentage points; 2,419,811,730 total tokens across 330 trials.
+score = 60.61
+metric = "task resolution rate"
+version = "4.1.0"
+dataset = "all 66 tasks"
+effort = "xhigh"
+harness = "Antigravity CLI"
+source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+cost = 742.02
+cost_unit = "USD/evaluation"

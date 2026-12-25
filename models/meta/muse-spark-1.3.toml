@@ -301,7 +301,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.js
 [[benchmarks]]
 name = "Terminal-Bench"
 # Official 4.1 leaderboard: 95% CI half-width 3 percentage points; 9,010,923,518 total tokens across 330 trials.
-# https://www.tbench.ai/leaderboard/terminal-bench/4.1 reports $0.00 without confirming that inference was free.
+# The leaderboard previously reported $0.00 without confirming inference was free; it now reports this total cost.
 score = 14.85
 metric = "task resolution rate"
 version = "4.1.0"
@@ -310,3 +310,6 @@ effort = "xhigh"
 variant = "Official regrade of 4.0 submissions"
 harness = "Muse Code"
 source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
+cost = 2007.28
+cost_unit = "USD/evaluation"
+cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
