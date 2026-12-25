@@ -12,13 +12,16 @@ import tempfile
 
 if __package__:
     from .benchmark_results import JSON_FILE
+    from .logo_resources import output_files
 else:
     from benchmark_results import JSON_FILE
+    from logo_resources import output_files
 
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_PATHS = ("models", "benchmarks", "i18n", "scripts/build.py",
-                "scripts/benchmark_results.py", "scripts/manifest.py", "LICENSE.models-dev")
+                "scripts/benchmark_results.py", "scripts/manifest.py", "LICENSE.models-dev",
+                "logos", "logos.toml", "scripts/logo_resources.py")
 
 
 def git(root, *args):
@@ -57,6 +60,9 @@ def create_manifest(root, output):
                    if p.relative_to(output).as_posix() != "manifest.json"}
     # Android's v1 manifest reader only accepts its known files and locale paths.
     expected_json = (paths - {"LICENSE.models-dev"}) | {JSON_FILE}
+    logo_files = output_files(root, output)
+    if logo_files:
+        expected_json.add("logos.json")
     if actual_json != expected_json:
         raise ValueError(f"JSON files do not match expected outputs: missing={sorted(expected_json - actual_json)}, "
                          f"unexpected={sorted(actual_json - expected_json)}")
@@ -81,6 +87,14 @@ def create_manifest(root, output):
         "git_commit": commit,
         "files": files,
     }
+    if logo_files:
+        # Existing Android v1 readers accept only known paths in files and
+        # ignore unknown top-level keys. Publish separately versioned logo
+        # integrity information without invalidating their cache.
+        manifest["logo_files"] = logo_files
+        logo_canonical = json.dumps(logo_files, ensure_ascii=False, sort_keys=True,
+                                    separators=(",", ":")).encode("utf-8")
+        manifest["logo_version"] = "sha256:" + hashlib.sha256(logo_canonical).hexdigest()
     destination = output / "manifest.json"
     if destination.is_symlink() or (destination.exists() and not destination.is_file()):
         raise ValueError(f"{destination}: expected a non-symlink file")
