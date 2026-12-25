@@ -1,5 +1,6 @@
 import { routeFor, modelLogo, sortBenchmarkResults } from './data.mjs';
 import { createSelect } from './select.mjs';
+import { logoInitials } from './logo.mjs';
 import { costOptions, defaultChartAxis, chartPoints, conditionKey, comparisonGroups, scoreDomain, frontierUnavailable, paretoFront, median, numericDomain, axisTicks, formatTick, costAxis, formatCostTick, placeLabels, labColor, hasBenchmarkCost } from './chart-data.mjs';
 
 function node(tag, attrs = {}, ...children) {
@@ -194,7 +195,10 @@ export function createBenchmarkChart({ id, definition, entries, models, manifest
       // Keep the original number even when it needs a smaller font to fit.
       element.append(svg('text', { class: `chart-bar-score${scoreInside ? ' is-inside' : ''}`, x: cx, y: scoreY, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: `font-size: ${Math.min(22, (barWidth - 8) / (score.length * 0.62))}px${scoreInside && point.lab === 'openai' ? '; fill: var(--bg)' : ''}` }, score));
       const logoY = bottom + 18;
-      const fallback = svg('text', { class: 'chart-bar-logo-fallback', x: cx, y: logoY + 17, 'text-anchor': 'middle' }, point.lab.slice(0, 2).toUpperCase());
+      const fallback = svg('g', { 'aria-hidden': 'true' },
+        svg('title', {}, T.logoUnavailable),
+        svg('rect', { x: cx - 12, y: logoY, width: 24, height: 24, rx: 3, fill: 'var(--surface)', stroke: 'var(--border)' }),
+        svg('text', { class: 'chart-bar-logo-fallback', x: cx, y: logoY + 16, 'text-anchor': 'middle' }, logoInitials(point.lab)));
       const resource = modelLogo(logos, point.modelId);
       if (resource) {
         const logo = svg('image', { href: resource.url, x: cx - 12, y: logoY, width: 24, height: 24, 'aria-hidden': 'true' });

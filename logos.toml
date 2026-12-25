@@ -853,7 +853,26 @@ license_url = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de
 notes = "图形及颜色保留；只规范 em 尺寸和无关布局声明。MIT 是图标源文件许可，不授予商标权。仅准确指示对应发布机构、品牌，不暗示背书。核实公司官网当前 Z.AI 字标；与 Models.dev labs/zhipuai 独立 Z 图形一致。"
 preferred_background = "light"
 
+[logos.lightonocr]
+name = "LightOnOCR"
+file = "lightonocr.png"
+source = "https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/lightonocr/static/favicon.png"
+website = "https://github.com/lightonai/LightOnOCR"
+license = "Apache-2.0 (official project artwork; trademark rights reserved)"
+license_url = "https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/LICENSE"
+notes = "官方项目自身 32×32 RGBA favicon，源文件原样保存，不放大、不重绘，仅用于小尺寸 LightOnOCR 模型家族识别；不视为 LightOn 机构品牌。"
+
+[logos.levanto]
+name = "Levanto Labs"
+file = "levanto.png"
+source = "https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/extensions/levanto/assets/icon.png"
+website = "https://levanto.ai/"
+license = "MIT (OpenClaw repository artwork; underlying trademarks reserved)"
+license_url = "https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/LICENSE"
+notes = "OpenClaw 来源清单明确为 Levanto 官网 favicon 使用的首字母图形，保留官方蓝色和原项目 512×512 画布，未裁切、改色或重绘；仅作 Levanto Labs 发布机构识别。出处 https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/extensions/ACTIVITY_ICON_SOURCES.md"
+
 [labs]
+levanto = "levanto"
 "abacusai" = "abacusai"
 "ai21" = "ai21"
 "aion-labs" = "aion-labs"
@@ -918,6 +937,7 @@ preferred_background = "light"
 "zhipuai" = "zhipuai"
 
 [families]
+"lightonai/lightonocr" = "lightonocr"
 "alibaba/wan" = "wan"
 "baidu/ernie" = "ernie"
 "baidu/ernie-light-dt" = "ernie"
