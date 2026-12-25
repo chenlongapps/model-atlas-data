@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { modelLab, labLogoUrl, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, buildIndex, description, loadData } from '../web/data.mjs';
+import { modelLab, labLogoUrl, modelLogo, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, buildIndex, description, loadData } from '../web/data.mjs';
 import { messages, resolveLanguage, descriptionLocale } from '../web/i18n.mjs';
 import { readFile } from 'node:fs/promises';
 import { createSelect } from '../web/select.mjs';
@@ -53,10 +53,18 @@ test('modality icons provide translated accessible labels and unknown types rema
   } finally { globalThis.document = previousDocument; }
 });
 
-test('lab logo URLs stay on the expected host and reject invalid IDs', () => {
-  assert.equal(labLogoUrl('anthropic'), 'https://models.dev/logos/anthropic.svg');
-  assert.equal(labLogoUrl('aion-labs'), 'https://models.dev/logos/aion-labs.svg');
-  for (const lab of ['', '../anthropic', 'a/b', 'a?x', 'https://evil.example', null]) assert.equal(labLogoUrl(lab), null);
+test('lab and model logo URLs are exact, local and safely fall back', () => {
+  const logos = {schema_version: 1, logos: {anthropic: {file: 'logos/anthropic.svg'}, claude: {file: 'logos/claude.svg', variants: {dark: 'logos/claude-dark.svg'}}, dark: {file: 'logos/dark.png', preferred_background: 'dark'}},
+    labs: {anthropic: 'anthropic'}, models: {'anthropic/claude': 'claude', 'lab/none': null, 'lab/dark': 'dark'}};
+  assert.equal(labLogoUrl('anthropic', logos), './logos/anthropic.svg');
+  assert.equal(labLogoUrl('aion-labs', logos), null);
+  assert.deepEqual(modelLogo(logos, 'anthropic/claude', 'dark'), {url: './logos/claude-dark.svg', background: '#111'});
+  assert.deepEqual(modelLogo(logos, 'lab/dark'), {url: './logos/dark.png', background: '#111'});
+  assert.equal(modelLogo(logos, 'lab/none'), null);
+  assert.equal(modelLogo(null, 'anthropic/claude'), null);
+  for (const lab of ['', '../anthropic', 'a/b', 'a?x', 'https://evil.example', null, '__proto__']) assert.equal(labLogoUrl(lab, logos), null);
+  logos.logos.claude.file = 'https://evil.example/logo.svg';
+  assert.equal(modelLogo(logos, 'anthropic/claude'), null);
 });
 
 test('model IDs and encoded hash routes round-trip safely', () => {
@@ -252,7 +260,7 @@ test('optional manifest and locale failures do not block the page; required erro
   const calls = [];
   const fetcher = async path => {
     calls.push(path);
-    if (path.includes('manifest')) throw new Error('offline');
+    if (path.includes('manifest') || path.includes('logos')) throw new Error('offline');
     if (path.includes('i18n')) return { ok: false, status: 404 };
     return { ok: true, json: async () => ({}) };
   };
@@ -260,7 +268,8 @@ test('optional manifest and locale failures do not block the page; required erro
   assert.equal(loaded.manifest, null);
   assert.deepEqual(loaded.locale, {});
   assert.equal(loaded.index.byModel.size, 0);
-  assert.equal(calls.length, 4);
+  assert.equal(loaded.logos, null);
+  assert.equal(calls.length, 5);
   await assert.rejects(loadData(async () => ({ ok: false, status: 500 })), /models.json/);
 });
 test('language preference overrides browser languages; unsupported languages fall back', () => {
@@ -849,7 +858,8 @@ test('interactive chart preserves records, isolates costs and supports search, l
   const chartModels = { 'lab/a': { name: 'Alpha', release_date: '2026-01-01' }, 'google/b': { name: 'Beta', release_date: '2026-01-01' }, 'other/c': { name: 'Gamma', release_date: '2026-02-01' }, 'other/d': { name: 'Delta', release_date: 'invalid' } };
   const entries = Object.keys(chartModels).map((modelId, i) => ({ modelId, result: { ...deepResult, ...(i > 1 ? { cost: i + 1, score: i === 2 ? 60 : 55 } : {}) } }));
   const original = structuredClone(entries);
-  const make = (options = {}) => createBenchmarkChart({ id: 'deepswe-v1.1', definition: deepDefinition, entries, models: chartModels, manifest: { published_at: '2026-11-07T00:00:00Z' }, language: 'en', T: messages.en, ...options });
+  const chartLogos = {schema_version: 1, logos: {lab: {file: 'logos/lab.svg'}, google: {file: 'logos/google.svg'}, other: {file: 'logos/other.svg'}}, models: {'lab/a': 'lab', 'google/b': 'google', 'other/c': 'other', 'other/d': 'other'}};
+  const make = (options = {}) => createBenchmarkChart({ logos: chartLogos, id: 'deepswe-v1.1', definition: deepDefinition, entries, models: chartModels, manifest: { published_at: '2026-11-07T00:00:00Z' }, language: 'en', T: messages.en, ...options });
   try {
     await t.test('costless and partial-cost charts default to bars; switching explicitly discloses omitted costs', () => {
       const mixed = entries.map((entry, i) => ({ ...entry, result: i === 0 ? { ...deepResult, cost: undefined } : entry.result }));
@@ -892,7 +902,7 @@ test('interactive chart preserves records, isolates costs and supports search, l
           assert.ok(fills.every(fill => Number(fill.attributes.width) <= 52));
           const logos = all(root, node => node.tag === 'image');
           assert.equal(logos.length, 3);
-          assert.ok(logos.every(logo => logo.attributes.href.startsWith('https://models.dev/logos/')));
+          assert.ok(logos.every(logo => logo.attributes.href.startsWith('./logos/')));
           assert.ok(byClass(root, 'chart-bar-name').every(label => label.attributes.transform.endsWith('rotate(-60)')));
           if (width === 360) assert.ok(Number(byClass(root, 'chart-svg')[0].attributes.viewBox.split(' ')[2]) >= width);
           assert.match(byClass(root, 'chart-status')[0].textContent, /3 displayed records.*1 records missing valid coordinates/);

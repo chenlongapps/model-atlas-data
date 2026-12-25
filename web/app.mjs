@@ -1,4 +1,4 @@
-import { modelLab, labLogoUrl, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, description, loadData } from './data.mjs';
+import { modelLab, modelLogo, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, description, loadData } from './data.mjs';
 import { messages, resolveLanguage, descriptionLocale } from './i18n.mjs';
 import { createSelect } from './select.mjs';
 import { renderModalities } from './modalities.mjs';
@@ -64,8 +64,8 @@ function badge(value) {
   return el('span', { class: `pill${value === true ? ' open' : ''}` }, value === true ? T.open : value === false ? T.closed : T.unknown);
 }
 function labLabel(id) {
-  const lab = modelLab(id), url = labLogoUrl(lab);
-  const logo = url && el('img', { class: 'lab-logo', alt: '', width: '20', height: '20', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: event => event.currentTarget.remove(), src: url });
+  const lab = modelLab(id), resource = modelLogo(data?.logos, id);
+  const logo = resource && el('img', { class: 'lab-logo', alt: '', width: '20', height: '20', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: event => event.currentTarget.remove(), src: resource.url, style: `background: ${resource.background}` });
   return el('span', { class: 'lab-label' }, logo, lab);
 }
 function heading(title, intro, count) {
@@ -207,7 +207,7 @@ function benchmarkDetail(id) {
     section(T.overview, facts([[T.benchmarkId, id], [T.version, b.version], [T.category, b.category], [T.organization, b.organization]])),
     section(T.definition, facts([[T.metric, b.metric], [T.unit, b.unit], [T.higherBetter, b.higher_is_better], [T.minScore, b.min_score], [T.maxScore, b.max_score]])),
     section(T.methodology, links.length ? el('div', { class: 'external-links' }, links) : el('p', {}, T.noLinks)),
-    createBenchmarkChart({ id, definition: b, entries, models: data.models, manifest: data.manifest, language, T, state: chartStates.get(id) }),
+    createBenchmarkChart({ id, definition: b, entries, models: data.models, manifest: data.manifest, logos: data.logos, language, T, state: chartStates.get(id) }),
     section(T.modelResults, el('div', {}, el('p', { class: 'note' }, T.matchNote, ' ', typeof b.higher_is_better === 'boolean' ? T.sortedResultNote : T.resultNote), resultTable(entries, false)), T.countRecords(entries.length.toLocaleString(language))));
 }
 function notFound() {
