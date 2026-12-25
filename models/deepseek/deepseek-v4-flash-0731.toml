@@ -150,3 +150,14 @@ dataset = "70 tasks"
 variant = "single run; pass@1; retry provider/infra errors"
 harness = "Mini-SWE-agent"
 source = "https://www.vals.ai/benchmarks/terminal-bench-science"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 32.89
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=deepseek:deepseek-v4-flash:max"
+cost = 3.80705937
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

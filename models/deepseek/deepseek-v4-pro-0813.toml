@@ -209,3 +209,25 @@ harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 727.02
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 43.11
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=deepseek:deepseek-v4-pro:max"
+cost = 10.30037192
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 36.47
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=deepseek:deepseek-v4-pro:high"
+cost = 8.9486277
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

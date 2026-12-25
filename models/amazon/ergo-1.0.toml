@@ -67,3 +67,14 @@ version = "2.3"
 effort = "max"
 variant = "Amazon Bedrock"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 53.89
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=openrouter:amazon/ergo-1.0:max"
+cost = 11.691176
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

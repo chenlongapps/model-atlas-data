@@ -26,3 +26,12 @@ top_k = true
 [limit]
 context = 1_000_000
 output = 262_144
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 46.35
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=longcat:LongCat-2.6-Flash-Preview:max"
+source = "https://modeldial.com/data/overview.json"

@@ -308,3 +308,67 @@ metric = "performance score"
 version = "2.3"
 effort = "max"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 65.71
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=codex-local:gpt-6.1-sol:max"
+cost = 13.1676286
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 60.23
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=codex-local:gpt-6.1-sol:high"
+cost = 10.2001608
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 59.62
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=codex-local:gpt-6.1-sol:xhigh"
+cost = 11.5346966
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 52.68
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "medium"
+variant = "candidate_id=codex-local:gpt-6.1-sol:medium"
+cost = 8.1816207
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 49.4
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "low"
+variant = "candidate_id=codex-local:gpt-6.1-sol:low"
+cost = 6.2830351
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 78.26325757575758
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max"
+variant = "model_id=gpt-6.1-sol; configuration_id=sha256:f24e6ecf34e75af10cbbfab24bed7d39df64ecc4e9a13e121a6f4166308627d6; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

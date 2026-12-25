@@ -454,3 +454,23 @@ harness = "mini-swe-agent"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1286.52
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 50.42
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=bailing:qwen4-max:default; display effort=xhigh"
+cost = 7.3831398
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 77.73200757575758
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "default"
+variant = "model_id=qwen4-max; configuration_id=sha256:53a4e8b54c325bf319d06a7fb8c45e78ad88eec81ac1df9790f57f1c8265357a"
+source = "https://modeldial.com/data/writing-leaderboard.json"

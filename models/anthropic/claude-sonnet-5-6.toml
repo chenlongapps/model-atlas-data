@@ -103,3 +103,14 @@ metric = "performance score"
 version = "2.3"
 effort = "high"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 72.9
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=openrouter:anthropic/claude-sonnet-5.6:max"
+cost = 104.443438
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

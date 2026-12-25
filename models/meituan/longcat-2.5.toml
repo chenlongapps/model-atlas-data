@@ -28,3 +28,14 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 36.74
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=longcat:LongCat-2.5:default"
+cost = 2.46644396
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

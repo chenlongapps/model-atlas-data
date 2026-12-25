@@ -135,3 +135,23 @@ metric = "performance score"
 version = "2.3"
 effort = "high"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 63.47
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=antigravity-acp:google/gemini-helium:xhigh"
+cost = 15.79258
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 88.2750946969697
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "xhigh"
+variant = "model_id=google/gemini-helium; configuration_id=sha256:b3de3c8670ce19b2cb8c82e298a2c808cb052a6db8fd5b2d46f9d640e499fd45; local_sol_max_review"
+source = "https://modeldial.com/data/writing-leaderboard.json"

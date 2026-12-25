@@ -310,3 +310,23 @@ metric = "performance score"
 version = "2.3"
 effort = "max"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 44.65
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=openrouter:meta/muse-wonder:max"
+cost = 25.267588
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 83.87689393939394
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max"
+variant = "model_id=muse-wonder; configuration_id=sha256:2f0439e461db4f5341c3034b2aa451bdc6ac2f436c9bd74b5f24087673eeeacc; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

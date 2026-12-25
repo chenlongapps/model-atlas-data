@@ -350,3 +350,23 @@ harness = "Mini-SWE-agent"
 cost = 10.633329
 cost_unit = "USD/test"
 source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.g-vQx4Dh.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 41.93
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=qwen:qwen3.8-max:default"
+cost = 28.1988
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 80.47206439393939
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "xhigh"
+variant = "model_id=qwen3.8-max; configuration_id=sha256:9e269f95fde2a5508c462364e0c822aae99b46ab86141da985c713368e80141d; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

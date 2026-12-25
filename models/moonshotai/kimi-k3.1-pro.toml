@@ -215,3 +215,34 @@ metric = "performance score"
 version = "2.3"
 effort = "max"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 58.48
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=kimi:k3.1-pro:xhigh; display effort=max"
+cost = 20.6992318
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 55.99
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=kimi:k3.1-pro:high"
+cost = 17.1437562
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 77.00852272727273
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max"
+variant = "model_id=k3.1-pro; configuration_id=sha256:efa30f1d07c3c55767655bcd8a228d8d6263fa175a8122b828dea7a97ad576cd; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

@@ -52,3 +52,23 @@ score = 14.0167244654815
 source = "https://artificialanalysis.ai/models/qwen4-35b-a3b-non-reasoning"
 cost = 0.9310505176068025
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 44.23
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=openrouter:qwen/qwen4-35b-a3b:max"
+cost = 0.557224
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 72.19460227272728
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max"
+variant = "model_id=qwen/qwen4-35b-a3b; configuration_id=sha256:6736905f481eae3074b7e015a356e55ba535f14803da2d0bd0172ac80d6e64b2; worker_evaluation"
+source = "https://modeldial.com/data/writing-leaderboard.json"

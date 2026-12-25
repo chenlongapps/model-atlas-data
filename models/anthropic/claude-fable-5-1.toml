@@ -506,3 +506,14 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 2358.72
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 60.4
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=Claude:claude-fable-5-1:max"
+cost = 226.24069517
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

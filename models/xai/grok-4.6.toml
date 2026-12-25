@@ -219,3 +219,34 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 3591.58
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 45.88
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=grok-api:grok-4.6:xhigh"
+cost = 53.143226
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 45.27
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=grok-api:grok-4.6:high"
+cost = 48.422205
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 75.4815340909091
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "xhigh"
+variant = "model_id=grok-4.6; configuration_id=sha256:a5995be49c692ae9c8bb1950aabfc651d7fd474c7c2fd1ff3c982fd4cf3d0a24; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

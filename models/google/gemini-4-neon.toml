@@ -1131,3 +1131,30 @@ metric = "performance score"
 version = "2.3"
 effort = "xhigh"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 64.12
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=openrouter:google/gemini-4-neon:high; frontend: saved_answer_regrade (frontend-case-stream-r17@whole47-html-v1)"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 65.22
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=openrouter:google/gemini-4-neon:xhigh"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 91.52935606060608
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "xhigh"
+variant = "model_id=gemini-4-neon; configuration_id=sha256:84948aa294e1788bb087e8efb02a6cb7e2d9d2294428c56f4375e0347a703a16"
+source = "https://modeldial.com/data/writing-leaderboard.json"

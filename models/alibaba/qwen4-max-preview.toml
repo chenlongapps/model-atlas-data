@@ -31,3 +31,12 @@ top_k = true
 [limit]
 context = 1_000_000
 output = 393_216
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 78.3030303030303
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "default"
+variant = "model_id=qwen4-max-preview; configuration_id=sha256:41f3a9af971b34c0f550f223e22069ddeaa0072051c84f6c0c7754f9b3fff412; missing_only_local_sol_max_review; Preserved scores with missing-only supplementary review"
+source = "https://modeldial.com/data/writing-leaderboard.json"

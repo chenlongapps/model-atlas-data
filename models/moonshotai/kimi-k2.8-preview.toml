@@ -44,3 +44,14 @@ top_k = false
 
 [limit]
 context = 1_048_576
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 38.32
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=kimi:kimi-for-coding:max"
+cost = 9.24892055
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
