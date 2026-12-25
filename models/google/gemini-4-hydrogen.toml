@@ -410,3 +410,23 @@ metric = "performance score"
 version = "2.3"
 effort = "xhigh"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 57.87
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=openrouter:google/gemini-4-hydrogen:default; display effort=xhigh"
+cost = 11.20608995
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 78.7561553030303
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "default"
+variant = "model_id=gemini-4-hydrogen; configuration_id=sha256:cf4ce10a5a16ff54db4ac8b1feba73bc06cc184784b32813f6d2cb1e6bf9e15a"
+source = "https://modeldial.com/data/writing-leaderboard.json"

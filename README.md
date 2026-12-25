@@ -34,6 +34,8 @@ python3 scripts/preview.py   # 本地网页预览
 
 ## 数据使用
 
+ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](https://modeldial.com/leaderboard/coding) · [文本能力榜](https://modeldial.com/leaderboard/writing)，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本站筛选可匹配的综合成绩并转换格式，保留原分值。详见[快照批次与许可](docs/benchmark-sources.md#modeldial)。
+
 发布站点提供下列端点，前缀为 `https://chenlongapps.github.io/model-atlas-data/`：
 
 | 端点 | 内容 |

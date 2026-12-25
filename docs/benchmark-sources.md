@@ -16,6 +16,20 @@
 
 原始比例与百分数只在来源、指标及单位已明确时精确换算单位；不从界面整数反推精确值，不转换不同评分指标。AA 成本可能使用当前定价及缓存口径，不自动视为评测日账单；GDP.pdf 的 AA 成本不含裁判、PDF 处理及 OCR。
 
+## ModelDial
+
+数据来源：[ModelDial Radar](https://modeldial.com/leaderboard/coding) · [文本能力榜](https://modeldial.com/leaderboard/writing)。按 [ModelDial 数据许可](https://modeldial.com/data-license)，公开榜单快照中的客观数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本仓库筛选可匹配的模型与综合成绩，关联本地 ID、转换格式并标注条件，未重算分数或费用。许可不涵盖试题、评分材料或实时监测接口。ModelDial 未为本项目背书。
+
+| 榜单 | 公开快照（UTC） | 版本与口径 |
+| --- | --- | --- |
+| [ModelDial 编程能力](https://modeldial.com/data/overview.json) | `overall-5ccfe470283e99d5bc1638d7`，2026-12-25 07:34:13.096 | `qualityPolicy` = `five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130`。后端、前端、自主交付、视觉审美、可维护性依次占 25%、20%、25%、15%、15% |
+| [ModelDial 中文理解与写作](https://modeldial.com/data/writing-leaderboard.json) | `axis-release-6e69cdfe-63ad-44c8-b7be-60a90650f22a`，2026-12-18 17:07:59.504 | `cycle_id` = `zh-writing-22-v1-api-v1-action-feedback-50-50-v3`。理解、输出各四项，各占 50% |
+
+- [方法](https://modeldial.com/method) · [API](https://modeldial.com/agent) · [同步步骤](../.agents/skills/benchmark-sync/references/leaderboards.md#modeldial)。两榜均为百分制点数。快照发布时间、模型发布日期及单轴测试日期均不能代替综合评测日期。
+- 编程榜显示 72 个模型、126 个配置。剔除 `hiddenModelIds` 和空总分后，JSON 另有 [GPT-6 Luna](https://modeldial.com/models/gpt-6-luna) 的 `codex-local` medium 总分；详情页 medium 是缺自主交付成绩的 `cloudflare-reference`，不互借费用。写作榜显示 46 个模型，独立发布的 JSON 另有 Qwen4-Max-Preview。两条均按快照保留，不能据此复原官网排名。
+- 编程参考费用为后端、前端、自主交付的整次 API 合计（`USD/evaluation`），按配置读取 `complete` 或 `estimated`，可能含估算。`partial` 和 `unknown` 不作总费用。Nemotron 3 Ultra 的 `:free` 路由三项及总额均明确为 0。费用与成绩源相同。写作快照无费用；GLM-5.4 总分含发布方的一题参考补值，已在 `variant` 标明。
+- 身份核对：`deepseek-flash` 按榜单名称对应 1017；0910 对应 9 月 10 日首版；V4 Flash、Pro 按 `modelReleaseDates` 对应 0731、0813。`MiniMax-M78` 对应榜单标明的 MiniMax M4；`kimi-for-coding` 对应 [9 月 11 日发布的 K2.8 Preview](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#k2-8-preview-september-11-2026)；[TRAE 揭晓的 Kuka-T](https://tech.ifeng.com/c/8yuBxkTvHIC) 对应 Coze 2.2 Turbo，保留原路由。滚动别名后续须重新核对。
+
 ## AA Index 同步脚本
 
 先确认有权按 [AA 条款](https://artificialanalysis.ai/terms-of-use) 自动获取数据并将成绩和成本发布到仓库。

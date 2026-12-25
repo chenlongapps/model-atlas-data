@@ -221,3 +221,23 @@ harness = "mini-swe-agent"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 194.6
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 38.95
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=xiaomi:mimo-v2.6-flash:default"
+cost = 0.53817366
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 68.58285984848484
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max"
+variant = "model_id=mimo-v2-6-flash; configuration_id=sha256:0b4e5eab0d51be5e173286c852bb2a74a57e8b5a407df57f69d3a264d8daaf2a; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

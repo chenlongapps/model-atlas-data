@@ -1196,6 +1196,8 @@
 "nace-ai/drex-max-v2.5" = "31B 多式联运系统 一个基于 Google 的 Gemma 4 31B 的决定模型, 它返回输入、校准的概率, 而不是文本、 JSON 或图像"
 
 [benchmark.description]
+"modeldial-coding" = "ModelDial 编程能力：按同一推理档位的五项成绩加权评分，满分 100 分。后端工程占 25%，前端工程占 20%，自主交付占 25%，视觉审美和可维护性各占 15%。"
+"modeldial-writing" = "ModelDial 中文理解与写作：使用统一的中文题集评估八项能力。文字理解和文字输出各含四项能力，各占综合分的 50%，满分 100 分。"
 "artificial-analysis-intelligence-index-v5.1.1" = "综合九项评测得出总分，知识工作、编程、科学和通用知识各占 25%。5.1.1 版的 Terminal-Bench 4.1 和 Terminal-Bench-Science 0.1 使用 mini-swe-agent 3.1.0，并启用上下文压缩。FrontierPhysics 将在工具调用期间达到 20 小时时限的运行也纳入评分。"
 "terminal-bench-v4.1" = "通过 66 项沙箱终端任务评估智能体能力。4.1 全量版保留 4.0 的任务和智能体环境，更新验证器以提高正确性、可复现性和抗奖励作弊能力。"
 "vals-index-v2.3" = "按各领域占美国 GDP 的比重加权汇总智能体在金融、编程、法律和税务任务中的表现，其中以信息产业作为编程领域的代理权重。2.3 版将编程领域改为 Terminal-Bench 4.1，法律领域改为 Legal Research Bench v2。"

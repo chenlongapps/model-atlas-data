@@ -44,3 +44,23 @@ dataset = "100 tasks"
 effort = "xHigh reasoning"
 variant = "10 runs per task; Gemini 3.5 Flash judge"
 source = "https://surgehq.ai/benchmarks/chartography"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 39.72
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=qwen:qwen3.8-flash:default"
+cost = 1.68105209
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 65.14015151515152
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "xhigh"
+variant = "model_id=qwen3.8-flash; configuration_id=sha256:9ba3a97b28ac2db1a6f4b1561293207ddc7a9f2123f0934640b92dfff27750b7; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

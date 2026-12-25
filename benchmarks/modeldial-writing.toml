@@ -1,0 +1,14 @@
+id = "modeldial-writing"
+name = "ModelDial Writing"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+category = "writing"
+description = "Evaluates Chinese comprehension and writing on a common set of tasks. Comprehension and written output each cover four skills and contribute equally to the score out of 100."
+
+organization = "ModelDial"
+metric = "overall score"
+unit = "points"
+higher_is_better = true
+max_score = 100
+
+url = "https://modeldial.com/leaderboard/writing"
+methodology = "https://modeldial.com/method"

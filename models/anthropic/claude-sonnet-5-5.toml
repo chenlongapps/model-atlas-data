@@ -380,3 +380,23 @@ metric = "performance score"
 version = "2.3"
 effort = "max"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 60.23
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=openrouter-opus55:anthropic/claude-sonnet-5.5:xhigh"
+cost = 24.8442521
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 82.12689393939394
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max+high"
+variant = "model_id=claude-sonnet-5-5; configuration_id=sha256:4eebee3197ce8b0a06383e144f6bd090d37f8b4c1d2e08626378b5f0ed29f7f0; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

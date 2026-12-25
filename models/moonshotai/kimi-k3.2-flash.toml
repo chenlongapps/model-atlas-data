@@ -64,3 +64,14 @@ score = 43.6525028354744
 source = "https://artificialanalysis.ai/models/kimi-k3-2-flash"
 cost = 1.6388613807429588
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 55.13
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=kimi:k3.2-flash:max"
+cost = 2.541601
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

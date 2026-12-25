@@ -148,3 +148,14 @@ harness = "mini-swe-agent"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1149.33
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 30.54
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=minimax:MiniMax-M3:high"
+cost = 3.24194546
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

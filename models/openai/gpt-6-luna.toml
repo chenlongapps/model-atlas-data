@@ -286,3 +286,67 @@ score = 20.5705904258077
 source = "https://artificialanalysis.ai/models/gpt-6-luna-xhigh"
 cost = 0.16002329633276635
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 43.96
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "xhigh"
+variant = "candidate_id=cloudflare-reference:gpt-6-luna:xhigh"
+cost = 0.95889746
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 41.94
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=cloudflare-reference:gpt-6-luna:max"
+cost = 1.08377632
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 29.7
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=cloudflare-reference:gpt-6-luna:high"
+cost = 0.83645294
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 19.73
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "low"
+variant = "candidate_id=cloudflare-reference:gpt-6-luna:low"
+cost = 0.61750054
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 21.59
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "medium"
+variant = "candidate_id=codex-local:gpt-6-luna:medium"
+cost = 0.75840722
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 60.604166666666664
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "max"
+variant = "model_id=gpt-6-luna; configuration_id=sha256:6ca4390682d617dd6768d465d0fdb78734c77578ad36193fb273ad0361adcf1a; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

@@ -40,3 +40,14 @@ score = 37.5222702669219
 source = "https://artificialanalysis.ai/models/subq-savant-1-5"
 cost = 0.9187870275905776
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 47.46
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "max"
+variant = "candidate_id=openrouter:subquadratic/subq-savant-1.5:max"
+cost = 2.384876
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

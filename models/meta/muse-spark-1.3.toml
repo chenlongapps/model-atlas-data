@@ -313,3 +313,14 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 2007.28
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 42.81
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=opencode:muse-spark-1.3-contributor:default"
+cost = 0.35459964
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

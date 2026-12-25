@@ -236,3 +236,23 @@ harness = "Antigravity CLI"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 cost = 1108.98
 cost_unit = "USD/evaluation"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 56.11
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "high"
+variant = "candidate_id=gemini-4-argon-shared-context-20261012; reasoning_effort=unknown; display effort=high; external product: native_tools_shared_context"
+cost = 7.991046
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 82.92566287878788
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "high"
+variant = "model_id=gemini-4-argon; configuration_id=sha256:a83ac91cce7644e44407babb825360c135cc716c12190835eeca00a8773f4f7b; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"

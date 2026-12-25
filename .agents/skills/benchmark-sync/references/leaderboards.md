@@ -2,6 +2,14 @@
 
 仅在[目标定义](coverage.md)涉及对应榜单时加载。下列版本和字段是核对线索，每轮先读当前方法及条款。详细任务数、回退和成本字段查[来源口径](../../../../docs/benchmark-sources.md)，旧争议查[核验记录](../../../../docs/review-notes.md)。榜单、代码、题目、成绩与费用的许可分别确认。
 
+## ModelDial
+
+1. 核对[许可](https://modeldial.com/data-license)、[方法](https://modeldial.com/method)、[API](https://modeldial.com/agent)和[上次快照及署名](../../../../docs/benchmark-sources.md#modeldial)。更新批次及修改说明，保留 ModelDial 编程榜回链及 CC BY 4.0 链接。
+2. [编程榜](https://modeldial.com/leaderboard/coding)与 [overview](https://modeldial.com/data/overview.json) 核对 `snapshot.batch_id`、`qualityPolicy` 和 `qualityPublication.policy_id`。以当前政策为 `version`，遍历 `snapshot.entries`，按 `model_id` 和 `candidate_id` 排除 `hiddenModelIds`。只取 `score_policy=five-axis`、`five_axis_variant=mainline` 且五轴完整的 `overall_score`。确认第三轴为 `mainline_closure_score`；旧 Skill、`qualityScores` 仍可能指知识轴。勿用历史分、V1 三轴或自行加权。
+3. 用精确 `candidate_id` 取 `metrics[candidate_id].overall.estimated_api_cost_usd`，核对 `cost_coverage` 及费用范围后按 `USD/evaluation` 保存，部分覆盖不填。`variant` 保留候选 ID、重评或共享上下文等条件。连接名不能推断 Harness。
+4. 从[写作榜](https://modeldial.com/leaderboard/writing)的 Dataset JSON-LD `distribution.contentUrl` 找到[公开 JSON](https://modeldial.com/data/writing-leaderboard.json)，核对 `board_id=writing`、八项能力和 50:50 权重。逐条取 `rows[].cycle_id` 作版本、`summary.score` 作总分；保留 `configuration_id`、`score_origin` 及重要 `review_provenance`。不用 `schema_version`、`revision` 作评测版本。
+5. 两榜按 `model_id`、官方名称、版本及日期核验。原样保留 `reasoning_effort`，包括显式 `default` 和 `max+high`；编程 `effortDisplayNames` 若有不同另记展示名，`unknown` 仅在官方明确映射时采用展示档并注明原值。不要拆分合并档。逐项核查快照与页面差异，分别报告数量，不限于默认最高档，不用展示精度或发布时间替代原值。
+
 ## Artificial Analysis Intelligence Index
 
 - [条款](https://artificialanalysis.ai/terms-of-use)限制自动查询和复制，需核实当前授权、渠道和分发范围。仅使用许可覆盖的导出、API 或快照。指定快照只读该文件；要求本地最新时仅在仓库 `temp/` 中核对来源和时间，无法确定时报告，不用旧文件替代在线最新数据。

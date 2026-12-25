@@ -36,3 +36,23 @@ score = 28.9112183936716
 source = "https://artificialanalysis.ai/models/ernie-5-5-flash"
 cost = 1.15384897440872
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 35.3
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=openrouter:baidu/ernie-5.5-flash-preview:free:default; display effort=Max"
+cost = 3.15759813
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 70.9469696969697
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "default"
+variant = "model_id=baidu/ernie-5.5-flash-preview:free; configuration_id=sha256:04fbfd29fb12b764d40100edf22fe303088eea7d52bd83fcc16e203d9b2fef72; local_sol_max_review; Local Sol Max review"
+source = "https://modeldial.com/data/writing-leaderboard.json"

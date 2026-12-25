@@ -138,3 +138,14 @@ source = "https://artificialanalysis.ai/evaluations/gdpval-aa"
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 20.99
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=openrouter:nvidia/nemotron-3-ultra-550b-a55b:free:default"
+cost = 0
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

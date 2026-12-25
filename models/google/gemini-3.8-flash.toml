@@ -369,3 +369,23 @@ source = "https://www.tbench.ai/news/terminal-bench-4-1#updated-leaderboard"
 cost = 1828.77
 cost_unit = "USD/evaluation"
 cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 43.42
+metric = "overall score"
+version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+effort = "default"
+variant = "candidate_id=GEMINI:gemini-3.8-flash-high:default"
+cost = 4.19684485
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 76.05492424242425
+metric = "overall score"
+version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
+effort = "high"
+variant = "model_id=gemini-3-8-flash; configuration_id=sha256:c77bbbb8728bd07a7e4e3251ccd057fed6a3ce830d007395ef5c3067469558a3; reviewed_result"
+source = "https://modeldial.com/data/writing-leaderboard.json"
