@@ -42,7 +42,7 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 ## Logo 资源
 
-按 [Logo 规范](docs/logos.md) 与 [维护 Skill](.agents/skills/logo-maintenance/SKILL.md) 逐个查证机构、品牌及许可。优先官方独立标识；精确模型/家族映射优先于机构映射，无法核实则缺失；不混淆 API 服务商或基础模型来源，不制作仿造品牌图。变更时更新 [核验清单](docs/logo-coverage.md)、保留许可，并验证浅深色小尺寸实际渲染。
+按 [Logo 规范](docs/logos.md) 与 [维护 Skill](.agents/skills/logo-maintenance/SKILL.md) 逐个查证机构、品牌及许可。真实素材授权未明确可收录并标注 UNCONFIRMED；明确禁止或明确要求批准且未获批准的不收录。优先官方独立标识；精确模型/家族映射优先于机构映射，无法核实则缺失；不混淆 API 服务商或基础模型来源，不制作仿造品牌图。变更时更新 [核验清单](docs/logo-coverage.md)、保留许可，并验证浅深色小尺寸实际渲染。
 
 ## Benchmark 成绩
 

@@ -2,7 +2,9 @@
 
 本清单记录人工联网核验的证据和缺口；不把模型文件或指标数据复制到文档。缺失条目留空，不推断或伪造标志。核验基线：2026-12-25，原始默认分支 `80aa72043096fa079fabf50292c5c504c52e1d9f`。
 
-本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 64，独立品牌资源 24（不含共享机构标志），模型覆盖 430；实际文件 98。
+本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 78，资源 ID 119，模型覆盖 524，实际文件 131。
+
+2026-12-25 新规则：官方真实标识、授权未明确的可以收录并明确标注 UNCONFIRMED；已知明确禁止复制/使用或明确要求审批且未获授权的仍排除。未确认身份、形状或版本映射仍留空。
 
 图标许可不等同于商标许可。每项均以真实已核验文件为准；组织/品牌映射详见 logos.toml。
 
@@ -14,8 +16,11 @@
 
 ## `affine` (1 个版本)
 - 官网：https://affine.io/；身份依据：https://affine.io/affine-i-9b.html。
-- 机构 Logo：缺失。身份核对：Bittensor Subnet 120（非 AFFiNE 文档应用）。官网资产在 https://github.com/AffineFoundation/affine/tree/main/website，存在 affine-logo.png 和 favicon.svg，但仓库根无许可证，授权待确认。
+- 机构 Logo：`affine`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。身份核对：Bittensor Subnet 120（非 AFFiNE 文档应用）。官网资产在 https://github.com/AffineFoundation/affine/tree/main/website，存在 affine-logo.png 和 favicon.svg，但仓库根无许可证，授权待确认。
 - 家族 `affine`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://affine.io/affine-i-9b.html。
+
+- 新规则复核：`affine`（https://raw.githubusercontent.com/AffineFoundation/affine/main/website/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `ai21` (2 个版本)
 - 官网：https://www.ai21.com/；身份依据：https://www.ai21.com/blog/announcing-jamba-model-family/。
@@ -29,8 +34,11 @@
 
 ## `aisingapore` (1 个版本)
 - 官网：https://aisingapore.org/；身份依据：https://sea-lion.ai/about/。
-- 机构 Logo：缺失。官网标记及 SEA-LION 独立图形已识别，https://sea-lion.ai/terms-of-use/ 保留网站资产知识产权，未找到标识再分发授权；暂留空。
+- 机构 Logo：`aisingapore`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。官网标记及 SEA-LION 独立图形已识别，https://sea-lion.ai/terms-of-use/ 保留网站资产知识产权，未找到标识再分发授权；暂留空。
 - 家族 `sea-lion`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://sea-lion.ai/about/。
+
+- 新规则复核：`aisingapore`（https://aisingapore.org/wp-content/uploads/2022/08/AISG-Vertical-Logo-wo-tagline-RGB-Full-Colour-2-e1661302345866.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `aleph-alpha` (1 个版本)
 - 官网：https://aleph-alpha.com/；身份依据：https://aleph-alpha.com/news/kolibri-souveraene-ki-made-in-germany/。
@@ -207,8 +215,11 @@
 
 ## `fastino` (1 个版本)
 - 官网：https://fastino.ai/；身份依据：https://github.com/fastino-ai/GLiNER2。
-- 机构 Logo：缺失。已确认 Fastino Labs 与 GLiNER2 PII 归属；官网 favicon 有，但未找到明确允许再分发的独立素材；官方 Apache-2.0 代码仓库只有产品宣传 banner，不用其裁切或充当 Logo。
+- 机构 Logo：`fastino`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。已确认 Fastino Labs 与 GLiNER2 PII 归属；官网 favicon 有，但未找到明确允许再分发的独立素材；官方 Apache-2.0 代码仓库只有产品宣传 banner，不用其裁切或充当 Logo。
 - 未声明 family 的模型（仅使用经核实的明确覆盖或机构回退）：`fastino/gliner2-pii`。
+
+- 新规则复核：`fastino`（https://framerusercontent.com/images/BU0La3IUiZGo2xQijEN5Sc5do.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `fireworks` (1 个版本)
 - 官网：https://fireworks.ai/；身份依据：https://fireworks.ai/models/fireworks/ember-1。
@@ -397,8 +408,11 @@
 
 ## `mindlab` (3 个版本)
 - 官网：https://macaron.im/mindlab/research/macaron-v1-preview；身份依据：https://github.com/MindLab-Research/Macaron-V1。
-- 机构 Logo：缺失。官方机构为 Macaron 的 Mind Lab，不是 mindlab.ai 同名公司；暂无可再分发的独立图形。
+- 机构 Logo：`mindlab`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。官方机构为 Macaron 的 Mind Lab，不是 mindlab.ai 同名公司；暂无可再分发的独立图形。
 - 家族 `macaron-tall`, `macaron-venti`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://github.com/MindLab-Research/Macaron-V1。
+
+- 新规则复核：`mindlab`（https://mindlab-web.oss-accelerate.aliyuncs.com/mindlab-favicon.10f1912ad725.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `minimax` (33 个版本)
 - 官网：https://www.minimax.io/；身份依据：https://minimax.cn/brand-vi。
@@ -408,29 +422,35 @@
 
 ## `mistral` (70 个版本)
 - 官网：https://mistral.ai/；身份依据：https://mistral.ai/brand/。
-- 机构 Logo：缺失。品牌官网已公开新版独立 logo 和模型像素图并禁止旧/非官方版。下载 PNG/ZIP 403；另从官方页面实际取回 17 个展示 SVG。指南仅明确伙伴/协作者使用，通用库独立再分发许可未明确；不发布、不采用旧 Lobe M。
-- 家族 `codestral`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg。
-- 家族 `codestral-embed`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg。
+- 机构 Logo：`mistral`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。品牌官网已公开新版独立 logo 和模型像素图并禁止旧/非官方版。下载 PNG/ZIP 403；另从官方页面实际取回 17 个展示 SVG。指南仅明确伙伴/协作者使用，通用库独立再分发许可未明确；不发布、不采用旧 Lobe M。
+- 家族 `codestral`：`codestral`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg。
+- 家族 `codestral-embed`：`codestral-embed`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg。
 - 家族 `devstral`, `devstral-medium`, `devstral-small`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/icon-m-code-window.svg。
 - 家族 `magistral-medium`, `magistral-small`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Magistral.svg。
 - 家族 `ministral`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Ministraux.svg。
 - 家族 `mistral`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-7b.svg。
-- 家族 `mistral-embed`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg。
-- 家族 `mistral-flash`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg。
+- 家族 `mistral-embed`：`mistral-embed`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg。
+- 家族 `mistral-flash`：`mistral-flash`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg。
 - 家族 `mistral-large`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/big-cat-icon.svg。
 - 家族 `mistral-medium`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/2a1ffaf3-f171-460b-be1b-fc734aa776aa.svg。
 - 家族 `mistral-moderation`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Moderation.svg。
-- 家族 `mistral-nano`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg。
+- 家族 `mistral-nano`：`mistral-nano`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg。
 - 家族 `mistral-nemo`, `mixtral`, `pixtral`, `voxtral-mini`, `voxtral-small`, `voxtral-transcribe`：无已核实独立 Logo；按可用机构标志回退。官网像素图仅标明其他具体型号或子系列，不强行映射；通用再分发权尚待确认。；依据：https://mistral.ai/brand/。
 - 家族 `mistral-ocr`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/ocr.svg。
 - 家族 `mistral-small`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Small.svg。
-- 家族 `pixtral-large`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg。
-- 家族 `voxtral-tts`：无已核实独立 Logo；按可用机构标志回退。官网存在特定模型（不自动涵盖全部系列版本）图形，已实际下载确认 SVG 文件；https://mistral.ai/brand/ 对通用公共库再分发无明确授权，保留未覆盖。；依据：https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg。
+- 家族 `pixtral-large`：`pixtral-large`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg。
+- 家族 `voxtral-tts`：`voxtral-tts`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg。
+
+- 新规则复核：`mistral`（https://mistral.ai/brand/）；`mistral-nano`（https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg）；`mistral-flash`（https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg）；`mistral-large-4`（https://mistral.ai/cms-media/api/media/file/big-cat-icon.svg）；`mistral-large-3`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Large%203.svg）；`mistral-medium-3`（https://mistral.ai/cms-media/api/media/file/2a1ffaf3-f171-460b-be1b-fc734aa776aa.svg）；`mistral-small-4`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Small.svg）；`mistral-ocr-4-1`（https://mistral.ai/cms-media/api/media/file/ocr.svg）；`devstral-2`（https://mistral.ai/cms-media/api/media/file/icon-m-code-window.svg）；`codestral`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg）；`codestral-embed`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg）；`magistral-medium`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Magistral.svg）；`ministral-3-3b`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Ministraux.svg）；`voxtral-tts`（https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg）；`mistral-embed`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg）；`pixtral-large`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg）；`mistral-7b`（https://mistral.ai/cms-media/api/media/file/Icon-Model-7b.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `mixedbread` (2 个版本)
 - 官网：https://www.mixedbread.com/；身份依据：https://www.mixedbread.com/press。
-- 机构 Logo：缺失。实际下载并渲染官网 81399-byte 彩色 SVG（https://www.mixedbread.com/images/brand/logos/logo.svg），官方许可仅用于文章、演示及合作材料；通用库原件转分发须确认。未发现同品牌独立再分发许可素材，暂不提交。
+- 机构 Logo：`mixedbread`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。实际下载并渲染官网 81399-byte 彩色 SVG（https://www.mixedbread.com/images/brand/logos/logo.svg），官方许可仅用于文章、演示及合作材料；通用库原件转分发须确认。未发现同品牌独立再分发许可素材，暂不提交。
 - 家族 `mxbai-embed`, `toast`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://www.mixedbread.com/docs/agent/models。
+
+- 新规则复核：`mixedbread`（https://www.mixedbread.com/images/brand/logos/logo.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `moondream` (1 个版本)
 - 官网：https://moondream.ai/；身份依据：https://github.com/m87-labs/moondream。
@@ -449,8 +469,11 @@
 
 ## `motif-technologies` (1 个版本)
 - 官网：https://motiftech.io/en/；身份依据：https://motiftech.io/en/resources/models/。
-- 机构 Logo：缺失。官方页面确认 Motif 3，且取得 https://motiftech.io/icon.svg?7a665e46bb21634b；训练示例仓库无标识，官网 SVG 包含 CSS 且无明确素材再分发条款；授权待确认。
+- 机构 Logo：`motif-technologies`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。官方页面确认 Motif 3，且取得 https://motiftech.io/icon.svg?7a665e46bb21634b；训练示例仓库无标识，官网 SVG 包含 CSS 且无明确素材再分发条款；授权待确认。
 - 家族 `motif`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://motiftech.io/en/resources/models/。
+
+- 新规则复核：`motif-technologies`（https://motiftech.io/icon.svg?7a665e46bb21634b）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `nace-ai` (6 个版本)
 - 官网：https://www.nace.ai/；身份依据：https://www.nace.ai/drex。
@@ -459,8 +482,11 @@
 
 ## `nex-agi` (1 个版本)
 - 官网：https://nex-agi.com/；身份依据：https://nex-agi.com/n2/。
-- 机构 Logo：缺失。Nex AGI 与上海创智学院关联及 Nex-N2-Pro 明确；官方模型卡含 NEX_logo.svg，但下载超时；官方 Nex-N1 代码仓库亦有相同标识而无许可证，授权待确认。
+- 机构 Logo：`nex-agi`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。Nex AGI 与上海创智学院关联及 Nex-N2-Pro 明确；官方模型卡含 NEX_logo.svg，但下载超时；官方 Nex-N1 代码仓库亦有相同标识而无许可证，授权待确认。
 - 家族 `nex-n-pro`：无已核实独立 Logo；按可用机构标志回退。Nex-N2-Pro 使用 NEX 系列标志；暂缺可再分发素材。；依据：https://huggingface.co/nex-agi/Nex-N2-Pro/blob/main/figures/NEX_logo.svg。
+
+- 新规则复核：`nex-agi`（https://nex-agi.com/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `nomic-ai` (2 个版本)
 - 官网：https://www.nomic.ai/；身份依据：https://www.nomic.ai/news/nomic-embed-text-v1。
@@ -486,8 +512,11 @@
 
 ## `openbmb` (4 个版本)
 - 官网：https://openbmb.cn/；身份依据：https://github.com/OpenBMB。
-- 机构 Logo：缺失。官方机构 SVG https://openbmb.cn/favicon.svg 已核实，但未找到其再分发条款；MiniCPM 品牌使用官方 Apache-2.0 项目素材。
+- 机构 Logo：`openbmb`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。官方机构 SVG https://openbmb.cn/favicon.svg 已核实，但未找到其再分发条款；MiniCPM 品牌使用官方 Apache-2.0 项目素材。
 - 家族 `minicpm`, `minicpm-v`：`minicpm`。复用 MiniCPM 正式模型品牌，V 为同品牌多模态模型。；依据：https://github.com/OpenBMB/MiniCPM。
+
+- 新规则复核：`openbmb`（https://openbmb.cn/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `opendatalab` (1 个版本)
 - 官网：https://github.com/opendatalab；身份依据：https://github.com/opendatalab/MinerU。
@@ -527,7 +556,9 @@
 ## `pfnet` (1 个版本)
 - 官网：https://www.preferred.jp/；身份依据：https://www.preferred.jp/en/business/genai。
 - 机构 Logo：缺失。PFN 官方 Logo 使用需提交申请，要求完整文字及图形：https://www.preferred.jp/en/company/logo；PLaMo 独立图形已下载 https://plamo.preferredai.jp/plm_b_full_rgb.png，但未找到素材可再分发许可，暂不提交。
-- 家族 `plamo-embedding`：无已核实独立 Logo；按可用机构标志回退。PLaMo 官方品牌图形已核实；再分发授权待确认。；依据：https://plamo.preferredai.jp/。
+- 家族 `plamo-embedding`：`plamo`。官方品牌映射，授权未明确；来源：https://plamo.preferredai.jp/plm_b_full_rgb.png。
+
+- 新规则复核：`plamo`（https://plamo.preferredai.jp/plm_b_full_rgb.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `phocinae` (1 个版本)
 - 官网：https://phocinae.github.io/Phocinae-Largha-150M-v1/；身份依据：https://github.com/Phocinae/Phocinae-Largha-150M-v1。
@@ -541,8 +572,11 @@
 
 ## `pixilabai` (1 个版本)
 - 官网：https://pixilab.ai/l/en-US/；身份依据：https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-NVFP4。
-- 机构 Logo：缺失。公司网页和模型卡确认身份；官网连接超时，未找到独立 Blink 图形或可信且有许可的机构素材。
+- 机构 Logo：`pixilabai`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。公司网页和模型卡确认身份；官网连接超时，未找到独立 Blink 图形或可信且有许可的机构素材。
 - 家族 `blink`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-NVFP4。
+
+- 新规则复核：`pixilabai`（https://pixilab.ai/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `poolside` (4 个版本)
 - 官网：https://poolside.ai/；身份依据：https://poolside.ai/models。
@@ -551,8 +585,11 @@
 
 ## `prime-intellect` (1 个版本)
 - 官网：https://www.primeintellect.ai/；身份依据：https://www.primeintellect.ai/blog/intellect-4。
-- 机构 Logo：缺失。官方模型卡使用 Prime Intellect 机构图形，官网 SVG 为细长白色字标；官方 GitHub 项目未含独立标识，官网素材无已核实再分发许可，暂不收录。
+- 机构 Logo：`prime-intellect`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。官方模型卡使用 Prime Intellect 机构图形，官网 SVG 为细长白色字标；官方 GitHub 项目未含独立标识，官网素材无已核实再分发许可，暂不收录。
 - 家族 `intellect`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://www.primeintellect.ai/blog/intellect-4。
+
+- 新规则复核：`prime-intellect`（https://www.primeintellect.ai/icons/logo-icon.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `prism-ml` (2 个版本)
 - 官网：https://prismml.com/；身份依据：https://prismml.com/news/ternary-bonsai。
@@ -563,8 +600,11 @@
 
 ## `pruna` (3 个版本)
 - 官网：https://www.pruna.ai/；身份依据：https://www.pruna.ai/p-image。
-- 机构 Logo：缺失。授权待确认：官方 Logo kit 明确用于 press、partnerships、media（https://www.pruna.ai/logokit）；未确认允许作为通用 Android/Web 独立资源文件再分发，暂不提交。
+- 机构 Logo：`pruna`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。授权待确认：官方 Logo kit 明确用于 press、partnerships、media（https://www.pruna.ai/logokit）；未确认允许作为通用 Android/Web 独立资源文件再分发，暂不提交。
 - 家族 `p-image-edit`, `p-image-ideogram`：无已核实独立 Logo；按可用机构标志回退。未发现可独立再分发的 P-Image 标识；机构素材用途受限，保留缺失。；依据：https://www.pruna.ai/p-image。
+
+- 新规则复核：`pruna`（https://framerusercontent.com/images/wxKEp77qXD8k0nzQaAs9eStJON8.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `quiverai` (2 个版本)
 - 官网：https://quiver.ai/；身份依据：https://quiver.ai/models/。
@@ -658,8 +698,11 @@
 
 ## `sesame` (1 个版本)
 - 官网：https://www.sesame.com/；身份依据：https://github.com/SesameAILabs/csm。
-- 机构 Logo：缺失。已核实 Sesame AI Labs 的 CSM 1B，未确认品牌素材再分发权，非 Sesame HR；不使用非官方头像。
+- 机构 Logo：`sesame`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。已核实 Sesame AI Labs 的 CSM 1B，未确认品牌素材再分发权，非 Sesame HR；不使用非官方头像。
 - 家族 `csm`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://github.com/SesameAILabs/csm。
+
+- 新规则复核：`sesame`（https://www.sesame.com/favicon.svg?v=3）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `shibing624` (1 个版本)
 - 官网：https://github.com/shibing624；身份依据：https://github.com/shibing624/text2vec。
@@ -669,7 +712,9 @@
 ## `sourceful` (6 个版本)
 - 官网：https://www.riverflow.ai/about；身份依据：https://www.riverflow.ai/research/introducing-sourceful-riverflow-1。
 - 机构 Logo：缺失。Sourceful 与 Riverflow 官网关系已确定；Riverflow 官网提供 favicon，但尚无再分发条款，未发现 Lobe/Models.dev 对应许可文件，暂缺。 Riverflow 官方有独立品牌 favicon https://www.riverflow.ai/favicon.svg，但授权未明，不将其误作 Sourceful 机构图标。
-- 家族 `riverflow-fast`, `riverflow-pro`：无已核实独立 Logo；按可用机构标志回退。存在 Riverflow 品牌，但官方 favicon 的再分发授权未核实，暂缺。；依据：https://www.riverflow.ai/about。
+- 家族 `riverflow-fast`, `riverflow-pro`：`riverflow`。官方品牌映射，授权未明确；来源：https://www.riverflow.ai/favicon.svg。
+
+- 新规则复核：`riverflow`（https://www.riverflow.ai/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `stabilityai` (17 个版本)
 - 官网：https://stability.ai/；身份依据：https://stability.ai/。
@@ -704,8 +749,11 @@
 
 ## `tbc` (1 个版本)
 - 官网：https://www.tbc.co/；身份依据：https://www.tbc.co/product/mischief-2。
-- 机构 Logo：缺失。已核对 The Biological Computing Co. 官网的 256px 黑白图形触屏图标（https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg）；为不透明 JPEG，官网媒体页与 Brandfetch 未明确可再分发许可，暂不提交。
+- 机构 Logo：`tbc`。官方身份及原始素材已核验；授权未明确，按 2026-12-25 新规则收录。
+- 旧核查记录（保留历史）：缺失。已核对 The Biological Computing Co. 官网的 256px 黑白图形触屏图标（https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg）；为不透明 JPEG，官网媒体页与 Brandfetch 未明确可再分发许可，暂不提交。
 - 家族 `mischief`：无已核实独立 Logo；按可用机构标志回退。官方发布页为 TBC mischief 视频模型，未核实独立品牌图形及许可。；依据：https://www.tbc.co/press-releases/the-biological-computing-co-launches-mischief-2-delivering-14x-faster-ai-video-generation-through-discoveries-from-living-neurons。
+
+- 新规则复核：`tbc`（https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 ## `tencent` (17 个版本)
 - 官网：https://www.tencent.com/；身份依据：https://www.tencent.com/en-us/articles/2202386.html。
@@ -847,3 +895,12 @@
 ## 二次补齐核验（2026-12-25）
 
 用户提供的 [model-atlas-logo](https://github.com/chenlongapps/model-atlas-logo/tree/eb982131836cbe723cd17dcc78aab23f8917c480) 仓库只有 ModelAtlas 自有应用图标、字标与设计参考，默认分支以外未发现其他分支或 Tag；没有可用于第三方模型机构的品牌素材。不能将 ModelAtlas 自身 Logo 当成模型 Logo。Cohere 新闻中心提供的实际媒体包已下载核验，含当前官方 RGB/单色 SVG 和 PNG，但归档无许可说明，尚不能确认独立资源库再分发范围。DeepSeek 官方 Harness 品牌使用讨论 #2309 尚未获官方答复。Mistral-common 官方源码内为旧版标识，不能替代新版品牌；Vibe 是独立开发工具。MiniMax Code 公开授权清单仅包括其产品字标及相关文档，不等于模型机构标记授权。其余明确禁止或仍未确认授权的资源继续保持缺失，未采用服务商标识或其他模型的图形。
+
+## 授权规则复核补充（2026-12-25）
+
+- Cohere 明确在 Terms of Use §9 要求对官网/Solution 内 Logo 使用获明示书面同意；媒体包没有补充授权文本，保留 Aya 已核实项目 Logo，其余暂缺。
+- Apodex 消费者条款、Moondream 条款 §6.4、Resemble 官方服务条款及媒体条款、Substrate AI 官网 Legal notice §2 均明确限制相关内容或 Logo 的使用/再分发，继续排除。
+- Inworld 官网品牌指南要求媒体、合作伙伴、活动场景以外先咨询；非媒体通用资源再分发仍不提交。
+- Mistral 品牌页面面向伙伴及协作者提供原始图形；独立资料库授权未明确，按新规则标记 UNCONFIRMED，不声称获得许可；其商业客户协议 §14.4 对合同双方公开使用有审批要求。
+- AI Singapore 站点通用条款保留 IP；其学生推广计划中的批准条款适用于该计划，不提供目录分发授权。本库原样收录官方机构图标，状态为未确认。
+- OpenAI、Anthropic、Google/Gemini、Alibaba/Qwen、Meta、NVIDIA、Microsoft、MiniMax、DeepSeek 等上文已有适用明确约束的品牌保留现状，不能用第三方图标库绕行；未知或个人账号不伪造标识。

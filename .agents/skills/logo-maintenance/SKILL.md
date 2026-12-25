@@ -8,7 +8,7 @@ description: Review and maintain ModelAtlas lab and model-brand logos when model
 先读仓库 AGENTS.md、docs/logos.md、docs/logo-coverage.md。仅处理模型研发机构和模型品牌；不把 API 服务商、母公司或模型基座当作开发机构，也不修改模型资料、分数及版本。
 
 1. 用 Python tomllib 读取所有 `models/<lab>/<model-id>.toml`，按真实路径和存在的 `family` 字段列出机构、家族、模型。与 `logos.toml` 和核验清单比较，优先补新增及缺失品牌；不能由名称模糊猜测。
-2. 逐机构及品牌查官网、品牌指南、媒体包、官方仓库，确认当前标识和身份。可参考 Lobe Icons、Models.dev 和 Simple Icons，但核对实际素材来源、许可、官方视觉与商标指南；保留原许可及版权声明。明确禁止使用或再分发、需要审批而未获许可、无法确认授权的素材都暂缺，不从第三方图标库绕开明确限制。
+2. 逐机构及品牌查官网、品牌指南、媒体包、官方仓库，确认当前标识和身份。可参考 Lobe Icons、Models.dev 和 Simple Icons，但核对实际素材来源、许可、官方视觉与商标指南；保留原许可及版权声明。明确禁止使用或再分发、明确要求审批而未获许可的素材暂缺，不从第三方图标库绕开明确限制。身份和原图可核实、仅授权未明确的可收录；使用 license = "UNCONFIRMED: ..."、license_url 指向实际查阅的官方来源/条款并在 notes 记录范围，保留权利声明。不得声称已获得授权；如权利人明确异议或更新禁止条款，撤除相关资源与映射。
 3. 优先独立、原色、透明的 SVG；不重绘、不改色。必要时选官方高清透明 PNG，不放大冒充高清，不包装位图为 SVG。仅使用被动自包含的安全 SVG，拒绝脚本、外部引用和不安全 CSS。保留官方变体及各自来源；无独立 logo 时按已核实的机构映射回退，不重复写同一图。
 4. 每完成一批，记录官网、资产出处、许可、精确映射和未覆盖原因到 `docs/logo-coverage.md`。检查确实新增/变更的家族，不自动覆盖已核实素材；同内容复用 ID。新增或调整 `logos.toml`，只在需要时修改 `logos/`。未确认的映射省略。
 5. 运行 `python3 scripts/validate.py`、`python3 scripts/build.py`、`python3 scripts/validate.py --check-results`、现有 Python 和 Web 测试。实际用浏览器渲染新资产，逐一检查 24/32/48px 浅/深背景、比例、清晰度、透明可见性、品牌匹配；单色图应使用可读底色，不自行改官方色。临时预览不提交。
