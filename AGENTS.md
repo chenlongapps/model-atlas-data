@@ -9,6 +9,7 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 - `models/<lab>/<model-id>.toml`：一个模型一个文件，成绩的唯一人工维护来源。
 - `benchmarks/`：Benchmark 定义，一个评测一个 TOML，不重复维护成绩。
 - `benchmark-results/`：构建生成并随仓库提交的成绩汇总。按 Benchmark ID 写 TOML，未能唯一匹配定义的成绩按原评测名称写入 `uncategorized/`，全部从模型源文件派生。
+- `logos/`、`logos.toml`：静态机构/模型品牌 Logo 与精确映射。
 - `i18n/`：按语言维护模型和 Benchmark 描述。
 - `dist/`：生成的 JSON；不得直接修改，应修改源数据后重新构建。
 - `scripts/`：校验和构建工具；只在实际需要时添加工具。
@@ -38,6 +39,10 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 - 可选 `components` 表数组单独记录组件：`name` 非空且唯一，至少一个上述数值字段及独立 `sources`，可选 `notes`，不得嵌套。参数表至少包含一项可核实的完整模型或组件数值。
 - 不从名称推断参数，不将组件或有效参数量冒充完整总量或激活量，不汇总组件填入父表。
 - 人工或 AI 辅助新增、更新 `open_weights = true` 的模型时，主动查阅对应版本的官方模型卡、论文或技术资料，尽可能补齐完整模型的总量和激活量，不要只更新标记和下载链接。两项分别核实并附来源；无法核实的字段省略并报告，不填零、不猜测，也不默认二者相等。示例见 [Kimi K3.1 Pro](models/moonshotai/kimi-k3.1-pro.toml)，其数值仅适用于该模型。
+
+## Logo 资源
+
+按 [Logo 规范](docs/logos.md) 与 [维护 Skill](.agents/skills/logo-maintenance/SKILL.md) 逐个查证机构、品牌及许可。优先官方独立标识；精确模型/家族映射优先于机构映射，无法核实则缺失；不混淆 API 服务商或基础模型来源，不制作仿造品牌图。变更时更新 [核验清单](docs/logo-coverage.md)、保留许可，并验证浅深色小尺寸实际渲染。
 
 ## Benchmark 成绩
 

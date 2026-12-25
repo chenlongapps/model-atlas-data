@@ -1,0 +1,76 @@
+# 机构与模型品牌 Logo
+
+[文档导航](README.md) · [逐机构核验清单](logo-coverage.md)
+
+## 源数据与解析
+
+- `logos/`：本地安全静态 SVG 或 PNG；资源 ID 为小写英文及连字符，不为每个模型版本复制图片。
+- `logos.toml`：资源元数据、精确映射及来源。机构以模型路径的一级目录为键；模型品牌以 `<lab>/<family>` 为键，family 必须来自对应 TOML 中的真实值。无 family 或新 family 可以回退机构，不根据模型标题猜测。
+- 不改变任何模型/Benchmark 源数据。机构别名只有在确认实际身份时才可复用同一个资源 ID；同名品牌不是同一机构。
+- `[models]`（可选）使用完整模型稳定 ID 覆盖；之后依次尝试 `[families]`、`[labs]`，全缺返回 JSON null。没有独立标识的各版本只用机构标识。
+
+示例（仅说明结构）：
+
+```toml
+[logos.example]
+name = "Example"
+file = "example.svg"
+website = "https://example.org/"
+source = "https://example.org/brand/example.svg"
+license = "MIT; trademark rights remain with owner"
+license_url = "https://example.org/brand/"
+notes = "已核实图标来源，仅用于描述性识别。"
+
+[logos.example.variants]
+dark = "example-dark.svg"
+
+[labs]
+example = "example"
+
+[families]
+"example/specific-family" = "example"
+
+[models]
+"example/specific-model" = "example"
+```
+
+如无变体则省略 variants。变体文件采用 `<id>-dark.svg`、`<id>-light.png` 或 `<id>-monochrome.svg` 等，元数据 notes 记录具体变体的实际下载地址和适用条件；variant_sources 可为每个变体提供精确来源 URL。logo 不可用时客户端无需读取其他第三方图标服务。
+
+## 发布和使用
+
+构建产生 `logos.json` 与 `logos/{id}.svg` / `logos/{id}.png`（及可用变体），与模型数据一起发布。路径均相对于发布根目录（GitHub Pages 通常有项目子路径）。例如：
+
+```js
+const base = new URL("https://chenlongapps.github.io/model-atlas-data/");
+const index = await fetch(new URL("logos.json", base)).then(r => {
+  if (!r.ok) throw new Error("logo index unavailable");
+  return r.json();
+});
+const id = index.models["example/specific-model"];
+const asset = id ? index.logos[id] : null;
+const src = asset ? new URL(asset.variants?.dark ?? asset.file, base).href : null;
+// src 为 null 时展示客户端原有文字占位；img 加载失败亦应回退。
+```
+
+JSON 字段：
+
+| 字段 | 含义 |
+| --- | --- |
+| schema_version | 当前为 1 |
+| logos | 资源 ID → 元数据、路径、许可及可选变体 |
+| labs | 精确机构 ID → 资源 ID |
+| families | 精确 `<lab>/<family>` → 资源 ID |
+| overrides | 人工指定的完整模型 ID → 资源 ID |
+| models | 所有模型稳定 ID → 最终资源 ID 或 null |
+
+Android 可直接解析 models 和 logos；选择 dark/light 变体后按相对路径加载。只有存在可核验的官方变体才提供，单色标识若与背景对比不足，使用原色和适当中性底色或文字占位。
+
+`manifest.json` 的 `logo_files` 包含 logo 索引、所有资产和版权说明文件的 SHA-256/size；`logo_version` 是规范化 logo_files 对象的 SHA-256。它们与现有 v1 的 files/data_version 并列，**不改变旧 Android 严格文件清单和数据版本算法**。Logo-only 修改不会强迫旧客户端重新下载模型和 Benchmark。
+
+## 校验与版权
+
+运行 `python3 scripts/validate.py`、`python3 scripts/build.py` 后检查 dist。构建验证 TOML、文件、ID、映射、重复字节、未引用资产、安全 SVG、PNG 文件结构和输出目录；生成 manifest 时再检查索引和文件字节，不允许陈旧或额外资源混入发布。浮点图形/浏览器实际显示及商标、授权关系须人工核实。单独使用 `python3 scripts/build.py --json-only --output /path/to/new-release` 避免旧资源遗留。
+
+所有标志的商标权、版权及品牌规范归相应权利人。仅用于识别模型及发布机构，不暗示合作、认可或商标授权。第三方图标库的代码/资产许可不是商标许可，也不是矢量化官方商标的通用授权。保留每个实际素材的来源、许可说明和必要版权文本；存在明确限制或许可待确认时不收入。Lobe Icons、Models.dev、Simple Icons 等素材如被采用，见根目录 `LICENSE.logos` 及逐项 metadata；需要其他用途时请自行取得相应品牌权利。
+
+后续维护遵循 [Logo 维护 Skill](../.agents/skills/logo-maintenance/SKILL.md)，按真实来源逐项核验而不是自动猜测或批量拷贝图标库。

@@ -18,6 +18,7 @@ on:
       - 'scripts/validate.py'
       - 'tests/**'
       - 'LICENSE.models-dev'
+      - 'LICENSE.logos'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
   # GITHUB_TOKEN pushes from the sync workflow do not trigger push workflows.

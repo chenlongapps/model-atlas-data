@@ -51,6 +51,7 @@ class LogoTests(unittest.TestCase):
         self.write(self.root / "logos/brand.svg", SVG.replace(b"#112233", b"#334455"))
         self.write(self.root / "logos/brand-dark.svg", SVG.replace(b"#112233", b"#ffffff"))
         self.write(self.root / "LICENSE.models-dev", "fixture")
+        self.write(self.root / "LICENSE.logos", "fixture assets notice")
 
     @staticmethod
     def write(path, value):
@@ -124,7 +125,7 @@ class LogoTests(unittest.TestCase):
         git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "fixture")
         manifest = create_manifest(self.root, self.out)
         self.assertEqual(set(manifest["files"]), {"models.json", "benchmarks.json", "LICENSE.models-dev"})
-        self.assertEqual(set(manifest["logo_files"]), {"logos.json","logos/lab.svg","logos/brand.svg","logos/brand-dark.svg"})
+        self.assertEqual(set(manifest["logo_files"]), {"logos.json","logos/lab.svg","logos/brand.svg","logos/brand-dark.svg","LICENSE.logos"})
         canonical = json.dumps(manifest["logo_files"], ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
         self.assertEqual(manifest["logo_version"], "sha256:" + hashlib.sha256(canonical).hexdigest())
         (self.out / "logos/lab.svg").write_bytes(b"tampered")

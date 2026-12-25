@@ -21,7 +21,7 @@ else:
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_PATHS = ("models", "benchmarks", "i18n", "scripts/build.py",
                 "scripts/benchmark_results.py", "scripts/manifest.py", "LICENSE.models-dev",
-                "logos", "logos.toml", "scripts/logo_resources.py")
+                "logos", "logos.toml", "LICENSE.logos", "scripts/logo_resources.py")
 
 
 def git(root, *args):

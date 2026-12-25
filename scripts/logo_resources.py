@@ -27,11 +27,11 @@ gradientUnits gradientTransform spreadMethod offset stop-color stop-opacity
 preserveAspectRatio shape-rendering color-interpolation-filters filter filterUnits
 primitiveUnits flood-color flood-opacity stdDeviation in in2 result type values
 operator k1 k2 k3 k4 dx dy style version color vector-effect
-font-size font-family font-weight text-anchor dominant-baseline""".split())
+font-size font-family font-weight text-anchor dominant-baseline enable-background""".split())
 STYLE_PROPERTIES = set("""fill fill-rule fill-opacity stroke stroke-opacity stroke-width
 stroke-linecap stroke-linejoin opacity clip-rule clip-path mask filter
 stop-color stop-opacity color display visibility overflow flex flex-shrink
-line-height width height shape-rendering""".split())
+line-height width height shape-rendering mask-type mix-blend-mode""".split())
 URL_PATTERN = re.compile(r"url\s*\(\s*['\"]?(#[a-zA-Z0-9_.:-]+)['\"]?\s*\)", re.I)
 
 
@@ -158,7 +158,7 @@ def load(root, models):
     for identifier, asset in sorted(logos.items()):
         require(ID.fullmatch(identifier) is not None and isinstance(asset, dict), f"invalid logo ID: {identifier}")
         required = {"name", "file", "website", "source", "license", "license_url"}
-        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants"}),
+        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources"}),
                 f"{identifier}: missing/unknown metadata")
         require(all(nonempty(asset[k]) for k in required), f"{identifier}: invalid metadata")
         require(all(https(asset[k]) for k in ("website", "source", "license_url")), f"{identifier}: invalid HTTPS URL")
@@ -167,6 +167,9 @@ def load(root, models):
         variants = asset.get("variants", {})
         require(isinstance(variants, dict) and not variants.keys() - {"dark", "light", "monochrome"},
                 f"{identifier}: invalid variants")
+        variant_sources = asset.get("variant_sources", {})
+        require(isinstance(variant_sources, dict) and variant_sources.keys() <= variants.keys()
+                and all(https(v) for v in variant_sources.values()), f"{identifier}: invalid variant sources")
         for variant, file in [("default", asset["file"]), *variants.items()]:
             stem = identifier if variant == "default" else f"{identifier}-{variant}"
             require(isinstance(file, str) and file in {f"{stem}.svg", f"{stem}.png"},
@@ -205,6 +208,13 @@ def load(root, models):
     for key, model in models.items():
         lab = key.split("/", 1)[0]
         resolved[key] = overrides.get(key, families.get(f"{lab}/{model.get('family', '')}", labs.get(lab)))
+    notice = root / "LICENSE.logos"
+    if logos or notice.exists() or notice.is_symlink():
+        require(not notice.is_symlink() and notice.is_file(), "unsafe logo license notice")
+        content = notice.read_bytes()
+        require(0 < len(content) <= MAX_BYTES, "invalid logo license notice")
+        content.decode("utf-8")
+        files["LICENSE.logos"] = content
     return {"schema_version": 1, "logos": index, "labs": labs, "families": families,
             "overrides": overrides, "models": resolved}, files
 
@@ -214,7 +224,7 @@ def output_files(root, output):
     spec = root / "logos.toml"
     model_path = output / "models.json"
     if not spec.exists():
-        require(not (output / "logos.json").exists() and not (output / "logos").exists(),
+        require(not (output / "logos.json").exists() and not (output / "logos").exists() and not (output / "LICENSE.logos").exists(),
                 "unexpected logo output without source")
         return {}
     models = json.loads(model_path.read_text(encoding="utf-8"))
@@ -223,7 +233,7 @@ def output_files(root, output):
                                     sort_keys=True, indent=2) + "\n").encode("utf-8")
     directory = output / "logos"
     require(not directory.is_symlink() and directory.is_dir(), "missing/unsafe logo output directory")
-    require({f"logos/{p.name}" for p in directory.iterdir()} == files.keys() - {"logos.json"},
+    require({f"logos/{p.name}" for p in directory.iterdir()} == {name for name in files if name.startswith("logos/")},
             "logo output file set mismatch")
     for name, content in files.items():
         target = output / name
