@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+<defs>
+<radialGradient id="screen" cx="60%" cy="59%" r="76%"><stop stop-color="#017740"/><stop offset="1" stop-color="#00361f"/></radialGradient>
+<linearGradient id="lines" x2="0" y2="30" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop stop-color="#00160f" stop-opacity="0"/><stop offset=".5" stop-color="#00160f" stop-opacity=".36"/><stop offset="1" stop-color="#00160f" stop-opacity="0"/></linearGradient>
+<linearGradient id="phosphor" x2="0" y1="15" y2="45" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop stop-color="#07ed78"/><stop offset=".25" stop-color="#01ffa2"/><stop offset=".5" stop-color="#00ffb9"/><stop offset=".75" stop-color="#01ffa2"/><stop offset="1" stop-color="#07ed78"/></linearGradient>
+<filter id="glow" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.52"/></filter>
+</defs>
+<rect width="180" height="180" fill="url(#screen)"/>
+<rect width="180" height="180" fill="url(#lines)"/>
+<path fill="url(#phosphor)" filter="url(#glow)" d="M57.5 14.7H111Q114 29 111 44.5H57.5Q54 29 57.5 14.7ZM112.2 44.5H131.5Q133 59 131 74Q133 89 131 104Q133 119 131 133.5H112.5Q110 119 112 104H56Q53 89 56 74H112Q110 59 112.2 44.5ZM36 104H54.5Q57 119 54.5 133.5H36Q34 119 36 104ZM56 133.5H112Q115 148 112 163.5H56Q53 148 56 133.5ZM132 133.5H150Q151 148 150 163.5H132Q129 148 132 133.5Z"/>
+</svg>
