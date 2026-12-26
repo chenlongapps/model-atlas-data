@@ -16,4 +16,4 @@ description: Review and maintain ModelAtlas lab and model-brand logos when model
 
 构建不访问网络，不能替代品牌授权和图形真实性核验。真正缺失为正常状态，客户端自行使用占位图；不要为了消除缺失或独立标识空缺而伪造、凑数或误映射品牌。
 
-7. 新增或修改 SVG 按 [SVG 尺寸与可见边界规范](../../../docs/logos.md#svg-尺寸与可见边界规范) 执行：根无固定宽高或尺寸 CSS，正方形有效 viewBox，保留原始坐标和品牌安全区域；先运行 `scripts/normalize_logos.py` 预览再按路径 `--apply`，并用 `--check` 以及 `scripts/validate.py --check-logo-render` 实际渲染校验。16/24/32/48/64px 浅深色预览并核对变体；不重绘或栅格化原 SVG、不修改 PNG、映射或来源。
+7. 新增或修改 SVG 按 [SVG 尺寸与可见边界规范](../../../docs/logos.md#svg-尺寸与可见边界规范) 执行：根无固定宽高或尺寸 CSS，正方形有效 viewBox，保留原始坐标和品牌安全区域，以现有 OpenAI Blossom 实际渲染为基准，用 Alpha 外接边界、墨量密度和有限光学居中差异化确定留白；不要套统一填充比例或裁掉官方安全区域，OpenAI 两版保持原始视觉与文件。先运行 `scripts/normalize_logos.py` 预览再按路径 `--apply`，并用 `--check` 以及 `scripts/validate.py --check-logo-render` 实际渲染校验。16/24/32/48/64px 实际渲染、统一容器浅深色前后对比并核对变体、细线、长字标和重心；不重绘或栅格化原 SVG、不修改 PNG、映射或来源。

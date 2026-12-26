@@ -8,7 +8,7 @@ from __future__ import annotations
 import argparse
 import ctypes as C
 import ctypes.util
-from dataclasses import dataclass
+from dataclasses import dataclass, asdict
 import json
 import math
 from pathlib import Path
@@ -156,22 +156,81 @@ def visible_box(vb, image):
     return x+l*scale, y+t*scale, (r-l)*scale, (b-t)*scale
 
 
+@dataclass(frozen=True)
+class OpticalMetrics:
+    extent: float
+    center: tuple[float, float]
+    centroid: tuple[float, float]
+    margins: tuple[float, float, float, float]  # left, top, right, bottom
+    aspect: float
+    ink: float
+    density: float  # alpha-weighted area relative to square of visible longest edge
+
+
+def optical_metrics(image):
+    """Measure all visible alpha (even antialiased/fringe pixels), independently of color."""
+    l, t, r, b = bounds(image)
+    w, h = r-l, b-t
+    W, H = image.size
+    if W != H:
+        raise ValueError("optical measurements require a square raster")
+    alpha = image.getchannel("A")
+    # Float BOX projections retain fractional alpha when collapsing each row or column.
+    # This avoids treating a transparent hole or faint antialias pixel as solid ink.
+    floating = alpha.convert("F")
+    def centroid(axis):
+        from PIL import Image
+        projected = floating.resize((W, 1) if axis == 0 else (1, H), Image.Resampling.BOX)
+        data = getattr(projected, "get_flattened_data", projected.getdata)
+        weights = list(data())
+        return sum((i+.5)*v for i, v in enumerate(weights))/(sum(weights)*W)
+    ink = sum(i*v for i,v in enumerate(alpha.histogram()))/(255*W*H)
+    extent = max(w,h)/W
+    return OpticalMetrics(extent, ((l+r)/2/W, (t+b)/2/H), (centroid(0),centroid(1)),
+                          (l/W,t/H,(W-r)/W,(H-b)/H), min(w,h)/max(w,h), ink,
+                          ink/(extent*extent))
+
+
 def occupancy(image):
+    """Compatibility: longest visible side and geometric center."""
     l,t,r,b = bounds(image)
     return max(r-l,b-t)/image.width, ((l+r)/2/image.width, (t+b)/2/image.height)
 
 
-def target_ratio(image):
-    l,t,r,b = bounds(image)
-    w,h = r-l,b-t
-    alpha = image.getchannel("A").crop((l,t,r,b))
-    coverage = sum(i*v for i,v in enumerate(alpha.histogram()))/(255*w*h)
-    aspect = min(w,h)/max(w,h)
-    if aspect > .94 and coverage > .89:
-        return .86
-    if aspect < .42 or coverage < .23:
-        return .94
-    return .92
+def measure_reference(root, renderer):
+    """The existing official standalone OpenAI Blossom is the read-only visual reference."""
+    path = root/"logos"/"organizations"/"openai.svg"
+    text = path.read_text(encoding="utf-8")
+    validate_svg(text.encode("utf-8"))
+    return optical_metrics(renderer.render(text))
+
+
+def target_ratio(image, reference):
+    """Moderate ink-based scaling around the measured Blossom (not a single bbox target).
+
+    Ink density includes aspect: a long wordmark or fine outline has less ink than
+    a compact solid mark. The fifth-root adjustment softens differences without
+    making sparse logos enormous or dense logos illegible at 16px.
+    """
+    m = optical_metrics(image)
+    return ratio_for_metrics(m, reference)
+
+
+def ratio_for_metrics(m, reference):
+    raw = reference.extent * (reference.density/max(m.density, .015))**.20
+    # A generous but finite extent for extremely narrow wordmarks/marks.
+    max_factor = 1.53 if m.aspect < .22 else 1.42
+    return max(reference.extent*.86, min(reference.extent*max_factor, raw))
+
+
+def optical_anchor(m, side_ratio):
+    """Blend just a quarter of the alpha centroid offset into the bbox center.
+
+    Bound optical movement to 2.5% of the *new* canvas. This preserves each
+    original construction rather than chasing a mathematically perfect centroid.
+    """
+    limit = .025 * side_ratio
+    return tuple(c + max(-limit,min(limit,(a-c)*.25)) for c,a in zip(m.center,m.centroid))
 
 
 def viewport_reference(text, old, new):
@@ -217,9 +276,13 @@ class Result:
     wrapped: bool
     protected: bool
     visual_delta: float
+    before_metrics: OpticalMetrics
+    after_metrics: OpticalMetrics
+    target: float
+    reason: str
 
 
-def normalize(text, renderer, protected=False, ratio=None):
+def normalize(text, renderer, protected=False, ratio=None, reference=None):
     if re.search(r"<!\s*(?:DOCTYPE|ENTITY)|<\?(?!xml\s)", text, re.I):
         raise ValueError("unsafe XML declaration")
     old = viewbox(text)
@@ -231,23 +294,33 @@ def normalize(text, renderer, protected=False, ratio=None):
     validate_svg(stripped.encode("utf-8"), normalized=False)
     # render at a square client container with aspect-preserving intrinsic viewBox
     original = renderer.render(stripped)
-    before = occupancy(original)
+    metrics = optical_metrics(original)
+    before = (metrics.extent, metrics.center)
     bx,by,bw,bh = visible_box(old,original)
-    goal = ratio or target_ratio(original)
+    if protected:
+        goal = before[0]
+    else:
+        reference = reference or measure_reference(Path(__file__).resolve().parents[1], renderer)
+        goal = ratio if ratio is not None else ratio_for_metrics(metrics, reference)
     nonsquare = not math.isclose(old[2],old[3],rel_tol=1e-9)
     if protected:
-        # Do not trim built-in clear space. Add room to almost edge-to-edge
-        # media-kit symbols, using more than the ordinary minimum margin.
+        # Existing official clear space is preserved byte-for-byte when compliant.
+        # A non-square official canvas may only be extended, never trimmed.
         new = square(old)
-        if before[0] > .89:
-            side = max(new[2], max(bw,bh)/.88)
-            new = (new[0]+(new[2]-side)/2,new[1]+(new[3]-side)/2,side,side)
-    elif (not nonsquare and abs(before[0]-goal) <= .012
-          and max(abs(v-.5) for v in before[1]) <= .006):
-        new = old
+        reason = "official-clear-space"
     else:
         side = max(bw,bh)/goal
-        new = (bx+bw/2-side/2, by+bh/2-side/2, side, side)
+        old_square = square(old)
+        side_ratio = side/old_square[2]
+        anchor = optical_anchor(metrics, side_ratio)
+        if (not nonsquare and abs(before[0]-goal) <= .012
+                and max(abs(v-.5) for v in anchor) <= .008):
+            new = old
+            reason = "already-balanced"
+        else:
+            x,y,scale,_ = old_square
+            new = (x+anchor[0]*scale-side/2, y+anchor[1]*scale-side/2, side, side)
+            reason = "optical-balance"
     # Preserve even original viewport-sensitive marks exactly using a nested reference,
     # but prefer plain root viewBox edits when the two render identically.
     candidate = root_attr(stripped, "viewBox", fmt(new)) if new != old else stripped
@@ -264,11 +337,14 @@ def normalize(text, renderer, protected=False, ratio=None):
     else:
         actual = renderer.render(candidate)
     validate_svg(candidate.encode("utf-8"))
-    after = occupancy(actual)
-    if not protected and (abs(after[0]-goal) > .025 or max(abs(v-.5) for v in after[1]) > .02):
+    after_metrics = optical_metrics(actual)
+    after = (after_metrics.extent, after_metrics.center)
+    if not protected and (abs(after[0]-goal) > .025
+            or max(abs(v-.5) for v in optical_anchor(after_metrics,1)) > .015
+            or min(after_metrics.margins) < .07):
         raise ValueError(f"unexpected normalized bounds: {after} target {goal}")
     return Result(candidate,before,after,bool(root.get("width") or root.get("height") or strip_size(text)!=text),
-                  missing,nonsquare,new!=old,wrapped,protected,err)
+                  missing,nonsquare,new!=old,wrapped,protected,err,metrics,after_metrics,goal,reason)
 
 
 def selected_files(root, requested):
@@ -300,6 +376,9 @@ def main():
                  for f in [v["file"],*v.get("variants",{}).values()]}
     files = selected_files(root,args.files)
     renderer = Renderer()
+    reference = measure_reference(root,renderer)
+    print(f"OpenAI reference: extent={reference.extent:.4f}, ink={reference.ink:.4f}, "
+          f"margins={tuple(round(v,4) for v in reference.margins)}, center={reference.center}")
     report, pending, failed = [], [], False
     for path in files:
         try:
@@ -307,14 +386,18 @@ def main():
             if args.check:
                 validate_svg(text.encode("utf-8"))
                 image = renderer.render(text)
-                occupy, center = occupancy(image)
-                report.append({"file":str(path.relative_to(root)),"occupancy":occupy,"center":center,
+                metrics = optical_metrics(image)
+                goal = metrics.extent if path in protected else ratio_for_metrics(metrics,reference)
+                report.append({"file":str(path.relative_to(root)),"occupancy":metrics.extent,
+                               "center":metrics.center,"metrics":asdict(metrics),"target":goal,
                                "protected":path in protected})
-                if path not in protected and (not .83 <= occupy <= .96 or max(abs(c-.5) for c in center) > .02):
-                    print(f"warning: {path.name}: optical occupancy={occupy:.3f}, center={center}")
+                if path not in protected and (abs(metrics.extent-goal) > .025
+                        or max(abs(c-.5) for c in optical_anchor(metrics,1)) > .015):
+                    print(f"warning: {path.name}: optical occupancy={metrics.extent:.3f}, "
+                          f"target={goal:.3f}, center={metrics.center}, centroid={metrics.centroid}")
             else:
-                r = normalize(text,renderer,path in protected)
-                row = vars(r).copy(); row.pop("text")
+                r = normalize(text,renderer,path in protected,reference=reference)
+                row = asdict(r); row.pop("text")
                 changed = r.text != text
                 report.append(dict(file=str(path.relative_to(root)), changed=changed,
                                    before_bytes=len(text.encode()),after_bytes=len(r.text.encode()),**row))
@@ -324,6 +407,21 @@ def main():
             failed = True
             report.append({"file":str(path.relative_to(root)),"error":str(exc)})
             print(f"ERROR {path}: {exc}")
+    by_file = {row["file"]: row for row in report if "error" not in row}
+    for key, entry in spec.items():
+        names = ["logos/"+f for f in [entry["file"],*entry.get("variants",{}).values()]]
+        measured = [(name,by_file[name].get("after_metrics",by_file[name].get("metrics")))
+                    for name in names if name in by_file]
+        if len(measured) < 2:
+            continue
+        first = measured[0][1]
+        for name, m in measured[1:]:
+            # Distinct artwork can legitimately have different longest edges.
+            # Warn rather than forcing geometry or silently mixing variant sizes.
+            if (abs(first["extent"]-m["extent"]) > .025
+                    or max(abs(x-y) for x,y in zip(first["center"],m["center"])) > .025
+                    or max(abs(x-y) for x,y in zip(first["centroid"],m["centroid"])) > .04):
+                print(f"warning: variant spacing {key}: {measured[0][0]} vs {name}")
     if args.apply and not failed:
         for path,text in pending:
             path.write_bytes(text.encode("utf-8"))
