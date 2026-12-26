@@ -16,11 +16,11 @@
 
 家族分母为真实 lab/family 组合，不含无 family 的模型。模型家族的「已覆盖/缺失」按最终可用 Logo/真正缺失统计，正常品牌复用和机构回退不计为缺失。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
 
-- 463 个资源 ID，默认 SVG 396（85.53%），PNG 67。含变体共 486 个文件，合计 4,463,620 字节。
+- 463 个资源 ID，默认 SVG 460（99.35%），PNG 3。含变体共 486 个文件，合计 1,751,184 字节。
 - 主分类：模型 56，机构与供应商 393，Benchmark 14；合计 463，每个资源仅计一个主分类。
-- 默认 SVG 中官方原图 68，其他原图 315，提取 9，自动描摹 3，AI 辅助 1，人工重建 0。
+- 默认 SVG 中官方原图 68，其他原图 316，提取 24，自动描摹 10，AI 辅助 42，人工重建 0。
 - 额外变体 dark 23，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
-- 来源按资源 ID 统计，Models.dev 250，品牌站点、官方仓库或发布渠道 144，Lobe Icons 64，其他第三方 4，Simple Icons 1。
+- 来源按资源 ID 统计，Models.dev 250，品牌站点、官方仓库或发布渠道 143，Lobe Icons 65，其他第三方 4，Simple Icons 1。
 - 权利状态按资源 ID 统计，clear 328，unconfirmed 82，restricted 53。
 
 ## 家族 Logo 覆盖率与判定规则
@@ -589,9 +589,9 @@
 2026-12-26 核对 [Models.dev API](https://models.dev/api.json) 330 个 ID，覆盖 327 个。[上游源码](https://github.com/anomalyco/models.dev/tree/e6f49335744537cf5a8025098676ee4f1713c825/providers) 另有 9 个 ID。[Android](https://github.com/chenlongapps/model-atlas-android/blob/f52b48b5aeba41f6cfe6d85ed7c94cf274fa3d7f/app/src/main/java/io/github/chenlongapps/modelatlas/ui/modeldetail/ProviderLogo.kt) 212 个映射中有 5 个仅见于[历史快照](https://github.com/anomalyco/models.dev/tree/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers)（ai21、clarifai、lilac、llmtech、tempr）。表中按并集计数，目录不表示当前可购买性。
 
 受限资源按品牌逐项列出，收录不代表已获得授权。客户端应按自身授权决定是否展示。
-- [alibaba](https://home.alibabagroup.com/en-US/resource-logos) 集团媒体库英文竖版标志；云服务另用 aliyun。媒体素材限指定编辑用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [alibaba](https://home.alibabagroup.com/en-US/resource-logos) 集团媒体库英文竖版标志；云服务另用 aliyun。媒体素材限指定编辑用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 按原 PNG 描摹并修整，非官方 SVG。依据集团媒体库 PNG 的透明度边界分段拟合图形和英文字标，保留原橙色和字腔。
 - [allenai](https://allenai.org/terms/2026-12-01) 第9节限制品牌标识使用。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [amazon](https://aws.amazon.com/trademark-guidelines/) 第三方文字引用许可不包括图形。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [amazon](https://aws.amazon.com/trademark-guidelines/) 第三方文字引用许可不包括图形。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 基于原 PNG 进行 AI 辅助重绘，非官方 SVG。依据官方触屏图标 PNG 手工建模白色微笑箭头，以轮廓采样优化上下弧线的贝塞尔控制点，保留深蓝方底。
 - [anthropic](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf) 品牌指引要求预先批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [azure](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) 图形商标须单独授权。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [bedrock](https://aws.amazon.com/trademark-guidelines/) 第三方文字引用许可不包括图形。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
@@ -615,7 +615,7 @@
 - [kimi](https://www.kimi.ai/policies/logo-usage-terms) 限编辑、媒体和非商业宣传用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [klingai](https://kling.ai/docs/user-policy) 品牌使用受限，见 license_url，未取得品牌授权。仅作识别，收到权利人异议或限制条款更新即撤除。
 - [liquid](https://www.liquid.ai/terms-conditions) 标识须事先书面批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [literal-labs](https://www.literal-labs.ai/about/brand-guide.html) 限自用或媒体报道。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [literal-labs](https://www.literal-labs.ai/about/brand-guide.html) 限自用或媒体报道。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 官方矢量素材提取：从官网页首内嵌 SVG 提取同款完整路径，按原图标设置黑色、透明背景与方形视口；保留品牌指南授权限制。 原图来源：https://www.literal-labs.ai/images/favicon/apple-touch-icon.png
 - [meta](https://www.meta.com/brand/resources/meta/company-brand/) 公司标识使用须批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) 图形商标须单独授权。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [mimo](https://mimo.xiaomi.com/legal/service-agreement) 第 6.3 条要求事先书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
@@ -625,23 +625,23 @@
 - [nvidia](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) 官方品牌指南提供的 NVIDIA 垂直（首选）组合标识；仅去掉画布空白，眼形与文字比例未改动。有授权、完整组合及最小尺寸限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [openai](https://openai.com/brand/) 官方品牌包 Blossom 黑白两版，保留安全边距。用途限于明确允许的场景。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [ovh](https://www.ovhcloud.com/sites/default/files/external_files/trademark-usage-policy-en-30december-24.pdf) 官方标志使用须书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [particle-ai](https://particle.ai/terms) 宣传使用品牌须书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [particle-ai](https://particle.ai/terms) 宣传使用品牌须书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 官方矢量素材提取：提取官网内嵌斜纹球矢量路径，按 Webclip 配准角度、裁切及各色带。 原图来源：https://cdn.prod.website-files.com/6ace8efc702b317d7a00de14/6ace8efc702b317d7a00dfac_Webclip.png
 - [pfnet](https://www.preferred.jp/en/company/logo/) 标志使用须申请。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [quiverai](https://quiver.ai/legal/terms/) 服务内容复制和分发受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [qwen](https://qwen.ai/termsservice) 官方 Qwen 标识：qwen.ai 页面 og:image 与站点 favicon.ico 内嵌 PNG 字节一致，80×80 原始尺寸，未缩放、未改色。Qwen 服务条款 V.IP 明确禁止未经授权复制、修改、使用和发布该标志（2026-12-25 核验记录，条款页为客户端渲染，未重新取得纯文本）。按描述性识别收录，不表示已获许可；收到权利人异议或条款更新即撤除。仅映射 Qwen/QwQ 模型家族，不作为 Alibaba 机构标识。
-- [radixark](https://www.radixark.com/tos) 商标使用需要书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [qwen](https://qwen.ai/termsservice) 官方 Qwen 标识：qwen.ai 页面 og:image 与站点 favicon.ico 内嵌 PNG 字节一致，80×80 原始尺寸，未缩放、未改色。Qwen 服务条款 V.IP 明确禁止未经授权复制、修改、使用和发布该标志（2026-12-25 核验记录，条款页为客户端渲染，未重新取得纯文本）。按描述性识别收录，不表示已获许可；收到权利人异议或条款更新即撤除。仅映射 Qwen/QwQ 模型家族，不作为 Alibaba 机构标识。 图标库 SVG：Lobe Icons 同色路径按原图对齐留白。图标库 MIT 声明见 docs/third-party-notices.txt，不改变品牌使用限制。 原图来源：https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png
+- [radixark](https://www.radixark.com/tos) 商标使用需要书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 官方矢量素材提取：从官网字标提取前两条橙色图形路径，按原 favicon 对齐透明边距。 原图来源：https://www.radixark.com/images/radixark-favicon.png
 - [rekaai](https://reka.ai/legal/terms-of-use) 第4.2节限制第三方产品中的使用。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [relace](https://relace.ai/legal/terms-of-use) 服务素材分发受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [sarvam](https://www.sarvam.ai/brand-guidelines) 权限不可转让，产品界面使用受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [stabilityai](https://stability.ai/2025-terms-of-service) 商标须事先许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [stanford](https://identity.stanford.edu/visual-identity/overview/) 校方标志用于校方活动，第三方使用受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [stanford](https://identity.stanford.edu/visual-identity/overview/) 校方标志用于校方活动，第三方使用受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 官方矢量素材提取：提取官方同款图标的五条路径，内联填色并按原 PNG 还原红色 #8c191b、方形画布与留白。 原图来源：https://www-media.stanford.edu/assets/favicon/favicon-192x192.png
 - [subquadratic](https://subq.ai/terms) 公开使用标志要求书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [tencent](https://www.tencent.com/newsroom/media-resources/logos/) 限指定个人或编辑用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [tether-data](https://tether.io/media/) 官网 Data 部门页头独立图形，非 USDt 代币图案。品牌素材有第三方使用限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [thinkingmachines](https://thinkingmachines.ai/legal/terms/) 出版宣传中使用品牌特征需书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [thinkingmachines](https://thinkingmachines.ai/legal/terms/) 出版宣传中使用品牌特征需书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 基于原 PNG 进行 AI 辅助重绘，非官方 SVG。按原图测量两层同心圆角矩形的边界、圆角和填色，保留外角透明。
 - [twelvelabs](https://www.twelvelabs.io/legal/tm-usage-guidelines) 机构及模型标志均要求书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [vertexai](https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/) 企业及产品图标须申请许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
-- [xiaomi](https://mimo.xiaomi.com/legal/service-agreement) 第 6.3 条要求事先书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [xiaomi](https://mimo.xiaomi.com/legal/service-agreement) 第 6.3 条要求事先书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。 官方矢量素材提取：提取官网页头内联 SVG 的外轮廓和 mi 字形，移除悬停房屋图形，按原图还原位置及橙色。 原图来源：https://i02.appmifile.com/i18n/scm/favicon.png
 
 ## 缺失与复核方向
 
@@ -730,6 +730,23 @@
 - `vals-index-v2.3` [Vals Index](https://www.vals.ai/benchmarks/vals_index) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
 
 ## 逐机构与家族核验记录
+
+### 2026-12-26 PNG 矢量化核验（含主题变体）
+
+以 [`f2e6a5c` 的原始资源](https://github.com/chenlongapps/model-atlas-data/tree/f2e6a5ce6642192864141c26aedd66f9a90b0e84/logos) 为比较基准。逐图的原始出处、矢量来源、处理方法及许可见 [Logo 索引](../logos/logos.toml) 的 `source`、`variant_sources`、`notes`、`conversion` 和 `license_url`。保留全部 ID、映射及权利分级。旧版记录中的 PNG 链接用于溯源；客户端请依据新版索引加载文件。
+
+| 物理分类 | SVG 前 → 后 | PNG 前 → 后 |
+|---|---:|---:|
+| 模型 | 44 → 59 | 15 → 0 |
+| 机构与供应商 | 358 → 407 | 52 → 3 |
+| Benchmark | 13 → 17 | 4 → 0 |
+| 合计 | 415 → 483 | 71 → 3 |
+
+按 486 个文件计，SVG 占比从 85.39% 提升至 99.38%，图形文件从 4,463,620 减至 1,751,184 字节。68 个替换文件包括 15 个官方矢量提取件、1 个 Lobe Icons 图标（Qwen）、44 个 AI 辅助重绘件和 8 个经修整的描摹件。Aya、AMD Token Lab、Apodex 和 HeyGen 各含默认与深色两版。AI 辅助和描摹件均非官方 SVG。
+
+- 以 Chrome 等比例渲染 16、24、32、48、64、128、256、512 px，检查透明、白、黑和浅深界面背景。Aider 辉光、Ling、Wan、SDAIA 和商汤的渐变为近似还原；K2 的笔刷纹理有少量简化。横向字标宜提供足够宽度。
+- HeyGen 独立 SVG 原件内嵌位图，按同一透明轮廓重建两版。Nomic 官网 favicon 笔画及圆角有别，StepFun 官网 favicon 配色相反，均沿用原 PNG 的构图和颜色。
+- 保留 `anthracite-org.png`（煤块裂纹、刻字高光与投影在分层描摹后失真）、`damo.png`（64 px 印章毛边及笔画断口在拟合后过于规整）和 `orcarouter.png`（虎鲸背部、尾鳍与腹部的立体光影未能准确还原）。三者均位于 `organizations/`。
 
 以下为历史核验基线，保留当时的判断与证据。本次新增项见各节复核记录。
 
