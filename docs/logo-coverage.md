@@ -16,9 +16,9 @@
 
 家族分母为真实 lab/family 组合，不含无 family 的模型。模型家族的「已覆盖/缺失」按最终可用 Logo/真正缺失统计，正常品牌复用和机构回退不计为缺失。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
 
-- 463 个资源 ID，默认 SVG 396（85.53%），PNG 67。含变体共 486 个文件，合计 4,463,025 字节。
+- 463 个资源 ID，默认 SVG 396（85.53%），PNG 67。含变体共 486 个文件，合计 4,463,620 字节。
 - 主分类：模型 56，机构与供应商 393，Benchmark 14；合计 463，每个资源仅计一个主分类。
-- 默认 SVG 中官方原图 67，其他原图 315，提取 10，自动描摹 3，AI 辅助 1，人工重建 0。
+- 默认 SVG 中官方原图 68，其他原图 315，提取 9，自动描摹 3，AI 辅助 1，人工重建 0。
 - 额外变体 dark 23，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
 - 来源按资源 ID 统计，Models.dev 250，品牌站点、官方仓库或发布渠道 144，Lobe Icons 64，其他第三方 4，Simple Icons 1。
 - 权利状态按资源 ID 统计，clear 328，unconfirmed 82，restricted 53。
@@ -622,7 +622,7 @@
 - [minimax](https://minimax.cn/brand-vi) 权限不可转让，超出适用场景须批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [nace-ai](https://www.nace.ai/policies/terms-of-service) 官方仓库 MIT，适用品牌条款另见 license_url。第10节要求许可，服务调用例外未核实。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [nova](https://aws.amazon.com/trademark-guidelines/) 品牌使用受限，见 license_url，未取得品牌授权。仅作识别，收到权利人异议或限制条款更新即撤除。
-- [nvidia](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) 有授权、完整组合及最小尺寸限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [nvidia](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) 官方品牌指南提供的 NVIDIA 垂直（首选）组合标识；仅去掉画布空白，眼形与文字比例未改动。有授权、完整组合及最小尺寸限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [openai](https://openai.com/brand/) 官方品牌包 Blossom 黑白两版，保留安全边距。用途限于明确允许的场景。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [ovh](https://www.ovhcloud.com/sites/default/files/external_files/trademark-usage-policy-en-30december-24.pdf) 官方标志使用须书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [particle-ai](https://particle.ai/terms) 宣传使用品牌须书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
@@ -1432,7 +1432,7 @@
 <a id="audit-nvidia"></a>
 
 ## `nvidia` (38 个版本)
-- 2026-12-26 补充核验：机构 `nvidia` → [nvidia](https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/nvidia-brochure/images/nvidia-logo-black.svg)。以下保留早期核查记录。
+- 2026-12-26 补充核验：机构 `nvidia` 改用官方品牌指南的垂直（首选）格式 [nvidia-logo-vert.svg](https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/logo-and-brand/nvidia-logo-vert.svg)，替换此前横向宣传册图形（[旧来源](https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/nvidia-brochure/images/nvidia-logo-black.svg)）。仅去掉画布空白，未改动眼形与文字比例。以下保留早期核查记录。
 - 官网：https://www.nvidia.com/；身份依据：https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/。
 - 机构 Logo：缺失。官方指南需明确书面授权；列举 logo garden/教育用途，但禁止拆分眼形和文字、低于最小尺寸及第三方品牌图样。Lobe/Models.dev 独立眼形不符合，不收录。Nemotron、Parakeet、Cosmos 的独立可用标识授权未核实。
 - 家族 `nemotron`, `nemotron-asr`, `nemotron-bolt`, `nemotron-cascade`, `nemotron-decision`, `nemotron-embed`, `nemotron-lightning`, `nemotron-mini`, `nemotron-nano`, `nemotron-rerank`, `nemotron-safety`, `nemotron-super`, `nemotron-ultra`, `nemotron-voice`, `parakeet`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/。
