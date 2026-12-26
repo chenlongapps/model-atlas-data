@@ -1410,3 +1410,139 @@ test('logo gallery keeps entity types distinct and excludes null resolutions', a
   assert.equal(groups[0].covered, 1);
   assert.deepEqual(links.get('mark').map(item => item.kind), ['models', 'providers', 'labs']);
 });
+
+function mockElement(tag, attrs = {}, ...children) {
+  const node = {
+    tag,
+    attrs: attrs || {},
+    children: [],
+    value: '',
+    checked: false,
+    disabled: false,
+    className: attrs?.class || '',
+    textContent: '',
+    open: false,
+    setAttribute(name, value) { this.attrs[name] = value; },
+    append(...items) { this.children.push(...items.flat(Infinity).filter(Boolean)); },
+    replaceChildren(...items) { this.children = items.flat(Infinity).filter(x => x !== null && x !== undefined && x !== false); },
+    showModal() { this.open = true; },
+    close() { this.open = false; },
+  };
+  node.replaceChildren(...children);
+  return node;
+}
+
+function walkNodes(node, visit) {
+  if (!node || typeof node !== 'object') return;
+  visit(node);
+  for (const child of node.children || []) walkNodes(child, visit);
+}
+
+function sampleFamilyIndex() {
+  return {
+    schema_version: 1,
+    logos: {
+      brand: { category: 'model', name: 'Brand', format: 'svg', file: 'logos/models/brand.svg', variants: { dark: 'logos/models/brand-dark.svg' }, variant_info: { dark: {} } },
+      orgbrand: { category: 'organization', name: 'Org Brand', format: 'png', file: 'logos/organizations/orgbrand.png' },
+    },
+    labs: { lab: 'orgbrand' },
+    families: { 'lab/own': 'brand', 'lab/shared': 'brand', 'lab/org': 'orgbrand', 'orphan/x': null },
+    family_overrides: { 'lab/own': 'brand', 'lab/shared': 'brand', 'lab/org': 'orgbrand' },
+    family_details: {
+      'lab/own': { logo: 'brand', status: 'brand_reuse', layer: 'families', model_count: 2, model_overrides: {}, mixed: false },
+      'lab/shared': { logo: 'brand', status: 'brand_reuse', layer: 'families', model_count: 1, model_overrides: {}, mixed: false },
+      'lab/org': { logo: 'orgbrand', status: 'lab_fallback', layer: 'families', model_count: 1, model_overrides: {}, mixed: false },
+      'orphan/x': { logo: null, status: 'missing', layer: 'labs', model_count: 1, model_overrides: {}, mixed: false },
+    },
+    family_stats: { total: 4, dedicated: 0, brand_reuse: 2, lab_fallback: 1, available: 3, missing: 1 },
+    models: { 'lab/a': 'brand' },
+    providers: {}, benchmarks: {},
+    missing: { families: ['orphan/x'], labs: [], models: [], providers: [], benchmarks: [] },
+    catalog: { families: {}, labs: {}, models: {}, providers: {}, benchmarks: {} },
+  };
+}
+
+test('family_status route parameter parses and rejects unknown values', () => {
+  assert.deepEqual(parseRoute('#/logos?family_status=brand_reuse'), { kind: 'logos', familyStatus: 'brand_reuse' });
+  assert.deepEqual(parseRoute('#/logos?category=organization&family_status=lab_fallback'), { kind: 'logos', category: 'organization', familyStatus: 'lab_fallback' });
+  assert.deepEqual(parseRoute('#/logos?family_status=unknown'), { kind: 'logos' });
+});
+
+test('family entries filter by mutually exclusive status, resolved category and query', async () => {
+  const { familyStatusCounts, familyEntries, logoGroups } = await import('../web/logos.mjs');
+  const index = sampleFamilyIndex();
+  assert.deepEqual(familyStatusCounts(index), index.family_stats);
+  assert.deepEqual(familyEntries(index, { status: 'brand_reuse' }).map(([k]) => k), ['lab/own', 'lab/shared']);
+  assert.deepEqual(familyEntries(index, { status: 'lab_fallback' }).map(([k]) => k), ['lab/org']);
+  assert.deepEqual(familyEntries(index, { status: 'missing' }).map(([k]) => k), ['orphan/x']);
+  assert.deepEqual(familyEntries(index, { status: 'missing', category: 'model' }).map(([k]) => k), ['orphan/x']);
+  assert.deepEqual(familyEntries(index, { status: 'dedicated' }), []);
+  assert.deepEqual(familyEntries(index, { status: 'bogus' }), []);
+  // Category filter follows the resolved logo's physical category (organization png reused by a family).
+  assert.deepEqual(familyEntries(index, { status: 'lab_fallback', category: 'organization' }).map(([k]) => k), ['lab/org']);
+  assert.deepEqual(familyEntries(index, { status: 'lab_fallback', category: 'model' }), []);
+  assert.deepEqual(familyEntries(index, { status: 'brand_reuse', query: 'ORG BRAND' }), []);
+  assert.deepEqual(familyEntries(index, { status: 'brand_reuse', query: 'brand' }).map(([k]) => k), ['lab/own', 'lab/shared']);
+
+  const { groups, links } = logoGroups(index);
+  const famGroup = groups.find(g => g.kind === 'families');
+  assert.equal(famGroup.covered, 3);
+  assert.equal(famGroup.total, 4);
+  assert.deepEqual(famGroup.missing, ['orphan/x']);
+  assert.ok(links.get('orgbrand').some(l => l.kind === 'families' && l.key === 'lab/org'));
+});
+
+test('showLogos renders family status summary and cross-directory family cards interactively', async () => {
+  const { showLogos } = await import('../web/logos.mjs');
+  const index = sampleFamilyIndex();
+  const main = mockElement('main');
+  const statusEvents = [];
+  showLogos(main, index, 'zh-CN', mockElement, messages['zh-CN'], {
+    onFamilyStatus: s => statusEvents.push(s),
+  });
+  const familyButtons = [];
+  walkNodes(main, n => { if (n.attrs?.class?.includes('logo-family-metric') && n.tag === 'button') familyButtons.push(n); });
+  assert.equal(familyButtons.length, 4);
+
+  // Click "机构回退" (lab_fallback) metric button.
+  familyButtons[2].attrs.onclick();
+  assert.deepEqual(statusEvents, ['lab_fallback']);
+  let cards = [];
+  walkNodes(main, n => { if (n.attrs?.class === 'logo-card') cards.push(n); });
+  assert.equal(cards.length, 1);
+  let cardImgs = [];
+  walkNodes(cards[0], n => { if (n.tag === 'img') cardImgs.push(n); });
+  assert.ok(cardImgs.some(img => img.attrs.src === './logos/organizations/orgbrand.png'));
+
+  // Clicking the family card opens the underlying organization asset details dialog without copying it.
+  cards[0].attrs.onclick();
+  let dialog = null;
+  walkNodes(main, n => { if (n.tag === 'dialog') dialog = n; });
+  assert.equal(dialog.open, true);
+  let linksInDialog = [];
+  walkNodes(dialog, n => { if (n.tag === 'a' && n.attrs.href) linksInDialog.push(n.attrs.href); });
+  assert.ok(linksInDialog.includes('./logos/organizations/orgbrand.png'));
+
+  // Click "真正缺失" (missing) metric button.
+  familyButtons[3].attrs.onclick();
+  cards = [];
+  walkNodes(main, n => { if (n.attrs?.class === 'logo-card') cards.push(n); });
+  assert.equal(cards.length, 1);
+  let missingImgs = [];
+  walkNodes(cards[0], n => { if (n.tag === 'img') missingImgs.push(n); });
+  assert.equal(missingImgs.length, 0);
+
+  // Missing-only checkbox in normal mode also lists only truly missing families, not lab fallbacks.
+  let familyStatusSelect = null;
+  walkNodes(main, n => { if (n.tag === 'select' && n.attrs['aria-label'] === '全部家族状态') familyStatusSelect = n; });
+  familyStatusSelect.value = '';
+  familyStatusSelect.attrs.onchange();
+  let missingCheckbox = null;
+  walkNodes(main, n => { if (!missingCheckbox && n.tag === 'input' && n.attrs.type === 'checkbox' && n.disabled === false) missingCheckbox = n; });
+  missingCheckbox.checked = true;
+  missingCheckbox.attrs.onchange();
+  cards = [];
+  walkNodes(main, n => { if (n.attrs?.class === 'logo-card') cards.push(n); });
+  assert.equal(cards.length, 1);
+  assert.ok(cards[0].children.some(c => c?.children?.includes('orphan/x')));
+});

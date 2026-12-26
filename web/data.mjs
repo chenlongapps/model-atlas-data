@@ -38,9 +38,16 @@ export function routeFor(kind, id) {
 export function parseRoute(hash) {
   const logos = /^#\/logos(?:\?([^#]*))?\/?$/.exec(hash);
   if (logos) {
-    let category = '';
-    try { category = new URLSearchParams(logos[1] || '').get('category') || ''; } catch { category = ''; }
-    return ['model', 'organization', 'benchmark'].includes(category) ? { kind: 'logos', category } : { kind: 'logos' };
+    let category = '', familyStatus = '';
+    try {
+      const params = new URLSearchParams(logos[1] || '');
+      category = params.get('category') || '';
+      familyStatus = params.get('family_status') || '';
+    } catch { category = ''; familyStatus = ''; }
+    const route = { kind: 'logos' };
+    if (['model', 'organization', 'benchmark'].includes(category)) route.category = category;
+    if (['dedicated', 'brand_reuse', 'lab_fallback', 'missing'].includes(familyStatus)) route.familyStatus = familyStatus;
+    return route;
   }
   if (!hash || hash === '#' || hash === '#/') return { kind: 'models' };
   const match = /^#\/(models|benchmarks)(?:\/([^/]+))?\/?$/.exec(hash);

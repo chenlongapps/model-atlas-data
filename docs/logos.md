@@ -12,8 +12,10 @@
 - 资源 ID 为小写英文及连字符，不为每个模型版本复制图片。主文件与所有变体必须位于同一分类目录，禁止直接放在 `logos/` 根目录或新增未定义目录。
 - 机构以模型路径的一级目录为键；模型品牌以 `<lab>/<family>` 为键，family 必须来自对应 TOML 中的真实值。无 family 或新 family 可以回退机构，不根据模型标题猜测。
 - 不改变任何模型/Benchmark 源数据。机构别名只有在确认实际身份时才可复用同一个资源 ID；同名品牌不是同一机构。
-- `[models]`（可选）使用完整模型稳定 ID 覆盖；之后依次尝试 `[families]`、`[labs]`，全缺返回 JSON null。没有独立标识的各版本只用机构标识。
-- 同一 Logo 可被多个机构、模型或评测映射引用，但只存储一份；引用不改变资源自身分类。评测主办方回退、模型机构回退或服务商复用都不用于推断分类。
+- 模型展示优先级统一为：1. `[models]`（完整模型稳定 ID 的人工覆盖）→ 2. `[families]`（精确 `<lab>/<family>`）→ 3. `[labs]`（研发机构回退），全缺返回 JSON null。不需要为每个模型版本建映射：只有版本专属图形或来源明确的品牌差异版本才写 `[models]`。
+- 模型家族不要求拥有独立 Logo。不同分类目录中的资源可以被家族直接复用：例如 `logos/organizations/deepseek.svg` 可通过 `[labs]` 回退或 `[families]` 映射用于 `deepseek/deepseek`，不需要复制到 `logos/models/`。家族映射引用 `organizations/` 中的机构/训练机构标识（如 `thenlper/gte` → `damo`）也同样有效。
+- 不根据名称相似性、基座权重仓库或 API 文档托管关系推断品牌关系；不将母公司 Logo 自动视为旗下所有模型的品牌 Logo；同名不同企的品牌标识不得混用。没有已核实的独立家族图形时，直接用已核实的模型品牌 Logo 或机构 Logo 回退，不写与机构回退重复的多余家族条目。
+- 同一 Logo 可被多个机构、模型或评测映射引用，但只存储一份；引用不改变资源自身分类。评测主办方回退、模型机构回退、品牌复用或服务商复用都不用于推断分类。
 
 示例（仅说明结构）：
 
@@ -74,7 +76,7 @@ example = "example"
 - `[providers]`、`[organizations]` 和 `[benchmarks]` 都把对象 ID 映射到资源 ID。
 - `[benchmark_hosts]` 把没有核实独立标识的评测 ID 映射到评测机构 ID。与直接映射互斥。构建将两种结果合并为 JSON 的 `benchmarks`，保留 `benchmark_hosts` 说明回退。归档 ID 来自 `archive/benchmarks`，只提供图标查询，不恢复成绩或定义。
 - `conversion` 可用 original、extracted、traced、ai-assisted、manual。original 允许清理编辑器信息、规范根尺寸或空白，来源可能是图标库。source_format 记录原始载体或转换输入格式，verified_at 是本次素材核查日期，旧记录未确定则不补日期。
-- [Explorer 预览](https://chenlongapps.github.io/model-atlas-data/#/logos) 顶部按资源主分类筛选（模型 / 机构与供应商 / Benchmark），并支持按映射类型、格式、处理方式和 ID 检索；分类与搜索可同时生效，状态保存在 URL。打开卡片查看来源、变体、权限与引用，勾选“隐藏对比底板”检查原图对比度。只看缺失时按对象列出，家族缺失仅表示无独立标识。
+- [Explorer 预览](https://chenlongapps.github.io/model-atlas-data/#/logos) 顶部按资源主分类筛选（模型 / 机构与供应商 / Benchmark），并支持按映射类型、格式、处理方式和 ID 检索；分类与搜索可同时生效，状态保存在 URL。打开卡片查看来源、变体、权限与引用（家族引用会标注其覆盖状态），勾选“隐藏对比底板”检查原图对比度。家族统计区展示家族总数、独立家族 Logo、品牌 Logo 复用、机构 Logo 回退、最终可用 Logo、真正缺失六项指标，并可点击或通过“家族状态”下拉框按 `独立标识`（`dedicated`）、`品牌复用`（`brand_reuse`）、`机构回退`（`lab_fallback`）、`真正缺失`（`missing`）筛选；选中状态时展示逐家族卡片（Logo 预览、状态、Logo ID、映射层级、模型数与覆盖差异），点击有 Logo 的家族卡片可打开对应资源详情。筛选状态保存在 URL 的 `family_status` 参数中，可与 `category` 组合。“只看缺失”只列真正缺失对象，品牌复用与机构回退不计为缺失。
 
 ## 发布和使用
 
@@ -100,13 +102,29 @@ JSON 字段：
 | schema_version | 当前为 1 |
 | logos | 资源 ID → 元数据、主分类 `category`、路径、许可、`rights` 分级及可选变体 |
 | labs | 精确机构 ID → 资源 ID |
-| families | 精确 `<lab>/<family>` → 资源 ID |
+| families | 家族级最终映射：`<lab>/<family>` → 解析后的资源 ID 或 null（含品牌复用与机构回退，与 `models` 同样包含全部真实家族键） |
+| family_overrides | 源文件 `[families]` 的人工显式家族映射原表：`<lab>/<family>` → 资源 ID |
 | overrides | 人工指定的完整模型 ID → 资源 ID |
 | models | 所有模型稳定 ID → 最终资源 ID 或 null |
 | providers / organizations / benchmarks | 精确对象 ID → 资源 ID，未收录的键省略 |
 | benchmark_hosts | 通过主办方回退的评测 ID → 机构 ID |
 | catalog | 服务商、评测机构、评测的名称与链接，评测含 archived 标记 |
-| missing | 六类未覆盖的对象 ID 数组 |
+| family_details | `<lab>/<family>` → 追溯明细对象：`logo`、`status`、`layer`、`model_count`、`model_overrides`、`mixed` |
+| family_stats | 家族六指标整数计数：`total`、`dedicated`、`brand_reuse`、`lab_fallback`、`available`、`missing` |
+| missing | 六类未覆盖对象 ID 数组；其中 `missing.families` 只含真正缺失的家族（不含正常品牌复用或机构回退） |
+
+### 家族级解析与覆盖统计口径
+
+不改变任何模型源数据中的 `family` 字段，也不改变 `logos.json` 中 `models` 的逐模型解析规则。家族级字段（`families`、`family_details`、`family_stats`）按以下规则派生：
+
+- 家族有效 Logo `logo` 与映射层级 `layer`：默认取 `[families]`（`layer = "families"`），无则取 `[labs]`（`layer = "labs"`）。若家族内所有模型都因 `[models]` 覆盖解析到同一个不同于上述默认值的 Logo，则取该 Logo 且 `layer = "models"`。
+- `status` 互斥分为四类，每个家族只属于其中一类：
+  - `missing`（真正缺失）：`logo` 为 `null`，所有合理映射均无 Logo。
+  - `lab_fallback`（机构 Logo 回退）：`layer == "labs"`，或目标 Logo 被 `[labs]` 使用、或物理 `category == "organization"`（即使由 `[families]` 或统一 `[models]` 覆盖显式引用机构标识，也如实记为机构/组织标识回退）。
+  - `brand_reuse`（品牌 Logo 复用）：其余显式/统一覆盖到模型目录资源的情况中，目标 Logo 被多个家族共享、同时用于本家族之外模型的 `[models]` 覆盖、或同时作为服务商 Logo 使用。
+  - `dedicated`（独立家族 Logo）：其余显式/统一映射到模型目录资源且未跨家族、跨模型或服务商共享的专属 Logo。
+- `model_overrides` 列出该家族内所有带 `[models]` 覆盖的成员模型及其目标 Logo；`mixed` 为布尔值，表示是否有成员模型的最终 `models` Logo 与家族 `logo` 不同。
+- 六指标满足恒等式：`dedicated + brand_reuse + lab_fallback = available`，`available + missing = total`。独立家族 Logo 覆盖率（`dedicated / total`）与最终可用 Logo 率（`available / total`）分别计算。
 
 默认文件的 `file` 和 `variants.dark/light/monochrome` 仍是相对路径字符串；主分类 `category` 取 `model`、`organization` 或 `benchmark`，由源物理目录唯一决定。默认元数据 `sha256`（小写十六进制）、`size`（字节）、`format`（svg 或 png）位于资源对象，变体对应字段取自 `variant_info[theme]`。ID 是 logos 对象的键。Android 应容忍未知字段和旧版缺省值，按路径解析、校验并缓存，不能按 ID 拼接扩展名。例如：
 

@@ -1,4 +1,5 @@
 """Deterministic, offline logo validation and publication. No fetching or fuzzy matching."""
+from collections import Counter
 from datetime import date
 import hashlib
 import json
@@ -319,6 +320,8 @@ def load(root, models):
     for key, model in models.items():
         lab = key.split("/", 1)[0]
         resolved[key] = overrides.get(key, families.get(f"{lab}/{model.get('family', '')}", labs.get(lab)))
+    family_resolved, family_details, family_stats = resolve_family_coverage(
+        models, index, labs, families, overrides, providers, resolved)
     notice = root / "docs/third-party-notices.txt"
     if logos or notice.exists() or notice.is_symlink():
         require(not notice.is_symlink() and notice.is_file(), "unsafe logo license notice")
@@ -331,7 +334,7 @@ def load(root, models):
         require(host in organizations, f"{key}: missing host logo")
         display[key] = organizations[host]
     catalog = {"providers": provider_catalog, "organizations": organization_catalog, "benchmarks": definitions}
-    mappings = {"labs": labs, "families": families, "models": resolved, "providers": providers,
+    mappings = {"labs": labs, "families": family_resolved, "models": resolved, "providers": providers,
                 "organizations": organizations, "benchmarks": display}
     identities = {"labs": valid_labs, "families": valid_families, "models": models.keys(),
                   "providers": provider_catalog.keys(), "organizations": organization_catalog.keys(),
@@ -340,7 +343,74 @@ def load(root, models):
                for kind, keys in identities.items()}
     return {"schema_version": 1, "logos": index, **mappings, "catalog": catalog,
             "missing": missing, "benchmark_hosts": hosts,
-            "overrides": overrides}, files
+            "overrides": overrides, "family_overrides": families,
+            "family_details": family_details, "family_stats": family_stats}, files
+
+
+def resolve_family_coverage(models, logos, labs, families, overrides, providers, resolved_models):
+    """Resolve each lab/family's effective logo, source layer and coverage status.
+
+    Priority for individual models stays overrides -> families -> labs. A family
+    uses its [families] mapping, or [labs] fallback, unless [models] overrides
+    give every member the same different logo. Physical asset category is kept.
+    """
+    members = {}
+    for key, model in sorted(models.items()):
+        family = model.get("family")
+        if isinstance(family, str) and family:
+            members.setdefault(f"{key.split('/', 1)[0]}/{family}", []).append(key)
+    lab_logo_ids = set(labs.values())
+    provider_logo_ids = set(providers.values())
+    override_models_by_logo = {}
+    for model_id, logo_id in overrides.items():
+        override_models_by_logo.setdefault(logo_id, set()).add(model_id)
+
+    pass1 = {}
+    for key, mids in members.items():
+        lab = key.split("/", 1)[0]
+        default_logo = families.get(key) or labs.get(lab)
+        default_layer = "families" if key in families else "labs"
+        values = [resolved_models[m] for m in mids]
+        distinct = set(values)
+        if len(distinct) == 1 and None not in distinct and next(iter(distinct)) != default_logo:
+            logo_id, layer = next(iter(distinct)), "models"
+        else:
+            logo_id, layer = default_logo, default_layer
+        mixed = any(value != logo_id for value in values)
+        pass1[key] = (logo_id, layer, mids, mixed)
+
+    explicit_users = Counter(
+        logo_id for logo_id, layer, _, _ in pass1.values()
+        if logo_id is not None and layer in ("families", "models"))
+    details = {}
+    for key, (logo_id, layer, mids, mixed) in pass1.items():
+        outside_overrides = bool(override_models_by_logo.get(logo_id, set()) - set(mids))
+        if logo_id is None:
+            status = "missing"
+        elif layer == "labs" or logo_id in lab_logo_ids or logos[logo_id]["category"] == "organization":
+            status = "lab_fallback"
+        elif explicit_users[logo_id] > 1 or logo_id in provider_logo_ids or outside_overrides:
+            status = "brand_reuse"
+        else:
+            status = "dedicated"
+        details[key] = {
+            "logo": logo_id,
+            "status": status,
+            "layer": layer,
+            "model_count": len(mids),
+            "model_overrides": {m: overrides[m] for m in mids if m in overrides},
+            "mixed": mixed,
+        }
+    counts = Counter(d["status"] for d in details.values())
+    stats = {
+        "total": len(details),
+        "dedicated": counts["dedicated"],
+        "brand_reuse": counts["brand_reuse"],
+        "lab_fallback": counts["lab_fallback"],
+        "available": len(details) - counts["missing"],
+        "missing": counts["missing"],
+    }
+    return {k: d["logo"] for k, d in details.items()}, details, stats
 
 
 def output_files(root, output):

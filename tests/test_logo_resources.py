@@ -8,7 +8,8 @@ import tempfile
 import unittest
 
 from scripts.build import build
-from scripts.logo_resources import load, validate_svg, validate_png
+from scripts.logo_resources import load, output_files, resolve_family_coverage, validate_svg, validate_png
+from scripts.logo_coverage import report as coverage_report
 from scripts.manifest import create_manifest
 
 SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#112233" d="M0 0h24v24H0Z"/></svg>'
@@ -129,13 +130,152 @@ legacy = "host"
         self.assertEqual(index["benchmarks"], {"legacy": "brand"})
         self.assertTrue(index["catalog"]["benchmarks"]["legacy"]["archived"])
         self.assertEqual(index["missing"]["models"], ["other/missing"])
-        self.assertEqual(index["missing"]["families"], ["lab/brand-family-v2"])
+        self.assertEqual(index["missing"]["families"], [])
         asset = index["logos"]["brand"]
         for path, info in [(asset["file"], asset), (asset["variants"]["dark"], asset["variant_info"]["dark"])]:
             content = (self.out / path).read_bytes()
             self.assertEqual(info["size"], len(content))
             self.assertEqual(info["sha256"], hashlib.sha256(content).hexdigest())
             self.assertEqual(info["format"], "svg")
+
+    def test_family_fallback_and_trace_in_base_fixture(self):
+        self.build()
+        index = json.loads((self.out / "logos.json").read_text())
+        self.assertEqual(index["families"], {"lab/brand-family": "brand", "lab/brand-family-v2": "lab"})
+        self.assertEqual(index["family_overrides"], {"lab/brand-family": "brand"})
+        self.assertEqual(index["family_stats"], {
+            "total": 2, "dedicated": 1, "brand_reuse": 0,
+            "lab_fallback": 1, "available": 2, "missing": 0})
+        d1 = index["family_details"]["lab/brand-family"]
+        self.assertEqual((d1["logo"], d1["status"], d1["layer"], d1["mixed"]),
+                         ("brand", "dedicated", "families", True))
+        self.assertEqual(d1["model_overrides"], {"lab/explicit": "lab"})
+        d2 = index["family_details"]["lab/brand-family-v2"]
+        self.assertEqual((d2["logo"], d2["status"], d2["layer"]), ("lab", "lab_fallback", "labs"))
+        # Normal lab fallback is not counted as family missing.
+        self.assertEqual(index["missing"]["families"], [])
+        self.assertEqual(index["missing"]["models"], ["other/missing"])
+
+    def test_family_cross_directory_reuse_and_shared_brand(self):
+        self.write(self.root / "logos/organizations/institute.svg",
+                   SVG.replace(b"#112233", b"#556677"))
+        extra = """
+[logos.institute]
+name = "Institute"
+file = "organizations/institute.svg"
+source = "https://example.org/institute.svg"
+website = "https://example.org/institute"
+license = "MIT"
+license_url = "https://example.org/license"
+
+[provider_catalog]
+inst = { name = "Inst Provider", website = "https://example.org/" }
+[providers]
+inst = "institute"
+"""
+        spec = self.root / "logos/logos.toml"
+        # Explicit family mapping references an organizations/ resource directly.
+        text = (SPEC + extra).replace(
+            '"lab/brand-family" = "brand"',
+            '"lab/brand-family" = "brand"\n"lab/brand-family-v2" = "institute"')
+        spec.write_text(text, encoding="utf-8")
+        self.build()
+        index = json.loads((self.out / "logos.json").read_text())
+        # Resource category and physical directory unchanged; no duplicate resource ID.
+        self.assertEqual(index["logos"]["institute"]["category"], "organization")
+        self.assertEqual(index["logos"]["institute"]["file"], "logos/organizations/institute.svg")
+        self.assertTrue((self.out / "logos/organizations/institute.svg").is_file())
+        self.assertFalse((self.out / "logos/models/institute.svg").exists())
+        self.assertEqual(index["models"]["lab/unknown"], "institute")
+        # Explicit family mapping layer is families, target is an org logo -> lab_fallback status.
+        d = index["family_details"]["lab/brand-family-v2"]
+        self.assertEqual((d["logo"], d["layer"], d["status"]), ("institute", "families", "lab_fallback"))
+        self.assertEqual(index["missing"]["families"], [])
+
+    def test_family_true_missing_uniform_overrides_and_brand_reuse(self):
+        for mid, fam in [("orphan/a", "solo"), ("other/m1", "brand"), ("other/m2", "brand")]:
+            self.write(self.root / f"models/{mid}.toml",
+                       f'schema = 2\nname = "{mid}"\nfamily = "{fam}"\n')
+        spec = self.root / "logos/logos.toml"
+        text = SPEC.replace('"lab/brand-family" = "brand"',
+                            '"lab/brand-family" = "brand"\n"other/brand" = "brand"')
+        # [models] is the last table in SPEC; extend it with uniform overrides for other/brand.
+        text = text + '"other/m1" = "brand"\n"other/m2" = "brand"\n'
+        spec.write_text(text, encoding="utf-8")
+        self.build()
+        index = json.loads((self.out / "logos.json").read_text())
+        # orphan/solo has no family mapping, no lab logo and no model override -> truly missing.
+        self.assertEqual(index["missing"]["families"], ["orphan/solo"])
+        self.assertIsNone(index["families"]["orphan/solo"])
+        self.assertEqual(index["family_details"]["orphan/solo"]["status"], "missing")
+        # other/brand is mapped to shared brand logo -> brand_reuse via families layer.
+        self.assertEqual(index["family_details"]["other/brand"]["status"], "brand_reuse")
+        self.assertEqual(index["family_details"]["other/brand"]["layer"], "families")
+        # Uniform model overrides that differ from lab default set layer to models.
+        details_models = {"x/u1": {"family": "u"}, "x/u2": {"family": "u"}}
+        _, details, _ = resolve_family_coverage(
+            details_models, {"b": {"category": "model"}, "lablogo": {"category": "organization"}},
+            {"x": "lablogo"}, {}, {"x/u1": "b", "x/u2": "b"}, {}, {"x/u1": "b", "x/u2": "b"})
+        self.assertEqual((details["x/u"]["layer"], details["x/u"]["logo"]), ("models", "b"))
+        # Partial override on a missing lab keeps only overridden models traceable and marks mixed.
+        _, partial, _ = resolve_family_coverage(
+            {"x/u1": {"family": "p"}, "x/u2": {"family": "p"}},
+            {"b": {"category": "model"}}, {}, {}, {"x/u1": "b"}, {}, {"x/u1": "b", "x/u2": None})
+        self.assertTrue(partial["x/p"]["mixed"])
+        self.assertEqual(partial["x/p"]["model_overrides"], {"x/u1": "b"})
+        s = index["family_stats"]
+        self.assertEqual(s["available"], s["dedicated"] + s["brand_reuse"] + s["lab_fallback"])
+        self.assertEqual(s["total"], s["available"] + s["missing"])
+
+    def test_coverage_report_lists_all_family_metrics_and_trace(self):
+        self.build()
+        index = json.loads((self.out / "logos.json").read_text())
+        for asset in index["logos"].values():
+            asset.setdefault("conversion", "original")
+            asset.setdefault("rights", "clear")
+        log = "## " + chr(96) + "lab" + chr(96) + "\n- 官网：https://example.org/\n"
+        out = coverage_report(index, log)
+        for heading in ("## 家族 Logo 覆盖率与判定规则", "| 家族总数 |", "| 独立家族 Logo |",
+                        "| 品牌 Logo 复用 |", "| 机构 Logo 回退 |", "| 最终可用 Logo |",
+                        "| 真正缺失 |", "### 全部家族映射追溯表"):
+            self.assertIn(heading, out)
+        self.assertIn(chr(96) + "lab/brand-family" + chr(96), out)
+        self.assertIn(chr(96) + "lab/brand-family-v2" + chr(96), out)
+        self.assertIn("[labs] 机构映射", out)
+
+    def test_real_repository_family_and_alias_contract(self):
+        repo = Path(__file__).resolve().parents[1]
+        out = self.root.parent / "real-dist"
+        build(repo, out, write_results=False)
+        index = json.loads((out / "logos.json").read_text())
+        # DeepSeek logo lives in organizations/ but serves all DeepSeek families without being missing.
+        self.assertFalse(any(k.startswith("deepseek/") for k in index["missing"]["families"]))
+        self.assertEqual(index["family_details"]["deepseek/deepseek"]["logo"], "deepseek")
+        self.assertNotEqual(index["family_details"]["deepseek/deepseek"]["status"], "missing")
+        deepseek_models = {k: v for k, v in index["models"].items() if k.startswith("deepseek/")}
+        self.assertTrue(deepseek_models)
+        self.assertEqual(set(deepseek_models.values()), {"deepseek"})
+        # Explicit family mapping referencing organizations/damo.png works cross-directory.
+        thenlper = index["family_details"]["thenlper/gte"]
+        self.assertEqual((thenlper["logo"], thenlper["layer"]), ("damo", "families"))
+        damo = index["logos"]["damo"]
+        self.assertEqual(damo["category"], "organization")
+        self.assertTrue(damo["file"].startswith("logos/organizations/"))
+        # Legacy flat URLs resolve to byte-identical content and hashes are exact.
+        self.assertEqual((out / "logos/damo.png").read_bytes(), (out / damo["file"]).read_bytes())
+        self.assertEqual((out / "logos/deepseek.svg").read_bytes(), (out / "logos/organizations/deepseek.svg").read_bytes())
+        hashes = output_files(repo, out)
+        self.assertIn("logos/damo.png", hashes)
+        self.assertIn("logos/organizations/damo.png", hashes)
+        for name, info in hashes.items():
+            content = (out / name).read_bytes()
+            self.assertEqual(info["sha256"], hashlib.sha256(content).hexdigest())
+            self.assertEqual(info["size"], len(content))
+        # Six family metrics never double-count.
+        s = index["family_stats"]
+        self.assertEqual(s["available"], s["dedicated"] + s["brand_reuse"] + s["lab_fallback"])
+        self.assertEqual(s["total"], s["available"] + s["missing"])
+        self.assertEqual(s["missing"], len(index["missing"]["families"]))
 
     def test_invalid_new_metadata_and_identity(self):
         for section in ("providers", "organizations", "benchmarks", "benchmark_hosts"):

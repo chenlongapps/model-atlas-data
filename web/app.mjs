@@ -216,6 +216,14 @@ function benchmarkDetail(id) {
 function notFound() {
   main.replaceChildren(el('p', { class: 'eyebrow' }, T.dataExplorer), el('h1', {}, T.notFound), el('p', {}, T.notFoundText), el('a', { href: routeFor('models') }, T.backModels));
 }
+function updateLogoHash(category, familyStatus) {
+  const params = new URLSearchParams();
+  if (category) params.set('category', category);
+  if (familyStatus) params.set('family_status', familyStatus);
+  const query = params.toString();
+  const hash = query ? '#/logos?' + query : '#/logos';
+  if (location.hash !== hash) history.replaceState(null, '', hash);
+}
 function render(scroll = true) {
   if (!data) return;
   const route = parseRoute(location.hash);
@@ -227,10 +235,9 @@ function render(scroll = true) {
   if (route.kind === 'notfound') notFound();
   else if (route.kind === 'logos') showLogos(main, data.logos, language, el, T, {
     category: route.category || '',
-    onCategory: category => {
-      const hash = category ? `#/logos?category=${category}` : '#/logos';
-      if (location.hash !== hash) history.replaceState(null, '', hash);
-    },
+    familyStatus: route.familyStatus || '',
+    onCategory: category => updateLogoHash(category, parseRoute(location.hash).familyStatus || ''),
+    onFamilyStatus: familyStatus => updateLogoHash(parseRoute(location.hash).category || '', familyStatus),
   });
   else if (route.id === undefined) listing(route.kind);
   else if (route.kind === 'models') modelDetail(route.id);
