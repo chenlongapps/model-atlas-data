@@ -537,7 +537,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CRGmC5eC.json
 name = "Tax Agent Bench"
 score = 54.894
 metric = "citation-adjusted all-pass accuracy"
-version = "1"
+# Previous source version label (formal benchmark release unverified): "1"
 dataset = "193-question private test set"
 effort = "xhigh"
 cost = 4.947756
@@ -573,7 +573,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench.BtDrEBW2.jso
 name = "BioMysteryBench"
 score = 80.0
 metric = "accuracy"
-version = "1"
+# Previous source version label (formal benchmark release unverified): "1"
 effort = "xhigh"
 harness = "Terminus 2"
 cost = 4.40725
@@ -585,7 +585,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_biomysterybench.BO8f4CNC.jso
 name = "MysteryMechanism"
 score = 45.045
 metric = "functional recovery accuracy"
-version = "1"
+# Previous source version label (formal benchmark release unverified): "1"
 effort = "xhigh"
 cost = 6.630049
 cost_unit = "USD/test"
@@ -1136,7 +1136,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 name = "ModelDial Coding"
 score = 64.12
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "high"
 variant = "candidate_id=openrouter:google/gemini-4-neon:high; frontend: saved_answer_regrade (frontend-case-stream-r17@whole47-html-v1)"
 source = "https://modeldial.com/data/overview.json"
@@ -1145,7 +1145,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 65.22
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "xhigh"
 variant = "candidate_id=openrouter:google/gemini-4-neon:xhigh"
 source = "https://modeldial.com/data/overview.json"
@@ -1154,7 +1154,6 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Writing"
 score = 91.52935606060608
 metric = "overall score"
-version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
 effort = "xhigh"
 variant = "model_id=gemini-4-neon; configuration_id=sha256:84948aa294e1788bb087e8efb02a6cb7e2d9d2294428c56f4375e0347a703a16"
 source = "https://modeldial.com/data/writing-leaderboard.json"

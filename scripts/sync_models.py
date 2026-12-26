@@ -178,8 +178,9 @@ def validate_benchmark(result, definitions_by_key):
         require("cost" in result and url(result["cost_source"]),
                 "benchmark.cost_source: expected an HTTP(S) URL and cost")
     # No aliases, version normalization, or inferred metrics/default versions.
-    require("version" in result and "metric" in result,
-            "benchmark definition mapping requires an explicit version and metric")
+    require("metric" in result, "benchmark definition mapping requires an explicit metric")
+    if "version" in result:
+        require(benchmark_results.valid_version(result["version"]), "benchmark.version: omit unknown or placeholder versions")
     matches = benchmark_results.matching_definitions(result, definitions_by_key)
     require(matches, "benchmark definition mapping is missing (exact name, version and metric required)")
     require(len(matches) == 1, "benchmark definition mapping is ambiguous")

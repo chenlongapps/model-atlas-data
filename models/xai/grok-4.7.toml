@@ -269,7 +269,7 @@ cost_unit = "USD/weighted task"
 name = "ModelDial Coding"
 score = 55.45
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "high"
 variant = "candidate_id=grok-api:grok-4.7:high"
 cost = 22.9471505
@@ -280,7 +280,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 50.41
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "xhigh"
 variant = "candidate_id=grok-api:grok-4.7:xhigh"
 cost = 24.451846
@@ -291,7 +291,6 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Writing"
 score = 78.3342803030303
 metric = "overall score"
-version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
 effort = "xhigh"
 variant = "model_id=grok-4.7; configuration_id=sha256:1c27ea31d9a019aaf4c9a8e381693c6f7b43ae51232483b475c3f9c2a115ab1e; reviewed_result"
 source = "https://modeldial.com/data/writing-leaderboard.json"

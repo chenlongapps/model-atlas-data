@@ -22,7 +22,6 @@ harness = "Terminus 2"
 metric = "accuracy"
 source = "https://www.vals.ai/benchmarks/biomysterybench"
 variant = "mean of three full runs; 200-turn cap; four-hour limit; restricted scientific network; GPT-5.6 Terra judge; policy failures score zero"
-version = "1"
 
 [[unranked]]
 model_id = "google/gemini-3.8-flash"
@@ -55,7 +54,6 @@ effort = "xhigh"
 harness = "Terminus 2"
 metric = "accuracy"
 source = "https://www.vals.ai/_astro/benchmark_view_biomysterybench.BO8f4CNC.json"
-version = "1"
 
 [[unranked]]
 model_id = "openai/gpt-6.2-astra"
@@ -71,7 +69,6 @@ harness = "Terminus 2"
 metric = "accuracy"
 source = "https://www.vals.ai/benchmarks/biomysterybench"
 variant = "mean of three full runs; 200-turn cap; four-hour limit; restricted scientific network"
-version = "1"
 
 [[unranked]]
 model_id = "openai/gpt-6.2-sol"
@@ -87,4 +84,3 @@ harness = "Terminus 2"
 metric = "accuracy"
 source = "https://www.vals.ai/benchmarks/biomysterybench"
 variant = "mean of three full runs; 200-turn cap; four-hour limit; restricted scientific network"
-version = "1"

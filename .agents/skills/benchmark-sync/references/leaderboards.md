@@ -5,9 +5,9 @@
 ## ModelDial
 
 1. 核对[许可](https://modeldial.com/data-license)、[方法](https://modeldial.com/method)、[API](https://modeldial.com/agent)和[上次快照及署名](../../../../docs/benchmark-sources.md#modeldial)。更新批次及修改说明，保留 ModelDial 编程榜回链及 CC BY 4.0 链接。
-2. [编程榜](https://modeldial.com/leaderboard/coding)与 [overview](https://modeldial.com/data/overview.json) 核对 `snapshot.batch_id`、`qualityPolicy` 和 `qualityPublication.policy_id`。以当前政策为 `version`，遍历 `snapshot.entries`，按 `model_id` 和 `candidate_id` 排除 `hiddenModelIds`。只取 `score_policy=five-axis`、`five_axis_variant=mainline` 且五轴完整的 `overall_score`。确认第三轴为 `mainline_closure_score`；旧 Skill、`qualityScores` 仍可能指知识轴。勿用历史分、V1 三轴或自行加权。
+2. [编程榜](https://modeldial.com/leaderboard/coding)与 [overview](https://modeldial.com/data/overview.json) 核对 `snapshot.batch_id`、`qualityPolicy` 和 `qualityPublication.policy_id`。[2026-11-30 官方公告](https://modeldial.com/about)明确编程 V3；仅在榜单及方法均确认同版时填 `version = "V3"`，将 `qualityPolicy` / `qualityPublication.policy_id` 作为口径溯源而非版本。对照已记录的政策 ID；任何政策变化（即使仍称 V3）或无法核实时，停止该榜写入并报告，遍历 `snapshot.entries`，按 `model_id` 和 `candidate_id` 排除 `hiddenModelIds`。只取 `score_policy=five-axis`、`five_axis_variant=mainline` 且五轴完整的 `overall_score`。确认第三轴为 `mainline_closure_score`；旧 Skill、`qualityScores` 仍可能指知识轴。勿用历史分、V1 三轴或自行加权。
 3. 用精确 `candidate_id` 取 `metrics[candidate_id].overall.estimated_api_cost_usd`，核对 `cost_coverage` 及费用范围后按 `USD/evaluation` 保存，部分覆盖不填。`variant` 保留候选 ID、重评或共享上下文等条件。连接名不能推断 Harness。
-4. 从[写作榜](https://modeldial.com/leaderboard/writing)的 Dataset JSON-LD `distribution.contentUrl` 找到[公开 JSON](https://modeldial.com/data/writing-leaderboard.json)，核对 `board_id=writing`、八项能力和 50:50 权重。逐条取 `rows[].cycle_id` 作版本、`summary.score` 作总分；保留 `configuration_id`、`score_origin` 及重要 `review_provenance`。不用 `schema_version`、`revision` 作评测版本。
+4. 从[写作榜](https://modeldial.com/leaderboard/writing)的 Dataset JSON-LD `distribution.contentUrl` 找到[公开 JSON](https://modeldial.com/data/writing-leaderboard.json)，核对 `board_id=writing`、八项能力和 50:50 权重。目前官网未正式命名版本，省略 `version`。逐条核对 `rows[].cycle_id` 与已记录周期一致，取 `summary.score` 作总分；周期改变或不可确认时暂停该榜同步并报告，不能与旧周期混合；保留 `configuration_id`、`score_origin` 及重要 `review_provenance`。不用 `schema_version`、`revision` 作评测版本。
 5. 两榜按 `model_id`、官方名称、版本及日期核验。原样保留 `reasoning_effort`，包括显式 `default` 和 `max+high`；编程 `effortDisplayNames` 若有不同另记展示名，`unknown` 仅在官方明确映射时采用展示档并注明原值。不要拆分合并档。逐项核查快照与页面差异，分别报告数量，不限于默认最高档，不用展示精度或发布时间替代原值。
 
 ## Artificial Analysis Intelligence Index
@@ -22,7 +22,7 @@
 ## Vals Index
 
 - 从[更新公告](https://www.vals.ai/)和 [Index](https://www.vals.ai/benchmarks/vals_index) 核实版本、现行域名和官方引用资源，旧域、带哈希资源须重新确认归属。页面保留权利，未见仓库已确认的开放数据许可；公开 JSON 不能推定可采集或分发。
-- Index 2.2 是 GDP 加权 performance score（%）；2.1 已列归档。对照同版 overall、模型页、原始精度和配置；行业指数、Finance Agent、Legal Research、Tax Agent 等分别查独立方法，不代算总分或借用分项 Harness。核实内部 ID、API 后缀和部署日期，注意 MiMo、Beam、Nemotron、Terra 等争议。
+- Index 2.3 是 GDP 加权 performance score（%）；2.2 和更早版本独立保留。对照同版 overall、模型页、原始精度和配置；行业指数、Finance Agent、Legal Research、Tax Agent 等分别查独立方法，不代算总分或借用分项 Harness。核实内部 ID、API 后缀和部署日期，注意 MiMo、Beam、Nemotron、Terra 等争议。
 - overall 同配置 `cost_per_test` 为 `USD/test`。核对实际 effort、token 上限及 Default Fallback；无回退事后重评分不可冒充独立重跑或继承费用。
 
 ## Terminal-Bench 官方

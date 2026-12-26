@@ -109,22 +109,26 @@ export function sortBenchmarkResults(entries, definition) {
 }
 
 const key = d => JSON.stringify([d.name, d.version, d.metric]);
+const placeholders = new Set(['unknown', 'latest', 'current', 'n/a', 'na', 'default', 'unspecified', 'none', 'null']);
+const validVersion = value => typeof value === 'string' && value.trim() && !placeholders.has(value.trim().toLowerCase());
+const hasValidVersion = d => !Object.hasOwn(d, 'version') || validVersion(d.version);
 
 export function buildIndex(models = {}, definitions = {}) {
   const lookup = new Map(), byModel = new Map(), byBenchmark = new Map();
   for (const [id, definition] of Object.entries(definitions)) {
-    for (const version of [definition.version, ...(definition.compatible_versions || [])]) {
+    byBenchmark.set(id, []);
+    if (!hasValidVersion(definition)) continue;
+    const aliases = Object.hasOwn(definition, 'version') ? (definition.compatible_versions || []).filter(validVersion) : [];
+    for (const version of new Set([definition.version, ...aliases])) {
       const k = key({ ...definition, version });
       if (!lookup.has(k)) lookup.set(k, []);
       lookup.get(k).push(id);
     }
-    byBenchmark.set(id, []);
   }
   for (const [modelId, model] of Object.entries(models)) {
     const results = (Array.isArray(model.benchmarks) ? model.benchmarks : []).map(result => {
-      // Match the build validator: omitted versions may match only an unspecified definition.
-      const version = result.version ?? 'unspecified';
-      const candidates = result.name && version && result.metric ? (lookup.get(key({ ...result, version })) || []) : [];
+      // An omitted version matches only a definition with no version.
+      const candidates = result.name && hasValidVersion(result) && result.metric ? (lookup.get(key(result)) || []) : [];
       const status = candidates.length === 1 ? 'matched' : candidates.length > 1 ? 'ambiguous' : 'unmatched';
       const entry = { modelId, result, status, benchmarkId: status === 'matched' ? candidates[0] : undefined };
       if (entry.benchmarkId) byBenchmark.get(entry.benchmarkId).push(entry);

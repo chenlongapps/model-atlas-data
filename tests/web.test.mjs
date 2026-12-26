@@ -204,10 +204,10 @@ test('versioned definitions require explicit version and metric and preserve eve
   assert.equal(index.byBenchmark.get('b1')[0].result.variant, 'no tools');
   assert.equal(index.byModel.get('lab/a')[1].result.version, undefined);
 });
-test('omitted versions match only unspecified definitions without changing source records', () => {
+test('omitted versions match only versionless definitions without changing source records', () => {
   const withoutVersion = { ...result }; delete withoutVersion.version;
   const withoutMetric = { ...withoutVersion }; delete withoutMetric.metric;
-  const unspecified = { ...definition, version: 'unspecified' };
+  const unversioned = { ...definition }; delete unversioned.version;
   const results = [
     withoutVersion,
     { ...withoutVersion, effort: 'xhigh', variant: 'with tools', harness: 'H' },
@@ -222,11 +222,11 @@ test('omitted versions match only unspecified definitions without changing sourc
   const index = buildIndex({
     'lab/a': { benchmarks: results },
     'lab/b': { benchmarks: [{ ...withoutVersion }] },
-  }, { unversioned: unspecified, versioned: definition });
+  }, { unversioned, versioned: definition });
   assert.deepEqual(index.byModel.get('lab/a').map(entry => entry.status), [
-    'matched', 'matched', 'matched', 'matched', 'unmatched', 'unmatched', 'unmatched', 'unmatched',
+    'matched', 'matched', 'unmatched', 'matched', 'unmatched', 'unmatched', 'unmatched', 'unmatched',
   ]);
-  assert.deepEqual(index.byBenchmark.get('unversioned').map(entry => entry.result), [...results.slice(0, 3), withoutVersion]);
+  assert.deepEqual(index.byBenchmark.get('unversioned').map(entry => entry.result), [...results.slice(0, 2), withoutVersion]);
   assert.equal(index.byBenchmark.get('versioned').length, 1);
   assert.equal(index.modelCountByBenchmark.get('unversioned'), 2);
   assert.equal(index.modelCountByBenchmark.get('versioned'), 1);
@@ -234,12 +234,12 @@ test('omitted versions match only unspecified definitions without changing sourc
   assert.equal(Object.hasOwn(withoutVersion, 'version'), false);
   assert.deepEqual(results, original);
 });
-test('omitted versions remain ambiguous when multiple definitions accept unspecified', () => {
+test('omitted versions remain ambiguous when multiple definitions omit versions', () => {
   const withoutVersion = { ...result }; delete withoutVersion.version;
-  const unspecified = { ...definition, version: 'unspecified' };
-  const compatible = { ...definition, compatible_versions: ['unspecified'] };
+  const unversioned = { ...definition }; delete unversioned.version;
+  const compatible = { ...unversioned };
   const index = buildIndex({ 'lab/a': { benchmarks: [withoutVersion] } }, {
-    b1: unspecified, b2: compatible,
+    b1: unversioned, b2: compatible,
   });
   assert.equal(index.byModel.get('lab/a')[0].status, 'ambiguous');
   assert.equal(index.byModel.get('lab/a')[0].benchmarkId, undefined);

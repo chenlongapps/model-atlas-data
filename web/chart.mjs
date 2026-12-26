@@ -83,7 +83,7 @@ export function createBenchmarkChart({ id, definition, entries, models, manifest
   const comparisonBadge = node('span', { class: 'chart-comparison-badge' });
   const controls = node('div', { class: 'chart-switches' }, comparisonBadge, quadrants.element, frontier.element);
   const direction = typeof definition.higher_is_better === 'boolean' ? (definition.higher_is_better ? T.chartHigher : T.chartLower) : T.chartUnknownDirection;
-  root.append(node('div', { class: 'chart-heading' }, node('div', {}, node('h2', {}, T.chartTitle), node('p', {}, `${definition.name} · ${definition.version} · ${definition.metric} (${definition.unit}) · ${direction}`)), controls));
+  root.append(node('div', { class: 'chart-heading' }, node('div', {}, node('h2', {}, T.chartTitle), node('p', {}, `${[definition.name, definition.version].filter(Boolean).join(' · ')} · ${definition.metric} (${definition.unit}) · ${direction}`)), controls));
 
   const input = node('input', { type: 'search', 'aria-label': T.chartSearch, placeholder: T.chartSearch, oninput: event => { state.query = event.target.value; draw(true); } });
   input.value = state.query;

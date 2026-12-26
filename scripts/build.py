@@ -135,6 +135,8 @@ def validate_model(data):
         label = f"benchmarks[{index}]"
         fields(result, {key: str for key in RESULT_TEXT_FIELDS}, label)
         require(text(result.get("name")), f"{label}.name: required")
+        if "version" in result:
+            require(benchmark_results.valid_version(result["version"]), f"{label}.version: omit unknown or placeholder versions")
         score = result.get("score")
         require(number(score) or text(score), f"{label}.score: expected a finite number or nonempty string")
         if "source" in result:
@@ -159,8 +161,10 @@ def validate_model(data):
 
 
 def validate_definition(data):
-    for key in ("id", "name", "version", "category", "metric", "unit"):
+    for key in ("id", "name", "category", "metric", "unit"):
         require(text(data.get(key)), f"{key}: required nonempty string")
+    if "version" in data:
+        require(benchmark_results.valid_version(data["version"]), "version: omit unknown or placeholder versions")
     require(SLUG.fullmatch(data["id"]), "id: invalid Benchmark ID")
     require(type(data.get("higher_is_better")) is bool, "higher_is_better: required boolean")
     fields(data, {key: str for key in ("description", "organization", "url", "methodology")}, "benchmark")
@@ -169,8 +173,9 @@ def validate_definition(data):
                 "popularity: expected a finite number between 0 and 1")
     if "compatible_versions" in data:
         versions = data["compatible_versions"]
-        require(isinstance(versions, list) and all(text(version) for version in versions),
-                "compatible_versions: expected an array of nonempty strings")
+        require("version" in data, "compatible_versions: a formal version is required")
+        require(isinstance(versions, list) and all(benchmark_results.valid_version(version) for version in versions),
+                "compatible_versions: expected an array of formal version strings")
         require(len(versions) == len(set(versions)) and data["version"] not in versions,
                 "compatible_versions: entries must be unique and differ from version")
     for key in ("min_score", "max_score"):

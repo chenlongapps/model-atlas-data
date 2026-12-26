@@ -29,9 +29,9 @@ git diff --check
 
 | 检查 | 覆盖内容 | 不覆盖内容 |
 | --- | --- | --- |
-| `validate.py` | 递归解析 `models/`、`benchmarks/`、`benchmark-results/`、`i18n/` 的 TOML 与 `logos/logos.toml`（存在时），并校验 Logo 分类目录、路径、文件、映射和资源字节 | Schema、字段语义、成绩真实性 |
+| `validate.py` | 递归解析 `models/`、`benchmarks/`、`archive/benchmarks/`、`benchmark-results/`、`i18n/` 的 TOML 与 `logos/logos.toml`（存在时），并检查归档定义及 Logo 分类目录、路径、文件、映射和资源字节 | Schema、字段语义、成绩真实性 |
 | `validate.py --check-results` | 语法检查后，重新计算 TOML 汇总并核对文件清单、字段和排序，报告缺失、过期或改动的生成文件 | 实验条件与成绩来源的人工复核 |
-| `build.py` | 路径、`schema = 2`、主要字段类型、成绩必填项与重复/冲突、URL 格式、定义必填项及唯一 ID、本地化结构和键引用 | 完整上游 Schema、联网核验来源、翻译语义、许可授权 |
+| `build.py` | 路径、`schema = 2`、主要字段类型、成绩必填项与重复/冲突、URL 格式、定义必填项、唯一 ID、可选 version 及占位符拒绝、本地化结构和键引用 | 完整上游 Schema、联网核验来源、翻译语义、许可授权 |
 | 单元测试 | 脚本及网页行为的回归检查 | 所有模型资料或评测条件的人工审核 |
 
 `validate.py` 全部通过返回 `0`；语法、编码、读取错误或未找到 TOML 时返回 `1`。从其他目录运行可使用脚本绝对路径。

@@ -171,9 +171,10 @@ model_id = "google/gemini-3.7-flash"
 [unranked.result]
 name = "FrontierCode"
 score = 43.6
+dataset = "Main"
 metric = "score"
 source = "https://deepmind.google/models/model-cards/gemini-3-7-flash/"
-version = "1.1 Main"
+version = "1.1"
 
 [[unranked]]
 model_id = "google/gemini-4-neon"
