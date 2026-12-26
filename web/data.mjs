@@ -4,7 +4,7 @@ export function modelLab(id) {
 }
 
 // Only build-resolved local paths. No provider logo service or inferred names.
-function localLogo(index, id, theme = 'light') {
+export function localLogo(index, id, theme = 'light') {
   if (index?.schema_version !== 1 || typeof id !== 'string' ||
       !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) || !Object.hasOwn(index.logos || {}, id)) return null;
   const asset = index.logos[id];
@@ -31,6 +31,7 @@ export function routeFor(kind, id) {
 }
 
 export function parseRoute(hash) {
+  if (hash === '#/logos' || hash === '#/logos/') return { kind: 'logos' };
   if (!hash || hash === '#' || hash === '#/') return { kind: 'models' };
   const match = /^#\/(models|benchmarks)(?:\/([^/]+))?\/?$/.exec(hash);
   if (!match) return { kind: 'notfound' };
