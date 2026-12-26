@@ -916,6 +916,19 @@ variant = "candidate_id=minimax:MiniMax-M3.1-Flash:max"
 version = "V3"
 
 [[results]]
+model_id = "tencent/hy4.1-flash"
+[results.result]
+name = "ModelDial Coding"
+score = 47.32
+cost = 0.472598
+cost_unit = "USD/evaluation"
+effort = "high"
+metric = "overall score"
+source = "https://modeldial.com/data/overview.json"
+variant = "candidate_id=mac-gateway:workbuddy/hy4flash-dev:high; WorkBuddy beta route, exact checkpoint undisclosed"
+version = "V3"
+
+[[results]]
 model_id = "zhipuai/glm-5.3"
 [results.result]
 name = "ModelDial Coding"

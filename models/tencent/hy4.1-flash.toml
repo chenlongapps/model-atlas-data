@@ -61,3 +61,20 @@ label = "Hugging Face (INT4)"
 url = "https://huggingface.co/tencent/Hy4.1-flash-INT4"
 format = "safetensors"
 quantization = "int4"
+
+# ModelDial Radar (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), https://modeldial.com/leaderboard/coding.
+# Snapshot overall-6d127cf308181163c02225ed, 2026-12-26T09:05:16.626Z; selected and converted to TOML, raw score/cost unchanged.
+# ModelDial identifies the WorkBuddy dev route as Hy4.1 flash; the backend run predates public weights.
+# Tencent confirms Hy4.1 flash in WorkBuddy: https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/README_CN.md
+# See beta route reporting https://www.ithome.com/1/045/233.htm ; exact released weights are not established for this route.
+# No inference harness or overall evaluation date asserted; all three API cost parts are complete.
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 47.32
+metric = "overall score"
+version = "V3"
+effort = "high"
+variant = "candidate_id=mac-gateway:workbuddy/hy4flash-dev:high; WorkBuddy beta route, exact checkpoint undisclosed"
+cost = 0.472598
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"
