@@ -245,6 +245,12 @@ dialog::backdrop { background: #0008; }
 .logo-coverage button, .logo-card { background: var(--bg); text-align: left; font-size: .8125rem; padding: .75rem; border: 1px solid var(--border); border-radius: .375rem; }
 .logo-coverage b, .logo-card b, .logo-card small, .logo-dialog small { display: block; margin-top: .35rem; }
 .logo-coverage b { font: 500 .875rem var(--font-mono); }
+.logo-coverage .logo-family-metric { background: var(--bg); text-align: left; font-size: .8125rem; padding: .75rem; border: 1px solid var(--border); border-radius: .375rem; color: inherit; }
+.logo-coverage .logo-family-metric b, .logo-coverage .logo-family-metric small { display: block; margin-top: .35rem; }
+.logo-coverage .logo-family-metric b { font: 500 .875rem var(--font-mono); }
+button.logo-family-metric.active, button.logo-family-metric.active:hover { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); }
+.logo-card small.logo-family-state { color: var(--text); font-weight: 600; }
+.logo-card small.logo-family-state.status-missing { color: #de5334; }
 .logo-tools, .logo-tools select { font-size: .8125rem; }
 .logo-tools select { background: var(--bg); color: inherit; height: 2rem; border: 1px solid var(--border); border-radius: .25rem; padding: 0 .4rem; }
 .logo-card, .logo-dialog { overflow-wrap: anywhere; }

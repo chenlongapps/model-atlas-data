@@ -5,7 +5,7 @@
 | 类别 | 总数 | 已覆盖 | 缺失 | 覆盖率 |
 |---|---:|---:|---:|---:|
 | 模型研发机构 | 150 | 135 | 15 | 90.00% |
-| 家族独立标识 | 534 | 136 | 398 | 25.47% |
+| 模型家族（最终可用 Logo） | 534 | 518 | 16 | 97.00% |
 | API 服务商 | 344 | 341 | 3 | 99.13% |
 | 评测机构及榜单维护方 | 15 | 15 | 0 | 100.00% |
 | 评测项目（含主办方回退） | 14 | 14 | 0 | 100.00% |
@@ -14,7 +14,7 @@
 | 归档评测 | 9 | 9 | 0 | 100.00% |
 | 评测独立标识 | 14 | 5 | 9 | 35.71% |
 
-家族分母为真实 lab/family 组合，不含无 family 的模型。机构回退仅计入模型展示。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
+家族分母为真实 lab/family 组合，不含无 family 的模型。模型家族的「已覆盖/缺失」按最终可用 Logo/真正缺失统计，正常品牌复用和机构回退不计为缺失。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
 
 - 463 个资源 ID，默认 SVG 396（85.53%），PNG 67。含变体共 486 个文件，合计 4,463,025 字节。
 - 主分类：模型 56，机构与供应商 393，Benchmark 14；合计 463，每个资源仅计一个主分类。
@@ -22,6 +22,567 @@
 - 额外变体 dark 23，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
 - 来源按资源 ID 统计，Models.dev 250，品牌站点、官方仓库或发布渠道 144，Lobe Icons 64，其他第三方 4，Simple Icons 1。
 - 权利状态按资源 ID 统计，clear 328，unconfirmed 82，restricted 53。
+
+## 家族 Logo 覆盖率与判定规则
+
+| 指标 | 数量 | 占家族总数比例 | 含义 |
+|---|---:|---:|---|
+| 家族总数 | 534 | 100.00% | 实际存在的 lab/family 组合（不含无 family 的模型） |
+| 独立家族 Logo | 25 | 4.68% | 使用本家族专属、未与其他家族或服务商共享的模型目录 Logo |
+| 品牌 Logo 复用 | 118 | 22.10% | 使用对应模型品牌 Logo（含多家族共享品牌及已核实发布品牌图标复用） |
+| 机构 Logo 回退 | 375 | 70.22% | 使用研发机构或训练机构 Logo 回退（含显式引用机构目录资源） |
+| 最终可用 Logo | 518 | 97.00% | 独立家族 Logo、品牌 Logo 复用、机构 Logo 回退三者之和 |
+| 真正缺失 | 16 | 3.00% | 家族映射、统一模型覆盖与机构回退均无法找到 Logo 的家族 |
+
+- 独立家族 Logo 覆盖率：**25/534（4.68%）**；最终可用 Logo 率：**518/534（97.00%）**。两者分别计算。
+- 恒等式：独立家族 Logo 25 + 品牌 Logo 复用 118 + 机构 Logo 回退 375 = 最终可用 518；最终可用 518 + 真正缺失 16 = 家族总数 534。每个家族只进入一个状态桶，不重复计数。
+
+解析优先级与资源复用规则：
+
+1. 单个模型的展示 Logo 优先级为 `[models]`（完整模型 ID 覆盖）→ `[families]`（`<lab>/<family>`）→ `[labs]`（机构回退），全缺为 `null`。
+2. 家族级有效 Logo 默认取 `[families]`，无则取 `[labs]`；若家族内所有模型都因 `[models]` 覆盖解析到同一个不同于默认值的 Logo，则家族有效 Logo 取该值、映射层级记为 `models`。
+3. 映射可以跨目录引用资源（例如家族映射或机构回退引用 `logos/organizations/deepseek.svg`），不移动源文件、不复制图片、不新增资源 ID，资源 `category` 只由物理目录决定。
+4. 状态互斥判定：无有效 Logo 为「真正缺失」；经 `[labs]` 回退、或目标 Logo 本身是机构映射/机构目录资源时为「机构 Logo 回退」；其余显式映射中，若目标 Logo 被多个家族共享、同时用于其他模型的 `[models]` 覆盖、或兼作服务商资源，记为「品牌 Logo 复用」，否则为「独立家族 Logo」。
+5. 「映射层级」表示给出家族有效 Logo 的映射表；部分模型另有 `[models]` 覆盖时，末列给出覆盖数量与目标，精确模型映射仍以 `logos.json` 的 `models` 为准。
+
+### 全部家族映射追溯表
+
+| 家族 | 状态 | Logo ID | Logo 名称 | 资源主分类 | 映射层级 | 模型数 | 模型级覆盖说明 |
+|---|---|---|---|---|---|---:|---|
+| `abacusai/dracarys` | 机构 Logo 回退 | `abacusai` | Abacus.AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `abacusai/smaug-flash` | 机构 Logo 回退 | `abacusai` | Abacus.AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `affine/affine` | 机构 Logo 回退 | `affine` | Affine | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `ai21/jamba-large` | 机构 Logo 回退 | `ai21` | AI21 Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `ai21/jamba-mini` | 机构 Logo 回退 | `ai21` | AI21 Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `aion-labs/aion` | 机构 Logo 回退 | `aion-labs` | Aion Labs | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `aion-labs/aion-mini` | 机构 Logo 回退 | `aion-labs` | Aion Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `aion-labs/aion-rp` | 机构 Logo 回退 | `aion-labs` | Aion Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `aisingapore/sea-lion` | 机构 Logo 回退 | `aisingapore` | AI Singapore | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `aleph-alpha/kolibri` | 机构 Logo 回退 | `aleph-alpha` | Aleph Alpha | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `alibaba/gte` | 机构 Logo 回退 | `alibaba` | Alibaba Group | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `alibaba/happyhorse` | 独立家族 Logo | `happyhorse` | HappyHorse | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/happywan` | 独立家族 Logo | `happywan` | HappyWan | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 27 | 无 |
+| `alibaba/qwen-asr` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen-asr-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 4 | 无 |
+| `alibaba/qwen-audio` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-coder` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 5 | 无 |
+| `alibaba/qwen-coder-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-coder-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-decision` | 机构 Logo 回退 | `alibaba` | Alibaba Group | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `alibaba/qwen-embedding` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 5 | 无 |
+| `alibaba/qwen-embedding-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 6 | 无 |
+| `alibaba/qwen-image` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 3 | 无 |
+| `alibaba/qwen-image-pro` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen-image-turbo` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-max` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 11 | 无 |
+| `alibaba/qwen-mt-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-omni` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 3 | 无 |
+| `alibaba/qwen-omni-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 4 | 无 |
+| `alibaba/qwen-reranker` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 3 | 无 |
+| `alibaba/qwen-tts` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-tts-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen-tts-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen-turbo` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-vl` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 5 | 无 |
+| `alibaba/qwen-vl-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-vl-max` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-vl-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwq` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/tongyi-embedding-vision` | 机构 Logo 回退 | `alibaba` | Alibaba Group | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `alibaba/tongyi-embedding-vision-flash` | 机构 Logo 回退 | `alibaba` | Alibaba Group | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `alibaba/wan` | 独立家族 Logo | `wan` | Wan | model（models/） | [families] 家族映射 | 4 | 无 |
+| `alibaba/z-image-turbo` | 机构 Logo 回退 | `alibaba` | Alibaba Group | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `allenai/molmo` | 机构 Logo 回退 | `allenai` | Ai2 | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `allenai/olmocr` | 机构 Logo 回退 | `allenai` | Ai2 | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `amazon/ergo` | 机构 Logo 回退 | `amazon` | Amazon | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `amazon/nova-lite` | 品牌 Logo 复用 | `nova` | Nova | model（models/） | [families] 家族映射 | 4 | 无 |
+| `amazon/nova-micro` | 品牌 Logo 复用 | `nova` | Nova | model（models/） | [families] 家族映射 | 2 | 无 |
+| `amazon/nova-premier` | 品牌 Logo 复用 | `nova` | Nova | model（models/） | [families] 家族映射 | 1 | 无 |
+| `amazon/nova-pro` | 品牌 Logo 复用 | `nova` | Nova | model（models/） | [families] 家族映射 | 2 | 无 |
+| `amazon/titan-embed` | 机构 Logo 回退 | `amazon` | Amazon | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `anthracite-org/magnum` | 机构 Logo 回退 | `anthracite-org` | Anthracite | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `anthropic/claude-fable` | 品牌 Logo 复用 | `claude` | Claude | model（models/） | [families] 家族映射 | 3 | 无 |
+| `anthropic/claude-haiku` | 品牌 Logo 复用 | `claude` | Claude | model（models/） | [families] 家族映射 | 5 | 无 |
+| `anthropic/claude-mythos` | 品牌 Logo 复用 | `claude` | Claude | model（models/） | [families] 家族映射 | 3 | 无 |
+| `anthropic/claude-opus` | 品牌 Logo 复用 | `claude` | Claude | model（models/） | [families] 家族映射 | 12 | 无 |
+| `anthropic/claude-sonnet` | 品牌 Logo 复用 | `claude` | Claude | model（models/） | [families] 家族映射 | 10 | 无 |
+| `apodex/apodex-mini` | 机构 Logo 回退 | `apodex` | Apodex | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `arcee-ai/trinity-large` | 机构 Logo 回退 | `arcee-ai` | Arcee AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `arcee-ai/trinity-mini` | 机构 Logo 回退 | `arcee-ai` | Arcee AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `arcee-ai/trinity-nano` | 机构 Logo 回退 | `arcee-ai` | Arcee AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `assemblyai/assemblyai-tts` | 机构 Logo 回退 | `assemblyai` | AssemblyAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `assemblyai/assemblyai-universal` | 机构 Logo 回退 | `assemblyai` | AssemblyAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `ath-maas/ovis-ocr` | 独立家族 Logo | `ovis` | Ovis | model（models/） | [families] 家族映射 | 1 | 无 |
+| `baai/bge` | 机构 Logo 回退 | `baai` | BAAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `baai/bge-base` | 机构 Logo 回退 | `baai` | BAAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baai/bge-large` | 机构 Logo 回退 | `baai` | BAAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baai/bge-reranker` | 机构 Logo 回退 | `baai` | BAAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `baai/bge-small` | 机构 Logo 回退 | `baai` | BAAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baichuan/baichuan-m` | 机构 Logo 回退 | `baichuan` | Baichuan AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baidu/cobuddy` | 机构 Logo 回退 | `baidu` | Baidu | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baidu/ernie` | 品牌 Logo 复用 | `ernie` | ERNIE / 文心 | model（models/） | [families] 家族映射 | 4 | 无 |
+| `baidu/ernie-light-dt` | 品牌 Logo 复用 | `ernie` | ERNIE / 文心 | model（models/） | [families] 家族映射 | 1 | 无 |
+| `baidu/unlimited-svg` | 机构 Logo 回退 | `baidu` | Baidu | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baseten/bison` | 机构 Logo 回退 | `baseten` | Baseten | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baseten/elephant` | 机构 Logo 回退 | `baseten` | Baseten | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baseten/groundhog` | 机构 Logo 回退 | `baseten` | Baseten | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baseten/joey` | 机构 Logo 回退 | `baseten` | Baseten | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `baseten/mammoth` | 机构 Logo 回退 | `baseten` | Baseten | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `black-forest-labs/flux-dev` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `black-forest-labs/flux-flex` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-klein` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `black-forest-labs/flux-kontext-dev` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-kontext-max` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-kontext-pro` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-max` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-pro` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-schnell` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `black-forest-labs/flux-video` | 机构 Logo 回退 | `black-forest-labs` | Black Forest Labs | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `bria/fibo` | 机构 Logo 回退 | `bria` | Bria AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `butler/cicero` | 机构 Logo 回退 | `butler` | Butler Compute | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/coze-turbo` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seed` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 6 | 2 个模型覆盖至 `doubao`×2（部分成员显示与家族有效 Logo 不同） |
+| `bytedance-seed/seed-code` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seed-embedding` | 品牌 Logo 复用 | `doubao` | Doubao | model（models/） | [models] 模型覆盖 | 1 | 1 个模型覆盖至 `doubao`×1 |
+| `bytedance-seed/seed-flash` | 品牌 Logo 复用 | `doubao` | Doubao | model（models/） | [models] 模型覆盖 | 1 | 1 个模型覆盖至 `doubao`×1 |
+| `bytedance-seed/seed-lite` | 品牌 Logo 复用 | `doubao` | Doubao | model（models/） | [models] 模型覆盖 | 2 | 2 个模型覆盖至 `doubao`×2 |
+| `bytedance-seed/seed-mini` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seed-oss` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seed-pro` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 2 | 1 个模型覆盖至 `doubao`×1（部分成员显示与家族有效 Logo 不同） |
+| `bytedance-seed/seed-translation` | 品牌 Logo 复用 | `doubao` | Doubao | model（models/） | [models] 模型覆盖 | 1 | 1 个模型覆盖至 `doubao`×1 |
+| `bytedance-seed/seed-tts` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seed-turbo` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 2 | 1 个模型覆盖至 `doubao`×1（部分成员显示与家族有效 Logo 不同） |
+| `bytedance-seed/seedance` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `bytedance-seed/seedance-flash` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `bytedance-seed/seedance-mini` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seedance-pro` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `bytedance-seed/seedream` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `bytedance-seed/seedream-flash` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seedream-lite` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/seedream-pro` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/stable-diffusion` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `bytedance-seed/ui-tars` | 机构 Logo 回退 | `bytedance-seed` | ByteDance Seed | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `canopylabs/orpheus` | 机构 Logo 回退 | `canopylabs` | Canopy Labs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `cartesia/sonic` | 机构 Logo 回退 | `cartesia` | Cartesia | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cloudflare/clef` | 机构 Logo 回退 | `cloudflare` | Cloudflare | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `cloudflare/clef-flash` | 机构 Logo 回退 | `cloudflare` | Cloudflare | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cognitivecomputations/dolphin` | 独立家族 Logo | `dolphin` | Dolphin | model（models/） | [families] 家族映射 | 1 | 无 |
+| `cohere/aya` | 品牌 Logo 复用 | `aya` | Aya | model（models/） | [families] 家族映射 | 2 | 无 |
+| `cohere/aya-tiny` | 品牌 Logo 复用 | `aya` | Aya | model（models/） | [families] 家族映射 | 4 | 无 |
+| `cohere/aya-vision` | 品牌 Logo 复用 | `aya` | Aya | model（models/） | [families] 家族映射 | 2 | 无 |
+| `cohere/cohere-embed` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `cohere/cohere-embed-fast` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cohere/cohere-embed-light` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `cohere/cohere-embed-pro` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cohere/cohere-rerank` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `cohere/cohere-rerank-fast` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `cohere/cohere-rerank-pro` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `cohere/cohere-transcribe` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `cohere/cohere-transcribe-nano` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cohere/command-a` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 5 | 无 |
+| `cohere/command-a-plus` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cohere/command-r` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `cohere/command-r-plus` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cohere/north-mini` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `cohere/north-small` | 机构 Logo 回退 | `cohere` | Cohere | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `deepgram/aura` | 机构 Logo 回退 | `deepgram` | Deepgram | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `deepgram/deepgram-flux` | 机构 Logo 回退 | `deepgram` | Deepgram | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `deepgram/deepgram-flux-transcribe` | 机构 Logo 回退 | `deepgram` | Deepgram | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `deepgram/deepgram-nova` | 机构 Logo 回退 | `deepgram` | Deepgram | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `deepreinforce/ornith` | 独立家族 Logo | `ornith` | Ornith | model（models/） | [families] 家族映射 | 6 | 无 |
+| `deepseek/deepseek` | 机构 Logo 回退 | `deepseek` | DeepSeek | organization（organizations/） | [labs] 机构映射 | 10 | 无 |
+| `deepseek/deepseek-flash` | 机构 Logo 回退 | `deepseek` | DeepSeek | organization（organizations/） | [labs] 机构映射 | 7 | 无 |
+| `deepseek/deepseek-ocr` | 机构 Logo 回退 | `deepseek` | DeepSeek | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `deepseek/deepseek-pro` | 机构 Logo 回退 | `deepseek` | DeepSeek | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `deepseek/deepseek-r` | 机构 Logo 回退 | `deepseek` | DeepSeek | organization（organizations/） | [labs] 机构映射 | 5 | 无 |
+| `elevenlabs/elevenlabs` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `elevenlabs/elevenlabs-flash` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `elevenlabs/elevenlabs-multilingual` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `elevenlabs/elevenlabs-turbo` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `elevenlabs/scribe` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `elorian-labs/glimpse` | 机构 Logo 回退 | `elorian-labs` | Elorian Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `essentialai/rnj` | 机构 Logo 回退 | `essentialai` | Essential AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `fireworks/ember` | 机构 Logo 回退 | `fireworks` | Fireworks AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `fish-audio/fish-drama` | 机构 Logo 回退 | `fish-audio` | Fish Audio | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `fish-audio/fish-s` | 机构 Logo 回退 | `fish-audio` | Fish Audio | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `fish-audio/fish-s-pro` | 机构 Logo 回退 | `fish-audio` | Fish Audio | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `fish-audio/fish-transcribe` | 机构 Logo 回退 | `fish-audio` | Fish Audio | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `fish-audio/fish-transcribe-pro` | 机构 Logo 回退 | `fish-audio` | Fish Audio | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `gnani/evon` | 机构 Logo 回退 | `gnani` | Gnani.ai | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `google/chirp` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `google/gemini` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 5 | 无 |
+| `google/gemini-computer-use` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemini-decision` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 2 | 无 |
+| `google/gemini-deep-research` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemini-deep-research-max` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemini-embedding` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 3 | 无 |
+| `google/gemini-flash` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 9 | 无 |
+| `google/gemini-flash-lite` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 8 | 无 |
+| `google/gemini-live` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 6 | 无 |
+| `google/gemini-live-duplex` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemini-live-translate` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 2 | 无 |
+| `google/gemini-omni-flash` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 3 | 无 |
+| `google/gemini-pro` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 5 | 无 |
+| `google/gemini-robotics-er` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 2 | 无 |
+| `google/gemini-robotics-er-live` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemini-transcribe` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 4 | 无 |
+| `google/gemini-tts-flash` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 3 | 无 |
+| `google/gemini-tts-flash-lite` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemini-tts-pro` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemma` | 品牌 Logo 复用 | `gemma` | Gemma | model（models/） | [families] 家族映射 | 12 | 无 |
+| `google/gemma-diffusion` | 品牌 Logo 复用 | `gemma` | Gemma | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/gemma-embedding` | 品牌 Logo 复用 | `gemma` | Gemma | model（models/） | [families] 家族映射 | 2 | 无 |
+| `google/genie` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `google/google-text-embedding` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `google/lyria` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `google/lyria-clip` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `google/lyria-pro` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `google/lyria-realtime` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `google/nano-banana` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 5 | 无 |
+| `google/nano-banana-lite` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 1 | 无 |
+| `google/nano-banana-pro` | 品牌 Logo 复用 | `gemini` | Gemini | model（models/） | [families] 家族映射 | 2 | 无 |
+| `google/veo` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `google/veo-lite` | 机构 Logo 回退 | `google` | Google | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `gryphe/mythomax` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `hexgrad/kokoro` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `heygen/heygen-avatar` | 机构 Logo 回退 | `heygen` | HeyGen | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `heygen/heygen-video` | 机构 Logo 回退 | `heygen` | HeyGen | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `heygen/heygen-voice` | 机构 Logo 回退 | `heygen` | HeyGen | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `heygen/heygen-voice-turbo` | 机构 Logo 回退 | `heygen` | HeyGen | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `huawei/pangu-flash` | 机构 Logo 回退 | `huawei` | Huawei | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `huawei/pangu-pro` | 机构 Logo 回退 | `huawei` | Huawei | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `ibm/granite` | 机构 Logo 回退 | `ibm` | IBM | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `ibm/granite-embedding` | 机构 Logo 回退 | `ibm` | IBM | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `ibm/granite-micro` | 机构 Logo 回退 | `ibm` | IBM | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `ibm/granite-small` | 机构 Logo 回退 | `ibm` | IBM | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inception/mercury` | 机构 Logo 回退 | `inception` | Inception Labs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `inception/mercury-decide` | 机构 Logo 回退 | `inception` | Inception Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inception/mercury-edit` | 机构 Logo 回退 | `inception` | Inception Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inclusionai/ling-air` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 1 | 无 |
+| `inclusionai/ling-flash` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 8 | 无 |
+| `inclusionai/ling-tiny` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 1 | 无 |
+| `inclusionai/lingsante` | 机构 Logo 回退 | `inclusionai` | inclusionAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inclusionai/ming-image` | 机构 Logo 回退 | `inclusionai` | inclusionAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `inclusionai/ring` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 1 | 无 |
+| `inference-net/schematron-small` | 机构 Logo 回退 | `inference-net` | Inference.net | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inference-net/schematron-turbo` | 机构 Logo 回退 | `inference-net` | Inference.net | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `intfloat/e5-base` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `intfloat/e5-large` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `intfloat/e5-multilingual` | 真正缺失 | — | — | — | —（未解析到） | 2 | 无 |
+| `inworld/inworld-stt` | 机构 Logo 回退 | `inworld` | Inworld | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inworld/inworld-tts` | 机构 Logo 回退 | `inworld` | Inworld | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inworld/inworld-tts-flash` | 机构 Logo 回退 | `inworld` | Inworld | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inworld/inworld-tts-max` | 机构 Logo 回退 | `inworld` | Inworld | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `inworld/inworld-tts-mini` | 机构 Logo 回退 | `inworld` | Inworld | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `jaredpalmer/kev` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `k2-fsa/omnivoice` | 机构 Logo 回退 | `k2-fsa` | k2-fsa | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `krea/krea` | 机构 Logo 回退 | `krea` | Krea | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `krea/krea-large` | 机构 Logo 回退 | `krea` | Krea | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `krea/krea-medium` | 机构 Logo 回退 | `krea` | Krea | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `krea/krea-medium-turbo` | 机构 Logo 回退 | `krea` | Krea | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `kuaishou/kling` | 品牌 Logo 复用 | `klingai` | Kling AI | model（models/） | [families] 家族映射 | 5 | 无 |
+| `kuaishou/kling-flash` | 品牌 Logo 复用 | `klingai` | Kling AI | model（models/） | [families] 家族映射 | 1 | 无 |
+| `kuaishou/kling-image` | 品牌 Logo 复用 | `klingai` | Kling AI | model（models/） | [families] 家族映射 | 3 | 无 |
+| `kuaishou/kling-image-omni` | 品牌 Logo 复用 | `klingai` | Kling AI | model（models/） | [families] 家族映射 | 2 | 无 |
+| `kuaishou/kling-omni` | 品牌 Logo 复用 | `klingai` | Kling AI | model（models/） | [families] 家族映射 | 2 | 无 |
+| `kuaishou/kling-turbo` | 品牌 Logo 复用 | `klingai` | Kling AI | model（models/） | [families] 家族映射 | 2 | 无 |
+| `langchain/raven` | 机构 Logo 回退 | `langchain` | LangChain | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `leonardo/lucid` | 机构 Logo 回退 | `leonardo` | Leonardo.Ai | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `leonardo/phoenix` | 机构 Logo 回退 | `leonardo` | Leonardo.Ai | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `levanto/levanto-sage` | 机构 Logo 回退 | `levanto` | Levanto Labs | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `lightonai/lightonocr` | 独立家族 Logo | `lightonocr` | LightOnOCR | model（models/） | [families] 家族映射 | 3 | 无 |
+| `lightricks/ltx` | 机构 Logo 回退 | `lightricks` | Lightricks | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `liquid/lfm` | 机构 Logo 回退 | `liquid` | Liquid AI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `liquid/lfm-embedding` | 机构 Logo 回退 | `liquid` | Liquid AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `liquid/liquid-decision` | 机构 Logo 回退 | `liquid` | Liquid AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `literal-labs/whittle` | 机构 Logo 回退 | `literal-labs` | Literal Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `luma/ray` | 机构 Logo 回退 | `luma` | Luma AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `lykon/dreamshaper` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `magicpath/juice` | 机构 Logo 回退 | `magicpath` | MagicPath | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mancer/weaver` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `meituan/longcat` | 品牌 Logo 复用 | `longcat` | LongCat | model（models/） | [families] 家族映射 | 3 | 无 |
+| `meituan/longcat-flash` | 品牌 Logo 复用 | `longcat` | LongCat | model（models/） | [families] 家族映射 | 1 | 无 |
+| `meragpt/decider` | 机构 Logo 回退 | `meragpt` | meraGPT | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `meragpt/restyler` | 机构 Logo 回退 | `meragpt` | meraGPT | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `meta/llama` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 11 | 无 |
+| `meta/llama-guard` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `meta/llama-prompt-guard` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `meta/muse-ember` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `meta/muse-glimmer` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `meta/muse-image` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `meta/muse-realtime` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `meta/muse-spark` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `meta/muse-transcribe` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `meta/muse-video` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `meta/muse-wonder` | 机构 Logo 回退 | `meta` | Meta | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `microsoft/harrier-oss` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `microsoft/mai-code` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `microsoft/mai-code-flash` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `microsoft/mai-image` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `microsoft/mai-image-flash` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `microsoft/mai-image-pro` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `microsoft/mai-thinking` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `microsoft/mai-transcribe` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `microsoft/mai-voice` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `microsoft/mai-voice-flash` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `microsoft/microsoft-decision` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `microsoft/phi` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `microsoft/phi-mini` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `microsoft/wizardlm` | 机构 Logo 回退 | `microsoft` | Microsoft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mindlab/macaron-tall` | 机构 Logo 回退 | `mindlab` | Mind Lab | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mindlab/macaron-venti` | 机构 Logo 回退 | `mindlab` | Mind Lab | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `minimax/hailuo` | 独立家族 Logo | `hailuo` | Hailuo | model（models/） | [families] 家族映射 | 3 | 无 |
+| `minimax/minimax` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `minimax/minimax-asr` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `minimax/minimax-h` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `minimax/minimax-h-image` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `minimax/minimax-h-lite` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `minimax/minimax-h-max` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `minimax/minimax-image` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `minimax/minimax-m` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 11 | 无 |
+| `minimax/minimax-m-flash` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `minimax/minimax-speech` | 机构 Logo 回退 | `minimax` | MiniMax | organization（organizations/） | [labs] 机构映射 | 6 | 无 |
+| `mistral/codestral` | 独立家族 Logo | `codestral` | Codestral | model（models/） | [families] 家族映射 | 3 | 无 |
+| `mistral/codestral-embed` | 独立家族 Logo | `codestral-embed` | Codestral Embed | model（models/） | [families] 家族映射 | 1 | 无 |
+| `mistral/devstral` | 品牌 Logo 复用 | `devstral-2` | Devstral 2 | model（models/） | [models] 模型覆盖 | 1 | 1 个模型覆盖至 `devstral-2`×1 |
+| `mistral/devstral-medium` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 2 | 1 个模型覆盖至 `devstral-2`×1（部分成员显示与家族有效 Logo 不同） |
+| `mistral/devstral-small` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `mistral/magistral-medium` | 独立家族 Logo | `magistral-medium` | Magistral Medium | model（models/） | [families] 家族映射 | 1 | 无 |
+| `mistral/magistral-small` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `mistral/ministral` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 9 | 2 个模型覆盖至 `ministral-3-3b`×2（部分成员显示与家族有效 Logo 不同） |
+| `mistral/mistral` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 2 | 1 个模型覆盖至 `mistral-7b`×1（部分成员显示与家族有效 Logo 不同） |
+| `mistral/mistral-embed` | 独立家族 Logo | `mistral-embed` | Mistral Embed | model（models/） | [families] 家族映射 | 1 | 无 |
+| `mistral/mistral-flash` | 独立家族 Logo | `mistral-flash` | Mistral 5 Flash | model（models/） | [families] 家族映射 | 1 | 无 |
+| `mistral/mistral-large` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 7 | 4 个模型覆盖至 `mistral-large-3`×1、`mistral-large-4`×3（部分成员显示与家族有效 Logo 不同） |
+| `mistral/mistral-medium` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 6 | 2 个模型覆盖至 `mistral-medium-3`×2（部分成员显示与家族有效 Logo 不同） |
+| `mistral/mistral-moderation` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mistral/mistral-nano` | 独立家族 Logo | `mistral-nano` | Mistral 5 Nano | model（models/） | [families] 家族映射 | 1 | 无 |
+| `mistral/mistral-nemo` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mistral/mistral-ocr` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 3 | 1 个模型覆盖至 `mistral-ocr-4-1`×1（部分成员显示与家族有效 Logo 不同） |
+| `mistral/mistral-small` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 7 | 2 个模型覆盖至 `mistral-small-4`×2（部分成员显示与家族有效 Logo 不同） |
+| `mistral/mixtral` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `mistral/pixtral` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mistral/pixtral-large` | 独立家族 Logo | `pixtral-large` | Pixtral Large | model（models/） | [families] 家族映射 | 2 | 无 |
+| `mistral/voxtral-mini` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mistral/voxtral-small` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `mistral/voxtral-transcribe` | 机构 Logo 回退 | `mistral` | Mistral AI | organization（organizations/） | [labs] 机构映射 | 8 | 无 |
+| `mistral/voxtral-tts` | 独立家族 Logo | `voxtral-tts` | Voxtral TTS | model（models/） | [families] 家族映射 | 3 | 无 |
+| `mixedbread/mxbai-embed` | 机构 Logo 回退 | `mixedbread` | Mixedbread | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `mixedbread/toast` | 机构 Logo 回退 | `mixedbread` | Mixedbread | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `moondream/moondream` | 独立家族 Logo | `moondream` | Moondream | model（models/） | [families] 家族映射 | 1 | 无 |
+| `moonshotai/kimi` | 品牌 Logo 复用 | `kimi` | Kimi | model（models/） | [families] 家族映射 | 9 | 无 |
+| `moonshotai/kimi-code` | 品牌 Logo 复用 | `kimi` | Kimi | model（models/） | [families] 家族映射 | 2 | 无 |
+| `moonshotai/kimi-flash` | 品牌 Logo 复用 | `kimi` | Kimi | model（models/） | [families] 家族映射 | 1 | 无 |
+| `moonshotai/kimi-pro` | 品牌 Logo 复用 | `kimi` | Kimi | model（models/） | [families] 家族映射 | 2 | 无 |
+| `morph/morph-fast` | 机构 Logo 回退 | `morph` | Morph | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `morph/morph-large` | 机构 Logo 回退 | `morph` | Morph | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `morph/morph-prism` | 机构 Logo 回退 | `morph` | Morph | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `morph/morph-reflex` | 机构 Logo 回退 | `morph` | Morph | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `motif-technologies/motif` | 机构 Logo 回退 | `motif-technologies` | Motif Technologies | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nace-ai/drex` | 机构 Logo 回退 | `nace-ai` | Nace AI | organization（organizations/） | [labs] 机构映射 | 6 | 无 |
+| `nex-agi/nex-n-pro` | 机构 Logo 回退 | `nex-agi` | Nex AGI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nomic-ai/nomic-embed` | 机构 Logo 回退 | `nomic-ai` | Nomic | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `nousresearch/hermes` | 机构 Logo 回退 | `nousresearch` | Nous Research | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `nvidia/nemotron` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `nvidia/nemotron-asr` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `nvidia/nemotron-bolt` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nvidia/nemotron-cascade` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nvidia/nemotron-decision` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nvidia/nemotron-embed` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 6 | 无 |
+| `nvidia/nemotron-lightning` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nvidia/nemotron-mini` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nvidia/nemotron-nano` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `nvidia/nemotron-rerank` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `nvidia/nemotron-safety` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `nvidia/nemotron-super` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 5 | 无 |
+| `nvidia/nemotron-ultra` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `nvidia/nemotron-voice` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `nvidia/parakeet` | 机构 Logo 回退 | `nvidia` | NVIDIA | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/gpt` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 21 | 无 |
+| `openai/gpt-astra` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 7 | 无 |
+| `openai/gpt-audio` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/gpt-audio-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/gpt-codex` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 5 | 无 |
+| `openai/gpt-codex-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/gpt-codex-spark` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/gpt-image` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 9 | 无 |
+| `openai/gpt-image-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/gpt-live` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `openai/gpt-luna` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `openai/gpt-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `openai/gpt-nano` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `openai/gpt-oss` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/gpt-oss-safeguard` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/gpt-pro` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `openai/gpt-realtime` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `openai/gpt-realtime-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/gpt-realtime-translate` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/gpt-sol` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 6 | 无 |
+| `openai/gpt-terra` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `openai/gpt-transcribe` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `openai/gpt-transcribe-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/gpt-tts` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/gpt-tts-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/o` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/o-deep-research` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/o-deep-research-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/o-mini` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/o-pro` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `openai/omni-moderation` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `openai/text-embedding` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `openai/whisper` | 机构 Logo 回退 | `openai` | OpenAI | organization（organizations/） | [labs] 机构映射 | 5 | 无 |
+| `openbmb/minicpm` | 品牌 Logo 复用 | `minicpm` | MiniCPM | model（models/） | [families] 家族映射 | 2 | 无 |
+| `openbmb/minicpm-v` | 品牌 Logo 复用 | `minicpm` | MiniCPM | model（models/） | [families] 家族映射 | 2 | 无 |
+| `opendatalab/mineru` | 独立家族 Logo | `mineru` | MinerU | model（models/） | [families] 家族映射 | 1 | 无 |
+| `ovh/olala-mini` | 机构 Logo 回退 | `ovh` | OVHcloud | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `paddlepaddle/paddleocr` | 独立家族 Logo | `paddleocr` | PaddleOCR | model（models/） | [families] 家族映射 | 2 | 无 |
+| `paperinstruments/ultramarine` | 机构 Logo 回退 | `paperinstruments` | Paper Instruments | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `particle-ai/particle` | 机构 Logo 回退 | `particle-ai` | Particle AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `perceptron/perceptron-mk` | 机构 Logo 回退 | `perceptron` | Perceptron | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `perplexity/pplx-decider` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `perplexity/pplx-decider-flash` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `perplexity/pplx-embed` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `perplexity/pplx-embed-context` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `perplexity/sonar` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `perplexity/sonar-deep-research` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `perplexity/sonar-pro` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `perplexity/sonar-reasoning-pro` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `pfnet/plamo-embedding` | 独立家族 Logo | `plamo` | PLaMo | model（models/） | [families] 家族映射 | 1 | 无 |
+| `phocinae/phocinae-largha` | 机构 Logo 回退 | `phocinae` | Phocinae | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `pipecat-ai/phonellm-mini` | 机构 Logo 回退 | `pipecat-ai` | Pipecat | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `pixilabai/blink` | 机构 Logo 回退 | `pixilabai` | Pixilab AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `poolside/laguna-m` | 机构 Logo 回退 | `poolside` | Poolside | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `poolside/laguna-s` | 机构 Logo 回退 | `poolside` | Poolside | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `poolside/laguna-xs` | 机构 Logo 回退 | `poolside` | Poolside | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `prime-intellect/intellect` | 机构 Logo 回退 | `prime-intellect` | Prime Intellect | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `pruna/p-image-edit` | 机构 Logo 回退 | `pruna` | Pruna AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `pruna/p-image-ideogram` | 机构 Logo 回退 | `pruna` | Pruna AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `quiverai/arrow` | 机构 Logo 回退 | `quiverai` | QuiverAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `radixark/daisyrose` | 机构 Logo 回退 | `radixark` | RadixArk | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `recraft/recraft` | 机构 Logo 回退 | `recraft` | Recraft | organization（organizations/） | [labs] 机构映射 | 12 | 无 |
+| `recraft/recraft-creative-upscale` | 机构 Logo 回退 | `recraft` | Recraft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `recraft/recraft-crisp-upscale` | 机构 Logo 回退 | `recraft` | Recraft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `recraft/recraft-flash` | 机构 Logo 回退 | `recraft` | Recraft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `recraft/recraft-pro` | 机构 Logo 回退 | `recraft` | Recraft | organization（organizations/） | [labs] 机构映射 | 8 | 无 |
+| `recraft/recraft-remove-background` | 机构 Logo 回退 | `recraft` | Recraft | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `recursive/flint` | 机构 Logo 回退 | `recursive` | Recursive | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `reflection/beam` | 机构 Logo 回退 | `reflection` | Reflection | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `rekaai/reka` | 机构 Logo 回退 | `rekaai` | Reka AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `relace/relace-apply` | 机构 Logo 回退 | `relace` | Relace | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `relace/relace-search` | 机构 Logo 回退 | `relace` | Relace | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `resemble-ai/chatterbox` | 机构 Logo 回退 | `resemble-ai` | Resemble AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `resemble-ai/chatterbox-multilingual` | 机构 Logo 回退 | `resemble-ai` | Resemble AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `resemble-ai/chatterbox-turbo` | 机构 Logo 回退 | `resemble-ai` | Resemble AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `respan/span` | 机构 Logo 回退 | `respan` | Respan | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `runway/runway-aleph` | 机构 Logo 回退 | `runway` | Runway | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `runway/runway-gen` | 机构 Logo 回退 | `runway` | Runway | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `sakana/fugu` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `sakana/fugu-max` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `sakana/fugu-ultra` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `sakana/sakana-namazu` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `sao10k/euryale` | 真正缺失 | — | — | — | —（未解析到） | 2 | 无 |
+| `sao10k/lunaris` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `sarvam/sarvam` | 机构 Logo 回退 | `sarvam` | Sarvam AI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `sarvam/sarvam-prism` | 机构 Logo 回退 | `sarvam` | Sarvam AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `sdaia/allam` | 机构 Logo 回退 | `sdaia` | Saudi Data & AI Authority | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `sensenova/sensenova-flash` | 品牌 Logo 复用 | `sensenova` | SenseNova | model（models/） | [families] 家族映射 | 1 | 无 |
+| `sentence-transformers/clip` | 机构 Logo 回退 | `sentence-transformers` | Sentence Transformers | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `sentence-transformers/minilm` | 机构 Logo 回退 | `sentence-transformers` | Sentence Transformers | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `sentence-transformers/mpnet` | 机构 Logo 回退 | `sentence-transformers` | Sentence Transformers | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `sesame/csm` | 机构 Logo 回退 | `sesame` | Sesame | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `shibing624/text2vec` | 独立家族 Logo | `text2vec` | text2vec | model（models/） | [families] 家族映射 | 1 | 无 |
+| `sourceful/riverflow-fast` | 品牌 Logo 复用 | `riverflow` | Riverflow | model（models/） | [families] 家族映射 | 2 | 无 |
+| `sourceful/riverflow-pro` | 品牌 Logo 复用 | `riverflow` | Riverflow | model（models/） | [families] 家族映射 | 4 | 无 |
+| `stabilityai/stable-diffusion` | 机构 Logo 回退 | `stabilityai` | Stability AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `stepfun/step` | 机构 Logo 回退 | `stepfun` | StepFun AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `stepfun/step-audio` | 机构 Logo 回退 | `stepfun` | StepFun AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `stepfun/step-flash` | 机构 Logo 回退 | `stepfun` | StepFun AI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `stepfun/step-vision` | 机构 Logo 回退 | `stepfun` | StepFun AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `subquadratic/subq-savant` | 机构 Logo 回退 | `subquadratic` | Subquadratic | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `subquadratic/subq-snap` | 机构 Logo 回退 | `subquadratic` | Subquadratic | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `substrate-ai/orion-plus` | 品牌 Logo 复用 | `orion-llms` | Orion LLMs | model（models/） | [families] 家族映射 | 2 | 无 |
+| `substrate-ai/orion-pro` | 品牌 Logo 复用 | `orion-llms` | Orion LLMs | model（models/） | [families] 家族映射 | 1 | 无 |
+| `surogate/rune` | 机构 Logo 回退 | `surogate` | Surogate | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `swiss-ai/apertus` | 独立家族 Logo | `apertus` | Apertus | model（models/） | [families] 家族映射 | 4 | 无 |
+| `tbc/mischief` | 机构 Logo 回退 | `tbc` | The Biological Computing Co. | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `tencent/hy` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 4 | 无 |
+| `tencent/hy-flash` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 2 | 无 |
+| `tencent/hy-image` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 1 | 无 |
+| `tencent/hy-mt` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 6 | 无 |
+| `tencent/kinfra-embedding` | 机构 Logo 回退 | `tencent` | Tencent | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `tether/visionpsy` | 品牌 Logo 复用 | `qvac` | QVAC | model（models/） | [families] 家族映射 | 1 | 无 |
+| `thedrummer/cydonia` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `thedrummer/skyfall` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `thedrummer/unslopnemo` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `thenlper/gte` | 机构 Logo 回退 | `damo` | Alibaba DAMO Academy | organization（organizations/） | [families] 家族映射 | 2 | 无 |
+| `thinkingmachines/inkling` | 机构 Logo 回退 | `thinkingmachines` | Thinking Machines Lab | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `thinkingmachines/inkling-mini` | 机构 Logo 回退 | `thinkingmachines` | Thinking Machines Lab | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `thinkingmachines/inkling-mini-base` | 机构 Logo 回退 | `thinkingmachines` | Thinking Machines Lab | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `thinkingmachines/inkling-small` | 机构 Logo 回退 | `thinkingmachines` | Thinking Machines Lab | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `tngtech/chimera` | 机构 Logo 回退 | `tngtech` | TNG Technology Consulting GmbH | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `trendyol/asure` | 机构 Logo 回退 | `trendyol` | Trendyol | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `turion/turion-extract` | 机构 Logo 回退 | `turion` | Turion AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `turion/turion-jev` | 机构 Logo 回退 | `turion` | Turion AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `typesafe/jev` | 机构 Logo 回退 | `typesafe` | TypeSafe AI | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
+| `unbiased/pareto` | 机构 Logo 回退 | `unbiased` | Unbiased AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `undi95/remm` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `upstage/solar` | 机构 Logo 回退 | `upstage` | Upstage | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `upstage/solar-mini` | 机构 Logo 回退 | `upstage` | Upstage | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `upstage/solar-pro` | 机构 Logo 回退 | `upstage` | Upstage | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `vispark/vispark-vision-large` | 机构 Logo 回退 | `vispark` | Vispark | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `vispark/vispark-vision-medium` | 机构 Logo 回退 | `vispark` | Vispark | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `vispark/vispark-vision-small` | 机构 Logo 回退 | `vispark` | Vispark | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `vivgrid/viv` | 机构 Logo 回退 | `vivgrid` | Vivgrid | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `vllm-sr/d3` | 机构 Logo 回退 | `vllm-sr` | vLLM Semantic Router | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `vllm-sr/d3-flash` | 机构 Logo 回退 | `vllm-sr` | vLLM Semantic Router | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `vllm-sr/d3-mini` | 机构 Logo 回退 | `vllm-sr` | vLLM Semantic Router | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `voyageai/voyage` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `voyageai/voyage-code` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `voyageai/voyage-large` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `voyageai/voyage-lite` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `voyageai/voyage-multimodal` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `voyageai/voyage-rerank` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `voyageai/voyage-rerank-lite` | 机构 Logo 回退 | `voyageai` | Voyage AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `whereisai/uae` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `writer/palmyra` | 机构 Logo 回退 | `writer` | WRITER | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `writer/palmyra-vision` | 机构 Logo 回退 | `writer` | WRITER | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `xai/grok` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 11 | 无 |
+| `xai/grok-build` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xai/grok-code` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xai/grok-imagine-image` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 3 | 无 |
+| `xai/grok-imagine-video` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 2 | 无 |
+| `xai/grok-imagine-video-lite` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xai/grok-transcribe` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xai/grok-tts` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xai/grok-voice` | 品牌 Logo 复用 | `grok` | Grok | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xiaofengalg/mechvl` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
+| `xiaomi/mimo` | 品牌 Logo 复用 | `mimo` | Xiaomi MiMo | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xiaomi/mimo-asr` | 品牌 Logo 复用 | `mimo` | Xiaomi MiMo | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xiaomi/mimo-flash` | 品牌 Logo 复用 | `mimo` | Xiaomi MiMo | model（models/） | [families] 家族映射 | 3 | 无 |
+| `xiaomi/mimo-omni` | 品牌 Logo 复用 | `mimo` | Xiaomi MiMo | model（models/） | [families] 家族映射 | 1 | 无 |
+| `xiaomi/mimo-pro` | 品牌 Logo 复用 | `mimo` | Xiaomi MiMo | model（models/） | [families] 家族映射 | 6 | 无 |
+| `xiaomi/mimo-tts` | 品牌 Logo 复用 | `mimo` | Xiaomi MiMo | model（models/） | [families] 家族映射 | 4 | 无 |
+| `xiaomi/xiaomi-ocr` | 机构 Logo 回退 | `xiaomi` | Xiaomi | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/autoglm` | 独立家族 Logo | `autoglm` | AutoGLM | model（models/） | [families] 家族映射 | 1 | 无 |
+| `zhipuai/cogvideox` | 独立家族 Logo | `cogvideo` | CogVideoX | model（models/） | [families] 家族映射 | 1 | 无 |
+| `zhipuai/cogview` | 独立家族 Logo | `cogview` | CogView | model（models/） | [families] 家族映射 | 1 | 无 |
+| `zhipuai/glm` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 9 | 无 |
+| `zhipuai/glm-air` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glm-asr` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glm-embedding` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
+| `zhipuai/glm-flash` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 5 | 无 |
+| `zhipuai/glm-flash-legal` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glm-image` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glm-ocr` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glm-tts` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glm-turbo` | 机构 Logo 回退 | `zhipuai` | Z.ai (智谱) | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `zhipuai/glmv` | 品牌 Logo 复用 | `glm-v` | GLM-V | model（models/） | [families] 家族映射 | 2 | 无 |
+| `zhipuai/glmv-flash` | 品牌 Logo 复用 | `glm-v` | GLM-V | model（models/） | [families] 家族映射 | 1 | 无 |
+| `zhipuai/glmv-turbo` | 品牌 Logo 复用 | `glm-v` | GLM-V | model（models/） | [families] 家族映射 | 1 | 无 |
 
 ## 来源快照和限制
 
@@ -84,9 +645,9 @@
 
 ## 缺失与复核方向
 
-机构和家族按下方同名机构章节查阅官网、已查来源与逐项原因。机构缺图应复查品牌包和授权，家族应优先核查模型卡、发布页的独立标志。模型展示缺失继承对应机构及家族的缺口，完整版本 ID 见 logos.json 的 missing.models 或 Explorer 的“只看缺失”。
+机构和真正缺失家族按下方同名机构章节查阅官网、已查来源与逐项原因。机构缺图应复查品牌包和授权；真正缺失家族指家族映射、统一模型覆盖与机构回退均无可用 Logo 的家族。品牌复用与机构回退是正常覆盖方式，不是资源收集失败。模型展示缺失另见 logos.json 的 missing.models 或 Explorer 的“只看缺失”（含无 family 模型的缺口）。
 
-### 模型研发机构
+### 模型研发机构缺失
 
 - `cognitivecomputations` · [官网](https://huggingface.co/cognitivecomputations) · [核查依据](#audit-cognitivecomputations)
 - `gryphe` · [官网](https://huggingface.co/Gryphe) · [核查依据](#audit-gryphe)
@@ -104,408 +665,26 @@
 - `whereisai` · [官网](https://huggingface.co/WhereIsAI) · [核查依据](#audit-whereisai)
 - `xiaofengalg` · [官网](https://huggingface.co/XiaofengAlg) · [核查依据](#audit-xiaofengalg)
 
-### 家族独立标识
+### 真正缺失的模型家族
 
-- `abacusai/dracarys` · [官网](https://abacus.ai/) · [核查依据](#audit-abacusai)
-- `abacusai/smaug-flash` · [官网](https://abacus.ai/) · [核查依据](#audit-abacusai)
-- `affine/affine` · [官网](https://affine.io/) · [核查依据](#audit-affine)
-- `ai21/jamba-large` · [官网](https://www.ai21.com/) · [核查依据](#audit-ai21)
-- `ai21/jamba-mini` · [官网](https://www.ai21.com/) · [核查依据](#audit-ai21)
-- `aion-labs/aion` · [官网](https://www.aionlabs.ai/) · [核查依据](#audit-aion-labs)
-- `aion-labs/aion-mini` · [官网](https://www.aionlabs.ai/) · [核查依据](#audit-aion-labs)
-- `aion-labs/aion-rp` · [官网](https://www.aionlabs.ai/) · [核查依据](#audit-aion-labs)
-- `aisingapore/sea-lion` · [官网](https://aisingapore.org/) · [核查依据](#audit-aisingapore)
-- `aleph-alpha/kolibri` · [官网](https://aleph-alpha.com/) · [核查依据](#audit-aleph-alpha)
-- `alibaba/gte` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `alibaba/tongyi-embedding-vision` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `alibaba/tongyi-embedding-vision-flash` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `alibaba/z-image-turbo` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `allenai/molmo` · [官网](https://allenai.org/) · [核查依据](#audit-allenai)
-- `allenai/olmocr` · [官网](https://allenai.org/) · [核查依据](#audit-allenai)
-- `amazon/ergo` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `amazon/titan-embed` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `anthracite-org/magnum` · [官网](https://huggingface.co/anthracite-org) · [核查依据](#audit-anthracite-org)
-- `apodex/apodex-mini` · [官网](https://www.apodex.com/) · [核查依据](#audit-apodex)
-- `arcee-ai/trinity-large` · [官网](https://www.arcee.ai/) · [核查依据](#audit-arcee-ai)
-- `arcee-ai/trinity-mini` · [官网](https://www.arcee.ai/) · [核查依据](#audit-arcee-ai)
-- `arcee-ai/trinity-nano` · [官网](https://www.arcee.ai/) · [核查依据](#audit-arcee-ai)
-- `assemblyai/assemblyai-tts` · [官网](https://www.assemblyai.com/) · [核查依据](#audit-assemblyai)
-- `assemblyai/assemblyai-universal` · [官网](https://www.assemblyai.com/) · [核查依据](#audit-assemblyai)
-- `baai/bge` · [官网](https://www.baai.ac.cn/) · [核查依据](#audit-baai)
-- `baai/bge-base` · [官网](https://www.baai.ac.cn/) · [核查依据](#audit-baai)
-- `baai/bge-large` · [官网](https://www.baai.ac.cn/) · [核查依据](#audit-baai)
-- `baai/bge-reranker` · [官网](https://www.baai.ac.cn/) · [核查依据](#audit-baai)
-- `baai/bge-small` · [官网](https://www.baai.ac.cn/) · [核查依据](#audit-baai)
-- `baichuan/baichuan-m` · [官网](https://www.baichuan-ai.com/) · [核查依据](#audit-baichuan)
-- `baidu/cobuddy` · [官网](https://www.baidu.com/) · [核查依据](#audit-baidu)
-- `baidu/unlimited-svg` · [官网](https://www.baidu.com/) · [核查依据](#audit-baidu)
-- `baseten/bison` · [官网](https://labs.baseten.co/) · [核查依据](#audit-baseten)
-- `baseten/elephant` · [官网](https://labs.baseten.co/) · [核查依据](#audit-baseten)
-- `baseten/groundhog` · [官网](https://labs.baseten.co/) · [核查依据](#audit-baseten)
-- `baseten/joey` · [官网](https://labs.baseten.co/) · [核查依据](#audit-baseten)
-- `baseten/mammoth` · [官网](https://labs.baseten.co/) · [核查依据](#audit-baseten)
-- `black-forest-labs/flux` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-dev` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-flex` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-klein` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-kontext-dev` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-kontext-max` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-kontext-pro` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-max` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-pro` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-schnell` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `black-forest-labs/flux-video` · [官网](https://bfl.ai/) · [核查依据](#audit-black-forest-labs)
-- `bria/fibo` · [官网](https://bria.ai/) · [核查依据](#audit-bria)
-- `butler/cicero` · [官网](https://butlercompute.com/) · [核查依据](#audit-butler)
-- `bytedance-seed/coze-turbo` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-code` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-embedding` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-flash` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-lite` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-mini` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-oss` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-pro` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-translation` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-tts` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seed-turbo` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedance` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedance-flash` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedance-mini` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedance-pro` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedream` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedream-flash` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedream-lite` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/seedream-pro` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/stable-diffusion` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `bytedance-seed/ui-tars` · [官网](https://seed.bytedance.com/en/) · [核查依据](#audit-bytedance-seed)
-- `canopylabs/orpheus` · [官网](https://canopylabs.ai/) · [核查依据](#audit-canopylabs)
-- `cartesia/sonic` · [官网](https://www.cartesia.ai/) · [核查依据](#audit-cartesia)
-- `cloudflare/clef` · [官网](https://www.cloudflare.com/) · [核查依据](#audit-cloudflare)
-- `cloudflare/clef-flash` · [官网](https://www.cloudflare.com/) · [核查依据](#audit-cloudflare)
-- `cohere/cohere-embed` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-embed-fast` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-embed-light` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-embed-pro` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-rerank` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-rerank-fast` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-rerank-pro` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-transcribe` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/cohere-transcribe-nano` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/command-a` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/command-a-plus` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/command-r` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/command-r-plus` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/north-mini` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `cohere/north-small` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `deepgram/aura` · [官网](https://deepgram.com/) · [核查依据](#audit-deepgram)
-- `deepgram/deepgram-flux` · [官网](https://deepgram.com/) · [核查依据](#audit-deepgram)
-- `deepgram/deepgram-flux-transcribe` · [官网](https://deepgram.com/) · [核查依据](#audit-deepgram)
-- `deepgram/deepgram-nova` · [官网](https://deepgram.com/) · [核查依据](#audit-deepgram)
-- `deepseek/deepseek` · [官网](https://www.deepseek.com/) · [核查依据](#audit-deepseek)
-- `deepseek/deepseek-flash` · [官网](https://www.deepseek.com/) · [核查依据](#audit-deepseek)
-- `deepseek/deepseek-ocr` · [官网](https://www.deepseek.com/) · [核查依据](#audit-deepseek)
-- `deepseek/deepseek-pro` · [官网](https://www.deepseek.com/) · [核查依据](#audit-deepseek)
-- `deepseek/deepseek-r` · [官网](https://www.deepseek.com/) · [核查依据](#audit-deepseek)
-- `elevenlabs/elevenlabs` · [官网](https://elevenlabs.io/) · [核查依据](#audit-elevenlabs)
-- `elevenlabs/elevenlabs-flash` · [官网](https://elevenlabs.io/) · [核查依据](#audit-elevenlabs)
-- `elevenlabs/elevenlabs-multilingual` · [官网](https://elevenlabs.io/) · [核查依据](#audit-elevenlabs)
-- `elevenlabs/elevenlabs-turbo` · [官网](https://elevenlabs.io/) · [核查依据](#audit-elevenlabs)
-- `elevenlabs/scribe` · [官网](https://elevenlabs.io/) · [核查依据](#audit-elevenlabs)
-- `elorian-labs/glimpse` · [官网](https://elorian.ai/) · [核查依据](#audit-elorian-labs)
-- `essentialai/rnj` · [官网](https://www.essential.ai/) · [核查依据](#audit-essentialai)
-- `fireworks/ember` · [官网](https://fireworks.ai/) · [核查依据](#audit-fireworks)
-- `fish-audio/fish-drama` · [官网](https://fish.audio/) · [核查依据](#audit-fish-audio)
-- `fish-audio/fish-s` · [官网](https://fish.audio/) · [核查依据](#audit-fish-audio)
-- `fish-audio/fish-s-pro` · [官网](https://fish.audio/) · [核查依据](#audit-fish-audio)
-- `fish-audio/fish-transcribe` · [官网](https://fish.audio/) · [核查依据](#audit-fish-audio)
-- `fish-audio/fish-transcribe-pro` · [官网](https://fish.audio/) · [核查依据](#audit-fish-audio)
-- `gnani/evon` · [官网](https://www.gnani.ai/) · [核查依据](#audit-gnani)
-- `google/chirp` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/genie` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/google-text-embedding` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/lyria` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/lyria-clip` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/lyria-pro` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/lyria-realtime` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/nano-banana` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/nano-banana-lite` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/nano-banana-pro` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/veo` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/veo-lite` · [官网](https://www.google.com/) · [核查依据](#audit-google)
 - `gryphe/mythomax` · [官网](https://huggingface.co/Gryphe) · [核查依据](#audit-gryphe)
 - `hexgrad/kokoro` · [官网](https://github.com/hexgrad) · [核查依据](#audit-hexgrad)
-- `heygen/heygen-avatar` · [官网](https://www.heygen.com/) · [核查依据](#audit-heygen)
-- `heygen/heygen-video` · [官网](https://www.heygen.com/) · [核查依据](#audit-heygen)
-- `heygen/heygen-voice` · [官网](https://www.heygen.com/) · [核查依据](#audit-heygen)
-- `heygen/heygen-voice-turbo` · [官网](https://www.heygen.com/) · [核查依据](#audit-heygen)
-- `huawei/pangu-flash` · [官网](https://www.huawei.com/) · [核查依据](#audit-huawei)
-- `huawei/pangu-pro` · [官网](https://www.huawei.com/) · [核查依据](#audit-huawei)
-- `ibm/granite` · [官网](https://www.ibm.com/) · [核查依据](#audit-ibm)
-- `ibm/granite-embedding` · [官网](https://www.ibm.com/) · [核查依据](#audit-ibm)
-- `ibm/granite-micro` · [官网](https://www.ibm.com/) · [核查依据](#audit-ibm)
-- `ibm/granite-small` · [官网](https://www.ibm.com/) · [核查依据](#audit-ibm)
-- `inception/mercury` · [官网](https://www.inceptionlabs.ai/) · [核查依据](#audit-inception)
-- `inception/mercury-decide` · [官网](https://www.inceptionlabs.ai/) · [核查依据](#audit-inception)
-- `inception/mercury-edit` · [官网](https://www.inceptionlabs.ai/) · [核查依据](#audit-inception)
-- `inclusionai/lingsante` · [官网](https://www.inclusion-ai.org/) · [核查依据](#audit-inclusionai)
-- `inclusionai/ming-image` · [官网](https://www.inclusion-ai.org/) · [核查依据](#audit-inclusionai)
-- `inference-net/schematron-small` · [官网](https://inference.net/) · [核查依据](#audit-inference-net)
-- `inference-net/schematron-turbo` · [官网](https://inference.net/) · [核查依据](#audit-inference-net)
 - `intfloat/e5-base` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
 - `intfloat/e5-large` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
 - `intfloat/e5-multilingual` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
-- `inworld/inworld-stt` · [官网](https://inworld.ai/) · [核查依据](#audit-inworld)
-- `inworld/inworld-tts` · [官网](https://inworld.ai/) · [核查依据](#audit-inworld)
-- `inworld/inworld-tts-flash` · [官网](https://inworld.ai/) · [核查依据](#audit-inworld)
-- `inworld/inworld-tts-max` · [官网](https://inworld.ai/) · [核查依据](#audit-inworld)
-- `inworld/inworld-tts-mini` · [官网](https://inworld.ai/) · [核查依据](#audit-inworld)
 - `jaredpalmer/kev` · [官网](https://jaredpalmer.com/) · [核查依据](#audit-jaredpalmer)
-- `k2-fsa/omnivoice` · [官网](https://github.com/k2-fsa) · [核查依据](#audit-k2-fsa)
-- `krea/krea` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
-- `krea/krea-large` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
-- `krea/krea-medium` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
-- `krea/krea-medium-turbo` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
-- `langchain/raven` · [官网](https://www.langchain.com/) · [核查依据](#audit-langchain)
-- `leonardo/lucid` · [官网](https://leonardo.ai/) · [核查依据](#audit-leonardo)
-- `leonardo/phoenix` · [官网](https://leonardo.ai/) · [核查依据](#audit-leonardo)
-- `levanto/levanto-sage` · [官网](https://levanto.ai/) · [核查依据](#audit-levanto)
-- `lightricks/ltx` · [官网](https://www.lightricks.com/) · [核查依据](#audit-lightricks)
-- `liquid/lfm` · [官网](https://www.liquid.ai/) · [核查依据](#audit-liquid)
-- `liquid/lfm-embedding` · [官网](https://www.liquid.ai/) · [核查依据](#audit-liquid)
-- `liquid/liquid-decision` · [官网](https://www.liquid.ai/) · [核查依据](#audit-liquid)
-- `literal-labs/whittle` · [官网](https://www.literal-labs.ai/) · [核查依据](#audit-literal-labs)
-- `luma/ray` · [官网](https://lumalabs.ai/) · [核查依据](#audit-luma)
 - `lykon/dreamshaper` · [官网](https://huggingface.co/Lykon) · [核查依据](#audit-lykon)
-- `magicpath/juice` · [官网](https://www.magicpath.ai/) · [核查依据](#audit-magicpath)
 - `mancer/weaver` · [官网](https://mancer.tech/) · [核查依据](#audit-mancer)
-- `meragpt/decider` · [官网](https://meragpt.com/) · [核查依据](#audit-meragpt)
-- `meragpt/restyler` · [官网](https://meragpt.com/) · [核查依据](#audit-meragpt)
-- `meta/llama` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/llama-guard` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/llama-prompt-guard` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-ember` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-glimmer` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-image` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-realtime` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-spark` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-transcribe` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-video` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `meta/muse-wonder` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `microsoft/harrier-oss` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-code` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-code-flash` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-image` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-image-flash` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-image-pro` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-thinking` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-transcribe` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-voice` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/mai-voice-flash` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/microsoft-decision` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/phi` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/phi-mini` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `microsoft/wizardlm` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `mindlab/macaron-tall` · [官网](https://macaron.im/mindlab/research/macaron-v1-preview) · [核查依据](#audit-mindlab)
-- `mindlab/macaron-venti` · [官网](https://macaron.im/mindlab/research/macaron-v1-preview) · [核查依据](#audit-mindlab)
-- `minimax/minimax` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-asr` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-h` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-h-image` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-h-lite` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-h-max` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-image` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-m` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-m-flash` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `minimax/minimax-speech` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
-- `mistral/devstral` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/devstral-medium` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/devstral-small` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/magistral-small` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/ministral` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral-large` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral-medium` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral-moderation` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral-nemo` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral-ocr` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mistral-small` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/mixtral` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/pixtral` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/voxtral-mini` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/voxtral-small` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mistral/voxtral-transcribe` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
-- `mixedbread/mxbai-embed` · [官网](https://www.mixedbread.com/) · [核查依据](#audit-mixedbread)
-- `mixedbread/toast` · [官网](https://www.mixedbread.com/) · [核查依据](#audit-mixedbread)
-- `morph/morph-fast` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
-- `morph/morph-large` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
-- `morph/morph-prism` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
-- `morph/morph-reflex` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
-- `motif-technologies/motif` · [官网](https://motiftech.io/en/) · [核查依据](#audit-motif-technologies)
-- `nace-ai/drex` · [官网](https://www.nace.ai/) · [核查依据](#audit-nace-ai)
-- `nex-agi/nex-n-pro` · [官网](https://nex-agi.com/) · [核查依据](#audit-nex-agi)
-- `nomic-ai/nomic-embed` · [官网](https://www.nomic.ai/) · [核查依据](#audit-nomic-ai)
-- `nousresearch/hermes` · [官网](https://nousresearch.com/) · [核查依据](#audit-nousresearch)
-- `nvidia/nemotron` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-asr` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-bolt` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-cascade` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-decision` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-embed` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-lightning` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-mini` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-nano` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-rerank` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-safety` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-super` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-ultra` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/nemotron-voice` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `nvidia/parakeet` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `openai/gpt` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-astra` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-audio` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-audio-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-codex` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-codex-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-codex-spark` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-image` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-image-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-live` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-luna` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-nano` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-oss` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-oss-safeguard` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-pro` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-realtime` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-realtime-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-realtime-translate` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-sol` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-terra` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-transcribe` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-transcribe-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-tts` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/gpt-tts-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/o` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/o-deep-research` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/o-deep-research-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/o-mini` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/o-pro` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/omni-moderation` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/text-embedding` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `openai/whisper` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `ovh/olala-mini` · [官网](https://www.ovhcloud.com/) · [核查依据](#audit-ovh)
-- `paperinstruments/ultramarine` · [官网](https://www.paperinstruments.com/) · [核查依据](#audit-paperinstruments)
-- `particle-ai/particle` · [官网](https://particle.ai/) · [核查依据](#audit-particle-ai)
-- `perceptron/perceptron-mk` · [官网](https://www.perceptron.inc/) · [核查依据](#audit-perceptron)
-- `perplexity/pplx-decider` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/pplx-decider-flash` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/pplx-embed` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/pplx-embed-context` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/sonar` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/sonar-deep-research` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/sonar-pro` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `perplexity/sonar-reasoning-pro` · [官网](https://www.perplexity.ai/) · [核查依据](#audit-perplexity)
-- `phocinae/phocinae-largha` · [官网](https://phocinae.github.io/Phocinae-Largha-150M-v1/) · [核查依据](#audit-phocinae)
-- `pipecat-ai/phonellm-mini` · [官网](https://www.pipecat.ai/) · [核查依据](#audit-pipecat-ai)
-- `pixilabai/blink` · [官网](https://pixilab.ai/l/en-US/) · [核查依据](#audit-pixilabai)
-- `poolside/laguna-m` · [官网](https://poolside.ai/) · [核查依据](#audit-poolside)
-- `poolside/laguna-s` · [官网](https://poolside.ai/) · [核查依据](#audit-poolside)
-- `poolside/laguna-xs` · [官网](https://poolside.ai/) · [核查依据](#audit-poolside)
-- `prime-intellect/intellect` · [官网](https://www.primeintellect.ai/) · [核查依据](#audit-prime-intellect)
-- `pruna/p-image-edit` · [官网](https://www.pruna.ai/) · [核查依据](#audit-pruna)
-- `pruna/p-image-ideogram` · [官网](https://www.pruna.ai/) · [核查依据](#audit-pruna)
-- `quiverai/arrow` · [官网](https://quiver.ai/) · [核查依据](#audit-quiverai)
-- `radixark/daisyrose` · [官网](https://www.radixark.com/) · [核查依据](#audit-radixark)
-- `recraft/recraft` · [官网](https://www.recraft.ai/) · [核查依据](#audit-recraft)
-- `recraft/recraft-creative-upscale` · [官网](https://www.recraft.ai/) · [核查依据](#audit-recraft)
-- `recraft/recraft-crisp-upscale` · [官网](https://www.recraft.ai/) · [核查依据](#audit-recraft)
-- `recraft/recraft-flash` · [官网](https://www.recraft.ai/) · [核查依据](#audit-recraft)
-- `recraft/recraft-pro` · [官网](https://www.recraft.ai/) · [核查依据](#audit-recraft)
-- `recraft/recraft-remove-background` · [官网](https://www.recraft.ai/) · [核查依据](#audit-recraft)
-- `recursive/flint` · [官网](https://recursive.com/) · [核查依据](#audit-recursive)
-- `reflection/beam` · [官网](https://reflection.ai/) · [核查依据](#audit-reflection)
-- `rekaai/reka` · [官网](https://reka.ai/) · [核查依据](#audit-rekaai)
-- `relace/relace-apply` · [官网](https://relace.ai/) · [核查依据](#audit-relace)
-- `relace/relace-search` · [官网](https://relace.ai/) · [核查依据](#audit-relace)
-- `resemble-ai/chatterbox` · [官网](https://www.resemble.ai/) · [核查依据](#audit-resemble-ai)
-- `resemble-ai/chatterbox-multilingual` · [官网](https://www.resemble.ai/) · [核查依据](#audit-resemble-ai)
-- `resemble-ai/chatterbox-turbo` · [官网](https://www.resemble.ai/) · [核查依据](#audit-resemble-ai)
-- `respan/span` · [官网](https://www.respan.ai/) · [核查依据](#audit-respan)
-- `runway/runway-aleph` · [官网](https://runway.com/) · [核查依据](#audit-runway)
-- `runway/runway-gen` · [官网](https://runway.com/) · [核查依据](#audit-runway)
-- `sakana/fugu` · [官网](https://sakana.ai/) · [核查依据](#audit-sakana)
-- `sakana/fugu-max` · [官网](https://sakana.ai/) · [核查依据](#audit-sakana)
-- `sakana/fugu-ultra` · [官网](https://sakana.ai/) · [核查依据](#audit-sakana)
-- `sakana/sakana-namazu` · [官网](https://sakana.ai/) · [核查依据](#audit-sakana)
 - `sao10k/euryale` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
 - `sao10k/lunaris` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
-- `sarvam/sarvam` · [官网](https://www.sarvam.ai/) · [核查依据](#audit-sarvam)
-- `sarvam/sarvam-prism` · [官网](https://www.sarvam.ai/) · [核查依据](#audit-sarvam)
-- `sdaia/allam` · [官网](https://sdaia.gov.sa/) · [核查依据](#audit-sdaia)
-- `sentence-transformers/clip` · [官网](https://www.sbert.net/) · [核查依据](#audit-sentence-transformers)
-- `sentence-transformers/minilm` · [官网](https://www.sbert.net/) · [核查依据](#audit-sentence-transformers)
-- `sentence-transformers/mpnet` · [官网](https://www.sbert.net/) · [核查依据](#audit-sentence-transformers)
-- `sesame/csm` · [官网](https://www.sesame.com/) · [核查依据](#audit-sesame)
-- `stabilityai/stable-diffusion` · [官网](https://stability.ai/) · [核查依据](#audit-stabilityai)
-- `stepfun/step` · [官网](https://www.stepfun.com/) · [核查依据](#audit-stepfun)
-- `stepfun/step-audio` · [官网](https://www.stepfun.com/) · [核查依据](#audit-stepfun)
-- `stepfun/step-flash` · [官网](https://www.stepfun.com/) · [核查依据](#audit-stepfun)
-- `stepfun/step-vision` · [官网](https://www.stepfun.com/) · [核查依据](#audit-stepfun)
-- `subquadratic/subq-savant` · [官网](https://subq.ai/) · [核查依据](#audit-subquadratic)
-- `subquadratic/subq-snap` · [官网](https://subq.ai/) · [核查依据](#audit-subquadratic)
-- `surogate/rune` · [官网](https://surogate.ai/) · [核查依据](#audit-surogate)
-- `tbc/mischief` · [官网](https://www.tbc.co/) · [核查依据](#audit-tbc)
-- `tencent/kinfra-embedding` · [官网](https://www.tencent.com/) · [核查依据](#audit-tencent)
 - `thedrummer/cydonia` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
 - `thedrummer/skyfall` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
 - `thedrummer/unslopnemo` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
-- `thenlper/gte` · [官网](https://huggingface.co/thenlper) · [核查依据](#audit-thenlper)
-- `thinkingmachines/inkling` · [官网](https://thinkingmachines.ai/) · [核查依据](#audit-thinkingmachines)
-- `thinkingmachines/inkling-mini` · [官网](https://thinkingmachines.ai/) · [核查依据](#audit-thinkingmachines)
-- `thinkingmachines/inkling-mini-base` · [官网](https://thinkingmachines.ai/) · [核查依据](#audit-thinkingmachines)
-- `thinkingmachines/inkling-small` · [官网](https://thinkingmachines.ai/) · [核查依据](#audit-thinkingmachines)
-- `tngtech/chimera` · [官网](https://www.tngtech.com/en/) · [核查依据](#audit-tngtech)
-- `trendyol/asure` · [官网](https://www.trendyol.com/) · [核查依据](#audit-trendyol)
-- `turion/turion-extract` · [官网](https://turion.ai/) · [核查依据](#audit-turion)
-- `turion/turion-jev` · [官网](https://turion.ai/) · [核查依据](#audit-turion)
-- `typesafe/jev` · [官网](https://typesafe.ai/) · [核查依据](#audit-typesafe)
-- `unbiased/pareto` · [官网](https://unbiased.ai/) · [核查依据](#audit-unbiased)
 - `undi95/remm` · [官网](https://huggingface.co/Undi95) · [核查依据](#audit-undi95)
-- `upstage/solar` · [官网](https://www.upstage.ai/) · [核查依据](#audit-upstage)
-- `upstage/solar-mini` · [官网](https://www.upstage.ai/) · [核查依据](#audit-upstage)
-- `upstage/solar-pro` · [官网](https://www.upstage.ai/) · [核查依据](#audit-upstage)
-- `vispark/vispark-vision-large` · [官网](https://vispark.in/) · [核查依据](#audit-vispark)
-- `vispark/vispark-vision-medium` · [官网](https://vispark.in/) · [核查依据](#audit-vispark)
-- `vispark/vispark-vision-small` · [官网](https://vispark.in/) · [核查依据](#audit-vispark)
-- `vivgrid/viv` · [官网](https://vivgrid.com/) · [核查依据](#audit-vivgrid)
-- `vllm-sr/d3` · [官网](https://vllm-sr.ai/) · [核查依据](#audit-vllm-sr)
-- `vllm-sr/d3-flash` · [官网](https://vllm-sr.ai/) · [核查依据](#audit-vllm-sr)
-- `vllm-sr/d3-mini` · [官网](https://vllm-sr.ai/) · [核查依据](#audit-vllm-sr)
-- `voyageai/voyage` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
-- `voyageai/voyage-code` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
-- `voyageai/voyage-large` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
-- `voyageai/voyage-lite` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
-- `voyageai/voyage-multimodal` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
-- `voyageai/voyage-rerank` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
-- `voyageai/voyage-rerank-lite` · [官网](https://www.voyageai.com/) · [核查依据](#audit-voyageai)
 - `whereisai/uae` · [官网](https://huggingface.co/WhereIsAI) · [核查依据](#audit-whereisai)
-- `writer/palmyra` · [官网](https://writer.com/) · [核查依据](#audit-writer)
-- `writer/palmyra-vision` · [官网](https://writer.com/) · [核查依据](#audit-writer)
 - `xiaofengalg/mechvl` · [官网](https://huggingface.co/XiaofengAlg) · [核查依据](#audit-xiaofengalg)
-- `xiaomi/xiaomi-ocr` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
-- `zhipuai/glm` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-air` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-asr` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-embedding` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-flash` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-flash-legal` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-image` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-ocr` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-tts` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
-- `zhipuai/glm-turbo` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
 
-### 模型实际展示
+### 模型实际展示缺失
 
 - `gryphe/mythomax-l2-13b` · [官网](https://huggingface.co/Gryphe) · [核查依据](#audit-gryphe)
 - `hexgrad/kokoro-82m` · [官网](https://github.com/hexgrad) · [核查依据](#audit-hexgrad)
@@ -1822,3 +2001,58 @@
 - Mistral 品牌页面面向伙伴及协作者提供原始图形；独立资料库授权未明确，按新规则标记 UNCONFIRMED，不声称获得许可；其商业客户协议 §14.4 对合同双方公开使用有审批要求。
 - AI Singapore 站点通用条款保留 IP；其学生推广计划中的批准条款适用于该计划，不提供目录分发授权。本库原样收录官方机构图标，状态为未确认。
 - OpenAI、Anthropic、Google/Gemini、Alibaba/Qwen、Meta、NVIDIA、Microsoft、MiniMax、DeepSeek 等上文已有适用明确约束的品牌保留现状，不能用第三方图标库绕行；未知或个人账号不伪造标识。
+
+## 家族映射策略审计与复用修复（2026-12-26）
+
+本次只调整映射与统计口径，未新增、删除、移动或复制任何 Logo 图片文件（资源 ID 仍为 463 个，默认 SVG 396、PNG 67、含变体 486 个文件；主分类仍为模型 56、机构与供应商 393、Benchmark 14）。未修改任何模型 `family` 字段、模型资料、Benchmark 数据或 Android 仓库。
+
+### 映射策略与口径变更
+
+- 模型展示优先级保持 `[models]` → `[families]` → `[labs]`；构建新增家族级解析结果 `families`、原始家族表 `family_overrides`、逐家族追溯 `family_details` 与六指标 `family_stats`，并把 `missing.families` 修正为“真正缺失家族”。品牌复用与机构回退不再被记为缺失。
+- 跨目录引用继续允许且被明确测试：`deepseek/deepseek` 等 5 个 DeepSeek 家族通过 `[labs].deepseek = "deepseek"` 引用 `logos/organizations/deepseek.svg`（家族状态为机构 Logo 回退、Logo 为 `deepseek`，不是缺失）；`thenlper/gte` 通过 `[families]` 显式引用 `organizations/damo.png`。资源物理目录与 `category` 不变，旧扁平 URL `logos/{id}.svg|png` 兼容别名不变。
+
+### 本次家族映射变更及身份核验依据
+
+新增 `[families]`（4 条）：
+
+| 家族 | 目标 Logo（物理路径） | 家族内模型 | 身份核验依据 |
+|---|---|---|---|
+| `google/nano-banana` | `gemini`（`models/gemini.svg`） | `gemini-2.5-flash-image`、`gemini-3.1-flash-image`、`gemini-3.1-flash-image-preview`、`gemini-nano-banana-2.1`、`gemini-nano-banana-3` | Google 官方 Gemini 图像生成文档与模型页将 Nano Banana / Nano Banana 2 / Gemini Nano Banana 3 归为 Gemini 图像模型，官方 API 型号均以 `gemini-` 开头（`https://ai.google.dev/gemini-api/docs/image-generation`、`https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-image`、`https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3`，各模型 TOML 注释来源 URL）。原先回退 Google 企业图标，现复用 Gemini 模型品牌图标（品牌复用）。 |
+| `google/nano-banana-pro` | `gemini`（`models/gemini.svg`） | `gemini-3-pro-image`、`gemini-3-pro-image-preview` | 官方型号 `gemini-3-pro-image` 即 Gemini 3 Pro Image（Nano Banana Pro），见 `https://ai.google.dev/gemini-api/docs/image-generation` 及模型 TOML 注释来源。复用 Gemini 品牌 Logo。 |
+| `google/nano-banana-lite` | `gemini`（`models/gemini.svg`） | `gemini-3.1-flash-lite-image` | 官方型号 `gemini-3.1-flash-lite-image`（Nano Banana 2 Lite）见 `https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-image`。复用 Gemini 品牌 Logo。 |
+| `thenlper/gte` | `damo`（`organizations/damo.png`） | `gte-base`、`gte-large` | 两张模型卡明确训练机构为 Alibaba DAMO Academy，`thenlper` 为上传账号而非独立机构（`https://huggingface.co/thenlper/gte-base`、`https://huggingface.co/thenlper/gte-large`）。原两条 `[models]` 覆盖与该家族完全等价，收敛为一条家族映射；模型最终 Logo 不变（`damo`），机构回退状态不变，映射层级由 `models` 变为 `families`。 |
+
+删除 `[families]`（1 条）：
+
+- `"alibaba/qwen-decision" = "qwen"`：本地 `family` 字段虽为 `qwen-decision`，但官方文档标题与 API 型号仅为 `decision-model`（预览快照 `decision-model-preview-2026-09-24`），Model Studio 模型选择页把「决策模型 decision-model」单列在 Qwen 文本/视觉模型之外，页面与模型卡均未声明 Qwen 品牌（`https://help.aliyun.com/en/model-studio/decision-model-preview`、`https://www.alibabacloud.com/help/tc/model-studio/models`、`https://docs.bailian.console.aliyun.com/en/model-studio/decision-model-tuning-guide`）。按“不按名称/本地字段推断品牌”删除该映射，家族回退到 `[labs].alibaba`（`alibaba` 图标，机构回退），模型展示仍为非空 Logo，不再误挂 Qwen 图标。不修改模型 TOML 的 `family` 字段。
+
+修改 `[families]`：0 条。`[labs]` 映射：0 条变更。
+
+新增 `[models]`（3 条，均为精确到型号的证据）：
+
+- `"bytedance-seed/doubao-embedding-vision" = "doubao"`：官方 Ark 模型卡标题为 `Doubao-embedding-vision`（`https://ark.volcengine.com/models/doubao-embedding-vision.md`，见模型 TOML 第 1–5 行注释），此前误显示 ByteDance Seed 机构图标。同步把 `doubao` 资源 `notes` 中适用范围文字补充 `Doubao-embedding-vision` 及对应 URL（权利分级 `unconfirmed` 不变）。
+- `"mistral/mistral-large-latest" = "mistral-large-4"`：该模型 TOML `weights` 为 `https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B`，与已映射到 `mistral-large-4` 的 `mistral-large-4`、`mistral-large-4-1t-a52b` 权重仓库完全相同；官网品牌页对应图标标注 `Mistral Large 4`（`https://mistral.ai/brand/`）。
+- `"mistral/mistral-small-latest" = "mistral-small-4"`：该模型 TOML `weights` 为 `https://huggingface.co/mistralai/Mistral-Small-4-119B-2603`，与已映射到 `mistral-small-4` 的 `mistral-small-2603` 权重仓库完全相同；官网品牌页对应图标标注 `Mistral Small 4`（`https://mistral.ai/brand/`）。
+
+删除 `[models]`（2 条）：`thenlper/gte-base`、`thenlper/gte-large`（由上方新增的 `[families]["thenlper/gte"]` 等价替代，减少按版本重复维护）。修改 `[models]` 目标值：0 条。
+
+### 经复核但明确不做的映射（防误映射记录）
+
+- `deepgram/deepgram-nova`（如 `deepgram/nova-3`）不复用 `nova`：`nova` 素材来自 Models.dev Amazon Nova 服务商图标，而 Deepgram Nova 是 Deepgram 自研语音识别模型，属同名不同企品牌；保持 Deepgram 机构回退。
+- `google/veo*`、`google/lyria*`、`google/genie`、`google/google-text-embedding` 不映射 `gemini`：它们只是托管在 Gemini API / Gemini Enterprise 文档站下（或 `text-embedding-*` 旧嵌入型号），本身型号为 Veo、Lyria、Genie、Text Embedding，非 Gemini 品牌；继续用 Google 机构回退。
+- `aisingapore/sea-lion`（Gemma-SEA-LION）、`baai/bge`（BGE-multilingual-Gemma2）不映射 `gemma`；`deepseek/deepseek-r` 中 Qwen3 蒸馏型号（如 `deepseek-r1-0528-qwen3-8b`）和 `literal-labs/whittle`（Qwen3.5 基座）不映射 `qwen`：基座权重不等于模型品牌（其中 `deepseek-r` 已用 DeepSeek 标识）。
+- `inclusionai/ming-image` 不映射 `ling`：文档位于 `developer.ant-ling.com` 只说明 API 托管/平台关系，模型本身品牌为 Ming Image，未见 Ling 模型品牌标识声明；继续 inclusionAI 机构回退。
+- `bytedance-seed` 其余 `seed*` / `seedance*` / `seedream*` 家族不整体映射 `doubao`：仅已有明确 `doubao-seed-*` Ark 型号注释的 8 个版本及上述 Doubao Embedding 保持 `[models]` 精确覆盖；家族其余版本（含 `seed-oss` 等开源权重系列）回退 ByteDance Seed 机构 Logo，部分家族标记 `mixed` 并可在 `family_details.model_overrides` 追溯。
+- `mistral` 品牌页（`https://mistral.ai/brand/`）逐图标核实：`Ministral 3 (3B)`、`Mistral 5 Nano`、`Mistral 5 Flash`、`Mistral Large 3`、`Mistral Large 4`、`Mistral Medium 3`、`Mistral Small 4`、`OCR 4.1`、`Devstral 2`、`Magistral Medium` 等图标均按精确型号命名。因此不把 `devstral-2` 图标扩到 Devstral Small 2、不把 `ministral-3-3b` 扩到全部 Ministral 3 型号、不把 `mistral-large-3/4` 或 `mistral-medium-3` 扩到整个 Large/Medium 家族；未命中精确型号的成员继续 Mistral 像素猫机构 Logo 回退。`magistral-medium-latest` 虽权重仓库为 Mistral-Medium-3.5（基座关系），但型号为 Magistral Medium，保持其既有 `magistral-medium` 家族图标。
+- `tether/visionpsy` → `qvac` 与 `sensenova/sensenova-flash` → `sensenova` 保留原映射，但不再计为“独立家族 Logo”：前者 notes 明确为 QVAC 发布品牌图标而非 VisionPsy 独立商标，后者为 SenseNova 模型品牌标识用于其子系列，两者均归入“品牌 Logo 复用”。同理 `qwen`（28 个家族共享）、`claude`、`gemini`、`grok`、`nova`、`mimo`、`klingai` 等多家族共享品牌图标全部计入“品牌 Logo 复用”而非独立标识。
+- `meta/llama*`（`llama`、`llama-guard`、`llama-prompt-guard`）维持 Meta 机构 Logo 回退：历史核验确认 Meta 官方资料使用 Meta 标识加 Llama 文字、未找到可确认的独立 Llama 图形文件，本次按范围约定不做大规模重新收集。家族显示 Meta Logo，状态为机构回退，不计缺失。
+
+### 需要人工确认的事项
+
+1. 16 个真正缺失家族（共 18 个模型，与 `missing.models` 完全一致）：`gryphe/mythomax`、`hexgrad/kokoro`、`intfloat/e5-base`、`intfloat/e5-large`、`intfloat/e5-multilingual`、`jaredpalmer/kev`、`lykon/dreamshaper`、`mancer/weaver`、`sao10k/euryale`、`sao10k/lunaris`、`thedrummer/cydonia`、`thedrummer/skyfall`、`thedrummer/unslopnemo`、`undi95/remm`、`whereisai/uae`、`xiaofengalg/mechvl`。多为个人/小团队发布账号下的微调模型，其发布机构也无已核实机构 Logo；按规范不采集个人头像顶替。若后续要补，需确认是否存在非个人头像的官方项目/机构标识。
+2. `meta/llama*` 是否后续单独收录经授权的 Llama 品牌图形：当前依官方资料用 Meta 标识回退，若后续确认 Llama 独立图形及权利分级可再补模型品牌映射。
+3. 非 Qwen 品牌的 Alibaba 子系列（`alibaba/gte`、`alibaba/tongyi-embedding-vision*`、`alibaba/z-image-turbo` 以及移除误映射后的 `alibaba/qwen-decision`）目前按 `[labs].alibaba` 回退到阿里巴巴集团图标：虽属机构回退而非缺失，但集团企业图标较泛，若后续核实通义/DAMO 或对应子品牌的合规图标，可替换为更精确的品牌或研发机构标识。
+4. `google/veo*`、`google/lyria*` 与 `inclusionai/lingsante`（LingSante 医疗子品牌，`inclusionAI/LingSante-3.1-air-VL` 为 Ling 微调衍生）：当前分别回退 Google、inclusionAI 机构图标；是否复用 Ling 品牌或补独立标识需品牌方进一步确认。
+5. Mistral 品牌页新出现的其他型号像素图标（如 `Crashstral`、`Leanstral`、`Timestral`、`Clipstral`、`Mistral Moderation 2`）本次未新增素材；若模型库后续加入对应型号，可按 `mistral.ai/brand/` 精确标签新增到 `logos/models/` 并做精确 `[models]` 或单型号家族映射。
+
+以上历史核验条目中的“按可用机构标志回退”在新口径下均计为机构 Logo 回退（可用），不再视为缺失；历史段落保留原始上下文，当前映射以 `logos/logos.toml` 和上方自动生成表为准。

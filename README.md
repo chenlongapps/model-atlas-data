@@ -44,7 +44,7 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 | [benchmarks.json](https://chenlongapps.github.io/model-atlas-data/benchmarks.json) | 评测 ID → 定义 |
 | [benchmark-results.json](https://chenlongapps.github.io/model-atlas-data/benchmark-results.json) | 评测 ID → 按分数排列的成绩，含未分类评测 |
 | [i18n/zh-CN.json](https://chenlongapps.github.io/model-atlas-data/i18n/zh-CN.json) | 简体中文描述 |
-| [logos.json](https://chenlongapps.github.io/model-atlas-data/logos.json) | [Logo 预览](https://chenlongapps.github.io/model-atlas-data/#/logos)、六类映射、主分类、相对路径、格式、大小和 SHA-256 |
+| [logos.json](https://chenlongapps.github.io/model-atlas-data/logos.json) | [Logo 预览](https://chenlongapps.github.io/model-atlas-data/#/logos)、模型/家族解析结果、家族覆盖统计与追溯、主分类、相对路径、格式、大小和 SHA-256 |
 | [manifest.json](https://chenlongapps.github.io/model-atlas-data/manifest.json) | 数据版本、Git 提交、发布包生成时间及文件哈希 |
 | [llms.txt](https://chenlongapps.github.io/model-atlas-data/llms.txt) | 面向 AI 的数据导航 |
 
