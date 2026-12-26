@@ -15,3 +15,5 @@ description: Review and maintain ModelAtlas lab and model-brand logos when model
 6. 再核对默认分支最新状态，保证无关模型、Benchmark 和已有映射未改；按用户要求提交 PR，不擅自合并或公开额外素材。不运行来自素材库的代码，不创建自动爬虫；联网识别由 Agent 完成。
 
 构建不访问网络，不能替代品牌授权和图形真实性核验。真正缺失为正常状态，客户端自行使用占位图；不要为了消除缺失或独立标识空缺而伪造、凑数或误映射品牌。
+
+7. 新增或修改 SVG 按 [SVG 尺寸与可见边界规范](../../../docs/logos.md#svg-尺寸与可见边界规范) 执行：根无固定宽高或尺寸 CSS，正方形有效 viewBox，保留原始坐标和品牌安全区域；先运行 `scripts/normalize_logos.py` 预览再按路径 `--apply`，并用 `--check` 以及 `scripts/validate.py --check-logo-render` 实际渲染校验。16/24/32/48/64px 浅深色预览并核对变体；不重绘或栅格化原 SVG、不修改 PNG、映射或来源。

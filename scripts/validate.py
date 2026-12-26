@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIRS = ("models", "benchmarks", "i18n", benchmark_results.DIRECTORY)
 
 
-def main(root: Path = ROOT, *, check_results=False) -> int:
+def main(root: Path = ROOT, *, check_results=False, check_logo_render=False) -> int:
     files = sorted(
         path
         for directory in DATA_DIRS
@@ -50,6 +50,23 @@ def main(root: Path = ROOT, *, check_results=False) -> int:
             print(f"Logo 校验失败：{error}", file=sys.stderr)
             return 1
         print("Logo 校验通过。")
+        if check_logo_render:
+            try:
+                if __package__:
+                    from .normalize_logos import Renderer, selected_files, bounds
+                else:
+                    from normalize_logos import Renderer, selected_files, bounds
+                renderer = Renderer()
+                paths = selected_files(root, [])
+                for path in paths:
+                    try:
+                        bounds(renderer.render(path.read_bytes().decode("utf-8"), size=512))
+                    except (ValueError, OSError) as error:
+                        raise ValueError(f"{path.relative_to(root)}: {error}") from error
+                print(f"SVG 渲染校验通过：{len(paths)} 个非空透明画布。")
+            except (ImportError, RuntimeError, ValueError, OSError) as error:
+                print(f"SVG 渲染校验失败：{error}", file=sys.stderr)
+                return 1
     if check_results:
         try:
             models, definitions, _ = load_sources(root)
@@ -73,4 +90,6 @@ def main(root: Path = ROOT, *, check_results=False) -> int:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check-results", action="store_true", help="verify benchmark-results/ against source data")
-    sys.exit(main(check_results=parser.parse_args().check_results))
+    parser.add_argument("--check-logo-render", action="store_true", help="render all SVG logos and reject fully transparent images (requires librsvg/cairo and Pillow)")
+    args = parser.parse_args()
+    sys.exit(main(check_results=args.check_results, check_logo_render=args.check_logo_render))

@@ -57,7 +57,7 @@ def https(value):
     return url.scheme == "https" and bool(url.hostname) and not url.username and not url.password
 
 
-def validate_svg(data):
+def validate_svg(data, *, normalized=True):
     # Never allow active content, entity expansion, stylesheet processing,
     # external images/fonts/links or namespace extensions.
     try:
@@ -74,12 +74,22 @@ def validate_svg(data):
     require(tree.tag == f"{{{SVG_NS}}}svg", "SVG: expected svg namespace")
     vb = tree.get("viewBox")
     require(nonempty(vb), "SVG: missing viewBox")
-    try:
-        bounds = [float(x) for x in re.split(r"[\s,]+", vb.strip())]
-    except ValueError:
-        bounds = []
+    number = r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?"
+    separator = r"(?:\s*,\s*|\s+)"
+    valid_syntax = re.fullmatch(number + (separator + number) * 3, vb.strip())
+    bounds = [float(x) for x in re.split(r"[\s,]+", vb.strip())] if valid_syntax else []
     require(len(bounds) == 4 and all(math.isfinite(x) for x in bounds)
             and bounds[2] > 0 and bounds[3] > 0, "SVG: invalid viewBox")
+    if normalized:
+        require("width" not in tree.attrib and "height" not in tree.attrib,
+                "SVG: root width/height must be omitted")
+        root_styles = {d.partition(":")[0].strip().lower()
+                       for d in tree.get("style", "").split(";")}
+        require(not root_styles & {"width", "height", "min-width", "min-height",
+                                   "max-width", "max-height"},
+                "SVG: root style must not constrain display size")
+        require(math.isclose(bounds[2], bounds[3], rel_tol=1e-9),
+                "SVG: viewBox must be square")
     ids, references = set(), set()
     for node in tree.iter():
         require(node.tag.startswith(f"{{{SVG_NS}}}") and

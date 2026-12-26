@@ -153,3 +153,25 @@ Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退�
 收录依据为真实来源与精确身份。条款限制使用或要求事先批准的资源标为 restricted，在覆盖率报告单独列出，收到权利人异议及时撤除。来源可信而授权未明确时标记 UNCONFIRMED 与 unconfirmed。clear 记录具体文件许可，不保证所有商标场景均获许可。转换不改变权利状态。见[第三方许可声明](third-party-notices.txt)。
 
 按[维护技能](../.agents/skills/logo-maintenance/SKILL.md)核验，更新后运行 `python3 scripts/build.py` 和 `python3 scripts/logo_coverage.py`。后者仅更新报告中历史核验记录之前的内容，清单和来源快照须随外部目录变更复核。使用 Chrome 在浅深底色按 24、32、48、128 px 对照检查，保留原色及安全间距。横向字标如 Orion LLMs、Substrate AI 小尺寸文字较难辨认，客户端可同时展示名称。
+
+## SVG 尺寸与可见边界规范
+
+- 根 `<svg>` 不携带 `width`、`height` 或内联 CSS 的固定显示尺寸。客户端明确设置容器尺寸，并使用等比 contain，不拉伸。
+- 必须有合法正方形 `viewBox`（四个有限数字，宽高大于零）；负原点及任意原始坐标单位有效，不强制 24、512 或 1024。只规范画布，不修改原始路径坐标、颜色、线宽、渐变、蒙版、图形比例和内部位置。
+- 在透明背景上使用 1024px 高分辨率渲染，按 Alpha 可见边界居中。普通图形最长边约占画布 90–92%，实心方形约 83–88%，细线、狭长图形约 92–96%。这些是光学校正参考，而非硬性构建条件；保留品牌底板和官方安全区域，不裁切有效像素。OpenAI 的官方内置安全区域、ElevenLabs 的 11 符号留白、AssemblyAI 和 Fish Audio 的品牌留白不得压缩。矩形画布在不缩减安全区域的前提下扩展为正方形。
+- 原始 viewport 百分比长度、裁剪或滤镜依赖时，在必要情况下保留一个原始坐标和尺寸的内部 SVG viewport，并在外层使用无固定宽高的正方形 viewBox；不可随意删除内部 width/height。只有实际渲染比较确认必要时使用这一组合。默认和深浅变体按相同光学目标核验；若原始标志图案不同，保留其真实比例，不改色重绘。
+- 新收集、官方提取或从 PNG 矢量化得到的 SVG 同样适用；不允许位图嵌入、重新描摹既有 SVG、降低路径精度、外链或主动内容。PNG 原样维护。
+
+### 工具和验收
+
+基础 `python3 scripts/validate.py` / 构建检查根显示尺寸、正方形 viewBox 和原有安全约束。视觉维护脚本仅需系统 librsvg 2（Linux: `librsvg2-2`，macOS: `brew install librsvg`）与 Cairo 和 Python Pillow（`python3 -m pip install Pillow`）；不增加运行时依赖，也不联网渲染。
+
+```sh
+python3 scripts/normalize_logos.py                         # 预览拟调整数量，不写入
+python3 scripts/normalize_logos.py --apply                # 全部通过检查才写入
+python3 scripts/normalize_logos.py --apply logos/models/example.svg
+python3 scripts/normalize_logos.py --check                 # 渲染并检查非空，光学指标只警告
+python3 scripts/validate.py --check-results --check-logo-render
+```
+
+`--report /tmp/logo-normalization.json` 可输出逐文件检查记录，勿提交临时报告、预览图或缓存。每批修改前后在显式 16/24/32/48/64px 容器对照浅深背景；检查原色、比例、内部细节、可见边界和主题变体。复跑 `--apply` 应没有任何变更。发现无法确定的 viewport 依赖、品牌安全区域或渲染差异，保留原始图形、单独复核，不强制裁剪。Wordmark 在小尺寸的可读性不等于几何不合格。
