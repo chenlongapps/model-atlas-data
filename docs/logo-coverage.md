@@ -4,30 +4,82 @@
 
 | 类别 | 总数 | 已覆盖 | 缺失 | 覆盖率 |
 |---|---:|---:|---:|---:|
-| 模型研发机构 | 150 | 89 | 61 | 59.33% |
-| 家族独立标识 | 534 | 89 | 445 | 16.67% |
-| API 服务商 | 344 | 296 | 48 | 86.05% |
-| 评测机构及榜单维护方 | 15 | 14 | 1 | 93.33% |
+| 模型研发机构 | 150 | 135 | 15 | 90.00% |
+| 家族独立标识 | 534 | 136 | 398 | 25.47% |
+| API 服务商 | 344 | 341 | 3 | 99.13% |
+| 评测机构及榜单维护方 | 15 | 15 | 0 | 100.00% |
 | 评测项目（含主办方回退） | 14 | 14 | 0 | 100.00% |
-| 模型实际展示 | 1197 | 640 | 557 | 53.47% |
+| 模型实际展示 | 1197 | 1179 | 18 | 98.50% |
 | 现行评测 | 5 | 5 | 0 | 100.00% |
 | 归档评测 | 9 | 9 | 0 | 100.00% |
 | 评测独立标识 | 14 | 5 | 9 | 35.71% |
 
 家族分母为真实 lab/family 组合，不含无 family 的模型。机构回退仅计入模型展示。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
 
-- 399 个资源 ID，默认 SVG 349（87.47%），PNG 50。含变体共 415 个文件，合计 3,756,644 字节。
-- 默认 SVG 中官方原图 54，其他原图 288，提取 3，自动描摹 3，AI 辅助 1，人工重建 0。
-- 额外变体 dark 16，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
-- 来源按资源 ID 统计，Models.dev 249，品牌站点、官方仓库或发布渠道 107，Lobe Icons 38，其他第三方 4，Simple Icons 1。
-- 权利状态按资源 ID 统计，clear 330，unconfirmed 68，restricted 1。
+- 463 个资源 ID，默认 SVG 396（85.53%），PNG 67。含变体共 486 个文件，合计 4,463,025 字节。
+- 默认 SVG 中官方原图 67，其他原图 315，提取 10，自动描摹 3，AI 辅助 1，人工重建 0。
+- 额外变体 dark 23，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
+- 来源按资源 ID 统计，Models.dev 250，品牌站点、官方仓库或发布渠道 144，Lobe Icons 64，其他第三方 4，Simple Icons 1。
+- 权利状态按资源 ID 统计，clear 328，unconfirmed 82，restricted 53。
 
 ## 来源快照和限制
 
-2026-12-26 核对 [Models.dev API](https://models.dev/api.json) 330 个 ID，覆盖 285 个。[上游源码](https://github.com/anomalyco/models.dev/tree/e6f49335744537cf5a8025098676ee4f1713c825/providers) 另有 9 个 ID。[Android](https://github.com/chenlongapps/model-atlas-android/blob/f52b48b5aeba41f6cfe6d85ed7c94cf274fa3d7f/app/src/main/java/io/github/chenlongapps/modelatlas/ui/modeldetail/ProviderLogo.kt) 212 个映射中有 5 个仅见于[历史快照](https://github.com/anomalyco/models.dev/tree/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers)（ai21、clarifai、lilac、llmtech、tempr）。表中按并集计数，目录不表示当前可购买性。
+2026-12-26 核对 [Models.dev API](https://models.dev/api.json) 330 个 ID，覆盖 327 个。[上游源码](https://github.com/anomalyco/models.dev/tree/e6f49335744537cf5a8025098676ee4f1713c825/providers) 另有 9 个 ID。[Android](https://github.com/chenlongapps/model-atlas-android/blob/f52b48b5aeba41f6cfe6d85ed7c94cf274fa3d7f/app/src/main/java/io/github/chenlongapps/modelatlas/ui/modeldetail/ProviderLogo.kt) 212 个映射中有 5 个仅见于[历史快照](https://github.com/anomalyco/models.dev/tree/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers)（ai21、clarifai、lilac、llmtech、tempr）。表中按并集计数，目录不表示当前可购买性。
 
-已有受限项单独复核，未增删其映射。客户端应按自身授权决定是否展示。
+受限资源按品牌逐项列出，收录不代表已获得授权。客户端应按自身授权决定是否展示。
+- [alibaba](https://home.alibabagroup.com/en-US/resource-logos) 集团媒体库英文竖版标志；云服务另用 aliyun。媒体素材限指定编辑用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [allenai](https://allenai.org/terms/2026-12-01) 第9节限制品牌标识使用。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [amazon](https://aws.amazon.com/trademark-guidelines/) 第三方文字引用许可不包括图形。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [anthropic](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf) 品牌指引要求预先批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [azure](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) 图形商标须单独授权。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [bedrock](https://aws.amazon.com/trademark-guidelines/) 第三方文字引用许可不包括图形。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [bria](https://bria.ai/legal-lobby) 网站内容限指定个人用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [canopylabs](https://tos.canopylabs.ai/) 商标使用须书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [cartesia](https://www.cartesia.ai/legal/terms) 第4.2节限制复制标识。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [claude](https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf) 品牌指引要求预先批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [cloudflare](https://www.cloudflare.com/trademark/) 标志使用须书面授权。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [cohere](https://cohere.com/terms-of-use) 第 9 节限制标识使用。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [deepseek](https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/_logo%20svg/guidelines.md) 官方 ICON.svg，静态化原配色。项目 CC0 不授予商标权。品牌指示性使用附实际接入等条件。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [elorian-labs](https://platform.elorian.ai/terms) 服务素材分发和公开展示受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [fireworks](https://fireworks.ai/terms-of-service) 站点知识产权复制受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [gemini](https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/) 企业及产品图标须申请许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [google](https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/) 企业及产品图标须申请许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [hailuo](https://hailuoai.video/doc/terms-of-service.html) 图形商标需要事先书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [happyhorse](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260424133304918/20260424133304918.html) 服务协议限制复制标志。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [happywan](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201181559640/20261201181559640.html) 服务协议限定内容使用范围。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [huawei](https://www.huawei.com/en/legal) 标志使用须书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [ibm](https://www.ibm.com/legal/copyright-trademark) 图形商标使用须申请。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [inworld](https://inworld.ai/brand) 媒体包有适用对象限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [kimi](https://www.kimi.ai/policies/logo-usage-terms) 限编辑、媒体和非商业宣传用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [klingai](https://kling.ai/docs/user-policy) 品牌使用受限，见 license_url，未取得品牌授权。仅作识别，收到权利人异议或限制条款更新即撤除。
+- [liquid](https://www.liquid.ai/terms-conditions) 标识须事先书面批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [literal-labs](https://www.literal-labs.ai/about/brand-guide.html) 限自用或媒体报道。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [meta](https://www.meta.com/brand/resources/meta/company-brand/) 公司标识使用须批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) 图形商标须单独授权。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [mimo](https://mimo.xiaomi.com/legal/service-agreement) 第 6.3 条要求事先书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [minimax](https://minimax.cn/brand-vi) 权限不可转让，超出适用场景须批准。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [nace-ai](https://www.nace.ai/policies/terms-of-service) 官方仓库 MIT，适用品牌条款另见 license_url。第10节要求许可，服务调用例外未核实。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [nova](https://aws.amazon.com/trademark-guidelines/) 品牌使用受限，见 license_url，未取得品牌授权。仅作识别，收到权利人异议或限制条款更新即撤除。
+- [nvidia](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) 有授权、完整组合及最小尺寸限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [openai](https://openai.com/brand/) 官方品牌包 Blossom 黑白两版，保留安全边距。用途限于明确允许的场景。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [ovh](https://www.ovhcloud.com/sites/default/files/external_files/trademark-usage-policy-en-30december-24.pdf) 官方标志使用须书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [particle-ai](https://particle.ai/terms) 宣传使用品牌须书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [pfnet](https://www.preferred.jp/en/company/logo/) 标志使用须申请。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [quiverai](https://quiver.ai/legal/terms/) 服务内容复制和分发受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 - [qwen](https://qwen.ai/termsservice) 官方 Qwen 标识：qwen.ai 页面 og:image 与站点 favicon.ico 内嵌 PNG 字节一致，80×80 原始尺寸，未缩放、未改色。Qwen 服务条款 V.IP 明确禁止未经授权复制、修改、使用和发布该标志（2026-12-25 核验记录，条款页为客户端渲染，未重新取得纯文本）。按描述性识别收录，不表示已获许可；收到权利人异议或条款更新即撤除。仅映射 Qwen/QwQ 模型家族，不作为 Alibaba 机构标识。
+- [radixark](https://www.radixark.com/tos) 商标使用需要书面许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [rekaai](https://reka.ai/legal/terms-of-use) 第4.2节限制第三方产品中的使用。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [relace](https://relace.ai/legal/terms-of-use) 服务素材分发受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [sarvam](https://www.sarvam.ai/brand-guidelines) 权限不可转让，产品界面使用受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [stabilityai](https://stability.ai/2025-terms-of-service) 商标须事先许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [stanford](https://identity.stanford.edu/visual-identity/overview/) 校方标志用于校方活动，第三方使用受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [subquadratic](https://subq.ai/terms) 公开使用标志要求书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [tencent](https://www.tencent.com/newsroom/media-resources/logos/) 限指定个人或编辑用途。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [tether-data](https://tether.io/media/) 官网 Data 部门页头独立图形，非 USDt 代币图案。品牌素材有第三方使用限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [thinkingmachines](https://thinkingmachines.ai/legal/terms/) 出版宣传中使用品牌特征需书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [twelvelabs](https://www.twelvelabs.io/legal/tm-usage-guidelines) 机构及模型标志均要求书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [vertexai](https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/) 企业及产品图标须申请许可。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
+- [xiaomi](https://mimo.xiaomi.com/legal/service-agreement) 第 6.3 条要求事先书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。
 
 ## 缺失与复核方向
 
@@ -35,67 +87,21 @@
 
 ### 模型研发机构
 
-- `alibaba` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `allenai` · [官网](https://allenai.org/) · [核查依据](#audit-allenai)
-- `amazon` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `anthropic` · [官网](https://www.anthropic.com/) · [核查依据](#audit-anthropic)
-- `ath-maas` · [官网](https://huggingface.co/ATH-MaaS) · [核查依据](#audit-ath-maas)
-- `bria` · [官网](https://bria.ai/) · [核查依据](#audit-bria)
-- `canopylabs` · [官网](https://canopylabs.ai/) · [核查依据](#audit-canopylabs)
-- `cartesia` · [官网](https://www.cartesia.ai/) · [核查依据](#audit-cartesia)
-- `cloudflare` · [官网](https://www.cloudflare.com/) · [核查依据](#audit-cloudflare)
 - `cognitivecomputations` · [官网](https://huggingface.co/cognitivecomputations) · [核查依据](#audit-cognitivecomputations)
-- `cohere` · [官网](https://cohere.com/) · [核查依据](#audit-cohere)
-- `deepseek` · [官网](https://www.deepseek.com/) · [核查依据](#audit-deepseek)
-- `elorian-labs` · [官网](https://elorian.ai/) · [核查依据](#audit-elorian-labs)
-- `fireworks` · [官网](https://fireworks.ai/) · [核查依据](#audit-fireworks)
-- `google` · [官网](https://www.google.com/) · [核查依据](#audit-google)
 - `gryphe` · [官网](https://huggingface.co/Gryphe) · [核查依据](#audit-gryphe)
 - `hexgrad` · [官网](https://github.com/hexgrad) · [核查依据](#audit-hexgrad)
-- `huawei` · [官网](https://www.huawei.com/) · [核查依据](#audit-huawei)
-- `ibm` · [官网](https://www.ibm.com/) · [核查依据](#audit-ibm)
 - `intfloat` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
-- `inworld` · [官网](https://inworld.ai/) · [核查依据](#audit-inworld)
 - `jaredpalmer` · [官网](https://jaredpalmer.com/) · [核查依据](#audit-jaredpalmer)
-- `leonardo` · [官网](https://leonardo.ai/) · [核查依据](#audit-leonardo)
-- `liquid` · [官网](https://www.liquid.ai/) · [核查依据](#audit-liquid)
-- `literal-labs` · [官网](https://www.literal-labs.ai/) · [核查依据](#audit-literal-labs)
 - `lykon` · [官网](https://huggingface.co/Lykon) · [核查依据](#audit-lykon)
 - `mancer` · [官网](https://mancer.tech/) · [核查依据](#audit-mancer)
-- `meta` · [官网](https://ai.meta.com/) · [核查依据](#audit-meta)
-- `microsoft` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
-- `minimax` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
 - `moondream` · [官网](https://moondream.ai/) · [核查依据](#audit-moondream)
-- `nace-ai` · [官网](https://www.nace.ai/) · [核查依据](#audit-nace-ai)
-- `nvidia` · [官网](https://www.nvidia.com/) · [核查依据](#audit-nvidia)
-- `openai` · [官网](https://openai.com/) · [核查依据](#audit-openai)
-- `ovh` · [官网](https://www.ovhcloud.com/) · [核查依据](#audit-ovh)
-- `paperinstruments` · [官网](https://www.paperinstruments.com/) · [核查依据](#audit-paperinstruments)
-- `particle-ai` · [官网](https://particle.ai/) · [核查依据](#audit-particle-ai)
-- `pfnet` · [官网](https://www.preferred.jp/) · [核查依据](#audit-pfnet)
-- `prism-ml` · [官网](https://prismml.com/) · [核查依据](#audit-prism-ml)
-- `quiverai` · [官网](https://quiver.ai/) · [核查依据](#audit-quiverai)
-- `radixark` · [官网](https://www.radixark.com/) · [核查依据](#audit-radixark)
-- `rekaai` · [官网](https://reka.ai/) · [核查依据](#audit-rekaai)
-- `relace` · [官网](https://relace.ai/) · [核查依据](#audit-relace)
 - `sao10k` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
-- `sarvam` · [官网](https://www.sarvam.ai/) · [核查依据](#audit-sarvam)
-- `sensenova` · [官网](https://www.sensetime.com/en/) · [核查依据](#audit-sensenova)
 - `shibing624` · [官网](https://github.com/shibing624) · [核查依据](#audit-shibing624)
-- `sourceful` · [官网](https://www.riverflow.ai/about) · [核查依据](#audit-sourceful)
-- `stabilityai` · [官网](https://stability.ai/) · [核查依据](#audit-stabilityai)
-- `subquadratic` · [官网](https://subq.ai/) · [核查依据](#audit-subquadratic)
-- `tencent` · [官网](https://www.tencent.com/) · [核查依据](#audit-tencent)
-- `tether` · [官网](https://tether.io/) · [核查依据](#audit-tether)
 - `thedrummer` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
 - `thenlper` · [官网](https://huggingface.co/thenlper) · [核查依据](#audit-thenlper)
-- `thinkingmachines` · [官网](https://thinkingmachines.ai/) · [核查依据](#audit-thinkingmachines)
-- `trendyol` · [官网](https://www.trendyol.com/) · [核查依据](#audit-trendyol)
-- `twelvelabs` · [官网](https://www.twelvelabs.io/) · [核查依据](#audit-twelvelabs)
 - `undi95` · [官网](https://huggingface.co/Undi95) · [核查依据](#audit-undi95)
 - `whereisai` · [官网](https://huggingface.co/WhereIsAI) · [核查依据](#audit-whereisai)
 - `xiaofengalg` · [官网](https://huggingface.co/XiaofengAlg) · [核查依据](#audit-xiaofengalg)
-- `xiaomi` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
 
 ### 家族独立标识
 
@@ -110,25 +116,14 @@
 - `aisingapore/sea-lion` · [官网](https://aisingapore.org/) · [核查依据](#audit-aisingapore)
 - `aleph-alpha/kolibri` · [官网](https://aleph-alpha.com/) · [核查依据](#audit-aleph-alpha)
 - `alibaba/gte` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `alibaba/happyhorse` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
-- `alibaba/happywan` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
 - `alibaba/tongyi-embedding-vision` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
 - `alibaba/tongyi-embedding-vision-flash` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
 - `alibaba/z-image-turbo` · [官网](https://www.alibabagroup.com/) · [核查依据](#audit-alibaba)
 - `allenai/molmo` · [官网](https://allenai.org/) · [核查依据](#audit-allenai)
 - `allenai/olmocr` · [官网](https://allenai.org/) · [核查依据](#audit-allenai)
 - `amazon/ergo` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `amazon/nova-lite` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `amazon/nova-micro` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `amazon/nova-premier` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
-- `amazon/nova-pro` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
 - `amazon/titan-embed` · [官网](https://aws.amazon.com/) · [核查依据](#audit-amazon)
 - `anthracite-org/magnum` · [官网](https://huggingface.co/anthracite-org) · [核查依据](#audit-anthracite-org)
-- `anthropic/claude-fable` · [官网](https://www.anthropic.com/) · [核查依据](#audit-anthropic)
-- `anthropic/claude-haiku` · [官网](https://www.anthropic.com/) · [核查依据](#audit-anthropic)
-- `anthropic/claude-mythos` · [官网](https://www.anthropic.com/) · [核查依据](#audit-anthropic)
-- `anthropic/claude-opus` · [官网](https://www.anthropic.com/) · [核查依据](#audit-anthropic)
-- `anthropic/claude-sonnet` · [官网](https://www.anthropic.com/) · [核查依据](#audit-anthropic)
 - `apodex/apodex-mini` · [官网](https://www.apodex.com/) · [核查依据](#audit-apodex)
 - `arcee-ai/trinity-large` · [官网](https://www.arcee.ai/) · [核查依据](#audit-arcee-ai)
 - `arcee-ai/trinity-mini` · [官网](https://www.arcee.ai/) · [核查依据](#audit-arcee-ai)
@@ -226,25 +221,6 @@
 - `fish-audio/fish-transcribe-pro` · [官网](https://fish.audio/) · [核查依据](#audit-fish-audio)
 - `gnani/evon` · [官网](https://www.gnani.ai/) · [核查依据](#audit-gnani)
 - `google/chirp` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-computer-use` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-decision` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-deep-research` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-deep-research-max` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-embedding` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-flash` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-flash-lite` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-live` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-live-duplex` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-live-translate` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-omni-flash` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-pro` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-robotics-er` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-robotics-er-live` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-transcribe` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-tts-flash` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-tts-flash-lite` · [官网](https://www.google.com/) · [核查依据](#audit-google)
-- `google/gemini-tts-pro` · [官网](https://www.google.com/) · [核查依据](#audit-google)
 - `google/genie` · [官网](https://www.google.com/) · [核查依据](#audit-google)
 - `google/google-text-embedding` · [官网](https://www.google.com/) · [核查依据](#audit-google)
 - `google/lyria` · [官网](https://www.google.com/) · [核查依据](#audit-google)
@@ -289,12 +265,6 @@
 - `krea/krea-large` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
 - `krea/krea-medium` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
 - `krea/krea-medium-turbo` · [官网](https://www.krea.ai/) · [核查依据](#audit-krea)
-- `kuaishou/kling` · [官网](https://www.kuaishou.com/) · [核查依据](#audit-kuaishou)
-- `kuaishou/kling-flash` · [官网](https://www.kuaishou.com/) · [核查依据](#audit-kuaishou)
-- `kuaishou/kling-image` · [官网](https://www.kuaishou.com/) · [核查依据](#audit-kuaishou)
-- `kuaishou/kling-image-omni` · [官网](https://www.kuaishou.com/) · [核查依据](#audit-kuaishou)
-- `kuaishou/kling-omni` · [官网](https://www.kuaishou.com/) · [核查依据](#audit-kuaishou)
-- `kuaishou/kling-turbo` · [官网](https://www.kuaishou.com/) · [核查依据](#audit-kuaishou)
 - `langchain/raven` · [官网](https://www.langchain.com/) · [核查依据](#audit-langchain)
 - `leonardo/lucid` · [官网](https://leonardo.ai/) · [核查依据](#audit-leonardo)
 - `leonardo/phoenix` · [官网](https://leonardo.ai/) · [核查依据](#audit-leonardo)
@@ -337,7 +307,6 @@
 - `microsoft/wizardlm` · [官网](https://www.microsoft.com/) · [核查依据](#audit-microsoft)
 - `mindlab/macaron-tall` · [官网](https://macaron.im/mindlab/research/macaron-v1-preview) · [核查依据](#audit-mindlab)
 - `mindlab/macaron-venti` · [官网](https://macaron.im/mindlab/research/macaron-v1-preview) · [核查依据](#audit-mindlab)
-- `minimax/hailuo` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
 - `minimax/minimax` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
 - `minimax/minimax-asr` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
 - `minimax/minimax-h` · [官网](https://www.minimax.io/) · [核查依据](#audit-minimax)
@@ -367,10 +336,6 @@
 - `mistral/voxtral-transcribe` · [官网](https://mistral.ai/) · [核查依据](#audit-mistral)
 - `mixedbread/mxbai-embed` · [官网](https://www.mixedbread.com/) · [核查依据](#audit-mixedbread)
 - `mixedbread/toast` · [官网](https://www.mixedbread.com/) · [核查依据](#audit-mixedbread)
-- `moonshotai/kimi` · [官网](https://www.moonshot.ai/) · [核查依据](#audit-moonshotai)
-- `moonshotai/kimi-code` · [官网](https://www.moonshot.ai/) · [核查依据](#audit-moonshotai)
-- `moonshotai/kimi-flash` · [官网](https://www.moonshot.ai/) · [核查依据](#audit-moonshotai)
-- `moonshotai/kimi-pro` · [官网](https://www.moonshot.ai/) · [核查依据](#audit-moonshotai)
 - `morph/morph-fast` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
 - `morph/morph-large` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
 - `morph/morph-prism` · [官网](https://www.morphllm.com/) · [核查依据](#audit-morph)
@@ -527,12 +492,6 @@
 - `writer/palmyra` · [官网](https://writer.com/) · [核查依据](#audit-writer)
 - `writer/palmyra-vision` · [官网](https://writer.com/) · [核查依据](#audit-writer)
 - `xiaofengalg/mechvl` · [官网](https://huggingface.co/XiaofengAlg) · [核查依据](#audit-xiaofengalg)
-- `xiaomi/mimo` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
-- `xiaomi/mimo-asr` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
-- `xiaomi/mimo-flash` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
-- `xiaomi/mimo-omni` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
-- `xiaomi/mimo-pro` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
-- `xiaomi/mimo-tts` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
 - `xiaomi/xiaomi-ocr` · [官网](https://www.mi.com/) · [核查依据](#audit-xiaomi)
 - `zhipuai/glm` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
 - `zhipuai/glm-air` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
@@ -545,60 +504,35 @@
 - `zhipuai/glm-tts` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
 - `zhipuai/glm-turbo` · [官网](https://www.zhipuai.cn/en) · [核查依据](#audit-zhipuai)
 
+### 模型实际展示
+
+- `gryphe/mythomax-l2-13b` · [官网](https://huggingface.co/Gryphe) · [核查依据](#audit-gryphe)
+- `hexgrad/kokoro-82m` · [官网](https://github.com/hexgrad) · [核查依据](#audit-hexgrad)
+- `intfloat/e5-base-v2` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
+- `intfloat/e5-large-v2` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
+- `intfloat/multilingual-e5-large` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
+- `intfloat/multilingual-e5-large-instruct` · [官网](https://huggingface.co/intfloat) · [核查依据](#audit-intfloat)
+- `jaredpalmer/kev-4b` · [官网](https://jaredpalmer.com/) · [核查依据](#audit-jaredpalmer)
+- `lykon/dreamshaper-8-lcm` · [官网](https://huggingface.co/Lykon) · [核查依据](#audit-lykon)
+- `mancer/weaver` · [官网](https://mancer.tech/) · [核查依据](#audit-mancer)
+- `sao10k/l3-lunaris-8b` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
+- `sao10k/l3.1-euryale-70b` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
+- `sao10k/l3.3-euryale-70b` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
+- `thedrummer/cydonia-24b-v4.1` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
+- `thedrummer/skyfall-36b-v2` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
+- `thedrummer/unslopnemo-12b` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
+- `undi95/remm-slerp-l2-13b` · [官网](https://huggingface.co/Undi95) · [核查依据](#audit-undi95)
+- `whereisai/uae-large-v1` · [官网](https://huggingface.co/WhereIsAI) · [核查依据](#audit-whereisai)
+- `xiaofengalg/mechvl-4b-rl` · [官网](https://huggingface.co/XiaofengAlg) · [核查依据](#audit-xiaofengalg)
+
 ### API 服务商
 
 - `above` [above.dev](https://above.dev/docs) · 通用闪电或终端图形，未确认专属品牌。复查官方品牌包、页头及高清站点图标。
 - `ainetcafe` [ainetcafe](https://ainetcafe.com/k3/guides/) · 官网 favicon 仅为闪电 emoji，不作品牌图形。复查官方品牌包、页头及高清站点图标。
-- `alibaba` [Alibaba](https://www.alibabacloud.com/help/en/model-studio/models) · 上游是电商品牌图形，不能证明代表云 API。复查官方品牌包、页头及高清站点图标。
-- `alibaba-cn` [Alibaba (China)](https://www.alibabacloud.com/help/en/model-studio/models) · 上游是电商品牌图形，不能证明代表云 API。复查官方品牌包、页头及高清站点图标。
-- `alibaba-coding-plan` [Alibaba Coding Plan](https://www.alibabacloud.com/help/en/model-studio/coding-plan) · 上游是电商品牌图形，不能证明代表云 API。复查官方品牌包、页头及高清站点图标。
-- `alibaba-coding-plan-cn` [Alibaba Coding Plan (China)](https://help.aliyun.com/zh/model-studio/coding-plan) · 上游是电商品牌图形，不能证明代表云 API。复查官方品牌包、页头及高清站点图标。
-- `alibaba-token-plan` [Alibaba Token Plan](https://www.alibabacloud.com/help/en/model-studio/token-plan-overview) · 上游是电商品牌图形，不能证明代表云 API。复查官方品牌包、页头及高清站点图标。
-- `alibaba-token-plan-cn` [Alibaba Token Plan (China)](https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview) · 上游是电商品牌图形，不能证明代表云 API。复查官方品牌包、页头及高清站点图标。
-- `amazon-bedrock` [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `amd-tokenlab` [AMD Token Lab (Global)](https://notebooks.amd.com/tokenlab) · 嵌入的 PNG 仅用于蒙版，无法直接作为成品。复查官方品牌包、页头及高清站点图标。
-- `anthropic` [Anthropic](https://docs.anthropic.com/en/docs/about-claude/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `azure` [Azure](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `azure-cognitive-services` [Azure Cognitive Services](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `cloudflare-ai-gateway` [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `cloudflare-workers-ai` [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/models/) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `cohere` [Cohere](https://docs.cohere.com/docs/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `cortecs` [Cortecs](https://api.cortecs.ai/v1/models) · 官网 favicon 请求返回网页，Models.dev 无独立图。复查官方品牌包、页头及高清站点图标。
-- `deepseek` [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `dinference` [DInference](https://dinference.com) · 官网 favicon.png 为通用终端提示符，未确认独立图形。复查官方品牌包、页头及高清站点图标。
-- `fireworks-ai` [Fireworks AI](https://fireworks.ai/docs/) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `google` [Google](https://ai.google.dev/gemini-api/docs/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `google-ai-plan` [Google AI Ultra plan](https://aistudio.google.com/docs/google-ai-plan-in-other-apps) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `google-vertex` [Vertex](https://cloud.google.com/vertex-ai/generative-ai/docs/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `google-vertex-anthropic` [Vertex (Anthropic)](https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `huawei-maas` [Huawei Cloud MAAS](https://support.huaweicloud.com/model-call-maas/model-call-021.html) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `kimi-code-plan-cn` [Kimi For Coding (kimi.com)](https://www.kimi.com/code/docs/en/kimi-code/models.html) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `kimi-code-plan-global` [Kimi For Coding (kimi.ai)](https://www.kimi.com/code/docs/en/kimi-code/models.html) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `kuae-cloud-coding-plan` [KUAE Cloud Coding Plan](https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/) · 与智谱图形字节一致，无法核实 KUAE 身份。复查官方品牌包、页头及高清站点图标。
-- `liquid` [Architect Inference](https://liquidinference.ai/docs) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `meta` [Meta](https://dev.meta.ai/docs) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `minimax` [MiniMax (minimax.io)](https://platform.minimax.io/docs/guides/quickstart) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `minimax-cn` [MiniMax (minimax.cn)](https://platform.minimax.cn/docs/guides/quickstart-preparation) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `minimax-cn-coding-plan` [MiniMax Token Plan (minimax.cn)](https://platform.minimax.cn/docs/m-plan/intro) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `minimax-coding-plan` [MiniMax Token Plan (minimax.io)](https://platform.minimax.io/docs/m-plan/intro) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `nvidia` [Nvidia](https://docs.api.nvidia.com/nim/) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `openai` [OpenAI](https://platform.openai.com/docs/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `openai-chatgpt` [OpenAI (Sign in with ChatGPT)](https://developers.openai.com/siwc/token-sharing-open-source) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `openai-codex` [OpenAI Codex (ChatGPT plan)](https://developers.openai.com/codex) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `ovhcloud` [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog//) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `sap-ai-core` [SAP AI Core](https://help.sap.com/docs/sap-ai-core) · 上游无标志，未确认独立产品图形及 SAP 标志许可。核实授权范围或申请许可。
-- `sarvam` [Sarvam AI](https://docs.sarvam.ai/api/token-factory/models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `subq` [SubQ](https://docs.subq.ai/) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `thinkingmachines` [Thinking Machines](https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `watsonx` [watsonx.ai](https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `xiaomi` [Xiaomi](https://platform.xiaomimimo.com/#/docs) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `xiaomi-token-plan-ams` [Xiaomi Token Plan (Europe)](https://platform.xiaomimimo.com/#/docs) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `xiaomi-token-plan-cn` [Xiaomi Token Plan (China)](https://platform.xiaomimimo.com/#/docs) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
-- `xiaomi-token-plan-sgp` [Xiaomi Token Plan (Singapore)](https://platform.xiaomimimo.com/#/docs) · 品牌条款限制用途或要求事先许可，见对应机构核查记录。核实授权范围或申请许可。
+- `dinference` [DInference](https://dinference.com) · 官网以通用终端提示符作为 favicon 和站点 Logo，缺少可区分的专属标识。复查官方品牌包、页头及高清站点图标。
 
 ### 评测机构及榜单维护方
 
-- `stanford` [Stanford University](https://identity.stanford.edu/visual-identity/overview/) · 校方品牌使用受限，未取得使用许可。核实授权范围或申请许可。
 
 ### 评测项目（含主办方回退）
 
@@ -680,6 +614,7 @@
 <a id="audit-alibaba"></a>
 
 ## `alibaba` (114 个版本)
+- 2026-12-26 补充核验：机构 `alibaba` → [alibaba](https://ali-home-data.oss-cn-hangzhou.aliyuncs.com/ecms-files/886024452/227dd295-99df-4f13-86b8-767b17c69c04.png)、家族 `alibaba/happyhorse` → [happyhorse](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/happyhorse.svg)、家族 `alibaba/happywan` → [happywan](https://www.happywan.com/icon.svg?icon.3owuqr659wit-.svg)。以下保留早期核查记录。
 - 官网：https://www.alibabagroup.com/；身份依据：https://qwen.ai/。
 - 机构 Logo：缺失。已识别 Alibaba Group 机构标识；官方媒体库仅向具有资质的媒体授权编辑用途，其他用途须书面许可，暂不提交企业标识。Qwen 家族已按 2026-12-26 规则单独收录 `qwen`（`rights = restricted`），不用它冒充集团标识。避免混淆 Alibaba.com 电商标志、阿里云服务商标志与集团品牌。https://home.alibabagroup.com/en-US/resource-logos Qwen/通义服务条款也明确未经授权不得复制相关图形；保留独立 Wan 官方 Apache-2.0 仓库素材。
 - 家族 `gte`：无已核实独立 Logo；按可用机构标志回退。GTE 模型发布属 Alibaba NLP，未核实独立图形。；依据：https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5。
@@ -693,6 +628,7 @@
 <a id="audit-allenai"></a>
 
 ## `allenai` (2 个版本)
+- 2026-12-26 补充核验：机构 `allenai` → [allenai](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/ai2-color.svg)。以下保留早期核查记录。
 - 官网：https://allenai.org/；身份依据：https://allenai.org/open-models。
 - 机构 Logo：缺失。已查 Ai2、Molmo、olmOCR；Ai2 最新使用条款 §9 要求每次使用品牌标志均预先书面批准，未确认授权。https://allenai.org/terms/2026-12-01
 - 家族 `molmo`, `olmocr`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://allenai.org/open-models。
@@ -700,6 +636,7 @@
 <a id="audit-amazon"></a>
 
 ## `amazon` (16 个版本)
+- 2026-12-26 补充核验：机构 `amazon` → [amazon](https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png)、家族 `amazon/nova-lite` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)、家族 `amazon/nova-micro` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)、家族 `amazon/nova-premier` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)、家族 `amazon/nova-pro` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)、模型 `amazon/nova-2-5-sonic` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)、模型 `amazon/nova-2-multimodal-embeddings` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)、模型 `amazon/nova-2-sonic` → [nova](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg)。以下保留早期核查记录。
 - 官网：https://aws.amazon.com/；身份依据：https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html。
 - 机构 Logo：缺失。Amazon/AWS 与 Nova 独立品牌标识已识别，但未取得要求的授权。https://aws.amazon.com/trademark-guidelines/
 - 家族 `ergo`, `nova-lite`, `nova-micro`, `nova-premier`, `nova-pro`, `titan-embed`：无已核实独立 Logo；按可用机构标志回退。Amazon Nova/Titan/Ergo 标志需授权；AWS Trademark Guidelines ©2026 规定第三方合理使用纯文本、不含 Logo。；依据：https://aws.amazon.com/trademark-guidelines/。
@@ -716,6 +653,7 @@
 <a id="audit-anthropic"></a>
 
 ## `anthropic` (33 个版本)
+- 2026-12-26 补充核验：机构 `anthropic` → [anthropic](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/anthropic.svg)、家族 `anthropic/claude-fable` → [claude](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg)、家族 `anthropic/claude-haiku` → [claude](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg)、家族 `anthropic/claude-mythos` → [claude](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg)、家族 `anthropic/claude-opus` → [claude](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg)、家族 `anthropic/claude-sonnet` → [claude](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg)。以下保留早期核查记录。
 - 官网：https://www.anthropic.com/；身份依据：https://claude.com/。
 - 机构 Logo：缺失。授权待确认：Anthropic 和 Claude 标识均适用官方预先批准规定；不以第三方 MIT 许可替代品牌授权。https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf
 - 家族 `claude-fable`, `claude-haiku`, `claude-mythos`, `claude-opus`, `claude-sonnet`：无已核实独立 Logo；按可用机构标志回退。Claude 系列独立星形标识已确认，Anthropic 官方 Trademark Guidelines 要求预先批准及由其供应指定图形。；依据：https://assets.claude.com/f7874b435aabdaee5f836e888b4439b9b56a934b.pdf。
@@ -745,6 +683,7 @@
 <a id="audit-ath-maas"></a>
 
 ## `ath-maas` (1 个版本)
+- 2026-12-26 补充核验：机构 `ath-maas` → [ath-maas](https://cdn-avatars.huggingface.co/v1/production/uploads/666a9d46a638e57bb7907929/CRc-9MCuH2q9hjTScyTPE.png)。以下保留早期核查记录。
 - 2026-12-26 复核已收录 家族 ovis-ocr → ovis。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
 - 官网：https://huggingface.co/ATH-MaaS；身份依据：https://huggingface.co/ATH-MaaS/OvisOCR3。
 - 机构 Logo：缺失。核对 ATH-MaaS 机构/模型页；未找到可授权的 Ovis 或 ATH 独立图形，不使用其他阿里产品标志。
@@ -791,6 +730,7 @@
 <a id="audit-bria"></a>
 
 ## `bria` (1 个版本)
+- 2026-12-26 补充核验：机构 `bria` → [bria](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/briaai-color.svg)。以下保留早期核查记录。
 - 官网：https://bria.ai/；身份依据：https://bria.ai/fibo。
 - 机构 Logo：缺失。已查 Bria AI FIBO 官方模型及机构图形；Bria 网站条款 2022 明确将含品牌图形的内容限于个人信息用途，其他用途须事先书面许可。现行 legal lobby 也未找到独立商标素材再分发的明确许可，暂不提交。https://bria.ai/legal-lobby；https://pages.bria.ai/hubfs/Terms%20and%20Conditions/Bria%20-%20Website%20Terms%20of%20Use%20%28August%2030%2C%202022%29.pdf
 - 家族 `fibo`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://bria.ai/fibo。
@@ -805,6 +745,7 @@
 <a id="audit-bytedance-seed"></a>
 
 ## `bytedance-seed` (37 个版本)
+- 2026-12-26 补充核验：模型 `bytedance-seed/seed-1-6` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-1-6-flash` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-2.0-lite` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-2.0-pro` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-2.1-lite` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-2.2-turbo` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-character-251128` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)、模型 `bytedance-seed/seed-translation` → [doubao](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg)。以下保留早期核查记录。
 - 官网：https://seed.bytedance.com/en/；身份依据：https://seed.bytedance.com/en/。
 - 机构 Logo：`bytedance-seed`。已收集开源来源品牌标识；与官网身份核对。
 - 家族 `coze-turbo`：无已核实独立 Logo；按可用机构标志回退。Coze 平台品牌存在，但未获得模型独立标识可再分发授权；不映射平台 logo。；依据：https://www.coze.com/open/docs/guides/terms_of_service?_lang=en。
@@ -822,6 +763,7 @@
 <a id="audit-canopylabs"></a>
 
 ## `canopylabs` (3 个版本)
+- 2026-12-26 补充核验：机构 `canopylabs` → [canopylabs](https://canopylabs.ai/logo.svg)。以下保留早期核查记录。
 - 官网：https://canopylabs.ai/；身份依据：https://github.com/canopyai/Orpheus-TTS。
 - 机构 Logo：缺失。Canopy Labs 官网 logo.svg 及 Orpheus 项目均核查；网站条款要求每次使用商标获书面许可，未找到特例。https://tos.canopylabs.ai/
 - 家族 `orpheus`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://github.com/canopyai/Orpheus-TTS。
@@ -829,6 +771,7 @@
 <a id="audit-cartesia"></a>
 
 ## `cartesia` (1 个版本)
+- 2026-12-26 补充核验：机构 `cartesia` → [cartesia](https://cartesia.ai/favicon.svg)。以下保留早期核查记录。
 - 官网：https://www.cartesia.ai/；身份依据：https://www.cartesia.ai/sonic。
 - 机构 Logo：缺失。Cartesia favicon.svg、Sonic 品牌已核查；官网条款 §4.2 明确未获书面授权不得复制 logo。https://www.cartesia.ai/legal/terms
 - 家族 `sonic`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://www.cartesia.ai/sonic。
@@ -836,6 +779,7 @@
 <a id="audit-cloudflare"></a>
 
 ## `cloudflare` (3 个版本)
+- 2026-12-26 补充核验：机构 `cloudflare` → [cloudflare](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cloudflare-color.svg)。以下保留早期核查记录。
 - 官网：https://www.cloudflare.com/；身份依据：https://developers.cloudflare.com/ai/models/%40cf/cloudflare/clef-flash/。
 - 机构 Logo：缺失。授权待确认：官方商标指南明确要求书面许可才能使用 Logo（非网站保护徽章）；未用 Lobe 替代规避。https://www.cloudflare.com/trademark/
 - 家族 `clef`, `clef-flash`：无已核实独立 Logo；按可用机构标志回退。Clef 是 Cloudflare 自研决策模型；官方模型页、发布公告未见可单独授权再分发的 Clef 标志。；依据：https://blog.cloudflare.com/clef-decision-models/。
@@ -850,6 +794,7 @@
 <a id="audit-cohere"></a>
 
 ## `cohere` (38 个版本)
+- 2026-12-26 补充核验：机构 `cohere` → [cohere](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cohere-color.svg)。以下保留早期核查记录。
 - 官网：https://cohere.com/；身份依据：https://cohere.com/blog/reimagined-brand。
 - 机构 Logo：缺失。授权待确认：官方 terms-of-use 第9节要求书面同意使用其 Solution 中 Logo；新闻中心提供媒体包，但未证明资源库再分发许可，保留待审。https://cohere.com/terms-of-use ; https://cohere.com/newsroom
 - 家族 `aya`, `aya-tiny`, `aya-vision`：`aya`。Aya 开放科学社区的原版蓝白两种透明图形已核实，Apache-2.0 项目：https://github.com/Cohere-Labs-Community/aya-annotations-ui/tree/d2c0416f28227a593592b67e180dfa9347741ef5/frontend/public；Cohere Labs 官网确认三者均属 Aya 系列。仅用于模型来源识别，不替代 Cohere 机构标记。
@@ -879,6 +824,7 @@
 <a id="audit-deepseek"></a>
 
 ## `deepseek` (26 个版本)
+- 2026-12-26 补充核验：机构 `deepseek` → [deepseek](https://raw.githubusercontent.com/deepseek-ai/awesome-deepseek-integration/main/docs/_logo%20svg/ICON.svg)。以下保留早期核查记录。
 - 官网：https://www.deepseek.com/；身份依据：https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/_logo%20svg/guidelines.md。
 - 机构 Logo：缺失。授权待确认：官方品牌指引仅允许实际接入 DeepSeek 模型/API 或采用未改动前端时合理指示性使用，非著作权授权。当前数据与 Benchmark 资源库未确认符合前提。
 - 家族 `deepseek`, `deepseek-flash`, `deepseek-ocr`, `deepseek-pro`, `deepseek-r`：无已核实独立 Logo；按可用机构标志回退。DeepSeek Flash、Pro、R、OCR 为产品版本，未见独立可再分发图标；机构指引前提未满足。；依据：https://huggingface.co/deepseek-ai。
@@ -894,6 +840,7 @@
 <a id="audit-elorian-labs"></a>
 
 ## `elorian-labs` (1 个版本)
+- 2026-12-26 补充核验：机构 `elorian-labs` → [elorian-labs](https://elorian.ai/assets/favicon.svg)。以下保留早期核查记录。
 - 官网：https://elorian.ai/；身份依据：https://elorian.ai/blog/introducing-glimpse。
 - 机构 Logo：缺失。授权待确认：官网和 Glimpse 公告存在视觉素材，但服务条款限制再分发及公开展示 Service materials；未找到适用的独立授权标志。https://platform.elorian.ai/terms
 - 家族 `glimpse`：无已核实独立 Logo；按可用机构标志回退。Glimpse 是 Elorian 首个视觉推理模型，未找到获准独立品牌 Logo。；依据：https://elorian.ai/models。
@@ -918,6 +865,7 @@
 <a id="audit-fireworks"></a>
 
 ## `fireworks` (1 个版本)
+- 2026-12-26 补充核验：机构 `fireworks` → [fireworks](https://fireworks.ai/icon.svg?26fd47f5c5eddcac)。以下保留早期核查记录。
 - 官网：https://fireworks.ai/；身份依据：https://fireworks.ai/models/fireworks/ember-1。
 - 机构 Logo：缺失。授权待确认：官方当前 favicon 为深酒红色（https://fireworks.ai/icon.svg?26fd47f5c5eddcac），Lobe 紫色和 Models.dev 单色旧资产不足以核实当前彩色品牌授权；网站条款限制复制其知识产权，未确认适用再分发许可。https://fireworks.ai/terms-of-service
 - 家族 `ember`：无已核实独立 Logo；按可用机构标志回退。Fireworks 自研 Ember-1 模型页未有独立品牌标志。；依据：https://fireworks.ai/models/fireworks/ember-1。
@@ -941,6 +889,7 @@
 <a id="audit-google"></a>
 
 ## `google` (97 个版本)
+- 2026-12-26 补充核验：机构 `google` → [google](https://www.gstatic.com/images/branding/productlogos/googleg/v6/24px.svg)、家族 `google/gemini` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-computer-use` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-decision` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-deep-research` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-deep-research-max` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-embedding` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-flash` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-flash-lite` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-live` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-live-duplex` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-live-translate` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-omni-flash` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-pro` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-robotics-er` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-robotics-er-live` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-transcribe` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-tts-flash` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-tts-flash-lite` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)、家族 `google/gemini-tts-pro` → [gemini](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg)。以下保留早期核查记录。
 - 官网：https://www.google.com/；身份依据：https://about.google/brand-resource-center/guidance/。
 - 机构 Logo：缺失。Google 总体品牌规则要求 Logo/产品图标申请权限；一般资料引用限纯文字，站点未获批准，Gemma 专项指南为例外。https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/
 - 家族 `chirp`：无已核实独立 Logo；按可用机构标志回退。Google Chirp ASR 系列未确认独立可再分发标识。；依据：https://cloud.google.com/speech-to-text/docs/models/chirp-3。
@@ -976,6 +925,7 @@
 <a id="audit-huawei"></a>
 
 ## `huawei` (2 个版本)
+- 2026-12-26 补充核验：机构 `huawei` → [huawei](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/huawei-color.svg)。以下保留早期核查记录。
 - 官网：https://www.huawei.com/；身份依据：https://huggingface.co/openpangu/openPangu-2.0-Flash。
 - 机构 Logo：缺失。授权待确认：Huawei 官方 Terms of Use 明确禁止未经书面许可使用商标/Logo，openPangu 模型许可亦不授予商标许可。https://www.huawei.com/en/legal
 - 家族 `pangu-flash`, `pangu-pro`：无已核实独立 Logo；按可用机构标志回退。openPangu Flash、Pro 模型不等同于 Ascend/Huawei Cloud；未核实独立品牌许可；模型协议不授予商标 Logo。；依据：https://huggingface.co/openpangu。
@@ -983,6 +933,7 @@
 <a id="audit-ibm"></a>
 
 ## `ibm` (4 个版本)
+- 2026-12-26 补充核验：机构 `ibm` → [ibm](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/ibm.svg)。以下保留早期核查记录。
 - 官网：https://www.ibm.com/；身份依据：https://www.ibm.com/granite。
 - 机构 Logo：缺失。授权待确认：IBM 明确公平使用只限文本引用，使用任何 IBM Logo 需申请许可。https://www.ibm.com/legal/copyright-trademark
 - 家族 `granite`, `granite-embedding`, `granite-micro`, `granite-small`：无已核实独立 Logo；按可用机构标志回退。Granite 官网存在渐变立方图案，但未确认独立商标/品牌资产再分发许可；模型 Apache-2.0 不自动授予商标权。；依据：https://www.ibm.com/granite。
@@ -1021,6 +972,7 @@
 <a id="audit-inworld"></a>
 
 ## `inworld` (5 个版本)
+- 2026-12-26 补充核验：机构 `inworld` → [inworld](https://inworld.ai/media/brand/kit/inworld-icon-black.svg)。以下保留早期核查记录。
 - 官网：https://inworld.ai/；身份依据：https://inworld.ai/brand。
 - 机构 Logo：缺失。授权待确认：官网当前新版品牌包限定 press、partners、event organizers 引用，其他用途先询问；公开可再分发资源库未确认适用，未采用旧版图标。
 - 家族 `inworld-stt`, `inworld-tts`, `inworld-tts-flash`, `inworld-tts-max`, `inworld-tts-mini`：无已核实独立 Logo；按可用机构标志回退。Realtime TTS/STT 产品只有分类色彩区分，未见独立模型 logo；官方机构品牌授权范围待确认。；依据：https://inworld.ai/brand。
@@ -1051,6 +1003,7 @@
 <a id="audit-kuaishou"></a>
 
 ## `kuaishou` (15 个版本)
+- 2026-12-26 补充核验：家族 `kuaishou/kling` → [klingai](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg)、家族 `kuaishou/kling-flash` → [klingai](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg)、家族 `kuaishou/kling-image` → [klingai](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg)、家族 `kuaishou/kling-image-omni` → [klingai](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg)、家族 `kuaishou/kling-omni` → [klingai](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg)、家族 `kuaishou/kling-turbo` → [klingai](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg)。以下保留早期核查记录。
 - 官网：https://www.kuaishou.com/；身份依据：https://ir.kuaishou.com/node/9911/pdf。
 - 机构 Logo：`kuaishou`。官方投资料核实快手机构标识；Commons PD-textlogo 原比例高清 PNG 为可用替代。现有横向字标在 24px 较小，建议宽容器，不裁切。Kling 图形授权单独核验。
 - 家族 `kling`, `kling-flash`, `kling-image`, `kling-image-omni`, `kling-omni`, `kling-turbo`：无已核实独立 Logo；按可用机构标志回退。存在独立 Kling 品牌图形；官方服务条款 4.10 禁止未经同意公开转载自有内容；需核实可再分发授权，不使用第三方图标规避。；依据：https://kling.ai/docs/user-policy。
@@ -1073,6 +1026,7 @@
 <a id="audit-leonardo"></a>
 
 ## `leonardo` (2 个版本)
+- 2026-12-26 补充核验：机构 `leonardo` → [leonardo](https://docs.leonardo.ai/apple-touch-icon.png)。以下保留早期核查记录。
 - 官网：https://leonardo.ai/；身份依据：https://leonardo.ai/models。
 - 机构 Logo：缺失。官方模型目录明确 Phoenix/Lucid 为旗下模型；未查得具备再分发许可的品牌独立图形资源。
 - 家族 `lucid`, `phoenix`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://leonardo.ai/models。
@@ -1102,6 +1056,7 @@
 <a id="audit-liquid"></a>
 
 ## `liquid` (5 个版本)
+- 2026-12-26 补充核验：机构 `liquid` → [liquid](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/liquid.svg)。以下保留早期核查记录。
 - 官网：https://www.liquid.ai/；身份依据：https://www.liquid.ai/。
 - 机构 Logo：缺失。官网明确规定未经预先书面同意不得使用 Liquid AI logo；不以 MIT 图标许可替代品牌权利。https://www.liquid.ai/terms-conditions
 - 家族 `lfm`, `lfm-embedding`, `liquid-decision`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://www.liquid.ai/。
@@ -1109,6 +1064,7 @@
 <a id="audit-literal-labs"></a>
 
 ## `literal-labs` (1 个版本)
+- 2026-12-26 补充核验：机构 `literal-labs` → [literal-labs](https://www.literal-labs.ai/images/favicon/apple-touch-icon.png)。以下保留早期核查记录。
 - 官网：https://www.literal-labs.ai/；身份依据：https://www.literal-labs.ai/about/brand-guide.html。
 - 机构 Logo：缺失。官方品牌指南明确仅供其自身或媒体报道使用，非媒体/商业用途须明确同意；公共资源库转分发待确认。
 - 家族 `whittle`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://www.literal-labs.ai/docs/whittle/。
@@ -1159,6 +1115,7 @@
 <a id="audit-meta"></a>
 
 ## `meta` (31 个版本)
+- 2026-12-26 补充核验：机构 `meta` → [meta](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/meta-color.svg)。以下保留早期核查记录。
 - 官网：https://ai.meta.com/；身份依据：https://www.meta.com/brand/resources/meta/company-brand/。
 - 机构 Logo：缺失。Meta 2026-06 官方品牌指南明确全部 Meta logo 使用须批准。Llama 开源许可不等于 logo 授权，保留缺失。
 - 家族 `llama`, `llama-guard`, `llama-prompt-guard`：无已核实独立 Logo；按可用机构标志回退。Meta 官方资料使用 Meta 标识与 Llama 文字；未找到独立可再分发图形标志。；依据：https://ai.meta.com/static-resource/responsible-use-guide/。
@@ -1167,6 +1124,7 @@
 <a id="audit-microsoft"></a>
 
 ## `microsoft` (27 个版本)
+- 2026-12-26 补充核验：机构 `microsoft` → [microsoft](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/microsoft-color.svg)。以下保留早期核查记录。
 - 官网：https://www.microsoft.com/；身份依据：https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks。
 - 机构 Logo：缺失。Microsoft 图形商标需单独许可；官方允许特定场景文字引用不等于图形可再分发。
 - 家族 `harrier-oss`, `mai-code`, `mai-code-flash`, `mai-image`, `mai-image-flash`, `mai-image-pro`, `mai-thinking`, `mai-transcribe`, `mai-voice`, `mai-voice-flash`, `microsoft-decision`, `phi`, `phi-mini`, `wizardlm`：无已核实独立 Logo；按可用机构标志回退。已核实 Microsoft 研发家族归属；未找到独立正式图形授权，不以 Copilot、Azure 或其他产品图标替换。；依据：https://huggingface.co/microsoft。
@@ -1184,6 +1142,7 @@
 <a id="audit-minimax"></a>
 
 ## `minimax` (33 个版本)
+- 2026-12-26 补充核验：机构 `minimax` → [minimax](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/minimax-color.svg)、家族 `minimax/hailuo` → [hailuo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/hailuo-color.svg)。以下保留早期核查记录。
 - 官网：https://www.minimax.io/；身份依据：https://minimax.cn/brand-vi。
 - 机构 Logo：缺失。2026 官方 MiniMax 品牌书要求许可不可转让、未经覆盖的场景须批准；共享资源库转分发未获批准，暂保留缺失。
 - 家族 `hailuo`, `minimax-h`, `minimax-h-image`, `minimax-h-lite`, `minimax-h-max`：无已核实独立 Logo；按可用机构标志回退。Hailuo 为独立产品品牌，官方条款要求图形商标事先书面同意；新 H 系列不自动推定等同于 Hailuo 标识。；依据：https://hailuoai.video/doc/terms-of-service.html。
@@ -1236,6 +1195,7 @@
 <a id="audit-moonshotai"></a>
 
 ## `moonshotai` (14 个版本)
+- 2026-12-26 补充核验：家族 `moonshotai/kimi` → [kimi](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/kimi-color.svg)、家族 `moonshotai/kimi-code` → [kimi](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/kimi-color.svg)、家族 `moonshotai/kimi-flash` → [kimi](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/kimi-color.svg)、家族 `moonshotai/kimi-pro` → [kimi](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/kimi-color.svg)。以下保留早期核查记录。
 - 官网：https://www.moonshot.ai/；身份依据：https://www.moonshot.ai/。
 - 机构 Logo：`moonshotai`。机构独立 Moonshot 标识由 Lobe MIT 提供；与 Kimi 模型品牌不同。Kimi 官方许可不覆盖通用资源库，因此 Kimi 家族回退机构标识。
 - 家族 `kimi`, `kimi-code`, `kimi-flash`, `kimi-pro`：无已核实独立 Logo；按可用机构标志回退。Kimi 独立模型品牌已确认，但官方 logo 条款仅许可编辑、媒体和非商业宣传；公共通用资源库许可未确认。回退已核实独立 Moonshot AI 机构标识。；依据：https://www.kimi.ai/policies/logo-usage-terms。
@@ -1260,6 +1220,7 @@
 <a id="audit-nace-ai"></a>
 
 ## `nace-ai` (6 个版本)
+- 2026-12-26 补充核验：机构 `nace-ai` → [nace-ai](https://raw.githubusercontent.com/nace-ai/open-webui-nace/709cc2a582457e7796c9801f35091e492a85d7a0/docs/assets/nace-logo-black.svg)。以下保留早期核查记录。
 - 官网：https://www.nace.ai/；身份依据：https://www.nace.ai/drex。
 - 机构 Logo：缺失。Drex 机构与模型品牌确认；二轮已找到官方 MIT 仓库 https://github.com/nace-ai/open-webui-nace/tree/709cc2a582457e7796c9801f35091e492a85d7a0/docs/assets 中真实黑白 SVG，但 https://www.nace.ai/policies/terms-of-service 第 10 节限制 Nace/Drex 名称和 Logo 使用须许可（实际调用服务的应用例外），且模型许可仅授予归属说明所需用途。未确认本目录符合，暂不复制；Web 以中性缩写占位。
 - 家族 `drex`：无已核实独立 Logo；按可用机构标志回退。独立标识及其再分发授权未核实。；依据：https://huggingface.co/nace-ai/drex-v2.0/blob/main/LICENSE。
@@ -1291,6 +1252,7 @@
 <a id="audit-nvidia"></a>
 
 ## `nvidia` (38 个版本)
+- 2026-12-26 补充核验：机构 `nvidia` → [nvidia](https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/nvidia-brochure/images/nvidia-logo-black.svg)。以下保留早期核查记录。
 - 官网：https://www.nvidia.com/；身份依据：https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/。
 - 机构 Logo：缺失。官方指南需明确书面授权；列举 logo garden/教育用途，但禁止拆分眼形和文字、低于最小尺寸及第三方品牌图样。Lobe/Models.dev 独立眼形不符合，不收录。Nemotron、Parakeet、Cosmos 的独立可用标识授权未核实。
 - 家族 `nemotron`, `nemotron-asr`, `nemotron-bolt`, `nemotron-cascade`, `nemotron-decision`, `nemotron-embed`, `nemotron-lightning`, `nemotron-mini`, `nemotron-nano`, `nemotron-rerank`, `nemotron-safety`, `nemotron-super`, `nemotron-ultra`, `nemotron-voice`, `parakeet`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/。
@@ -1299,6 +1261,7 @@
 <a id="audit-openai"></a>
 
 ## `openai` (111 个版本)
+- 2026-12-26 补充核验：机构 `openai` → [openai](https://assets.ctfassets.net/kftzwdyauwt9/1HZOG40P2AQ264b9J2jklX/c16adce3ceff2f2c98669a1c5e100dd9/OpenAI-logos.zip)。以下保留早期核查记录。
 - 官网：https://openai.com/；身份依据：https://openai.com/brand/。
 - 机构 Logo：缺失。官方指南仅允许明确授权目的，要求原样图形及不暗示合作；公共 Logo 素材库及再分发许可未明确，暂不收录。ChatGPT/Codex 是产品品牌，不能把产品图形直接视作所有模型名称的独立品牌。
 - 家族 `gpt`, `gpt-astra`, `gpt-audio`, `gpt-audio-mini`, `gpt-image`, `gpt-image-mini`, `gpt-live`, `gpt-luna`, `gpt-mini`, `gpt-nano`, `gpt-oss`, `gpt-oss-safeguard`, `gpt-pro`, `gpt-realtime`, `gpt-realtime-mini`, `gpt-realtime-translate`, `gpt-sol`, `gpt-terra`, `gpt-transcribe`, `gpt-transcribe-mini`, `gpt-tts`, `gpt-tts-mini`, `o`, `o-deep-research`, `o-deep-research-mini`, `o-mini`, `o-pro`, `omni-moderation`, `text-embedding`, `whisper`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://openai.com/brand/。
@@ -1324,6 +1287,7 @@
 <a id="audit-ovh"></a>
 
 ## `ovh` (1 个版本)
+- 2026-12-26 补充核验：机构 `ovh` → [ovh](https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ovhcloud/logo.svg)。以下保留早期核查记录。
 - 官网：https://www.ovhcloud.com/；身份依据：https://corporate.ovhcloud.com/en-ie/newsroom/news/ovh-olala-mini/。
 - 机构 Logo：缺失。官方商标政策规定使用 OVHcloud Logo 始终需要书面许可：https://www.ovhcloud.com/sites/default/files/external_files/trademark-usage-policy-en-30december-24.pdf；虽已取得官方图形不转存；Olala 无独立可用标志。
 - 家族 `olala-mini`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://corporate.ovhcloud.com/en-ie/newsroom/news/ovh-olala-mini/。
@@ -1338,6 +1302,7 @@
 <a id="audit-paperinstruments"></a>
 
 ## `paperinstruments` (1 个版本)
+- 2026-12-26 补充核验：机构 `paperinstruments` → [paperinstruments](https://www.paperinstruments.com/favicon.svg)。以下保留早期核查记录。
 - 官网：https://www.paperinstruments.com/；身份依据：https://huggingface.co/paperinstruments/Ultramarine-1-Flash。
 - 机构 Logo：缺失。Paper Instruments model card 有 assets/paper-instruments-mark.svg，下载返回 401；模型有独立许可证及访问限制，不依据模型许可假定 Logo 授权；未取得可再分发素材。
 - 家族 `ultramarine`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://huggingface.co/paperinstruments/Ultramarine-1-Flash。
@@ -1345,6 +1310,7 @@
 <a id="audit-particle-ai"></a>
 
 ## `particle-ai` (1 个版本)
+- 2026-12-26 补充核验：机构 `particle-ai` → [particle-ai](https://cdn.prod.website-files.com/6ace8efc702b317d7a00de14/6ace8efc702b317d7a00dfac_Webclip.png)。以下保留早期核查记录。
 - 官网：https://particle.ai/；身份依据：https://particle.ai/blog/introducing-particle-1。
 - 机构 Logo：缺失。官方标志已定位并下载 512px webclip；https://particle.ai/terms 禁止未经书面同意在宣传使用名称、商标或 Logo；公共再分发许可不明确，暂不提交。勿混淆 particle.io IoT 公司。
 - 家族 `particle`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://particle.ai/blog/introducing-particle-1。
@@ -1366,6 +1332,7 @@
 <a id="audit-pfnet"></a>
 
 ## `pfnet` (1 个版本)
+- 2026-12-26 补充核验：机构 `pfnet` → [pfnet](https://www.preferred.jp/images/common/logo.svg)。以下保留早期核查记录。
 - 官网：https://www.preferred.jp/；身份依据：https://www.preferred.jp/en/business/genai。
 - 机构 Logo：缺失。PFN 官方 Logo 使用需提交申请，要求完整文字及图形：https://www.preferred.jp/en/company/logo；PLaMo 独立图形已下载 https://plamo.preferredai.jp/plm_b_full_rgb.png，但未找到素材可再分发许可，暂不提交。
 - 家族 `plamo-embedding`：`plamo`。官方品牌映射，授权未明确；来源：https://plamo.preferredai.jp/plm_b_full_rgb.png。
@@ -1416,6 +1383,7 @@
 <a id="audit-prism-ml"></a>
 
 ## `prism-ml` (2 个版本)
+- 2026-12-26 补充核验：机构 `prism-ml` → [prism-ml](https://cdn.prod.website-files.com/697a3312d33c2cc715ec3899/69cc2465f1715bb4a2a56ca1_webclip.png)。以下保留早期核查记录。
 - 官网：https://prismml.com/；身份依据：https://prismml.com/news/ternary-bonsai。
 - 机构 Logo：缺失。PrismML 机构图形无明确再分发许可。两条原始数据未定义 family；均明确 Ternary Bonsai 版本，通过精确模型 ID 映射官方 Apache 项目的独立 Bonsai 标记。
 - 模型 `prism-ml/ternary-bonsai-2.5-27b`：bonsai。该模型的官方 Ternary Bonsai 品牌，原模型无 family 字段，精确 ID 指定。；依据：https://prismml.com/news/ternary-bonsai。
@@ -1435,6 +1403,7 @@
 <a id="audit-quiverai"></a>
 
 ## `quiverai` (2 个版本)
+- 2026-12-26 补充核验：机构 `quiverai` → [quiverai](https://www.quiver.ai/favicon.svg)。以下保留早期核查记录。
 - 官网：https://quiver.ai/；身份依据：https://quiver.ai/models/。
 - 机构 Logo：缺失。官方模型列表确认 Arrow 2/Telos；介绍页使用宣传画而非独立可复用 Logo。官网 SVG 连接超时，条款 https://quiver.ai/legal/terms/ 限制复制分发服务内容，未找到单独许可的品牌素材。
 - 家族 `arrow`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://quiver.ai/models/。
@@ -1442,6 +1411,7 @@
 <a id="audit-radixark"></a>
 
 ## `radixark` (1 个版本)
+- 2026-12-26 补充核验：机构 `radixark` → [radixark](https://www.radixark.com/images/radixark-favicon.png)。以下保留早期核查记录。
 - 官网：https://www.radixark.com/；身份依据：https://huggingface.co/RadixArk/DaisyRose-27B。
 - 机构 Logo：缺失。授权待确认：官方服务条款 https://www.radixark.com/tos 明确商标需书面许可；模型权重 Apache-2.0 不等于品牌授权。DaisyRose 模型卡 assets 未发现授权标志。
 - 家族 `daisyrose`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://huggingface.co/RadixArk/DaisyRose-27B。
@@ -1470,6 +1440,7 @@
 <a id="audit-rekaai"></a>
 
 ## `rekaai` (2 个版本)
+- 2026-12-26 补充核验：机构 `rekaai` → [rekaai](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/reka.svg)。以下保留早期核查记录。
 - 官网：https://reka.ai/；身份依据：https://reka.ai/reka-edge。
 - 机构 Logo：缺失。授权待确认：Lobe Icons 有 reka.svg，但官方条款 §4.2 限制第三方产品服务中的标志使用（https://reka.ai/legal/terms-of-use），暂不分发。
 - 家族 `reka`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://reka.ai/reka-edge。
@@ -1477,6 +1448,7 @@
 <a id="audit-relace"></a>
 
 ## `relace` (2 个版本)
+- 2026-12-26 补充核验：机构 `relace` → [relace](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/relace.svg)。以下保留早期核查记录。
 - 官网：https://relace.ai/；身份依据：https://relace.ai/legal/terms-of-use。
 - 机构 Logo：缺失。授权待确认：Lobe Icons 有 relace.svg，官方条款保留 Logo 权利且禁止分发从该服务获取的素材。未找到品牌方对再分发的额外许可。
 - 家族 `relace-apply`, `relace-search`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://relace.ai。
@@ -1534,6 +1506,7 @@
 <a id="audit-sarvam"></a>
 
 ## `sarvam` (4 个版本)
+- 2026-12-26 补充核验：机构 `sarvam` → [sarvam](https://www.sarvam.ai/favicon.svg)。以下保留早期核查记录。
 - 官网：https://www.sarvam.ai/；身份依据：https://www.sarvam.ai/models。
 - 机构 Logo：缺失。授权待确认：官网有新版官方 Logomark，但 https://www.sarvam.ai/brand-guidelines 明确仅用批准文件且权限不可转移、限制产品 UI 使用；Models.dev sarvam 图标需确认符合新品牌，暂不再分发。
 - 家族 `sarvam`, `sarvam-prism`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://www.sarvam.ai/blogs/sarvam-prism。
@@ -1549,6 +1522,7 @@
 <a id="audit-sensenova"></a>
 
 ## `sensenova` (1 个版本)
+- 2026-12-26 补充核验：机构 `sensenova` → [sensetime](https://www.sensetime.com/assets/logo-frame10.png)。以下保留早期核查记录。
 - 官网：https://www.sensetime.com/en/；身份依据：https://www.sensetime.com/en/news/sensenova-6-9-flash-20261216-1725。
 - 机构 Logo：缺失。路径 ID sensenova 为商汤模型品牌而非独立公司；无确认可再分发的 SenseTime 公司小图，使用独立模型品牌映射而非伪造机构标识。
 - 家族 `sensenova-flash`：`sensenova`。SenseNova 6.9 Flash 属 SenseTime 的 SenseNova 品牌，复用该品牌标志。；依据：https://www.sensetime.com/en/news/sensenova-6-9-flash-20261216-1725。
@@ -1580,6 +1554,7 @@
 <a id="audit-sourceful"></a>
 
 ## `sourceful` (6 个版本)
+- 2026-12-26 补充核验：机构 `sourceful` → [sourceful](https://sourceful.com/)。以下保留早期核查记录。
 - 官网：https://www.riverflow.ai/about；身份依据：https://www.riverflow.ai/research/introducing-sourceful-riverflow-1。
 - 机构 Logo：缺失。Sourceful 与 Riverflow 官网关系已确定；Riverflow 官网提供 favicon，但尚无再分发条款，未发现 Lobe/Models.dev 对应许可文件，暂缺。 Riverflow 官方有独立品牌 favicon https://www.riverflow.ai/favicon.svg，但授权未明，不将其误作 Sourceful 机构图标。
 - 家族 `riverflow-fast`, `riverflow-pro`：`riverflow`。官方品牌映射，授权未明确；来源：https://www.riverflow.ai/favicon.svg。
@@ -1589,6 +1564,7 @@
 <a id="audit-stabilityai"></a>
 
 ## `stabilityai` (17 个版本)
+- 2026-12-26 补充核验：机构 `stabilityai` → [stabilityai](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/stability-color.svg)。以下保留早期核查记录。
 - 官网：https://stability.ai/；身份依据：https://stability.ai/。
 - 机构 Logo：缺失。授权待确认：官网 https://stability.ai/2025-terms-of-service 明确商标 Logo 使用需事先书面许可，暂不纳入 Lobe Icons 候选；模型权重许可不代表 Logo 许可。
 - 家族 `stable-diffusion`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://stability.ai/。
@@ -1604,6 +1580,7 @@
 <a id="audit-subquadratic"></a>
 
 ## `subquadratic` (4 个版本)
+- 2026-12-26 补充核验：机构 `subquadratic` → [subquadratic](https://subq.ai/favicon.svg)。以下保留早期核查记录。
 - 官网：https://subq.ai/；身份依据：https://subq.ai/about。
 - 机构 Logo：缺失。授权待确认：https://subq.ai/terms 规定双方公开使用 Logo 需书面同意。官网识别彩色方格图形；未发现适合本次用途的开放许可图标。
 - 家族 `subq-savant`, `subq-snap`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://subq.ai/introducing-subq-snap。
@@ -1644,6 +1621,7 @@
 <a id="audit-tencent"></a>
 
 ## `tencent` (17 个版本)
+- 2026-12-26 补充核验：机构 `tencent` → [tencent](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/tencent-color.svg)。以下保留早期核查记录。
 - 官网：https://www.tencent.com/；身份依据：https://www.tencent.com/en-us/articles/2202386.html。
 - 机构 Logo：缺失。机构品牌已核实；官方图库 https://www.tencent.com/newsroom/media-resources/logos/ 限个人或编辑用途，企业标识再分发许可待确认。未把 HY 模型图标替代腾讯机构；独立 HY 系列品牌已收集。
 - 家族 `hy`：`hunyuan`。官方将 Hunyuan 更名为 Tencent Hy，当前官网标识与开源图标一致。；依据：https://hy.tencent.com/。
@@ -1655,6 +1633,7 @@
 <a id="audit-tether"></a>
 
 ## `tether` (1 个版本)
+- 2026-12-26 补充核验：机构 `tether` → [tether-data](https://tether.io/wp-content/themes/tether-io-theme/assets/images/data/icon-data.svg)。以下保留早期核查记录。
 - 官网：https://tether.io/；身份依据：https://qvac.tether.io/models/visionpsy。
 - 机构 Logo：缺失。发布方 Tether Data/QVAC 已核实；Tether.io 品牌页限制第三方标记使用场景（https://tether.io/media/），Simple Icons Tether 图标别名 USDt，不能充当 AI 研发机构图标。保留机构缺失状态；仅对确切的 VisionPsy 家族使用官方 QVAC 发布品牌图标，不视为独立模型商标。
 - 家族 `visionpsy`：`qvac`。QVAC 官方模型发布页标题明确为 QVAC VisionPsy；使用 Tether Data 官方开源仓库的 QVAC 品牌图标（与现行官网品牌图形一致），仅覆盖此已核实家族，非独立 VisionPsy 模型标志。；依据：https://qvac.tether.io/models/visionpsy。
@@ -1671,6 +1650,7 @@
 <a id="audit-thenlper"></a>
 
 ## `thenlper` (2 个版本)
+- 2026-12-26 补充核验：模型 `thenlper/gte-base` → [damo](https://img.alicdn.com/tfs/TB11wf2XwDqK1RjSZSyXXaxEVXa-64-64.png)、模型 `thenlper/gte-large` → [damo](https://img.alicdn.com/tfs/TB11wf2XwDqK1RjSZSyXXaxEVXa-64-64.png)。以下保留早期核查记录。
 - 官网：https://huggingface.co/thenlper；身份依据：https://huggingface.co/thenlper/gte-base。
 - 机构 Logo：缺失。GTE 官方模型卡确认训练方 Alibaba DAMO Academy，thenlper 是上传者 ID，不是已知独立机构。阿里巴巴集团媒体库许可待确认，不冒用集团/阿里云品牌；仅记录研发关系。
 - 家族 `gte`：无已核实独立 Logo；按可用机构标志回退。模型卡明确 Alibaba DAMO Academy 训练；未核实 GTE 独立图形，且集团标识待授权。；依据：https://huggingface.co/thenlper/gte-large。
@@ -1678,6 +1658,7 @@
 <a id="audit-thinkingmachines"></a>
 
 ## `thinkingmachines` (5 个版本)
+- 2026-12-26 补充核验：机构 `thinkingmachines` → [thinkingmachines](https://thinkingmachines.ai/images/apple-touch-icon.png)。以下保留早期核查记录。
 - 官网：https://thinkingmachines.ai/；身份依据：https://thinkingmachines.ai/inkling/。
 - 机构 Logo：缺失。核实官方公司字标及网站 180px touch icon https://thinkingmachines.ai/images/apple-touch-icon.png；官方服务条款 https://thinkingmachines.ai/legal/terms/ 对出版或宣传中的使用品牌特征要求事先书面同意。未使用 Models.dev 单色角括号图形替代，授权待确认。
 - 家族 `inkling`, `inkling-mini`, `inkling-mini-base`, `inkling-small`：无已核实独立 Logo；按可用机构标志回退。官方 Inkling 页确认该模型系列；没有核实到独立可再分发的 Inkling 图形标识，官方模型卡头图为 Thinking Machines 公司文字。；依据：https://thinkingmachines.ai/inkling/。
@@ -1693,6 +1674,7 @@
 <a id="audit-trendyol"></a>
 
 ## `trendyol` (1 个版本)
+- 2026-12-26 补充核验：机构 `trendyol` → [trendyol](https://cdn-avatars.huggingface.co/v1/production/uploads/61f3e7560d42e7d665ceead4/xkpBpAVeNIXSLevPQ67mk.png)。以下保留早期核查记录。
 - 官网：https://www.trendyol.com/；身份依据：https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B。
 - 机构 Logo：缺失。官网条款 https://www.trendyol.com/en/terms-of-use 规定 Logo 等素材公司所有；机构品牌公开再分发授权待确认。模型官方 README 的 Asure 图形已下载核验，内容为带大面积留白的甜品碗插画而非小尺寸标识，且模型卡 Gemma 许可未明确授予插画分发权，因此不提交。
 - 家族 `asure`：无已核实独立 Logo；按可用机构标志回退。模型官方 1536×1024 PNG https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B/resolve/main/trendyol_llm_asure.png 为甜品碗插画，24px 不清晰，版权及生成来源未核实。；依据：https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B/blob/df1164d37f47080ba5fbc1ff4defa0c7a1a218a5/README.md。
@@ -1707,6 +1689,7 @@
 <a id="audit-twelvelabs"></a>
 
 ## `twelvelabs` (2 个版本)
+- 2026-12-26 补充核验：机构 `twelvelabs` → [twelvelabs](https://www.twelvelabs.io/favicon.svg)。以下保留早期核查记录。
 - 官网：https://www.twelvelabs.io/；身份依据：https://www.twelvelabs.io/blog/twelvelabs-name-logo-story-en。
 - 机构 Logo：缺失。已核实机构及 Marengo、Pegasus 两个模型品牌均有独立图形。官方商标指南明确禁止未获书面同意使用所有 TL logo（含两个模型 logo），故全部暂缺。https://www.twelvelabs.io/legal/tm-usage-guidelines
 - 模型 `twelvelabs/marengo3.0`：缺失。官方具备独立模型 Logo，但书面同意未取得；留空。；依据：https://www.twelvelabs.io/legal/tm-usage-guidelines。
@@ -1800,6 +1783,7 @@
 <a id="audit-xiaomi"></a>
 
 ## `xiaomi` (17 个版本)
+- 2026-12-26 补充核验：机构 `xiaomi` → [xiaomi](https://i02.appmifile.com/i18n/scm/favicon.png)、家族 `xiaomi/mimo` → [mimo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg)、家族 `xiaomi/mimo-asr` → [mimo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg)、家族 `xiaomi/mimo-flash` → [mimo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg)、家族 `xiaomi/mimo-omni` → [mimo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg)、家族 `xiaomi/mimo-pro` → [mimo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg)、家族 `xiaomi/mimo-tts` → [mimo](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg)。以下保留早期核查记录。
 - 官网：https://www.mi.com/；身份依据：https://mimo.xiaomi.com/。
 - 机构 Logo：缺失。官方 MiMo 站已核实独立 MiMo 品牌，Simple Icons 小米及 Lobe XiaomiMiMo 均有对应标志；但 MiMo 服务协议 6.3 明确要求小米品牌标识使用前获得书面同意，公开素材授权待核实，不通过第三方镜像规避。https://mimo.xiaomi.com/legal/service-agreement
 - 家族 `mimo`, `mimo-asr`, `mimo-flash`, `mimo-omni`, `mimo-pro`, `mimo-tts`：无已核实独立 Logo；按可用机构标志回退。MiMo 官方项目识别明确；独立品牌素材暂缺书面许可。；依据：https://mimo.xiaomi.com/legal/service-agreement。

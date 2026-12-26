@@ -123,6 +123,6 @@ Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退�
 
 所有标志的商标权、版权及品牌规范归相应权利人。仅用于识别模型及发布机构，不暗示合作、认可或商标授权。第三方图标库的代码/资产许可不是商标许可，也不是矢量化官方商标的通用授权。
 
-本次扩充未新增明确受禁或须批准的图形。已有 restricted 资源保留并在覆盖率报告单独列出，收到权利人异议及时撤除。来源可信而授权未明确时标记 UNCONFIRMED 与 unconfirmed。clear 记录具体文件许可，不保证所有商标场景均获许可。转换不改变权利状态。见[第三方许可声明](third-party-notices.txt)。
+收录依据为真实来源与精确身份。条款限制使用或要求事先批准的资源标为 restricted，在覆盖率报告单独列出，收到权利人异议及时撤除。来源可信而授权未明确时标记 UNCONFIRMED 与 unconfirmed。clear 记录具体文件许可，不保证所有商标场景均获许可。转换不改变权利状态。见[第三方许可声明](third-party-notices.txt)。
 
 按[维护技能](../.agents/skills/logo-maintenance/SKILL.md)核验，更新后运行 `python3 scripts/build.py` 和 `python3 scripts/logo_coverage.py`。后者仅更新报告中历史核验记录之前的内容，清单和来源快照须随外部目录变更复核。使用 Chrome 在浅深底色按 24、32、48、128 px 对照检查，保留原色及安全间距。横向字标如 Orion LLMs、Substrate AI 小尺寸文字较难辨认，客户端可同时展示名称。

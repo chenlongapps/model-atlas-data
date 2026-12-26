@@ -65,12 +65,12 @@ def report(index, log):
     for label, counts in [("来源", Counter(map(origin, defaults))), ("权利状态", Counter(a["rights"] for a in defaults))]:
         lines.append("- " + label + "按资源 ID 统计，" + "，".join(f"{k} {n}" for k, n in counts.most_common()) + "。")
     lines += ["", "## 来源快照和限制", "",
-              "2026-12-26 核对 [Models.dev API](https://models.dev/api.json) 330 个 ID，覆盖 285 个。"
+              "2026-12-26 核对 [Models.dev API](https://models.dev/api.json) 330 个 ID，覆盖 327 个。"
               "[上游源码](https://github.com/anomalyco/models.dev/tree/e6f49335744537cf5a8025098676ee4f1713c825/providers) 另有 9 个 ID。"
               "[Android](https://github.com/chenlongapps/model-atlas-android/blob/f52b48b5aeba41f6cfe6d85ed7c94cf274fa3d7f/app/src/main/java/io/github/chenlongapps/modelatlas/ui/modeldetail/ProviderLogo.kt) "
               "212 个映射中有 5 个仅见于[历史快照](https://github.com/anomalyco/models.dev/tree/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers)"
               "（ai21、clarifai、lilac、llmtech、tempr）。表中按并集计数，目录不表示当前可购买性。", "",
-              "已有受限项单独复核，未增删其映射。客户端应按自身授权决定是否展示。"]
+              "受限资源按品牌逐项列出，收录不代表已获得授权。客户端应按自身授权决定是否展示。"]
     for key, asset in assets.items():
         if asset["rights"] == "restricted":
             lines.append(f"- [{key}]({asset['license_url']}) {asset['notes']}")
@@ -78,7 +78,7 @@ def report(index, log):
               "机构和家族按下方同名机构章节查阅官网、已查来源与逐项原因。"
               "机构缺图应复查品牌包和授权，家族应优先核查模型卡、发布页的独立标志。"
               "模型展示缺失继承对应机构及家族的缺口，完整版本 ID 见 logos.json 的 missing.models 或 Explorer 的“只看缺失”。", ""]
-    for kind in ("labs", "families"):
+    for kind in ("labs", "families", "models"):
         lines += [f"### {LABELS[kind]}", ""]
         for key in index["missing"][kind]:
             lab = key.split("/", 1)[0]
