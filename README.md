@@ -26,7 +26,7 @@ python3 scripts/preview.py   # 本地网页预览
 | `models/<lab>/<model-id>.toml` | 一个模型一个文件，包含该模型的原始成绩 |
 | `benchmarks/` | 评测定义，不重复维护成绩 |
 | `benchmark-results/` | 自动生成并随仓库提交，按定义 ID 或未分类评测名称汇总成绩 |
-| `logos/`、`logos.toml` | 机构/模型品牌 Logo、来源、许可状态及精确映射（授权未确认标记 UNCONFIRMED；明确禁止的排除） |
+| `logos/`、`logos.toml` | 机构/模型品牌 Logo、来源、`rights` 分级（clear/unconfirmed/restricted）及精确映射 |
 | `i18n/` | 模型和评测描述的翻译 |
 | `scripts/`、`tests/` | 校验、构建、同步及测试 |
 | `web/` | Web Explorer 静态网页 |
@@ -52,7 +52,7 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 - 按名称、版本和指标关联定义。每个已定义评测的 `results` 按分数排列。未能唯一匹配定义的成绩按原名放入 `uncategorized`，沿用原有顺序。格式和排序规则见[成绩汇总](docs/data-format.md#benchmark-成绩汇总)。
 - 构建检查不证明来源真实性或许可。Models.dev 的 [MIT 声明](LICENSE.models-dev)不覆盖第三方评测数据及模型权重，分发前须核对[许可与待核实事项](docs/review-notes.md)。
 
-Logo 文件随静态发布包提供，无需依赖第三方图标服务；详见 [Logo 资源规范](docs/logos.md)。
+Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos.json` 的 `rights` 字段记录每个素材的权利状态（`clear` / `unconfirmed` / `restricted`），`restricted` 表示条款明确禁止或须审批而未获批准、仅按描述性识别使用，收到权利人异议即撤除。详见 [Logo 资源规范](docs/logos.md)。
 
 ## 维护数据
 

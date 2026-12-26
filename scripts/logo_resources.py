@@ -11,6 +11,7 @@ import xml.etree.ElementTree as ET
 import zlib
 
 ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+RIGHTS = {"clear", "unconfirmed", "restricted"}
 SVG_NS = "http://www.w3.org/2000/svg"
 XLINK_NS = "http://www.w3.org/1999/xlink"
 MAX_BYTES = 4 * 1024 * 1024
@@ -158,12 +159,22 @@ def load(root, models):
     for identifier, asset in sorted(logos.items()):
         require(ID.fullmatch(identifier) is not None and isinstance(asset, dict), f"invalid logo ID: {identifier}")
         required = {"name", "file", "website", "source", "license", "license_url"}
-        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources", "preferred_background"}),
+        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources", "preferred_background", "rights"}),
                 f"{identifier}: missing/unknown metadata")
         require(all(nonempty(asset[k]) for k in required), f"{identifier}: invalid metadata")
         require(all(https(asset[k]) for k in ("website", "source", "license_url")), f"{identifier}: invalid HTTPS URL")
         if "notes" in asset:
             require(nonempty(asset["notes"]), f"{identifier}: invalid notes")
+        # Rights grading is a record, not a permission: RESTRICTED assets are kept for
+        # referential identification and must carry the actual terms and a takedown note.
+        if "rights" in asset:
+            require(asset["rights"] in RIGHTS, f"{identifier}: invalid rights {asset['rights']!r}")
+            if asset["rights"] == "restricted":
+                require(nonempty(asset.get("notes")), f"{identifier}: restricted asset requires notes")
+                require(asset["license"].startswith("RESTRICTED"),
+                        f"{identifier}: restricted asset requires a RESTRICTED license summary")
+        require(not asset["license"].startswith("RESTRICTED") or asset.get("rights") == "restricted",
+                f"{identifier}: RESTRICTED license requires rights = \"restricted\"")
         if "preferred_background" in asset:
             require(asset["preferred_background"] in ("light", "dark"), f"{identifier}: invalid contrast hint")
         variants = asset.get("variants", {})

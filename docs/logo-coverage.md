@@ -2,9 +2,9 @@
 
 本清单记录人工联网核验的证据和缺口；不把模型文件或指标数据复制到文档。缺失条目留空，不推断或伪造标志。核验基线：2026-12-25，原始默认分支 `80aa72043096fa079fabf50292c5c504c52e1d9f`。
 
-本次核验：150/150 个机构（路径 ID），模型版本总计 1196；机构映射 78，资源 ID 119，模型覆盖 524，实际文件 131。
+本次核验：150/150 个机构（路径 ID），模型版本总计 1197；机构映射 78，家族映射 85，资源 ID 120，模型覆盖 626，实际文件 132（2026-12-26 新增 `qwen`）。
 
-2026-12-25 新规则：官方真实标识、授权未明确的可以收录并明确标注 UNCONFIRMED；已知明确禁止复制/使用或明确要求审批且未获授权的仍排除。未确认身份、形状或版本映射仍留空。
+2026-12-26 新规则：收录门槛只看素材真实可追溯、身份与映射准确；授权状况改为 `rights` 分级记录（`clear` / `unconfirmed` / `restricted`），条款明确禁止或须审批而未获批准的以 `RESTRICTED` 收录并在 notes 记录条款依据与撤除条件。未确认身份、形状或版本映射仍留空。
 
 图标许可不等同于商标许可。每项均以真实已核验文件为准；组织/品牌映射详见 logos.toml。
 
@@ -47,11 +47,11 @@
 
 ## `alibaba` (114 个版本)
 - 官网：https://www.alibabagroup.com/；身份依据：https://qwen.ai/。
-- 机构 Logo：缺失。已识别 Alibaba Group 机构标识；官方媒体库仅向具有资质的媒体授权编辑用途，其他用途须书面许可，暂不提交企业标识。避免混淆 Alibaba.com 电商标志、阿里云服务商标志与集团品牌。https://home.alibabagroup.com/en-US/resource-logos Qwen/通义服务条款也明确未经授权不得复制相关图形；保留独立 Wan 官方 Apache-2.0 仓库素材。
+- 机构 Logo：缺失。已识别 Alibaba Group 机构标识；官方媒体库仅向具有资质的媒体授权编辑用途，其他用途须书面许可，暂不提交企业标识。Qwen 家族已按 2026-12-26 规则单独收录 `qwen`（`rights = restricted`），不用它冒充集团标识。避免混淆 Alibaba.com 电商标志、阿里云服务商标志与集团品牌。https://home.alibabagroup.com/en-US/resource-logos Qwen/通义服务条款也明确未经授权不得复制相关图形；保留独立 Wan 官方 Apache-2.0 仓库素材。
 - 家族 `gte`：无已核实独立 Logo；按可用机构标志回退。GTE 模型发布属 Alibaba NLP，未核实独立图形。；依据：https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5。
 - 家族 `happyhorse`：无已核实独立 Logo；按可用机构标志回退。官方条款明确禁止未经授权复制标志；暂不收录。；依据：https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260424133304918/20260424133304918.html。
 - 家族 `happywan`：无已核实独立 Logo；按可用机构标志回退。新品牌正式发布，但官网素材未确认再分发授权；暂不收录独立标识。；依据：https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201181559640/20261201181559640.html。
-- 家族 `qwen`, `qwen-asr`, `qwen-asr-flash`, `qwen-audio`, `qwen-coder`, `qwen-coder-flash`, `qwen-coder-plus`, `qwen-decision`, `qwen-embedding`, `qwen-embedding-flash`, `qwen-flash`, `qwen-image`, `qwen-image-pro`, `qwen-image-turbo`, `qwen-max`, `qwen-mt-plus`, `qwen-omni`, `qwen-omni-flash`, `qwen-plus`, `qwen-reranker`, `qwen-tts`, `qwen-tts-flash`, `qwen-tts-plus`, `qwen-turbo`, `qwen-vl`, `qwen-vl-flash`, `qwen-vl-max`, `qwen-vl-plus`, `qwq`：无已核实独立 Logo；按可用机构标志回退。已确认 Qwen 品牌现用蓝色独立标识；官方 Qwen 服务条款 V.IP 明确禁止未经授权复制、修改、使用和发布该标志。历史开源 Qwen 仓库只有旧紫色文字组合标志；当前蓝色独立标识未确认符合再分发授权，不用第三方 MIT 覆盖其商标条款。；依据：https://qwen.ai/termsservice。
+- 家族 `qwen`, `qwen-asr`, `qwen-asr-flash`, `qwen-audio`, `qwen-coder`, `qwen-coder-flash`, `qwen-coder-plus`, `qwen-decision`, `qwen-embedding`, `qwen-embedding-flash`, `qwen-flash`, `qwen-image`, `qwen-image-pro`, `qwen-image-turbo`, `qwen-max`, `qwen-mt-plus`, `qwen-omni`, `qwen-omni-flash`, `qwen-plus`, `qwen-reranker`, `qwen-tts`, `qwen-tts-flash`, `qwen-tts-plus`, `qwen-turbo`, `qwen-vl`, `qwen-vl-flash`, `qwen-vl-max`, `qwen-vl-plus`, `qwq`：`qwen`（`rights = restricted`）。官方现用蓝色标识，取自 qwen.ai 页面 og:image 与站点 favicon.ico 内嵌 PNG（字节一致，80×80，未缩放未改色）。Qwen 服务条款 V.IP 明确禁止未经授权复制、修改、使用和发布该标志；按描述性识别收录，不表示已获许可，收到异议即撤除。历史开源仓库的旧紫色文字组合标志不采用。；依据：https://qwen.ai/termsservice。
 - 家族 `tongyi-embedding-vision`, `tongyi-embedding-vision-flash`：无已核实独立 Logo；按可用机构标志回退。通义 embedding 视觉系列，未确认独立图形。；依据：https://help.aliyun.com/zh/model-studio/embedding。
 - 家族 `wan`：`wan`。官方 Wan 模型仓库独立标识。；依据：https://github.com/Wan-Video/Wan2.1。
 - 家族 `z-image-turbo`：无已核实独立 Logo；按可用机构标志回退。独立模型名称非 Qwen，官方项目未核实独立标志再分发许可。；依据：https://github.com/Tongyi-MAI/Z-Image。

@@ -140,6 +140,34 @@ class LogoTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "contrast hint"):
             self.build()
 
+    def test_rights_grading_and_restricted_invariants(self):
+        spec = self.root / "logos.toml"
+        graded = SPEC.replace('license = "MIT"\nlicense_url = "https://example.org/license"\n[logos.brand]',
+                              'license = "MIT"\nrights = "clear"\nlicense_url = "https://example.org/license"\n[logos.brand]')
+        spec.write_text(graded)
+        self.build()
+        logos = json.loads((self.out / "logos.json").read_text())["logos"]
+        self.assertEqual(logos["lab"]["rights"], "clear")
+        self.assertNotIn("rights", logos["brand"])
+        spec.write_text(graded.replace('rights = "clear"', 'rights = "granted"'))
+        with self.assertRaisesRegex(ValueError, "invalid rights"):
+            self.build()
+        # A restricted asset keeps its real terms, a note and the takedown rationale.
+        restricted = graded.replace(
+            'license = "MIT"\nrights = "clear"',
+            'license = "RESTRICTED: terms prohibit unauthorized reproduction; referential use only"\n'
+            'rights = "restricted"')
+        spec.write_text(restricted)
+        with self.assertRaisesRegex(ValueError, "requires notes"):
+            self.build()
+        spec.write_text(restricted.replace('name = "Lab"', 'name = "Lab"\nnotes = "Clause X; remove on objection."'))
+        self.build()
+        self.assertEqual(json.loads((self.out / "logos.json").read_text())["logos"]["lab"]["rights"], "restricted")
+        spec.write_text(restricted.replace('name = "Lab"', 'name = "Lab"\nnotes = "No rights grade."')
+                        .replace('rights = "restricted"', 'rights = "clear"'))
+        with self.assertRaisesRegex(ValueError, "RESTRICTED license requires rights"):
+            self.build()
+
     def test_artifact_validation_and_old_manifest_compatibility(self):
         self.build()
         self.write(self.out / "LICENSE.models-dev", "fixture")
