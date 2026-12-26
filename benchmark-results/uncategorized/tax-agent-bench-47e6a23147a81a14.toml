@@ -12,7 +12,6 @@ cost_unit = "USD/test"
 effort = "xhigh"
 metric = "all-pass accuracy"
 source = "https://www.vals.ai/models/alibaba_qwen4-max"
-version = "1"
 
 [[unranked]]
 model_id = "anthropic/claude-fable-5-2"
@@ -27,7 +26,6 @@ effort = "High"
 metric = "citation-adjusted all-pass accuracy"
 source = "https://www.vals.ai/benchmarks/tax_agent_bench"
 variant = "all-pass times (0.7 + 0.3 times citation quality); GPT 5.4 rubric judge; three-hour task limit"
-version = "1"
 
 [[unranked]]
 model_id = "google/gemini-4-hydrogen"
@@ -41,7 +39,6 @@ effort = "xhigh"
 metric = "citation-adjusted all-pass accuracy"
 source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.CQdap7eo.json"
 variant = "all-pass multiplied by (0.7 + 0.3 times citation quality); 3-hour task limit; GPT 5.4 rubric judge"
-version = "1"
 
 [[unranked]]
 model_id = "google/gemini-4-neon"
@@ -54,7 +51,6 @@ dataset = "193-question private test set"
 effort = "xhigh"
 metric = "citation-adjusted all-pass accuracy"
 source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.DAMIpNLA.json"
-version = "1"
 
 [[unranked]]
 model_id = "meta/muse-ember-1.0"
@@ -69,7 +65,6 @@ effort = "Max"
 metric = "citation-adjusted all-pass accuracy"
 source = "https://www.vals.ai/benchmarks/tax_agent_bench"
 variant = "all-pass times (0.7 + 0.3 times citation quality); GPT 5.4 rubric judge; three-hour task limit"
-version = "1"
 
 [[unranked]]
 model_id = "openai/gpt-6.2-astra"
@@ -84,7 +79,6 @@ effort = "max"
 metric = "citation-adjusted all-pass accuracy"
 source = "https://www.vals.ai/benchmarks/tax_agent_bench"
 variant = "all-pass times (0.7 + 0.3 times citation quality); GPT 5.4 rubric judge; three-hour task limit"
-version = "1"
 
 [[unranked]]
 model_id = "openai/gpt-6.2-sol"
@@ -99,4 +93,3 @@ effort = "max"
 metric = "citation-adjusted all-pass accuracy"
 source = "https://www.vals.ai/benchmarks/tax_agent_bench"
 variant = "all-pass times (0.7 + 0.3 times citation quality); GPT 5.4 rubric judge; three-hour task limit"
-version = "1"

@@ -25,6 +25,7 @@
 | [ModelDial 编程能力](https://modeldial.com/data/overview.json) | `overall-5ccfe470283e99d5bc1638d7`，2026-12-25 07:34:13.096 | `qualityPolicy` = `five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130`。后端、前端、自主交付、视觉审美、可维护性依次占 25%、20%、25%、15%、15% |
 | [ModelDial 中文理解与写作](https://modeldial.com/data/writing-leaderboard.json) | `axis-release-6e69cdfe-63ad-44c8-b7be-60a90650f22a`，2026-12-18 17:07:59.504 | `cycle_id` = `zh-writing-22-v1-api-v1-action-feedback-50-50-v3`。理解、输出各四项，各占 50% |
 
+- 编程榜 [官方公告](https://modeldial.com/about) 于 2026-11-30 公开命名 V3，使用 `version = "V3"`；写作榜没有正式公开版本，省略字段。上表的 policy、cycle、batch/snapshot 保留作为实际评分条件的依据，而非版本值。每轮同步必须确认对应政策和周期均未变化；若变化或无法获取，不得仅凭公开版本匹配而覆盖历史成绩或混合新旧条件。
 - [方法](https://modeldial.com/method) · [API](https://modeldial.com/agent) · [同步步骤](../.agents/skills/benchmark-sync/references/leaderboards.md#modeldial)。两榜均为百分制点数。快照发布时间、模型发布日期及单轴测试日期均不能代替综合评测日期。
 - 编程榜显示 72 个模型、126 个配置。剔除 `hiddenModelIds` 和空总分后，JSON 另有 [GPT-6 Luna](https://modeldial.com/models/gpt-6-luna) 的 `codex-local` medium 总分；详情页 medium 是缺自主交付成绩的 `cloudflare-reference`，不互借费用。写作榜显示 46 个模型，独立发布的 JSON 另有 Qwen4-Max-Preview。两条均按快照保留，不能据此复原官网排名。
 - 编程参考费用为后端、前端、自主交付的整次 API 合计（`USD/evaluation`），按配置读取 `complete` 或 `estimated`，可能含估算。`partial` 和 `unknown` 不作总费用。Nemotron 3 Ultra 的 `:free` 路由三项及总额均明确为 0。费用与成绩源相同。写作快照无费用；GLM-5.4 总分含发布方的一题参考补值，已在 `variant` 标明。

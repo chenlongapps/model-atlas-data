@@ -137,7 +137,7 @@ metric = "pass@3"
 variant = "highest reasoning effort"
 source = "https://huggingface.co/tencent/Hy3"
 harness = "Tencent internal harness"
-version = "20260325"
+# Previous source version label (formal benchmark release unverified): "20260325"
 dataset = "105 queries"
 
 [[benchmarks]]
@@ -200,7 +200,7 @@ name = "USAMO"
 score = 72
 metric = "score"
 variant = "highest reasoning effort"
-version = "2026"
+dataset = "2026"
 source = "https://huggingface.co/tencent/Hy3"
 
 [[benchmarks]]

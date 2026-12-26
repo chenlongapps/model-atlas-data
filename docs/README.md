@@ -11,6 +11,7 @@
 | [网页与发布](publishing.md) | 本地预览、图表解读、Pages 部署及 manifest |
 | [Models.dev 同步](models-dev-sync.md) | 自动同步范围、描述保护、翻译与故障处理 |
 | [评测来源与口径](benchmark-sources.md) | 常用来源、成本字段及不可混用的实验条件 |
+| [历史版本核验记录](benchmark-version-audit.md) | 2026-12-26 全量版本治理与溯源证据 |
 | [参数量核验方法](model-parameters.md) | 检查点计数、组件范围及来源限制 |
 | [参数量收集状态](model-parameters-status.md) | 开放权重模型参数覆盖、同步状态及人工例外 |
 | [待核实事项与许可](review-notes.md) | 尚无结论的冲突、版本映射和分发风险 |

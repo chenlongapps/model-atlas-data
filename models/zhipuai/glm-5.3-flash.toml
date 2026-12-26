@@ -221,7 +221,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 name = "ModelDial Coding"
 score = 39.72
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "max"
 variant = "candidate_id=glm:glm-5.3-flash:max"
 cost = 1.83313307
@@ -232,7 +232,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 34.44
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "high"
 variant = "candidate_id=glm:glm-5.3-flash:high"
 cost = 1.57432784
@@ -243,7 +243,6 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Writing"
 score = 76.1065340909091
 metric = "overall score"
-version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
 effort = "max"
 variant = "model_id=glm-5.3-flash; configuration_id=sha256:3598a6833e4f8a9f46364e65bed6702357dea500571849b83171f5113c13b12c; reviewed_result"
 source = "https://modeldial.com/data/writing-leaderboard.json"

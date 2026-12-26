@@ -55,7 +55,8 @@ output = 65_536
 name = "FrontierCode"
 score = 43.6
 metric = "score"
-version = "1.1 Main"
+version = "1.1"
+dataset = "Main"
 source = "https://deepmind.google/models/model-cards/gemini-3-7-flash/"
 
 [[benchmarks]]
@@ -207,7 +208,7 @@ cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 name = "ModelDial Coding"
 score = 40.34
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "default"
 variant = "candidate_id=GEMINI:gemini-3.7-flash-high:default"
 cost = 6.16057625

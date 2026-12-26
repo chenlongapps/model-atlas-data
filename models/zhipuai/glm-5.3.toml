@@ -308,7 +308,7 @@ cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 name = "ModelDial Coding"
 score = 47.21
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "max"
 variant = "candidate_id=glm:glm-5.3:max"
 cost = 33.6138278
@@ -319,7 +319,6 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Writing"
 score = 75.97632575757575
 metric = "overall score"
-version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
 effort = "max"
 variant = "model_id=glm-5.3; configuration_id=sha256:07325c14b277d1ec6c69ea3bcfe24cb79dac11c2cfcbe3b7c98715f4903f7f86; reviewed_result"
 source = "https://modeldial.com/data/writing-leaderboard.json"

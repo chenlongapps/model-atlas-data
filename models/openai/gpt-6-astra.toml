@@ -209,7 +209,6 @@ metric = "accuracy (mean; Pass@1)"
 harness = "Inspect AI"
 effort = "Max"
 variant = "10 runs per task; Gemini 3.5 Flash judge"
-version = "unspecified"
 source = "https://surgehq.ai/benchmarks/chartography"
 
 # Datacurve v1.1 embedded pass_at_1 values, expressed as percentages without
@@ -699,7 +698,7 @@ cost_source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 name = "ModelDial Coding"
 score = 64.88
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "max"
 variant = "candidate_id=cloudflare-reference:gpt-6-astra:max"
 cost = 68.649376
@@ -710,7 +709,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 65.31
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "xhigh"
 variant = "candidate_id=cloudflare-reference:gpt-6-astra:xhigh"
 cost = 54.062049
@@ -721,7 +720,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 62.13
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "high"
 variant = "candidate_id=cloudflare-reference:gpt-6-astra:high"
 cost = 46.088143
@@ -732,7 +731,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 64.63
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "low"
 variant = "candidate_id=cloudflare-reference:gpt-6-astra:low"
 cost = 33.576208
@@ -743,7 +742,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 63.14
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "medium"
 variant = "candidate_id=cloudflare-reference:gpt-6-astra:medium"
 cost = 39.993572
@@ -754,7 +753,6 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Writing"
 score = 81.77130681818181
 metric = "overall score"
-version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
 effort = "max"
 variant = "model_id=gpt-6-astra; configuration_id=sha256:156693c6330e075c06e0855c3df69540a85389e0a7a0fba0d9456486594417c3; reviewed_result"
 source = "https://modeldial.com/data/writing-leaderboard.json"

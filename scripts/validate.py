@@ -7,14 +7,14 @@ import tomllib
 
 if __package__:
     from . import benchmark_results, logo_resources
-    from .build import load_sources
+    from .build import load_sources, validate_definition
 else:
     import benchmark_results
     import logo_resources
-    from build import load_sources
+    from build import load_sources, validate_definition
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_DIRS = ("models", "benchmarks", "i18n", benchmark_results.DIRECTORY)
+DATA_DIRS = ("models", "benchmarks", "archive/benchmarks", "i18n", benchmark_results.DIRECTORY)
 
 
 def main(root: Path = ROOT, *, check_results=False, check_logo_render=False) -> int:
@@ -34,8 +34,10 @@ def main(root: Path = ROOT, *, check_results=False, check_logo_render=False) -> 
     for path in files:
         try:
             with path.open("rb") as source:
-                tomllib.load(source)
-        except (tomllib.TOMLDecodeError, UnicodeDecodeError, OSError) as error:
+                data = tomllib.load(source)
+            if path.is_relative_to(root / "archive/benchmarks"):
+                validate_definition(data)
+        except (ValueError, UnicodeDecodeError, OSError) as error:
             failed += 1
             print(f"{path.relative_to(root)}: {error}", file=sys.stderr)
 

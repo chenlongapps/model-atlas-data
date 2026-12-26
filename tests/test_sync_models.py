@@ -529,7 +529,7 @@ class SyncTests(unittest.TestCase):
         self.assertNotIn("version", second)
         self.assertNotIn("metric", third)
         for row in (second, third):
-            self.assertIn("requires an explicit version and metric", row["reason"])
+            self.assertIn("benchmark definition mapping", row["reason"])
         self.assertEqual((self.root / path).read_bytes(), MODEL)
 
     def test_keeps_valid_records_and_reports_invalid_duplicate_and_conflicting_records(self):
@@ -844,10 +844,14 @@ class ModelValidationTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "mapping"):
                 validate_model(self.data, [DEFINITION])
 
-    def test_sync_requires_explicit_version_even_for_unspecified_definition(self):
-        self.data["benchmarks"] = [{key: value for key, value in RESULT.items() if key != "version"}]
-        with self.assertRaisesRegex(ValueError, "explicit version"):
-            validate_model(self.data, [{**DEFINITION, "version": "unspecified"}])
+    def test_sync_matches_versionless_definitions_and_rejects_placeholders(self):
+        result = {key: value for key, value in RESULT.items() if key != "version"}
+        definition = {key: value for key, value in DEFINITION.items() if key != "version"}
+        self.data["benchmarks"] = [result]
+        validate_model(self.data, [definition])
+        self.data["benchmarks"] = [{**result, "version": "unspecified"}]
+        with self.assertRaisesRegex(ValueError, "omit unknown or placeholder"):
+            validate_model(self.data, [definition])
 
     def test_rejects_ambiguous_definitions(self):
         self.data["benchmarks"] = [RESULT]

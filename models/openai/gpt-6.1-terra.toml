@@ -264,7 +264,7 @@ source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 name = "ModelDial Coding"
 score = 51.85
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "high"
 variant = "candidate_id=codex-local:gpt-6.1-terra:high"
 cost = 5.23538815
@@ -275,7 +275,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 54.48
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "xhigh"
 variant = "candidate_id=codex-local:gpt-6.1-terra:xhigh"
 cost = 6.1162075
@@ -286,7 +286,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 50.84
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "low"
 variant = "candidate_id=codex-local:gpt-6.1-terra:low"
 cost = 3.4488225
@@ -297,7 +297,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 56.86
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "max"
 variant = "candidate_id=codex-local:gpt-6.1-terra:max"
 cost = 7.0828949
@@ -308,7 +308,7 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Coding"
 score = 48.91
 metric = "overall score"
-version = "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+version = "V3"
 effort = "medium"
 variant = "candidate_id=codex-local:gpt-6.1-terra:medium"
 cost = 4.26231155
@@ -319,7 +319,6 @@ source = "https://modeldial.com/data/overview.json"
 name = "ModelDial Writing"
 score = 79.64914772727273
 metric = "overall score"
-version = "zh-writing-22-v1-api-v1-action-feedback-50-50-v3"
 effort = "max"
 variant = "model_id=gpt-6.1-terra; configuration_id=sha256:f0b2e04ecf9ee031cd50fbed533cc21e24d09912216c135c33fcbf28845957a2; reviewed_result"
 source = "https://modeldial.com/data/writing-leaderboard.json"

@@ -12,7 +12,6 @@ harness = "eval-framework"
 metric = "accuracy"
 source = "https://huggingface.co/Aleph-Alpha/Kolibri-1"
 variant = "English"
-version = "unspecified"
 
 [[unranked]]
 model_id = "alibaba/qwen3.6-27b"
@@ -75,7 +74,6 @@ dataset = "2,158 text-only questions from the original 2,500-question HLE set"
 metric = "accuracy"
 source = "https://artificialanalysis.ai/models/comparisons/qwen3-8-2-4t-a95b-vs-step-3-7-flash"
 variant = "single answer; text-only subset"
-version = "unspecified"
 
 [[unranked]]
 model_id = "alibaba/qwen3.8-27b"
@@ -142,7 +140,6 @@ dataset = "HLE; tested item count/subset not reported"
 metric = "accuracy"
 source = "https://arxiv.org/html/2609.25611"
 variant = "GPT-4o judged"
-version = "unspecified"
 
 [[unranked]]
 model_id = "alibaba/qwen4-max"
@@ -834,7 +831,6 @@ dataset = "full set"
 metric = "accuracy"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
 variant = "without tools"
-version = "unspecified"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4.1-flash-1017"
@@ -845,7 +841,6 @@ dataset = "text-only subset"
 metric = "accuracy"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
 variant = "without tools"
-version = "unspecified"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4.1-flash-1017"
@@ -1163,7 +1158,6 @@ score = 61.0
 metric = "accuracy"
 source = "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
 variant = "xhigh effort, with tools"
-version = "unspecified"
 
 [[unranked]]
 model_id = "meta/muse-wonder-1.0"
@@ -1227,7 +1221,6 @@ dataset = "Text-only subset (2,158 questions)"
 metric = "accuracy"
 source = "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
 variant = "without tools"
-version = "unspecified"
 
 [[unranked]]
 model_id = "mistral/mistral-medium-2505"
@@ -1344,7 +1337,6 @@ dataset = "2,158 text-only questions from the 2,500-question May 2025 revision"
 metric = "accuracy"
 source = "https://artificialanalysis.ai/articles/kimi-k3-1-pro-launch-benchmarks"
 variant = "pass@1"
-version = "unspecified"
 
 [[unranked]]
 model_id = "motif-technologies/motif-3"
@@ -1422,7 +1414,6 @@ dataset = "HLE full set, 2,500 questions, 1 sample per question"
 metric = "accuracy"
 source = "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard"
 variant = "BF16"
-version = "unspecified"
 
 [[unranked]]
 model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
@@ -1433,7 +1424,6 @@ dataset = "HLE full set, 2,500 questions, 1 sample per question"
 metric = "accuracy"
 source = "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard"
 variant = "NVFP4"
-version = "unspecified"
 
 [[unranked]]
 model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
@@ -1925,7 +1915,6 @@ dataset = "Full 2,500-sample HLE, including multimodal samples"
 metric = "accuracy"
 source = "https://arxiv.org/html/2606.21228v2"
 variant = "without tools"
-version = "unspecified"
 
 [[unranked]]
 model_id = "stepfun/step-3.5-flash-2603"
@@ -2079,7 +2068,6 @@ date = "2026-10-01"
 metric = "accuracy"
 source = "https://unbiased.ai/blog/pareto-26-10-preview/"
 variant = "Pareto 26.10 preview; preliminary October 1 run"
-version = "unspecified"
 
 [[unranked]]
 model_id = "upstage/solar-pro4"
@@ -2120,7 +2108,6 @@ effort = "High"
 metric = "accuracy"
 source = "https://artificialanalysis.ai/models/comparisons/gpt-6-astra-medium-vs-grok-4-6"
 variant = "pass@1"
-version = "unspecified"
 
 [[unranked]]
 model_id = "xai/grok-4.7"

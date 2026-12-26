@@ -525,9 +525,9 @@ sources = ["https://example.com/language"]
         self.assertEqual(code, 0, stderr)
         self.assertIn("未匹配 0 条，歧义 1 条", stderr)
 
-    def test_missing_version_matches_only_an_unspecified_version_definition(self):
+    def test_missing_version_matches_only_a_versionless_definition(self):
         content = MODEL + RESULT.replace('version = "1.0"\n', '')
-        definition = DEFINITION.replace('version = "1.0"', 'version = "unspecified"')
+        definition = DEFINITION.replace('version = "1.0"\n', '')
         self.write("models/lab/example.toml", content)
         self.write("benchmarks/filename-need-not-match-id.toml", definition)
         code, _, stderr = self.run_build()
@@ -535,6 +535,20 @@ sources = ["https://example.com/language"]
         self.assertNotIn("Benchmark 定义映射", stderr)
         result = self.read_json("models.json")["lab/example"]["benchmarks"][0]
         self.assertNotIn("version", result)
+        self.assertNotIn("version", self.read_json("benchmarks.json")["example-bench"])
+        self.assertEqual(self.read_json("benchmark-results.json")["benchmarks"]["example-bench"]["results"][0]["result"], result)
+        self.assertNotIn("version", tomllib.loads((self.root / "benchmark-results/example-bench.toml").read_text())["results"][0]["result"])
+
+    def test_placeholder_versions_are_rejected(self):
+        for placeholder in ("unspecified", "unknown", "latest", "default", "N/A"):
+            with self.subTest(placeholder=placeholder):
+                self.write("models/lab/example.toml", MODEL + RESULT.replace('version = "1.0"', f'version = "{placeholder}"'))
+                self.assert_failure("omit unknown or placeholder versions")
+                self.write("models/lab/example.toml", MODEL + RESULT)
+                self.write("benchmarks/filename-need-not-match-id.toml", DEFINITION.replace('version = "1.0"', f'version = "{placeholder}"'))
+                self.assert_failure("omit unknown or placeholder versions")
+        self.write("benchmarks/filename-need-not-match-id.toml", DEFINITION.replace('version = "1.0"', 'compatible_versions = ["1.0"]'))
+        self.assert_failure("a formal version is required")
 
     def test_declared_compatible_version_is_counted_as_a_mapping(self):
         result = RESULT.replace('version = "1.0"', 'version = "5.0.1"')

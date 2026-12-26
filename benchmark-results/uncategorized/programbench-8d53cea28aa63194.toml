@@ -22,7 +22,6 @@ harness = "mini-SWE-agent"
 metric = "fully resolved rate"
 source = "https://www.vals.ai/benchmarks/programbench"
 variant = "published score includes server-side Opus 4.8 / Opus 5 fallbacks; offline cleanroom; 1,000 steps; six-hour task limit"
-version = "1"
 
 [[unranked]]
 model_id = "anthropic/claude-fable-5-2"
@@ -35,7 +34,6 @@ harness = "mini-SWE-agent"
 metric = "fully resolved rate"
 source = "https://www.vals.ai/_astro/refusal_fallback.3mxsml3M.js"
 variant = "fallback-assisted tasks scored as failures; post-hoc rescoring, not a rerun; offline cleanroom; 1,000 steps; six-hour task limit"
-version = "1"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4.1-flash"
