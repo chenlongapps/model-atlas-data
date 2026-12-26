@@ -4,6 +4,8 @@ export function modelLab(id) {
 }
 
 // Only build-resolved local paths. No provider logo service or inferred names.
+const CATEGORY_DIRECTORIES = { model: 'models', organization: 'organizations', benchmark: 'benchmarks' };
+
 export function localLogo(index, id, theme = 'light') {
   if (index?.schema_version !== 1 || typeof id !== 'string' ||
       !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) || !Object.hasOwn(index.logos || {}, id)) return null;
@@ -12,7 +14,10 @@ export function localLogo(index, id, theme = 'light') {
   const variant = theme === 'dark' ? asset.variants?.dark : asset.variants?.light;
   const path = variant || asset.file;
   const expected = variant ? `${id}-${theme}` : id;
-  if (path !== `logos/${expected}.svg` && path !== `logos/${expected}.png`) return null;
+  // The category directory is published metadata; never infer it from mappings.
+  const directory = CATEGORY_DIRECTORIES[asset.category];
+  const base = directory ? `logos/${directory}/${expected}` : `logos/${expected}`;
+  if (path !== base + '.svg' && path !== base + '.png') return null;
   return { url: `./${path}`, background: (variant ? theme : asset.preferred_background) === 'dark' ? '#111' : '#fff' };
 }
 
@@ -31,7 +36,12 @@ export function routeFor(kind, id) {
 }
 
 export function parseRoute(hash) {
-  if (hash === '#/logos' || hash === '#/logos/') return { kind: 'logos' };
+  const logos = /^#\/logos(?:\?([^#]*))?\/?$/.exec(hash);
+  if (logos) {
+    let category = '';
+    try { category = new URLSearchParams(logos[1] || '').get('category') || ''; } catch { category = ''; }
+    return ['model', 'organization', 'benchmark'].includes(category) ? { kind: 'logos', category } : { kind: 'logos' };
+  }
   if (!hash || hash === '#' || hash === '#/') return { kind: 'models' };
   const match = /^#\/(models|benchmarks)(?:\/([^/]+))?\/?$/.exec(hash);
   if (!match) return { kind: 'notfound' };

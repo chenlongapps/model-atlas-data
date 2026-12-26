@@ -37,9 +37,10 @@ def report(index, log):
     svg = [a for a in defaults if a["format"] == "svg"]
     conversions = Counter(a["conversion"] for a in svg)
     backgrounds = Counter(k for a in defaults for k in a.get("variants", {}))
+    categories = Counter(a["category"] for a in defaults)
     official = sum(a["conversion"] == "original" and origin(a) == "品牌站点、官方仓库或发布渠道" for a in svg)
     lines = ["# Logo 覆盖率与核验清单", "",
-             "由 `python3 scripts/build.py && python3 scripts/logo_coverage.py` 更新。历史核查保留在下方，当前映射以 logos.toml 为准。", "",
+             "由 `python3 scripts/build.py && python3 scripts/logo_coverage.py` 更新。历史核查保留在下方，当前映射以 `logos/logos.toml` 为准。", "",
              "| 类别 | 总数 | 已覆盖 | 缺失 | 覆盖率 |", "|---|---:|---:|---:|---:|"]
 
     def row(label, count, total):
@@ -58,6 +59,8 @@ def report(index, log):
               "评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。", "",
               f"- {len(defaults)} 个资源 ID，默认 SVG {len(svg)}（{len(svg)/len(defaults):.2%}），PNG {len(defaults)-len(svg)}。"
               f"含变体共 {len(files)} 个文件，合计 {sum(a['size'] for a in files):,} 字节。",
+              f"- 主分类：模型 {categories['model']}，机构与供应商 {categories['organization']}，Benchmark {categories['benchmark']}；"
+              f"合计 {len(defaults)}，每个资源仅计一个主分类。",
               f"- 默认 SVG 中官方原图 {official}，其他原图 {conversions['original']-official}，提取 {conversions['extracted']}，"
               f"自动描摹 {conversions['traced']}，AI 辅助 {conversions['ai-assisted']}，人工重建 {conversions['manual']}。",
               f"- 额外变体 dark {backgrounds['dark']}，light {backgrounds['light']}，monochrome {backgrounds['monochrome']}。"

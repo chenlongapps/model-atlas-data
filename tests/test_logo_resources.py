@@ -15,20 +15,20 @@ SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="
 SPEC = '''
 [logos.lab]
 name = "Lab"
-file = "lab.svg"
+file = "organizations/lab.svg"
 source = "https://example.org/logo.svg"
 website = "https://example.org"
 license = "MIT"
 license_url = "https://example.org/license"
 [logos.brand]
 name = "Brand"
-file = "brand.svg"
+file = "models/brand.svg"
 source = "https://example.org/brand.svg"
 website = "https://example.org"
 license = "MIT"
 license_url = "https://example.org/license"
 [logos.brand.variants]
-dark = "brand-dark.svg"
+dark = "models/brand-dark.svg"
 [labs]
 lab = "lab"
 [families]
@@ -48,10 +48,10 @@ class LogoTests(unittest.TestCase):
                             ("lab/unknown","brand-family-v2"), ("other/missing",None)]:
             self.write(self.root / f"models/{key}.toml",
                        f'schema = 2\nname = "{key}"\n' + (f'family = "{family}"\n' if family else ""))
-        self.write(self.root / "logos.toml", SPEC)
-        self.write(self.root / "logos/lab.svg", SVG)
-        self.write(self.root / "logos/brand.svg", SVG.replace(b"#112233", b"#334455"))
-        self.write(self.root / "logos/brand-dark.svg", SVG.replace(b"#112233", b"#ffffff"))
+        self.write(self.root / "logos/logos.toml", SPEC)
+        self.write(self.root / "logos/organizations/lab.svg", SVG)
+        self.write(self.root / "logos/models/brand.svg", SVG.replace(b"#112233", b"#334455"))
+        self.write(self.root / "logos/models/brand-dark.svg", SVG.replace(b"#112233", b"#ffffff"))
         self.write(self.root / "LICENSE.models-dev", "fixture")
         self.write(self.root / "docs/third-party-notices.txt", "fixture assets notice")
 
@@ -71,14 +71,46 @@ class LogoTests(unittest.TestCase):
         output = json.loads((self.out / "logos.json").read_text())
         self.assertEqual(output["models"], {"lab/explicit": "lab", "lab/normal": "brand",
                                             "lab/unknown": "lab", "other/missing": None})
-        self.assertEqual(output["logos"]["brand"]["file"], "logos/brand.svg")
-        self.assertEqual(output["logos"]["brand"]["variants"], {"dark":"logos/brand-dark.svg"})
+        self.assertEqual(output["logos"]["brand"]["file"], "logos/models/brand.svg")
+        self.assertEqual(output["logos"]["brand"]["category"], "model")
+        self.assertEqual(output["logos"]["brand"]["variants"], {"dark":"logos/models/brand-dark.svg"})
+        self.assertEqual(output["logos"]["lab"]["category"], "organization")
+        self.assertEqual((self.out / "logos/models/brand.svg").read_bytes(),
+                         (self.out / "logos/brand.svg").read_bytes())
+        self.assertEqual((self.out / "logos/organizations/lab.svg").read_bytes(), SVG)
         self.assertEqual((self.out / "logos/lab.svg").read_bytes(), SVG)
         self.assertNotIn("logo", json.loads((self.out / "models.json").read_text())["lab/normal"])
 
+    def test_category_directories_and_variant_colocation(self):
+        spec = self.root / "logos/logos.toml"
+        spec.write_text(SPEC.replace('dark = "models/brand-dark.svg"', 'dark = "organizations/brand-dark.svg"'))
+        self.write(self.root / "logos/organizations/brand-dark.svg", SVG.replace(b"#112233", b"#ffffff"))
+        with self.assertRaisesRegex(ValueError, "same category directory"):
+            self.build()
+        (self.root / "logos/organizations/brand-dark.svg").unlink()
+        spec.write_text(SPEC)
+        self.write(self.root / "logos/stray.svg", SVG)
+        with self.assertRaisesRegex(ValueError, "directly in logos/"):
+            self.build()
+        (self.root / "logos/stray.svg").unlink()
+        self.write(self.root / "logos/unknown/stray.svg", SVG)
+        with self.assertRaisesRegex(ValueError, "undefined category directory"):
+            self.build()
+        (self.root / "logos/unknown/stray.svg").unlink()
+        (self.root / "logos/unknown").rmdir()
+        self.write(self.root / "logos/models/nested/stray.svg", SVG)
+        with self.assertRaisesRegex(ValueError, "nested asset directories"):
+            self.build()
+        (self.root / "logos/models/nested/stray.svg").unlink()
+        (self.root / "logos/models/nested").rmdir()
+        spec.write_text(SPEC.replace('file = "models/brand.svg"', 'file = "../models/brand.svg"'))
+        with self.assertRaisesRegex(ValueError, "invalid asset path"):
+            self.build()
+        spec.write_text(SPEC)
+
     def test_logo_catalog_and_file_integrity(self):
         self.write(self.root / "archive/benchmarks/legacy.toml", 'id = "legacy"\nname = "Old test"')
-        self.write(self.root / "logos.toml", SPEC + """
+        self.write(self.root / "logos/logos.toml", SPEC + """
 [provider_catalog]
 "provider.ai" = { name = "Provider", website = "https://example.org/" }
 [providers]
@@ -108,36 +140,36 @@ legacy = "host"
     def test_invalid_new_metadata_and_identity(self):
         for section in ("providers", "organizations", "benchmarks", "benchmark_hosts"):
             with self.subTest(section=section), self.assertRaises(ValueError):
-                self.write(self.root / "logos.toml", SPEC + f'\n[{section}]\nunknown = "brand"')
+                self.write(self.root / "logos/logos.toml", SPEC + f'\n[{section}]\nunknown = "brand"')
                 self.build()
         for key in ("verified_at", "conversion", "source_format"):
             with self.subTest(key=key), self.assertRaises(ValueError):
-                self.write(self.root / "logos.toml", SPEC.replace("[logos.lab]", f'[logos.lab]\n{key} = "invalid"'))
+                self.write(self.root / "logos/logos.toml", SPEC.replace("[logos.lab]", f'[logos.lab]\n{key} = "invalid"'))
                 self.build()
 
     def test_invalid_mapping_and_missing_assets(self):
-        spec = self.root / "logos.toml"
+        spec = self.root / "logos/logos.toml"
         spec.write_text(SPEC.replace('"lab/brand-family"', '"lab/nonexistent"'))
         with self.assertRaisesRegex(ValueError, "unknown identity"):
             self.build()
         spec.write_text(SPEC)
-        (self.root / "logos/brand.svg").unlink()
+        (self.root / "logos/models/brand.svg").unlink()
         with self.assertRaisesRegex(ValueError, "missing/symlink"):
             self.build()
 
     def test_duplicate_and_unreferenced_and_symlink(self):
-        logo = self.root / "logos/brand.svg"
+        logo = self.root / "logos/models/brand.svg"
         logo.write_bytes(SVG)
         with self.assertRaisesRegex(ValueError, "duplicate asset"):
             self.build()
         logo.write_bytes(SVG.replace(b"#112233", b"#334455"))
-        junk = self.root / "logos/junk.svg"
+        junk = self.root / "logos/models/junk.svg"
         junk.write_bytes(SVG)
         with self.assertRaisesRegex(ValueError, "unreferenced"):
             self.build()
         junk.unlink()
         logo.unlink()
-        logo.symlink_to(self.root / "logos/lab.svg")
+        logo.symlink_to(self.root / "logos/organizations/lab.svg")
         with self.assertRaisesRegex(ValueError, "symlink"):
             self.build()
 
@@ -171,7 +203,7 @@ legacy = "host"
             validate_png(data[:8] + chunk(b"IHDR", struct.pack(">IIBBBBB", 1, 1, 8, 6, 0, 0, 0)) + data[33:])
 
     def test_contrast_hint_and_invalid_value(self):
-        spec = self.root / "logos.toml"
+        spec = self.root / "logos/logos.toml"
         spec.write_text(SPEC.replace('name = "Lab"', 'name = "Lab"\npreferred_background = "light"'))
         self.build()
         self.assertEqual(json.loads((self.out / "logos.json").read_text())["logos"]["lab"]["preferred_background"], "light")
@@ -180,7 +212,7 @@ legacy = "host"
             self.build()
 
     def test_rights_grading_and_restricted_invariants(self):
-        spec = self.root / "logos.toml"
+        spec = self.root / "logos/logos.toml"
         graded = SPEC.replace('license = "MIT"\nlicense_url = "https://example.org/license"\n[logos.brand]',
                               'license = "MIT"\nrights = "clear"\nlicense_url = "https://example.org/license"\n[logos.brand]')
         spec.write_text(graded)
@@ -217,10 +249,12 @@ legacy = "host"
         git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "fixture")
         manifest = create_manifest(self.root, self.out)
         self.assertEqual(set(manifest["files"]), {"models.json", "benchmarks.json", "LICENSE.models-dev"})
-        self.assertEqual(set(manifest["logo_files"]), {"logos.json","logos/lab.svg","logos/brand.svg","logos/brand-dark.svg","third-party-notices.txt"})
+        self.assertEqual(set(manifest["logo_files"]), {
+            "logos.json", "logos/organizations/lab.svg", "logos/models/brand.svg", "logos/models/brand-dark.svg",
+            "logos/lab.svg", "logos/brand.svg", "logos/brand-dark.svg", "third-party-notices.txt"})
         canonical = json.dumps(manifest["logo_files"], ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
         self.assertEqual(manifest["logo_version"], "sha256:" + hashlib.sha256(canonical).hexdigest())
-        (self.out / "logos/lab.svg").write_bytes(b"tampered")
+        (self.out / "logos/organizations/lab.svg").write_bytes(b"tampered")
         with self.assertRaisesRegex(ValueError, "mismatched"):
             create_manifest(self.root, self.out)
 

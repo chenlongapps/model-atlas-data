@@ -268,12 +268,17 @@ def build(root, output, *, write_results=True):
     logo_dir = output / "logos"
     require(not logo_dir.is_symlink(), f"{logo_dir}: symlink not allowed")
     require(not logo_dir.exists() or logo_dir.is_dir(), f"{logo_dir}: expected a directory")
-    # Obsolete generated assets are refused, never silently published.
-    for path in logo_dir.glob("*"):
-        require(path.relative_to(output).as_posix() in logo_files, f"{path}: stale logo output; use a clean output directory")
+    # Obsolete generated assets are refused, never silently published. Canonical
+    # category paths and compatibility aliases are both checked.
+    published_logos = logo_resources.publication_files(logo_files)
+    for path in logo_dir.rglob("*"):
+        require(not path.is_symlink(), f"{path}: symlink not allowed")
+        if path.is_file():
+            require(path.relative_to(output).as_posix() in published_logos,
+                    f"{path}: stale logo output; use a clean output directory")
     if logo_index is None:
         require(not (output / "logos.json").exists(), "stale logos.json")
-    serialized.update({Path(path): content for path, content in logo_files.items()})
+    serialized.update({Path(path): content for path, content in published_logos.items()})
     for path in serialized:
         target = output / path
         require(not target.is_symlink(), f"{target}: symlink not allowed")

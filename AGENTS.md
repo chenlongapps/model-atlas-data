@@ -9,7 +9,7 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 - `models/<lab>/<model-id>.toml`：一个模型一个文件，成绩的唯一人工维护来源。
 - `benchmarks/`：Benchmark 定义，一个评测一个 TOML，不重复维护成绩。
 - `benchmark-results/`：构建生成并随仓库提交的成绩汇总。按 Benchmark ID 写 TOML，未能唯一匹配定义的成绩按原评测名称写入 `uncategorized/`，全部从模型源文件派生。
-- `logos/`、`logos.toml`：静态机构/模型品牌 Logo 与精确映射。
+- `logos/`：`logos/logos.toml` 统一索引及 `models/`、`organizations/`、`benchmarks/` 三个分类资源目录。
 - `i18n/`：按语言维护模型和 Benchmark 描述。
 - `dist/`：生成的 JSON；不得直接修改，应修改源数据后重新构建。
 - `scripts/`：校验和构建工具；只在实际需要时添加工具。
@@ -42,7 +42,15 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 ## Logo 资源
 
-按 [Logo 规范](docs/logos.md) 与 [维护 Skill](.agents/skills/logo-maintenance/SKILL.md) 逐个查证机构、品牌身份与素材真实性。收录门槛只看素材是否真实可追溯、身份与映射是否准确；授权状况只记录不拦截：真实但授权未确认的标 `UNCONFIRMED` 与 `rights = "unconfirmed"`，条款明确禁止或须批准而未获批准的标 `RESTRICTED` 与 `rights = "restricted"`，并在 notes 记录条款依据和撤除条件。优先官方独立标识；精确模型/家族映射优先于机构映射，无法核实则缺失。仍不收录或伪造：无官方依据的仿造图、重绘改色、个人头像、其他公司或产品标识顶替；不混淆 API 服务商或基础模型来源。收到权利人异议或条款更新立即撤除。变更时更新 [核验清单](docs/logo-coverage.md)、保留许可，并验证浅深色小尺寸实际渲染。
+按 [Logo 规范](docs/logos.md) 与 [维护 Skill](.agents/skills/logo-maintenance/SKILL.md) 逐个查证机构、品牌身份与素材真实性。资源按实际品牌主体放入唯一物理分类，不按文件名或映射用途猜测：
+
+- `logos/models/`：模型品牌、模型家族及独立模型标识。
+- `logos/organizations/`：研发机构、研究实验室、企业、开源组织、API 服务商、推理及托管平台。
+- `logos/benchmarks/`：Benchmark 项目、评测机构、评测平台及排行榜。
+
+主文件与所有变体位于同一分类目录；同一资源只存储一次，跨类型引用通过 `logos/logos.toml` 映射复用。评测机构的回退映射不改变资源自身分类；模型与机构共用标识时按品牌主体决定。不得把图片直接放在 `logos/` 根目录或新增未定义分类目录。
+
+收录门槛只看素材是否真实可追溯、身份与映射是否准确；授权状况只记录不拦截：真实但授权未确认的标 `UNCONFIRMED` 与 `rights = "unconfirmed"`，条款明确禁止或须批准而未获批准的标 `RESTRICTED` 与 `rights = "restricted"`，并在 notes 记录条款依据和撤除条件。优先官方独立标识；精确模型/家族映射优先于机构映射，无法核实则缺失。仍不收录或伪造：无官方依据的仿造图、重绘改色、个人头像、其他公司或产品标识顶替；不混淆 API 服务商或基础模型来源。收到权利人异议或条款更新立即撤除。变更时更新 [核验清单](docs/logo-coverage.md)、保留许可，并验证浅深色小尺寸实际渲染。
 
 ## Benchmark 成绩
 

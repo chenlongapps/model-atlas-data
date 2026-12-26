@@ -234,6 +234,12 @@ dialog::backdrop { background: #0008; }
 @media (max-width: 32rem) { .header-actions { gap: .25rem; } .brand { font-size: .75rem; } #theme, #language { font-size: .6875rem; } #theme { padding: .25rem; } #language .select-trigger { gap: .25rem; padding: 0 .25rem; } .search-trigger { gap: 0; padding: .35rem; } .search-trigger [data-i18n='search'] { display: none; } .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .toolbar .custom-select { max-width: 100%; flex: 1; } .search-wrap { min-width: 100%; max-width: none; } }
 
 /* Local asset gallery */
+.logo-categories { display: flex; gap: .25rem; padding: 0 .75rem .75rem; overflow-x: auto; scrollbar-width: none; }
+.logo-categories::-webkit-scrollbar { display: none; }
+.logo-category { display: inline-flex; flex: none; align-items: center; gap: .45rem; height: 2rem; padding: 0 .65rem; border-radius: 999px; color: var(--secondary); font-size: .8125rem; }
+.logo-category.active, button.logo-category.active:hover, button.logo-category.active:focus-visible { border-color: var(--text); background: var(--text); color: var(--bg); }
+.logo-category-count { padding: .05rem .35rem; border-radius: 999px; background: var(--surface); color: var(--tertiary); font: .6875rem/1.4 var(--font-mono); }
+.logo-category.active .logo-category-count { border: 1px solid currentColor; background: transparent; color: inherit; opacity: .65; }
 .logo-coverage, .logo-grid { display: grid; gap: .75rem; padding: 0 .75rem 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); }
 .logo-coverage { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
 .logo-coverage button, .logo-card { background: var(--bg); text-align: left; font-size: .8125rem; padding: .75rem; border: 1px solid var(--border); border-radius: .375rem; }
@@ -253,4 +259,5 @@ button.logo-card:hover, .logo-coverage button:hover { border-color: var(--brand)
 .logo-dialog section { padding: 1rem; }
 .logo-dialog .logo-pair { border-radius: 0; }
 .logo-dialog .logo-preview { padding: 1rem .5rem; }
+@media (max-width: 32rem) { .logo-categories { flex-wrap: wrap; overflow: visible; } .logo-category { padding: 0 .55rem; } }
 @media (max-width: 59rem) { .top-nav, .header-actions > .github { display: none; } .menu-trigger { display: inline-block; } }

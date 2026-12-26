@@ -24,8 +24,8 @@ def main(root: Path = ROOT, *, check_results=False) -> int:
         for path in (root / directory).rglob("*.toml")
         if path.is_file()
     )
-    if (root / "logos.toml").exists():
-        files.append(root / "logos.toml")
+    if (root / logo_resources.LOGO_SPEC).exists():
+        files.append(root / logo_resources.LOGO_SPEC)
     if not files:
         print(f"未找到 TOML 文件（{', '.join(DATA_DIRS)}）。", file=sys.stderr)
         return 1
@@ -42,7 +42,7 @@ def main(root: Path = ROOT, *, check_results=False) -> int:
     print(f"检查 {len(files)} 个 TOML 文件：成功 {len(files) - failed}，失败 {failed}。")
     if failed:
         return 1
-    if (root / "logos.toml").exists() or (root / "logos").exists():
+    if (root / logo_resources.LOGO_SPEC).exists() or (root / "logos").exists():
         try:
             models, _, _ = load_sources(root)
             logo_resources.load(root, models)

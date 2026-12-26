@@ -225,7 +225,13 @@ function render(scroll = true) {
     if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
   if (route.kind === 'notfound') notFound();
-  else if (route.kind === 'logos') showLogos(main, data.logos, language, el, T);
+  else if (route.kind === 'logos') showLogos(main, data.logos, language, el, T, {
+    category: route.category || '',
+    onCategory: category => {
+      const hash = category ? `#/logos?category=${category}` : '#/logos';
+      if (location.hash !== hash) history.replaceState(null, '', hash);
+    },
+  });
   else if (route.id === undefined) listing(route.kind);
   else if (route.kind === 'models') modelDetail(route.id);
   else benchmarkDetail(route.id);

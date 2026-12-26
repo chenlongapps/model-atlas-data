@@ -21,7 +21,7 @@ When using the data:
 - [Simplified Chinese descriptions](https://chenlongapps.github.io/model-atlas-data/i18n/zh-CN.json): Translations under `model.descriptions` (model IDs) and `benchmark.description` (definition IDs). Missing translations fall back to the original descriptions in the Web Explorer.
 - [Release manifest](https://chenlongapps.github.io/model-atlas-data/manifest.json): Data version, source Git commit, publication-package generation time, and file sizes and SHA-256 hashes. This time is not an evaluation date. Website assets, including llms.txt, are outside the data manifest and its data version.
 
-- [Logo index](https://chenlongapps.github.io/model-atlas-data/logos.json): exact model ID to resolved logo ID or null, local asset paths, lab, family, provider, organization and benchmark mappings, file hashes and sizes, source metadata, and a `rights` grade (`clear` / `unconfirmed` / `restricted`) recording the actual terms; `restricted` assets are used for referential identification only. Manifest logo_files and logo_version are separate from legacy data_version.
+- [Logo index](https://chenlongapps.github.io/model-atlas-data/logos.json): exact model ID to resolved logo ID or null, local asset paths under `logos/models|organizations|benchmarks`, a per-asset `category` (`model` / `organization` / `benchmark`), lab, family, provider, organization and benchmark mappings, file hashes and sizes, source metadata, and a `rights` grade (`clear` / `unconfirmed` / `restricted`) recording the actual terms; `restricted` assets are used for referential identification only. Manifest logo_files and logo_version are separate from legacy data_version.
 
 ## Documentation
 

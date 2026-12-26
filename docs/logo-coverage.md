@@ -1,6 +1,6 @@
 # Logo 覆盖率与核验清单
 
-由 `python3 scripts/build.py && python3 scripts/logo_coverage.py` 更新。历史核查保留在下方，当前映射以 logos.toml 为准。
+由 `python3 scripts/build.py && python3 scripts/logo_coverage.py` 更新。历史核查保留在下方，当前映射以 `logos/logos.toml` 为准。
 
 | 类别 | 总数 | 已覆盖 | 缺失 | 覆盖率 |
 |---|---:|---:|---:|---:|
@@ -17,6 +17,7 @@
 家族分母为真实 lab/family 组合，不含无 family 的模型。机构回退仅计入模型展示。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
 
 - 463 个资源 ID，默认 SVG 396（85.53%），PNG 67。含变体共 486 个文件，合计 4,463,025 字节。
+- 主分类：模型 56，机构与供应商 393，Benchmark 14；合计 463，每个资源仅计一个主分类。
 - 默认 SVG 中官方原图 67，其他原图 315，提取 10，自动描摹 3，AI 辅助 1，人工重建 0。
 - 额外变体 dark 23，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
 - 来源按资源 ID 统计，Models.dev 250，品牌站点、官方仓库或发布渠道 144，Lobe Icons 64，其他第三方 4，Simple Icons 1。
@@ -560,7 +561,7 @@
 
 2026-12-26 新规则：收录门槛只看素材真实可追溯、身份与映射准确；授权状况改为 `rights` 分级记录（`clear` / `unconfirmed` / `restricted`），条款明确禁止或须审批而未获批准的以 `RESTRICTED` 收录并在 notes 记录条款依据与撤除条件。未确认身份、形状或版本映射仍留空。
 
-图标许可不等同于商标许可。每项均以真实已核验文件为准；组织/品牌映射详见 logos.toml。
+图标许可不等同于商标许可。每项均以真实已核验文件为准；组织/品牌映射详见 logos/logos.toml。
 
 <a id="audit-abacusai"></a>
 
@@ -578,7 +579,7 @@
 - 旧核查记录（保留历史）：缺失。身份核对：Bittensor Subnet 120（非 AFFiNE 文档应用）。官网资产在 https://github.com/AffineFoundation/affine/tree/main/website，存在 affine-logo.png 和 favicon.svg，但仓库根无许可证，授权待确认。
 - 家族 `affine`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://affine.io/affine-i-9b.html。
 
-- 新规则复核：`affine`（https://raw.githubusercontent.com/AffineFoundation/affine/main/website/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`affine`（https://raw.githubusercontent.com/AffineFoundation/affine/main/website/favicon.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-ai21"></a>
 
@@ -602,7 +603,7 @@
 - 旧核查记录（保留历史）：缺失。官网标记及 SEA-LION 独立图形已识别，https://sea-lion.ai/terms-of-use/ 保留网站资产知识产权，未找到标识再分发授权；暂留空。
 - 家族 `sea-lion`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://sea-lion.ai/about/。
 
-- 新规则复核：`aisingapore`（https://aisingapore.org/wp-content/uploads/2022/08/AISG-Vertical-Logo-wo-tagline-RGB-Full-Colour-2-e1661302345866.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`aisingapore`（https://aisingapore.org/wp-content/uploads/2022/08/AISG-Vertical-Logo-wo-tagline-RGB-Full-Colour-2-e1661302345866.png）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-aleph-alpha"></a>
 
@@ -645,7 +646,7 @@
 <a id="audit-anthracite-org"></a>
 
 ## `anthracite-org` (1 个版本)
-- 2026-12-26 复核已收录 机构 anthracite-org。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 anthracite-org。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://huggingface.co/anthracite-org；身份依据：https://huggingface.co/anthracite-org/magnum-v4-72b。
 - 机构 Logo：缺失。官方 HF 组织与 Magnum 模型卡已核对；未找到有明确再分发条件的机构/模型标识，不将头像视为品牌。
 - 家族 `magnum`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://huggingface.co/anthracite-org/magnum-v4-72b。
@@ -661,7 +662,7 @@
 <a id="audit-apodex"></a>
 
 ## `apodex` (1 个版本)
-- 2026-12-26 复核已收录 机构 apodex。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 apodex。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://www.apodex.com/；身份依据：https://huggingface.co/apodex/Apodex-1.1-mini。
 - 机构 Logo：缺失。官网有实际图片标识，但无独立资产许可；未确认再分发权。
 - 家族 `apodex-mini`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://huggingface.co/apodex/Apodex-1.1-mini。
@@ -684,7 +685,7 @@
 
 ## `ath-maas` (1 个版本)
 - 2026-12-26 补充核验：机构 `ath-maas` → [ath-maas](https://cdn-avatars.huggingface.co/v1/production/uploads/666a9d46a638e57bb7907929/CRc-9MCuH2q9hjTScyTPE.png)。以下保留早期核查记录。
-- 2026-12-26 复核已收录 家族 ovis-ocr → ovis。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 家族 ovis-ocr → ovis。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://huggingface.co/ATH-MaaS；身份依据：https://huggingface.co/ATH-MaaS/OvisOCR3。
 - 机构 Logo：缺失。核对 ATH-MaaS 机构/模型页；未找到可授权的 Ovis 或 ATH 独立图形，不使用其他阿里产品标志。
 - 家族 `ovis-ocr`：无已核实独立 Logo；按可用机构标志回退。在该系列的官方发布页/模型卡未确认具有可再分发的独立图形标识；由客户端回退至同机构标识或占位。；依据：https://huggingface.co/ATH-MaaS/OvisOCR3。
@@ -816,7 +817,7 @@
 <a id="audit-deepreinforce"></a>
 
 ## `deepreinforce` (6 个版本)
-- 2026-12-26 复核已收录 机构 deepreinforce。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 deepreinforce。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://deep-reinforce.com/；身份依据：https://github.com/ornith-ai/Ornith-1。
 - 机构 Logo：缺失。机构官网重定向至 Ornith AI；未确认区别于模型品牌的现行机构图标；不将模型品牌冒作机构标识。
 - 家族 `ornith`：`ornith`。已收集官方 Ornith 品牌标志；全部 Ornith 版本共用官方源码仓库素材。；依据：https://github.com/ornith-ai/Ornith-1。
@@ -860,7 +861,7 @@
 - 旧核查记录（保留历史）：缺失。已确认 Fastino Labs 与 GLiNER2 PII 归属；官网 favicon 有，但未找到明确允许再分发的独立素材；官方 Apache-2.0 代码仓库只有产品宣传 banner，不用其裁切或充当 Logo。
 - 未声明 family 的模型（仅使用经核实的明确覆盖或机构回退）：`fastino/gliner2-pii`。
 
-- 新规则复核：`fastino`（https://framerusercontent.com/images/BU0La3IUiZGo2xQijEN5Sc5do.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`fastino`（https://framerusercontent.com/images/BU0La3IUiZGo2xQijEN5Sc5do.png）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-fireworks"></a>
 
@@ -987,7 +988,7 @@
 <a id="audit-k2-fsa"></a>
 
 ## `k2-fsa` (1 个版本)
-- 2026-12-26 复核已收录 机构 k2-fsa。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 k2-fsa。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://github.com/k2-fsa；身份依据：https://github.com/k2-fsa/OmniVoice。
 - 机构 Logo：缺失。未找到可再分发的独立组织图形标识；官方项目许可不自动包含品牌授权。
 - 家族 `omnivoice`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://huggingface.co/k2-fsa/OmniVoice。
@@ -1041,7 +1042,7 @@
 <a id="audit-lightonai"></a>
 
 ## `lightonai` (3 个版本)
-- 2026-12-26 复核已收录 机构 lightonai。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 lightonai。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://www.lighton.ai/；身份依据：https://github.com/lightonai/LightOnOCR。
 - 机构 Logo：缺失。实际检查官方 Apache-2.0 项目 https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/README.md 。LightOnOCR-3 官方 logo.png 为 1540×1021 带背景的横向宣传图，24/32/48px 不可辨读；32×32 viewer favicon 非高清独立模型标志。机构标识仍未确认。从原官方项目 Apache-2.0 仓库复核 32px favicon 在 Web 20px 正常可辨，按原尺寸收录为 LightOnOCR 模型家族标识，不放大或裁切。
 - 家族 `lightonocr`：`lightonocr`：使用官方项目原始 32px favicon；不可将其冒充 LightOn 机构 Logo。现有官方名为 logo 的图片是带背景及文字的宣传图（小尺寸实际不可辨读），不能裁切或冒充独立图形。；依据：https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/docs/lightonocr3_logo.png。
@@ -1086,7 +1087,7 @@
 <a id="audit-magicpath"></a>
 
 ## `magicpath` (1 个版本)
-- 2026-12-26 复核已收录 机构 magicpath。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 magicpath。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://www.magicpath.ai/；身份依据：https://github.com/MagicPathAI。
 - 机构 Logo：缺失。官方品牌身份确认；未找到再分发许可的图形或 Juice 独立标识，不能使用营销截图。
 - 家族 `juice`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://www.magicpath.ai/。
@@ -1137,7 +1138,7 @@
 - 旧核查记录（保留历史）：缺失。官方机构为 Macaron 的 Mind Lab，不是 mindlab.ai 同名公司；暂无可再分发的独立图形。
 - 家族 `macaron-tall`, `macaron-venti`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://github.com/MindLab-Research/Macaron-V1。
 
-- 新规则复核：`mindlab`（https://mindlab-web.oss-accelerate.aliyuncs.com/mindlab-favicon.10f1912ad725.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`mindlab`（https://mindlab-web.oss-accelerate.aliyuncs.com/mindlab-favicon.10f1912ad725.png）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-minimax"></a>
 
@@ -1172,7 +1173,7 @@
 - 家族 `pixtral-large`：`pixtral-large`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg。
 - 家族 `voxtral-tts`：`voxtral-tts`。官方品牌映射，授权未明确；来源：https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg。
 
-- 新规则复核：`mistral`（https://mistral.ai/brand/）；`mistral-nano`（https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg）；`mistral-flash`（https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg）；`mistral-large-4`（https://mistral.ai/cms-media/api/media/file/big-cat-icon.svg）；`mistral-large-3`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Large%203.svg）；`mistral-medium-3`（https://mistral.ai/cms-media/api/media/file/2a1ffaf3-f171-460b-be1b-fc734aa776aa.svg）；`mistral-small-4`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Small.svg）；`mistral-ocr-4-1`（https://mistral.ai/cms-media/api/media/file/ocr.svg）；`devstral-2`（https://mistral.ai/cms-media/api/media/file/icon-m-code-window.svg）；`codestral`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg）；`codestral-embed`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg）；`magistral-medium`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Magistral.svg）；`ministral-3-3b`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Ministraux.svg）；`voxtral-tts`（https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg）；`mistral-embed`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg）；`pixtral-large`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg）；`mistral-7b`（https://mistral.ai/cms-media/api/media/file/Icon-Model-7b.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`mistral`（https://mistral.ai/brand/）；`mistral-nano`（https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg）；`mistral-flash`（https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg）；`mistral-large-4`（https://mistral.ai/cms-media/api/media/file/big-cat-icon.svg）；`mistral-large-3`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Large%203.svg）；`mistral-medium-3`（https://mistral.ai/cms-media/api/media/file/2a1ffaf3-f171-460b-be1b-fc734aa776aa.svg）；`mistral-small-4`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Small.svg）；`mistral-ocr-4-1`（https://mistral.ai/cms-media/api/media/file/ocr.svg）；`devstral-2`（https://mistral.ai/cms-media/api/media/file/icon-m-code-window.svg）；`codestral`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg）；`codestral-embed`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg）；`magistral-medium`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Magistral.svg）；`ministral-3-3b`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Ministraux.svg）；`voxtral-tts`（https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg）；`mistral-embed`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg）；`pixtral-large`（https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg）；`mistral-7b`（https://mistral.ai/cms-media/api/media/file/Icon-Model-7b.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-mixedbread"></a>
 
@@ -1182,12 +1183,12 @@
 - 旧核查记录（保留历史）：缺失。实际下载并渲染官网 81399-byte 彩色 SVG（https://www.mixedbread.com/images/brand/logos/logo.svg），官方许可仅用于文章、演示及合作材料；通用库原件转分发须确认。未发现同品牌独立再分发许可素材，暂不提交。
 - 家族 `mxbai-embed`, `toast`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://www.mixedbread.com/docs/agent/models。
 
-- 新规则复核：`mixedbread`（https://www.mixedbread.com/images/brand/logos/logo.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`mixedbread`（https://www.mixedbread.com/images/brand/logos/logo.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-moondream"></a>
 
 ## `moondream` (1 个版本)
-- 2026-12-26 复核已收录 家族 moondream → moondream。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 家族 moondream → moondream。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://moondream.ai/；身份依据：https://github.com/m87-labs/moondream。
 - 机构 Logo：缺失。官方 Moondream 为 M87 Labs 旗下模型品牌，服务条款保留标识权且无独立转发授权；不采用头像。
 - 家族 `moondream`：无已核实独立 Logo；按可用机构标志回退。未核实该型号系列独立图形标识；不依据型号名称推导。；依据：https://moondream.ai/terms。
@@ -1215,7 +1216,7 @@
 - 旧核查记录（保留历史）：缺失。官方页面确认 Motif 3，且取得 https://motiftech.io/icon.svg?7a665e46bb21634b；训练示例仓库无标识，官网 SVG 包含 CSS 且无明确素材再分发条款；授权待确认。
 - 家族 `motif`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://motiftech.io/en/resources/models/。
 
-- 新规则复核：`motif-technologies`（https://motiftech.io/icon.svg?7a665e46bb21634b）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`motif-technologies`（https://motiftech.io/icon.svg?7a665e46bb21634b）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-nace-ai"></a>
 
@@ -1233,7 +1234,7 @@
 - 旧核查记录（保留历史）：缺失。Nex AGI 与上海创智学院关联及 Nex-N2-Pro 明确；官方模型卡含 NEX_logo.svg，但下载超时；官方 Nex-N1 代码仓库亦有相同标识而无许可证，授权待确认。
 - 家族 `nex-n-pro`：无已核实独立 Logo；按可用机构标志回退。Nex-N2-Pro 使用 NEX 系列标志；暂缺可再分发素材。；依据：https://huggingface.co/nex-agi/Nex-N2-Pro/blob/main/figures/NEX_logo.svg。
 
-- 新规则复核：`nex-agi`（https://nex-agi.com/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`nex-agi`（https://nex-agi.com/favicon.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-nomic-ai"></a>
 
@@ -1275,7 +1276,7 @@
 - 旧核查记录（保留历史）：缺失。官方机构 SVG https://openbmb.cn/favicon.svg 已核实，但未找到其再分发条款；MiniCPM 品牌使用官方 Apache-2.0 项目素材。
 - 家族 `minicpm`, `minicpm-v`：`minicpm`。复用 MiniCPM 正式模型品牌，V 为同品牌多模态模型。；依据：https://github.com/OpenBMB/MiniCPM。
 
-- 新规则复核：`openbmb`（https://openbmb.cn/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`openbmb`（https://openbmb.cn/favicon.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-opendatalab"></a>
 
@@ -1337,7 +1338,7 @@
 - 机构 Logo：缺失。PFN 官方 Logo 使用需提交申请，要求完整文字及图形：https://www.preferred.jp/en/company/logo；PLaMo 独立图形已下载 https://plamo.preferredai.jp/plm_b_full_rgb.png，但未找到素材可再分发许可，暂不提交。
 - 家族 `plamo-embedding`：`plamo`。官方品牌映射，授权未明确；来源：https://plamo.preferredai.jp/plm_b_full_rgb.png。
 
-- 新规则复核：`plamo`（https://plamo.preferredai.jp/plm_b_full_rgb.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`plamo`（https://plamo.preferredai.jp/plm_b_full_rgb.png）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-phocinae"></a>
 
@@ -1361,7 +1362,7 @@
 - 旧核查记录（保留历史）：缺失。公司网页和模型卡确认身份；官网连接超时，未找到独立 Blink 图形或可信且有许可的机构素材。
 - 家族 `blink`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-NVFP4。
 
-- 新规则复核：`pixilabai`（https://pixilab.ai/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`pixilabai`（https://pixilab.ai/favicon.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-poolside"></a>
 
@@ -1378,7 +1379,7 @@
 - 旧核查记录（保留历史）：缺失。官方模型卡使用 Prime Intellect 机构图形，官网 SVG 为细长白色字标；官方 GitHub 项目未含独立标识，官网素材无已核实再分发许可，暂不收录。
 - 家族 `intellect`：无已核实独立 Logo；按可用机构标志回退。已核对官方模型资料；未找到独立的可用标识，保留缺失。；依据：https://www.primeintellect.ai/blog/intellect-4。
 
-- 新规则复核：`prime-intellect`（https://www.primeintellect.ai/icons/logo-icon.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`prime-intellect`（https://www.primeintellect.ai/icons/logo-icon.png）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-prism-ml"></a>
 
@@ -1398,7 +1399,7 @@
 - 旧核查记录（保留历史）：缺失。授权待确认：官方 Logo kit 明确用于 press、partnerships、media（https://www.pruna.ai/logokit）；未确认允许作为通用 Android/Web 独立资源文件再分发，暂不提交。
 - 家族 `p-image-edit`, `p-image-ideogram`：无已核实独立 Logo；按可用机构标志回退。未发现可独立再分发的 P-Image 标识；机构素材用途受限，保留缺失。；依据：https://www.pruna.ai/p-image。
 
-- 新规则复核：`pruna`（https://framerusercontent.com/images/wxKEp77qXD8k0nzQaAs9eStJON8.png）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`pruna`（https://framerusercontent.com/images/wxKEp77qXD8k0nzQaAs9eStJON8.png）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-quiverai"></a>
 
@@ -1456,7 +1457,7 @@
 <a id="audit-resemble-ai"></a>
 
 ## `resemble-ai` (3 个版本)
-- 2026-12-26 复核已收录 机构 resemble-ai。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 resemble-ai。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://www.resemble.ai/；身份依据：https://github.com/resemble-ai/chatterbox。
 - 机构 Logo：缺失。授权待确认：官方模型 README 中是 Resemble AI 横向标志的 GitHub 附件；未发现可确认授权且适合小图的独立 Chatterbox 或 Resemble 标志。模型代码 MIT 不单独授权商标附件。
 - 家族 `chatterbox`, `chatterbox-multilingual`, `chatterbox-turbo`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://github.com/resemble-ai/chatterbox/blob/master/README.md。
@@ -1514,7 +1515,7 @@
 <a id="audit-sdaia"></a>
 
 ## `sdaia` (1 个版本)
-- 2026-12-26 复核已收录 机构 sdaia。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 sdaia。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://sdaia.gov.sa/；身份依据：https://ai.azure.com/catalog/models/ALLaM-2-7b-instruct?publisher=SDAIA。
 - 机构 Logo：缺失。政府机构 NCAI/SDAIA 开发 ALLaM，未确认政府标识再分发授权或 ALLaM 独立授权图标；不使用微软/IBM 服务商标志。 Commons SDAIA 图声明 141 个 SVG 校验错误且上传者权益来源不明；ALLaM.jpg 上传者称自创，不是官方图授权：https://commons.wikimedia.org/wiki/File:علام_-_ALLaM.jpg。
 - 家族 `allam`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://ai.azure.com/catalog/models/ALLaM-2-7b-instruct?publisher=SDAIA。
@@ -1542,7 +1543,7 @@
 - 旧核查记录（保留历史）：缺失。已核实 Sesame AI Labs 的 CSM 1B，未确认品牌素材再分发权，非 Sesame HR；不使用非官方头像。
 - 家族 `csm`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://github.com/SesameAILabs/csm。
 
-- 新规则复核：`sesame`（https://www.sesame.com/favicon.svg?v=3）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`sesame`（https://www.sesame.com/favicon.svg?v=3）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-shibing624"></a>
 
@@ -1559,7 +1560,7 @@
 - 机构 Logo：缺失。Sourceful 与 Riverflow 官网关系已确定；Riverflow 官网提供 favicon，但尚无再分发条款，未发现 Lobe/Models.dev 对应许可文件，暂缺。 Riverflow 官方有独立品牌 favicon https://www.riverflow.ai/favicon.svg，但授权未明，不将其误作 Sourceful 机构图标。
 - 家族 `riverflow-fast`, `riverflow-pro`：`riverflow`。官方品牌映射，授权未明确；来源：https://www.riverflow.ai/favicon.svg。
 
-- 新规则复核：`riverflow`（https://www.riverflow.ai/favicon.svg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`riverflow`（https://www.riverflow.ai/favicon.svg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-stabilityai"></a>
 
@@ -1588,7 +1589,7 @@
 <a id="audit-substrate-ai"></a>
 
 ## `substrate-ai` (3 个版本)
-- 2026-12-26 复核已收录 机构 substrate-ai，家族 orion-pro / orion-plus → orion-llms。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 substrate-ai，家族 orion-pro / orion-plus → orion-llms。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://substrate.ai/en/；身份依据：https://substrate.ai/en/。
 - 机构 Logo：缺失。已确认西班牙 Substrate AI 研发 Orion、Serenity Edge 文档 https://docs.serenityedge.ai/docs/models/；无确认可再分发的小尺寸标志，不采用 Serenity Edge 服务商标志。
 - 家族 `orion-plus`, `orion-pro`：无已核实独立 Logo；按可用机构标志回退。核对官方模型资料，未确认独立、可再分发的小尺寸模型标志；保留缺失。；依据：https://docs.serenityedge.ai/docs/models/。
@@ -1603,7 +1604,7 @@
 <a id="audit-swiss-ai"></a>
 
 ## `swiss-ai` (4 个版本)
-- 2026-12-26 复核已收录 机构 swiss-ai。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 swiss-ai。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://www.swiss-ai.org/；身份依据：https://www.apertus-ai.org/pages/about/。
 - 机构 Logo：缺失。Swiss AI Initiative 是 ETH Zurich、EPFL 和 CSCS 的研究合作组织，不是同名用户协会 swissai.ch 或模型托管站。机构标识候选 https://github.com/swiss-ai/www-apertus/blob/9ee4dd2014744c71f12963329a844edafea4e408/static/images/logos/swiss-ai.jpeg 为 200×200 不透明 JPEG，未确认更高质量可分发素材；Apertus 独立品牌已核实。
 - 家族 `apertus`：`apertus`。官方模型站项目的 Apertus AV 图形 favicon；FAQ 确认标志设计者 Florian Molinari。；依据：https://apertus-ai.org/docs/faq/。
@@ -1616,7 +1617,7 @@
 - 旧核查记录（保留历史）：缺失。已核对 The Biological Computing Co. 官网的 256px 黑白图形触屏图标（https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg）；为不透明 JPEG，官网媒体页与 Brandfetch 未明确可再分发许可，暂不提交。
 - 家族 `mischief`：无已核实独立 Logo；按可用机构标志回退。官方发布页为 TBC mischief 视频模型，未核实独立品牌图形及许可。；依据：https://www.tbc.co/press-releases/the-biological-computing-co-launches-mischief-2-delivering-14x-faster-ai-video-generation-through-discoveries-from-living-neurons。
 
-- 新规则复核：`tbc`（https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg）。具体许可状态与原图处理见 logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
+- 新规则复核：`tbc`（https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg）。具体许可状态与原图处理见 logos/logos.toml。历史家族条目的“暂缺”如已被明确映射或机构回退替代，以当前精确索引为准。
 
 <a id="audit-tencent"></a>
 
@@ -1666,7 +1667,7 @@
 <a id="audit-tngtech"></a>
 
 ## `tngtech` (1 个版本)
-- 2026-12-26 复核已收录 机构 tngtech。具体原图与权利状态见 logos.toml，以下保留旧核查记录。
+- 2026-12-26 复核已收录 机构 tngtech。具体原图与权利状态见 logos/logos.toml，以下保留旧核查记录。
 - 官网：https://www.tngtech.com/en/；身份依据：https://www.tngtech.com/en/about-us/news/release-of-deepseek-r1t-chimera/。
 - 机构 Logo：缺失。已找到作者 MIT 模型卡引用的官方 TNG 公司 SVG（https://images.ctfassets.net/m0jozvmb6niy/7xCHZtQfGzp1lCmrC07vvy/81510474abada3d19ddd84a251c350a2/TNG-Logo_mitSchutzzone_160x50px.svg）；实际为长横向字标，24px 不清晰；外链公司标志本身非 MIT 模型权重许可对象，授权待确认。
 - 家族 `chimera`：无已核实独立 Logo；按可用机构标志回退。TNG 官网确认 Chimera 为其发布；未核实独立图形，不把底座 DeepSeek 标识当成 Chimera 品牌。；依据：https://huggingface.co/tngtech/DeepSeek-TNG-R1T2-Chimera。
