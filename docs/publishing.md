@@ -67,7 +67,10 @@ models.json
 benchmarks.json
 benchmark-results.json
 logos.json
-logos/{id}.svg 或 .png
+logos/models/{id}.svg 或 .png
+logos/organizations/{id}.svg 或 .png
+logos/benchmarks/{id}.svg 或 .png
+logos/{id}.svg 或 .png   # 旧扁平路径兼容别名
 third-party-notices.txt
 i18n/zh-CN.json
 manifest.json

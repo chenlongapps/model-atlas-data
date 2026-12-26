@@ -54,15 +54,21 @@ test('modality icons provide translated accessible labels and unknown types rema
 });
 
 test('lab and model logo URLs are exact, local and safely fall back', () => {
-  const logos = {schema_version: 1, logos: {anthropic: {file: 'logos/anthropic.svg'}, claude: {file: 'logos/claude.svg', variants: {dark: 'logos/claude-dark.svg'}}, dark: {file: 'logos/dark.png', preferred_background: 'dark'}},
-    labs: {anthropic: 'anthropic'}, models: {'anthropic/claude': 'claude', 'lab/none': null, 'lab/dark': 'dark'}};
-  assert.equal(labLogoUrl('anthropic', logos), './logos/anthropic.svg');
+  const logos = {schema_version: 1, logos: {
+    anthropic: {category: 'organization', file: 'logos/organizations/anthropic.svg'},
+    claude: {category: 'model', file: 'logos/models/claude.svg', variants: {dark: 'logos/models/claude-dark.svg'}},
+    dark: {category: 'model', file: 'logos/models/dark.png', preferred_background: 'dark'}},
+  labs: {anthropic: 'anthropic'}, models: {'anthropic/claude': 'claude', 'lab/none': null, 'lab/dark': 'dark'}};
+  assert.equal(labLogoUrl('anthropic', logos), './logos/organizations/anthropic.svg');
   assert.equal(labLogoUrl('aion-labs', logos), null);
-  assert.deepEqual(modelLogo(logos, 'anthropic/claude', 'dark'), {url: './logos/claude-dark.svg', background: '#111'});
-  assert.deepEqual(modelLogo(logos, 'lab/dark'), {url: './logos/dark.png', background: '#111'});
+  assert.deepEqual(modelLogo(logos, 'anthropic/claude', 'dark'), {url: './logos/models/claude-dark.svg', background: '#111'});
+  assert.deepEqual(modelLogo(logos, 'lab/dark'), {url: './logos/models/dark.png', background: '#111'});
   assert.equal(modelLogo(logos, 'lab/none'), null);
   assert.equal(modelLogo(null, 'anthropic/claude'), null);
   for (const lab of ['', '../anthropic', 'a/b', 'a?x', 'https://evil.example', null, '__proto__']) assert.equal(labLogoUrl(lab, logos), null);
+  logos.logos.anthropic.file = 'logos/models/anthropic.svg';
+  assert.equal(labLogoUrl('anthropic', logos), null);
+  logos.logos.anthropic.file = 'logos/organizations/anthropic.svg';
   logos.logos.claude.file = 'https://evil.example/logo.svg';
   assert.equal(modelLogo(logos, 'anthropic/claude'), null);
 });
@@ -78,7 +84,7 @@ test('missing or failed model logos render a consistent neutral placeholder', as
       replaceWith(node) { this.replacement = node; },
     };
   } };
-  const index = {schema_version: 1, logos: {verified: {file: 'logos/verified.svg'}}, models: {'lab/ok': 'verified', 'nace-ai/drex': null}};
+  const index = {schema_version: 1, logos: {verified: {category: 'model', file: 'logos/models/verified.svg'}}, models: {'lab/ok': 'verified', 'nace-ai/drex': null}};
   try {
     assert.equal(logoInitials('nace-ai'), 'NA');
     assert.equal(logoInitials('anthropic'), 'AN');
@@ -92,7 +98,7 @@ test('missing or failed model logos render a consistent neutral placeholder', as
     assert.equal(createModelLogo(null, 'anthropic/claude').textContent, 'AN');
     const image = createModelLogo(index, 'lab/ok');
     assert.equal(image.tag, 'img');
-    assert.equal(image.attrs.src, './logos/verified.svg');
+    assert.equal(image.attrs.src, './logos/models/verified.svg');
     image.listeners.error();
     assert.equal(image.replacement.textContent, 'LA');
     assert.equal(image.replacement.className, 'lab-logo lab-logo-fallback');
@@ -890,7 +896,7 @@ test('interactive chart preserves records, isolates costs and supports search, l
   const chartModels = { 'lab/a': { name: 'Alpha', release_date: '2026-01-01' }, 'google/b': { name: 'Beta', release_date: '2026-01-01' }, 'other/c': { name: 'Gamma', release_date: '2026-02-01' }, 'other/d': { name: 'Delta', release_date: 'invalid' } };
   const entries = Object.keys(chartModels).map((modelId, i) => ({ modelId, result: { ...deepResult, ...(i > 1 ? { cost: i + 1, score: i === 2 ? 60 : 55 } : {}) } }));
   const original = structuredClone(entries);
-  const chartLogos = {schema_version: 1, logos: {lab: {file: 'logos/lab.svg'}, google: {file: 'logos/google.svg'}, other: {file: 'logos/other.svg'}}, models: {'lab/a': 'lab', 'google/b': 'google', 'other/c': 'other', 'other/d': 'other'}};
+  const chartLogos = {schema_version: 1, logos: {lab: {category: 'model', file: 'logos/models/lab.svg'}, google: {category: 'model', file: 'logos/models/google.svg'}, other: {category: 'model', file: 'logos/models/other.svg'}}, models: {'lab/a': 'lab', 'google/b': 'google', 'other/c': 'other', 'other/d': 'other'}};
   const make = (options = {}) => createBenchmarkChart({ logos: chartLogos, id: 'deepswe-v1.1', definition: deepDefinition, entries, models: chartModels, manifest: { published_at: '2026-11-07T00:00:00Z' }, language: 'en', T: messages.en, ...options });
   try {
     await t.test('costless and partial-cost charts default to bars; switching explicitly discloses omitted costs', () => {
@@ -1384,9 +1390,18 @@ test('custom selects support keyboard, selection, dismissal and a single open li
 });
 
 test('logo gallery keeps entity types distinct and excludes null resolutions', async () => {
-  const { logoGroups } = await import('../web/logos.mjs');
+  const { logoGroups, logoCategoryCounts } = await import('../web/logos.mjs');
   assert.deepEqual(parseRoute(routeFor('logos')), { kind: 'logos' });
+  assert.deepEqual(parseRoute('#/logos?category=model'), { kind: 'logos', category: 'model' });
+  assert.deepEqual(parseRoute('#/logos?category=organization'), { kind: 'logos', category: 'organization' });
+  assert.deepEqual(parseRoute('#/logos?category=benchmark'), { kind: 'logos', category: 'benchmark' });
+  assert.deepEqual(parseRoute('#/logos?category=unknown'), { kind: 'logos' });
   assert.deepEqual(parseRoute('#/logos/unknown'), { kind: 'notfound' });
+  const counts = logoCategoryCounts({ logos: {
+    a: { category: 'model' }, b: { category: 'organization' }, c: { category: 'benchmark' }, d: { category: 'model' },
+  } });
+  assert.deepEqual(counts, { all: 4, model: 2, organization: 1, benchmark: 1 });
+  assert.equal(counts.model + counts.organization + counts.benchmark, counts.all);
   const { groups, links } = logoGroups({
     logos: { mark: {} }, missing: { models: ['b/x'], providers: [], labs: [] },
     models: { 'a/x': 'mark', 'b/x': null }, labs: { a: 'mark' }, providers: { a: 'mark' }

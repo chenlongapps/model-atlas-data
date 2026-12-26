@@ -1,10 +1,11 @@
 # Verified local logo assets. See docs/logos.md and docs/logo-coverage.md.
+# Asset paths are relative to logos/: models/, organizations/ or benchmarks/.
 
 [logos.abacusai]
 source_format = "svg"
 conversion = "original"
 name = "Abacus.AI"
-file = "abacusai.svg"
+file = "organizations/abacusai.svg"
 website = "https://abacus.ai/research"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/abacus/logo.svg"
 license = "MIT (Models.dev assets); trademarks reserved"
@@ -17,7 +18,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "AI21 Labs"
-file = "ai21.svg"
+file = "organizations/ai21.svg"
 website = "https://www.ai21.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/ai21.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -30,7 +31,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Aion Labs"
-file = "aion-labs.svg"
+file = "organizations/aion-labs.svg"
 website = "https://www.aionlabs.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/aionlabs-color.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -42,7 +43,7 @@ notes = "仅用于真实来源的非背书识别。保留商标权利；MIT是�
 source_format = "svg"
 conversion = "original"
 name = "Aleph Alpha"
-file = "aleph-alpha.svg"
+file = "organizations/aleph-alpha.svg"
 website = "https://aleph-alpha.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/alephalpha.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -55,7 +56,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Apertus"
-file = "apertus.svg"
+file = "models/apertus.svg"
 website = "https://www.apertus-ai.org/"
 source = "https://github.com/swiss-ai/www-apertus/blob/9ee4dd2014744c71f12963329a844edafea4e408/static/favicon.svg"
 license = "Apache-2.0 (official repository artwork); trademark rights reserved"
@@ -68,7 +69,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Arcee AI"
-file = "arcee-ai.svg"
+file = "organizations/arcee-ai.svg"
 website = "https://www.arcee.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/arcee-color.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -80,7 +81,7 @@ notes = "仅用于真实来源的非背书识别。保留商标权利；MIT是�
 source_format = "svg"
 conversion = "original"
 name = "AssemblyAI"
-file = "assemblyai.svg"
+file = "organizations/assemblyai.svg"
 website = "https://www.assemblyai.com/"
 source = "https://www.assemblyai.com/media/logos/secondary-light.svg"
 license = "官方品牌指南（非背书识别）"
@@ -89,7 +90,7 @@ license_url = "https://www.assemblyai.com/media"
 notes = "官方媒体包面向新闻/分析使用，保持留白、不修改图形及颜色；浅色与深色采用官网原样提供的文件。"
 
 [logos.assemblyai.variants]
-dark = "assemblyai-dark.svg"
+dark = "organizations/assemblyai-dark.svg"
 
 [logos.assemblyai.variant_sources]
 dark = "https://www.assemblyai.com/media/logos/secondary-dark.svg"
@@ -98,7 +99,7 @@ dark = "https://www.assemblyai.com/media/logos/secondary-dark.svg"
 source_format = "svg"
 conversion = "original"
 name = "AutoGLM"
-file = "autoglm.svg"
+file = "models/autoglm.svg"
 website = "https://github.com/zai-org/Open-AutoGLM"
 source = "https://github.com/zai-org/Open-AutoGLM/blob/86f55382982fb054e8fc98ca80609dff8a2cdc3c/resources/logo.svg"
 license = "Apache-2.0 (official repository artwork); trademark rights reserved"
@@ -110,7 +111,7 @@ notes = "官方项目源码中图标；准确识别、不暗示背书，不授�
 source_format = "svg"
 conversion = "original"
 name = "BAAI"
-file = "baai.svg"
+file = "organizations/baai.svg"
 website = "https://www.baai.ac.cn/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/baai.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -123,7 +124,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Baichuan AI"
-file = "baichuan.svg"
+file = "organizations/baichuan.svg"
 website = "https://www.baichuan-ai.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/baichuan-color.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -135,7 +136,7 @@ notes = "仅用于真实来源的非背书识别。保留商标权利；MIT是�
 source_format = "svg"
 conversion = "original"
 name = "Baidu"
-file = "baidu.svg"
+file = "organizations/baidu.svg"
 website = "https://www.baidu.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/baidu-color.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -147,7 +148,7 @@ notes = "仅用于真实来源的非背书识别。保留商标权利；MIT是�
 source_format = "svg"
 conversion = "original"
 name = "Baseten"
-file = "baseten.svg"
+file = "organizations/baseten.svg"
 website = "https://www.baseten.co/"
 source = "https://www.datocms-assets.com/104802/1797978992-baseten-mark-black.svg"
 license = "官方品牌指南（非背书识别）"
@@ -157,7 +158,7 @@ notes = "原版官方标志，黑白背景采用指定版本。"
 preferred_background = "light"
 
 [logos.baseten.variants]
-dark = "baseten-dark.svg"
+dark = "organizations/baseten-dark.svg"
 
 [logos.baseten.variant_sources]
 dark = "https://www.datocms-assets.com/104802/1797978998-baseten-mark-white.svg"
@@ -166,7 +167,7 @@ dark = "https://www.datocms-assets.com/104802/1797978998-baseten-mark-white.svg"
 source_format = "svg"
 conversion = "original"
 name = "Black Forest Labs"
-file = "black-forest-labs.svg"
+file = "organizations/black-forest-labs.svg"
 website = "https://bfl.ai/"
 source = "https://bfl.ai/brand/symbol-black.svg"
 license = "官方品牌指南（非背书识别）"
@@ -176,7 +177,7 @@ notes = "官网明确允许小尺寸单独使用此 symbol；遵循间距、不�
 preferred_background = "light"
 
 [logos.black-forest-labs.variants]
-dark = "black-forest-labs-dark.svg"
+dark = "organizations/black-forest-labs-dark.svg"
 
 [logos.black-forest-labs.variant_sources]
 dark = "https://bfl.ai/brand/symbol-white.svg"
@@ -185,7 +186,7 @@ dark = "https://bfl.ai/brand/symbol-white.svg"
 source_format = "svg"
 conversion = "original"
 name = "Bonsai"
-file = "bonsai.svg"
+file = "models/bonsai.svg"
 website = "https://prismml.com/news/ternary-bonsai"
 source = "https://github.com/PrismML-Eng/Bonsai-demo/blob/bc3d0b25c8bf12b92871d39e13f8bed3312b1588/assets/bonsai-logo.svg"
 license = "Apache-2.0（官方项目；商标权保留）"
@@ -195,7 +196,7 @@ notes = "官方媒体查询黑白配色拆为两个独立 SVG，仅将原 CSS �
 preferred_background = "light"
 
 [logos.bonsai.variants]
-dark = "bonsai-dark.svg"
+dark = "models/bonsai-dark.svg"
 
 [logos.bonsai.variant_sources]
 dark = "https://github.com/PrismML-Eng/Bonsai-demo/blob/bc3d0b25c8bf12b92871d39e13f8bed3312b1588/assets/bonsai-logo.svg"
@@ -204,7 +205,7 @@ dark = "https://github.com/PrismML-Eng/Bonsai-demo/blob/bc3d0b25c8bf12b92871d39e
 source_format = "svg"
 conversion = "original"
 name = "Butler Compute"
-file = "butler.svg"
+file = "organizations/butler.svg"
 website = "https://butlercompute.com/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/labs/butler/logo.svg"
 license = "MIT (Models.dev assets); trademarks reserved"
@@ -217,7 +218,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "ByteDance Seed"
-file = "bytedance-seed.svg"
+file = "organizations/bytedance-seed.svg"
 website = "https://seed.bytedance.com/en/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/labs/bytedance-seed/logo.svg"
 license = "MIT (Models.dev assets); trademarks reserved"
@@ -230,7 +231,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "CogVideoX"
-file = "cogvideo.svg"
+file = "models/cogvideo.svg"
 website = "https://github.com/zai-org/CogVideo"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cogvideo-color.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -242,7 +243,7 @@ notes = "图形及颜色保留；只规范 em 尺寸和无关布局声明。MIT 
 source_format = "svg"
 conversion = "original"
 name = "CogView"
-file = "cogview.svg"
+file = "models/cogview.svg"
 website = "https://github.com/zai-org/CogView4"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cogview-color.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -254,7 +255,7 @@ notes = "图形及颜色保留；只规范 em 尺寸和无关布局声明。MIT 
 source_format = "svg"
 conversion = "original"
 name = "Deepgram"
-file = "deepgram.svg"
+file = "organizations/deepgram.svg"
 website = "https://deepgram.com/"
 source = "https://deepgram.com/icon.svg?icon.3dti2f6sdp3q_.svg"
 license = "官方 Media Kit 品牌识别用（商标归 Deepgram）"
@@ -266,7 +267,7 @@ notes = "官方站点当前小尺寸 D lettermark favicon，新闻中心发布�
 source_format = "svg"
 conversion = "original"
 name = "Dolphin"
-file = "dolphin.svg"
+file = "models/dolphin.svg"
 website = "https://huggingface.co/dphn"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/dolphin.svg"
 license = "MIT（LobeHub；品牌商标归原权利人）"
@@ -279,7 +280,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "ElevenLabs"
-file = "elevenlabs.svg"
+file = "organizations/elevenlabs.svg"
 website = "https://elevenlabs.io/"
 source = "https://11labs-nonprd-15f22c1d.s3.eu-west-3.amazonaws.com/a2ea339b-8b5e-41bb-b706-24eda8a4c9e3/elevenlabs-symbol.svg"
 license = "官方 Brand Guidelines and Press Kit（第三方品牌识别，商标保留）"
@@ -292,7 +293,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "ERNIE / 文心"
-file = "ernie.svg"
+file = "models/ernie.svg"
 website = "https://yiyan.baidu.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/wenxin-color.svg"
 license = "MIT (Lobe Icons assets); trademarks reserved"
@@ -304,7 +305,7 @@ notes = "仅用于真实来源的非背书识别。保留商标权利；MIT是�
 source_format = "svg"
 conversion = "original"
 name = "Essential AI"
-file = "essentialai.svg"
+file = "organizations/essentialai.svg"
 website = "https://www.essential.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/essentialai-color.svg"
 license = "MIT（LobeHub；品牌商标归原权利人）"
@@ -317,7 +318,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Fish Audio"
-file = "fish-audio.svg"
+file = "organizations/fish-audio.svg"
 website = "https://fish.audio/"
 source = "https://github.com/fishaudio/docs/blob/ea33768de662ccb04bf8a8b630ce2d62ff4be9bc/branding/light/fish.svg"
 license = "官方品牌规范明确允许引用时使用及再分发（商标 Hanabi AI Inc.）"
@@ -326,7 +327,7 @@ license_url = "https://docs.fish.audio/developer-guide/resources/brand"
 notes = "官方图形鲸鱼/音频波形；支持原始深浅变体。仅将两条安全 CSS 类样式等价替换为路径 fill 属性，无视觉修改；保持留白，在线引用链接 fish.audio。"
 
 [logos.fish-audio.variants]
-dark = "fish-audio-dark.svg"
+dark = "organizations/fish-audio-dark.svg"
 
 [logos.fish-audio.variant_sources]
 dark = "https://github.com/fishaudio/docs/blob/ea33768de662ccb04bf8a8b630ce2d62ff4be9bc/branding/dark/fish.svg"
@@ -335,7 +336,7 @@ dark = "https://github.com/fishaudio/docs/blob/ea33768de662ccb04bf8a8b630ce2d62f
 source_format = "svg"
 conversion = "original"
 name = "Gemma"
-file = "gemma.svg"
+file = "models/gemma.svg"
 website = "https://gemma.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemma-color.svg"
 license = "MIT（LobeHub；品牌商标归原权利人）"
@@ -348,7 +349,7 @@ preferred_background = "dark"
 source_format = "svg"
 conversion = "original"
 name = "GLM-V"
-file = "glm-v.svg"
+file = "models/glm-v.svg"
 website = "https://github.com/zai-org/GLM-V"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/glmv-color.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -360,7 +361,7 @@ notes = "图形及颜色保留；只规范 em 尺寸和无关布局声明。MIT 
 source_format = "svg"
 conversion = "original"
 name = "Gnani.ai"
-file = "gnani.svg"
+file = "organizations/gnani.svg"
 website = "https://www.gnani.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/gnani/logo.svg"
 license = "MIT（Models.dev 原始素材；商标归 Gnani.ai）"
@@ -373,7 +374,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Grok"
-file = "grok.svg"
+file = "models/grok.svg"
 website = "https://grok.com/"
 source = "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip"
 license = "SpaceXSI Brand Guidelines (accurate referential use; no alteration, no endorsement or sublicensing)"
@@ -383,7 +384,7 @@ notes = "官方品牌包内 Grok_Logomark_Dark.svg（深色图形、浅背景）
 preferred_background = "light"
 
 [logos.grok.variants]
-dark = "grok-dark.svg"
+dark = "models/grok-dark.svg"
 
 [logos.grok.variant_sources]
 dark = "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip"
@@ -392,7 +393,7 @@ dark = "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip"
 source_format = "svg"
 conversion = "extracted"
 name = "HeyGen"
-file = "heygen.png"
+file = "organizations/heygen.png"
 website = "https://www.heygen.com/"
 source = "https://dynamic.heygen.ai/Heygen%20Brand-kit/heygen-brandkit.zip"
 license = "官方 HeyGen Brand Guidelines（用于准确引用；商标保留）"
@@ -401,7 +402,7 @@ license_url = "https://www.heygen.com/brand-kit"
 notes = "官方 ZIP 内 heygen-symbol-blue-logo.svg 实际只引用内嵌 1025×1025 PNG，直接提取原始 PNG 未转换/重绘；透明蓝色小尺寸图形；白色官方 symbol 同样提取为 dark。遵循周边间距及不暗示合作规范。"
 
 [logos.heygen.variants]
-dark = "heygen-dark.png"
+dark = "organizations/heygen-dark.png"
 
 [logos.heygen.variant_sources]
 dark = "https://dynamic.heygen.ai/Heygen%20Brand-kit/heygen-brandkit.zip"
@@ -410,7 +411,7 @@ dark = "https://dynamic.heygen.ai/Heygen%20Brand-kit/heygen-brandkit.zip"
 source_format = "svg"
 conversion = "original"
 name = "Tencent Hy (混元)"
-file = "hunyuan.svg"
+file = "models/hunyuan.svg"
 website = "https://hy.tencent.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/hunyuan-color.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -422,7 +423,7 @@ notes = "图形及颜色保留；只规范 em 尺寸和无关布局声明。MIT 
 source_format = "svg"
 conversion = "original"
 name = "Inception Labs"
-file = "inception.svg"
+file = "organizations/inception.svg"
 website = "https://www.inceptionlabs.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/inception/logo.svg"
 license = "MIT（Models.dev；商标权归 Inception Labs）"
@@ -435,7 +436,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "inclusionAI"
-file = "inclusionai.png"
+file = "organizations/inclusionai.png"
 website = "https://www.inclusion-ai.org/"
 source = "https://github.com/inclusionAI/inclusionAI.github.io/blob/6b0d78cee619202416b94e3f48f3fe5222cb8df3/static/img/favicon.png"
 license = "MIT（官方站点源码仓库，品牌商标保留）"
@@ -447,7 +448,7 @@ notes = "当前官网小尺寸黑白山形图标，官方站点 GitHub 仓库的
 source_format = "svg"
 conversion = "original"
 name = "Inference.net"
-file = "inference-net.svg"
+file = "organizations/inference-net.svg"
 website = "https://inference.net/"
 source = "https://inference.net/graphics/brand/inference-mark-color-on-light.svg"
 license = "官方 Brand Guidelines 下载素材（品牌识别、商标保留）"
@@ -456,7 +457,7 @@ license_url = "https://inference.net/brand/"
 notes = "官方彩色小尺寸 mark，保留原始四色，按亮暗背景选变体；Schematron 是 Inference.net 自研，不代表其他 API 服务商。"
 
 [logos.inference-net.variants]
-dark = "inference-net-dark.svg"
+dark = "organizations/inference-net-dark.svg"
 
 [logos.inference-net.variant_sources]
 dark = "https://inference.net/graphics/brand/inference-mark-color-on-dark.svg"
@@ -465,7 +466,7 @@ dark = "https://inference.net/graphics/brand/inference-mark-color-on-dark.svg"
 source_format = "png"
 conversion = "original"
 name = "KAT-Coder"
-file = "kat-coder.png"
+file = "models/kat-coder.png"
 website = "https://www.streamlake.ai/product/kat-coder"
 source = "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/resolve/7be56fe773e72b6f5ca93c1ae45d828ddb893922/kat_logo_hd.png"
 license = "Apache-2.0 model-card repository asset; trademark rights reserved"
@@ -477,7 +478,7 @@ notes = "Exact official model-card logo PNG (1024x1024, transparent). Apache-2.0
 source_format = "svg"
 conversion = "original"
 name = "Krea"
-file = "krea.svg"
+file = "organizations/krea.svg"
 website = "https://www.krea.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/krea.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -490,7 +491,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "Kuaishou"
-file = "kuaishou.png"
+file = "organizations/kuaishou.png"
 website = "https://www.kuaishou.com/"
 source = "https://upload.wikimedia.org/wikipedia/commons/7/76/Kuaishou_logo.png"
 license = "Public domain (Commons PD-textlogo); trademark rights reserved"
@@ -503,7 +504,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Kwaipilot"
-file = "kwaipilot.svg"
+file = "organizations/kwaipilot.svg"
 website = "https://kwaipilot.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/kwaipilot-color.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -515,7 +516,7 @@ notes = "Lobe exact brand; verified organization publisher and official website;
 source_format = "svg"
 conversion = "original"
 name = "LangChain"
-file = "langchain.svg"
+file = "organizations/langchain.svg"
 website = "https://www.langchain.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/langchain-color.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -527,7 +528,7 @@ notes = "Compared actual September 2026 official light-blue LangChain symbol in 
 source_format = "svg"
 conversion = "original"
 name = "Lightricks"
-file = "lightricks.svg"
+file = "organizations/lightricks.svg"
 website = "https://www.lightricks.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/lightricks.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -540,7 +541,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "Ling / Ring (百灵)"
-file = "ling.png"
+file = "models/ling.png"
 website = "https://www.inclusion-ai.org/"
 source = "https://github.com/inclusionAI/Ling/blob/5ccaeae073d6d3a042f9b784802cefdd0abc819f/figures/ant-bailing.png"
 license = "MIT（官方仓库，Copyright (c) 2025 inclusionAI；商标保留）"
@@ -552,7 +553,7 @@ notes = "透明600×712 PNG，Ring 官方仓库使用字节完全相同的 ant-b
 source_format = "svg"
 conversion = "original"
 name = "LongCat"
-file = "longcat.svg"
+file = "models/longcat.svg"
 website = "https://longcat.chat/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/longcat-color.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -564,7 +565,7 @@ notes = "LongCat model brand, independently identified by official site and meit
 source_format = "svg"
 conversion = "original"
 name = "Luma AI"
-file = "luma.svg"
+file = "organizations/luma.svg"
 website = "https://lumalabs.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/luma-color.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -576,7 +577,7 @@ notes = "Lobe mark matching official company identity; do not confuse with Luma 
 source_format = "png"
 conversion = "original"
 name = "Meituan"
-file = "meituan.png"
+file = "organizations/meituan.png"
 website = "https://www.meituan.com/"
 source = "https://upload.wikimedia.org/wikipedia/commons/6/61/Meituan_English_Logo.png"
 license = "Public domain (Commons PD-textlogo); trademark rights reserved"
@@ -589,7 +590,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "meraGPT"
-file = "meragpt.svg"
+file = "organizations/meragpt.svg"
 website = "https://meragpt.com/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/meragpt/logo.svg"
 license = "MIT (Models.dev vector; underlying brand rights retained)"
@@ -602,7 +603,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "MinerU"
-file = "mineru.svg"
+file = "models/mineru.svg"
 website = "https://mineru.net"
 source = "https://github.com/opendatalab/MinerU/blob/430521fba26f5997bb8ed1fd0e884c395b0c43b4/docs/images/logo.svg"
 license = "MinerU Open Source License（Apache-2.0 + 附加条款）"
@@ -615,7 +616,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "MiniCPM"
-file = "minicpm.png"
+file = "models/minicpm.png"
 website = "https://openbmb.cn/docs/en/community/minicpm"
 source = "https://github.com/OpenBMB/MiniCPM/blob/29148046773a8a083a690323479c9636fbdffc4e/assets/minicpm_logo.png"
 license = "Apache-2.0（官方项目；商标不在一般授权范围）"
@@ -628,7 +629,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Moonshot AI"
-file = "moonshotai.svg"
+file = "organizations/moonshotai.svg"
 website = "https://www.moonshot.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/moonshot.svg"
 license = "MIT (Lobe Icons vector; underlying brand rights retained)"
@@ -641,7 +642,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Morph"
-file = "morph.svg"
+file = "organizations/morph.svg"
 website = "https://www.morphllm.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/morph-color.svg"
 license = "MIT (Lobe Icons；品牌商标仍归原权利人)"
@@ -653,7 +654,7 @@ notes = "仅作非关联品牌识别；移除 SVG 布局属性、将 1em 设为 
 source_format = "png"
 conversion = "original"
 name = "Nomic"
-file = "nomic-ai.png"
+file = "organizations/nomic-ai.png"
 website = "https://www.nomic.ai/"
 source = "https://www.nomic.ai/images/webclip.png"
 license = "官方品牌素材（网站及介绍用途）"
@@ -665,7 +666,7 @@ notes = "黑色 N 形标记、原始白色底；只作机构识别，不授予�
 source_format = "svg"
 conversion = "original"
 name = "Nous Research"
-file = "nousresearch.svg"
+file = "organizations/nousresearch.svg"
 website = "https://nousresearch.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/nousresearch.svg"
 license = "MIT (Lobe Icons；品牌商标仍归原权利人)"
@@ -678,7 +679,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "OpenDataLab"
-file = "opendatalab.png"
+file = "organizations/opendatalab.png"
 website = "https://github.com/opendatalab"
 source = "https://github.com/opendatalab/MinerU/blob/430521fba26f5997bb8ed1fd0e884c395b0c43b4/docs/images/datalab_logo.png"
 license = "MinerU Open Source License（Apache-2.0 + 附加条款）"
@@ -691,7 +692,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "Ornith"
-file = "ornith.png"
+file = "models/ornith.png"
 website = "https://ornith.ai/"
 source = "https://github.com/ornith-ai/Ornith-1/blob/7ad11eb9ea871255fcf78006077a12a9843cf57a/assets/ornith_logo.png"
 license = "MIT（官方仓库；Copyright (c) 2026 deepreinforce.ai；品牌商标保留）"
@@ -703,7 +704,7 @@ notes = "官方模型仓库的完整高分辨率透明字标（3648×1046）；�
 source_format = "png"
 conversion = "original"
 name = "PaddleOCR"
-file = "paddleocr.png"
+file = "models/paddleocr.png"
 website = "https://www.paddleocr.com"
 source = "https://github.com/PaddlePaddle/PaddleOCR/blob/5cf92330404ea5860077b488557bdce2268e980e/deploy/ios_demo/PaddleOCRDemo/Resources/Assets.xcassets/AppIcon.appiconset/Icon-1024.png"
 license = "Apache-2.0（官方项目；商标权保留）"
@@ -715,7 +716,7 @@ notes = "官方项目 iOS 演示图形，1024×1024，原始蓝底；只用于�
 source_format = "svg"
 conversion = "original"
 name = "PaddlePaddle"
-file = "paddlepaddle.svg"
+file = "organizations/paddlepaddle.svg"
 website = "https://www.paddlepaddle.org.cn/en"
 source = "https://github.com/simple-icons/simple-icons/blob/8bfa5320cbdd23ae5160ec5bb74e8464d1f48480/icons/paddlepaddle.svg"
 license = "CC0-1.0（Simple Icons 项目；商标不包含在 CC0 授权内）"
@@ -728,7 +729,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Perceptron"
-file = "perceptron.svg"
+file = "organizations/perceptron.svg"
 website = "https://www.perceptron.inc/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/perceptron.svg"
 license = "MIT (Lobe Icons；品牌商标仍归原权利人)"
@@ -741,7 +742,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Perplexity"
-file = "perplexity.svg"
+file = "organizations/perplexity.svg"
 website = "https://www.perplexity.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/perplexity-color.svg"
 license = "MIT (Lobe Icons；品牌商标仍归原权利人)"
@@ -753,7 +754,7 @@ notes = "仅作非关联品牌识别；移除 SVG 布局属性、将 1em 设为 
 source_format = "png"
 conversion = "original"
 name = "Phocinae"
-file = "phocinae.png"
+file = "organizations/phocinae.png"
 website = "https://phocinae.github.io/Phocinae-Largha-150M-v1/"
 source = "https://github.com/Phocinae/Phocinae-Largha-150M-v1/blob/15c09b7ce7b2f64598f7a570bd2072521120cf80/figures/logo_phocinae.png"
 license = "Apache-2.0（官方项目；商标权保留）"
@@ -765,7 +766,7 @@ notes = "官方项目文件名及标题确认斑海豹品牌；1900×1900 原始
 source_format = "svg"
 conversion = "original"
 name = "Pipecat"
-file = "pipecat-ai.svg"
+file = "organizations/pipecat-ai.svg"
 website = "https://www.pipecat.ai/"
 source = "https://github.com/pipecat-ai/pipecat/blob/7d96b511273d93a84ba1a1c762a89ea3a70477e1/src/pipecat/cli/templates/client/react-vite/public/favicon.svg"
 license = "BSD-2-Clause（官方项目；商标权保留）"
@@ -778,7 +779,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Poolside"
-file = "poolside.svg"
+file = "organizations/poolside.svg"
 website = "https://poolside.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/labs/poolside/logo.svg"
 license = "MIT（Models.dev；商标归原权利人）"
@@ -791,7 +792,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "QVAC"
-file = "qvac.svg"
+file = "models/qvac.svg"
 website = "https://qvac.tether.io/"
 source = "https://github.com/tetherto/qvac/blob/adced7b0a0e37149d0b2901e601329e7138496c9/docs/website/public/qvac-favicon.svg"
 license = "Apache-2.0 (official repository artwork; Copyright 2026 Tether Data, S.A. de C.V.); trademark rights reserved"
@@ -803,7 +804,7 @@ notes = "官方原始 QVAC 网站 favicon，保留原色与原背景；适合小
 source_format = "svg"
 conversion = "original"
 name = "Recraft"
-file = "recraft.svg"
+file = "organizations/recraft.svg"
 website = "https://www.recraft.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/recraft.svg"
 license = "MIT (LobeHub icon artwork; brand rights reserved)"
@@ -816,7 +817,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Recursive"
-file = "recursive.svg"
+file = "organizations/recursive.svg"
 website = "https://recursive.com/"
 source = "https://github.com/recursive-oss/rec/blob/4b33ff6bb6d0e78d601a3548d630507cd9d5d3db/cli/clients/opencode/recursive-logo/assets/logo-frame-4.svg"
 license = "Apache-2.0 (repository artwork; trademark rights reserved)"
@@ -829,7 +830,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Reflection"
-file = "reflection.svg"
+file = "organizations/reflection.svg"
 website = "https://reflection.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/reflection-color.svg"
 license = "MIT (LobeHub icon artwork; brand rights reserved)"
@@ -842,7 +843,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Respan"
-file = "respan.svg"
+file = "organizations/respan.svg"
 website = "https://www.respan.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/labs/respan/logo.svg"
 license = "MIT (Models.dev icon artwork; brand rights reserved)"
@@ -855,7 +856,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Ricursive Intelligence"
-file = "ricursiveai.svg"
+file = "organizations/ricursiveai.svg"
 website = "https://www.ricursive.com/"
 source = "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ricursive_Intelligence_logo.svg"
 license = "Public domain (simple geometric/text logo per Wikimedia Commons; trademark rights reserved)"
@@ -868,7 +869,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Runway"
-file = "runway.svg"
+file = "organizations/runway.svg"
 website = "https://runway.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/runway.svg"
 license = "MIT (LobeHub icon artwork; brand rights reserved)"
@@ -881,7 +882,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Sakana AI"
-file = "sakana.svg"
+file = "organizations/sakana.svg"
 website = "https://sakana.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/sakana-color.svg"
 license = "MIT (LobeHub icon artwork; brand rights reserved)"
@@ -893,7 +894,7 @@ notes = "Official company information confirms school-of-fish logo design. Color
 source_format = "svg"
 conversion = "original"
 name = "SenseNova"
-file = "sensenova.svg"
+file = "models/sensenova.svg"
 website = "https://www.sensetime.com/en/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/sensenova-color.svg"
 license = "MIT (LobeHub icon artwork; brand rights reserved)"
@@ -905,7 +906,7 @@ notes = "SenseTime model brand identity, not SenseTime institution logo or API v
 source_format = "svg"
 conversion = "original"
 name = "Sentence Transformers"
-file = "sentence-transformers.svg"
+file = "organizations/sentence-transformers.svg"
 website = "https://www.sbert.net/"
 source = "https://github.com/huggingface/sentence-transformers/blob/127d1dea0ffe09097fcb08c57f71541c637e4e76/docs/img/logo.svg"
 license = "Apache-2.0 (repository artwork; trademark rights reserved)"
@@ -917,7 +918,7 @@ notes = "Official docs standalone molecular-node SVG. NOTICE: Copyright 2019–2
 source_format = "png"
 conversion = "original"
 name = "Surogate"
-file = "surogate.png"
+file = "organizations/surogate.png"
 website = "https://surogate.ai/"
 source = "https://github.com/invergent-ai/surogate/blob/905b6e81e4d77df2fa3ad89944a129c192a9a494/assets/surogate-logo.png"
 license = "Apache-2.0 (repository artwork; trademark rights reserved)"
@@ -929,7 +930,7 @@ notes = "Official README references this exact icon. Native resolution 339×340 
 source_format = "png"
 conversion = "original"
 name = "text2vec"
-file = "text2vec.png"
+file = "models/text2vec.png"
 website = "https://github.com/shibing624/text2vec"
 source = "https://github.com/shibing624/text2vec/blob/073e29c2135bc7805202f69322beb02c358dbe7e/docs/t2v-logo.png"
 license = "Apache-2.0 (repository artwork; trademark rights reserved)"
@@ -941,7 +942,7 @@ notes = "Official README uses this exact image; native 301×110 transparent PNG,
 source_format = "svg"
 conversion = "original"
 name = "Turion AI"
-file = "turion.svg"
+file = "organizations/turion.svg"
 website = "https://turion.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/turion/logo.svg"
 license = "MIT (Models.dev artwork); trademark rights reserved"
@@ -954,7 +955,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "TypeSafe AI"
-file = "typesafe.svg"
+file = "organizations/typesafe.svg"
 website = "https://typesafe.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/labs/typesafe/logo.svg"
 license = "MIT (Models.dev artwork); trademark rights reserved"
@@ -967,7 +968,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Unbiased AI"
-file = "unbiased.svg"
+file = "organizations/unbiased.svg"
 website = "https://unbiased.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/unbiased/logo.svg"
 license = "MIT (Models.dev artwork); trademark rights reserved"
@@ -980,7 +981,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Upstage"
-file = "upstage.svg"
+file = "organizations/upstage.svg"
 website = "https://www.upstage.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/upstage-color.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -993,7 +994,7 @@ preferred_background = "dark"
 source_format = "svg"
 conversion = "original"
 name = "Vispark"
-file = "vispark.svg"
+file = "organizations/vispark.svg"
 website = "https://vispark.in/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/labs/vispark/logo.svg"
 license = "MIT (Models.dev artwork); trademark rights reserved"
@@ -1006,7 +1007,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Vivgrid"
-file = "vivgrid.svg"
+file = "organizations/vivgrid.svg"
 website = "https://vivgrid.com/"
 source = "https://github.com/anomalyco/models.dev/blob/d725998cca8cc05d35d4681e02c37ca1e0a224a3/providers/vivgrid/logo.svg"
 license = "MIT (Models.dev artwork); trademark rights reserved"
@@ -1019,7 +1020,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "vLLM Semantic Router"
-file = "vllm-sr.svg"
+file = "organizations/vllm-sr.svg"
 website = "https://vllm-sr.ai/"
 source = "https://github.com/vllm-project/semantic-router/blob/f4bbfb3c637ed50d726938a183589e020fc5abb2/dashboard/frontend/public/img/vllm-sr-mark.svg"
 license = "Apache-2.0 (official repository artwork); trademark rights reserved"
@@ -1031,7 +1032,7 @@ notes = "官方项目源码中图标；准确识别、不暗示背书，不授�
 source_format = "svg"
 conversion = "original"
 name = "Voyage AI"
-file = "voyageai.svg"
+file = "organizations/voyageai.svg"
 website = "https://www.voyageai.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/voyage-color.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -1044,7 +1045,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "Wan"
-file = "wan.png"
+file = "models/wan.png"
 website = "https://github.com/Wan-Video/Wan2.1"
 source = "https://github.com/Wan-Video/Wan2.1/blob/9737cba9c1c3c4d04b33fcad41c111989865d315/assets/logo.png"
 license = "Apache-2.0 (repo source), trademarks reserved"
@@ -1056,7 +1057,7 @@ notes = "官方项目资产；仅用于识别来源，不代表背书。"
 source_format = "svg"
 conversion = "original"
 name = "WRITER"
-file = "writer.svg"
+file = "organizations/writer.svg"
 website = "https://writer.com/"
 source = "https://writer.com/wp-content/uploads/2026/10/Writer_icon_dark.svg"
 license = "WRITER brand guidelines (accurate referential use; no alteration, no endorsement; trademark rights reserved)"
@@ -1065,7 +1066,7 @@ license_url = "https://writer.com/newsroom/#brand-assets"
 notes = "官网品牌资源中心提供的黑白标志原文件，使用者须遵循该页品牌条件，不得暗示赞助、背书、关联，不授权其他人使用。"
 
 [logos.writer.variants]
-dark = "writer-dark.svg"
+dark = "organizations/writer-dark.svg"
 
 [logos.writer.variant_sources]
 dark = "https://writer.com/wp-content/uploads/2026/10/Writer_icon_light.svg"
@@ -1074,7 +1075,7 @@ dark = "https://writer.com/wp-content/uploads/2026/10/Writer_icon_light.svg"
 source_format = "svg"
 conversion = "original"
 name = "SpaceX Super Intelligence (formerly xAI)"
-file = "xai.svg"
+file = "organizations/xai.svg"
 website = "https://spacexsi.com/"
 source = "https://spacexsi.com/images/brand/spacex-logos-svg.zip"
 license = "SpaceXSI Brand Guidelines (accurate referential use; no alteration, no endorsement or sublicensing)"
@@ -1084,7 +1085,7 @@ notes = "官网品牌 ZIP 内 spacex-symbol-black.svg；稳定 lab=xai 保留，
 preferred_background = "light"
 
 [logos.xai.variants]
-dark = "xai-dark.svg"
+dark = "organizations/xai-dark.svg"
 
 [logos.xai.variant_sources]
 dark = "https://spacexsi.com/images/brand/spacex-logos-svg.zip"
@@ -1093,7 +1094,7 @@ dark = "https://spacexsi.com/images/brand/spacex-logos-svg.zip"
 source_format = "svg"
 conversion = "original"
 name = "Z.ai (智谱)"
-file = "zhipuai.svg"
+file = "organizations/zhipuai.svg"
 website = "https://www.zhipuai.cn/en"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/zai.svg"
 license = "MIT (Lobe Icons artwork); trademark rights reserved"
@@ -1106,7 +1107,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "LightOnOCR"
-file = "lightonocr.png"
+file = "models/lightonocr.png"
 source = "https://github.com/lightonai/LightOnOCR/blob/36755d461be079737860a5f03ae0c803501269e9/lightonocr/static/favicon.png"
 website = "https://github.com/lightonai/LightOnOCR"
 license = "Apache-2.0 (official project artwork; trademark rights reserved)"
@@ -1118,7 +1119,7 @@ notes = "官方项目自身 32×32 RGBA favicon，源文件原样保存，不放
 source_format = "png"
 conversion = "original"
 name = "Levanto Labs"
-file = "levanto.png"
+file = "organizations/levanto.png"
 source = "https://github.com/openclaw/openclaw/blob/b8a5b16f55ba91f0c5c1ba73315e400522031924/extensions/levanto/assets/icon.png"
 website = "https://levanto.ai/"
 license = "MIT (OpenClaw repository artwork; underlying trademarks reserved)"
@@ -1130,7 +1131,7 @@ notes = "OpenClaw 来源清单明确为 Levanto 官网 favicon 使用的首字�
 source_format = "png"
 conversion = "original"
 name = "StepFun AI"
-file = "stepfun.png"
+file = "organizations/stepfun.png"
 website = "https://www.stepfun.com/"
 source = "https://github.com/stepfun-ai/Step-5-Preview/blob/d2da53fbabb701723fdf20371bff959ddbebfd20/assets/stepfun-logo.png"
 license = "StepFun Model License 1.0 (official model documentation; origin identification only)"
@@ -1143,7 +1144,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "Aya"
-file = "aya.png"
+file = "models/aya.png"
 website = "https://cohere.com/research/aya"
 source = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/d2c0416f28227a593592b67e180dfa9347741ef5/frontend/public/JCA616_Aya_logo_blue_AYA_logo.png"
 license = "Apache-2.0 (Aya open-science project artwork); trademark rights reserved"
@@ -1152,7 +1153,7 @@ license_url = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/
 notes = "Aya 开放科学项目官方社区标志，项目 README 明确面向 Aya 模型研发数据标注；Cohere Labs 官网确认 Tiny Aya、Aya Vision、Aya Expanse 同属 Aya 研究计划。保留原始 1251×1251 RGBA PNG 蓝、白两个版本，依 Apache-2.0 第6节仅作合理来源识别，不作为 Cohere 企业标志或其他模型家族 Logo，不暗示背书。"
 
 [logos.aya.variants]
-dark = "aya-dark.png"
+dark = "models/aya-dark.png"
 
 [logos.aya.variant_sources]
 dark = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/d2c0416f28227a593592b67e180dfa9347741ef5/frontend/public/JCA616_Aya_logo_White_AYA_logo.png"
@@ -1161,7 +1162,7 @@ dark = "https://github.com/Cohere-Labs-Community/aya-annotations-ui/blob/d2c0416
 source_format = "svg"
 conversion = "original"
 name = "Affine"
-file = "affine.svg"
+file = "organizations/affine.svg"
 website = "https://affine.io/"
 source = "https://raw.githubusercontent.com/AffineFoundation/affine/main/website/favicon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1174,7 +1175,7 @@ preferred_background = "light"
 source_format = "png"
 conversion = "original"
 name = "AI Singapore"
-file = "aisingapore.png"
+file = "organizations/aisingapore.png"
 website = "https://aisingapore.org/"
 source = "https://aisingapore.org/wp-content/uploads/2022/08/AISG-Vertical-Logo-wo-tagline-RGB-Full-Colour-2-e1661302345866.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1187,7 +1188,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Codestral"
-file = "codestral.svg"
+file = "models/codestral.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1199,7 +1200,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Codestral Embed"
-file = "codestral-embed.svg"
+file = "models/codestral-embed.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Codestral%20Embed.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1211,7 +1212,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Devstral 2"
-file = "devstral-2.svg"
+file = "models/devstral-2.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/icon-m-code-window.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1223,7 +1224,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "png"
 conversion = "original"
 name = "Fastino Labs"
-file = "fastino.png"
+file = "organizations/fastino.png"
 website = "https://fastino.ai/"
 source = "https://framerusercontent.com/images/BU0La3IUiZGo2xQijEN5Sc5do.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1235,7 +1236,7 @@ notes = "官网原始 512px 触屏图标。 仅用于真实品牌的识别，不
 source_format = "svg"
 conversion = "original"
 name = "Magistral Medium"
-file = "magistral-medium.svg"
+file = "models/magistral-medium.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Magistral.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1247,7 +1248,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "png"
 conversion = "original"
 name = "Mind Lab"
-file = "mindlab.png"
+file = "organizations/mindlab.png"
 website = "https://www.mindlab.im/"
 source = "https://mindlab-web.oss-accelerate.aliyuncs.com/mindlab-favicon.10f1912ad725.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1260,7 +1261,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Ministral 3 (3B)"
-file = "ministral-3-3b.svg"
+file = "models/ministral-3-3b.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Ministraux.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1272,7 +1273,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "html"
 conversion = "extracted"
 name = "Mistral AI"
-file = "mistral.svg"
+file = "organizations/mistral.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/brand/"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1284,7 +1285,7 @@ notes = "从现行官网移动导航 data-search-logo 原样提取官方双色/�
 source_format = "svg"
 conversion = "original"
 name = "Mistral 7B"
-file = "mistral-7b.svg"
+file = "models/mistral-7b.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-7b.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1296,7 +1297,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral Embed"
-file = "mistral-embed.svg"
+file = "models/mistral-embed.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Embed.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1308,7 +1309,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral 5 Flash"
-file = "mistral-flash.svg"
+file = "models/mistral-flash.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20flash-1.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1320,7 +1321,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral Large 3"
-file = "mistral-large-3.svg"
+file = "models/mistral-large-3.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Large%203.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1332,7 +1333,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral Large 4"
-file = "mistral-large-4.svg"
+file = "models/mistral-large-4.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/big-cat-icon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1344,7 +1345,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral Medium 3"
-file = "mistral-medium-3.svg"
+file = "models/mistral-medium-3.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/2a1ffaf3-f171-460b-be1b-fc734aa776aa.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1356,7 +1357,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral 5 Nano"
-file = "mistral-nano.svg"
+file = "models/mistral-nano.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-M5%20nano.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1368,7 +1369,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral OCR 4.1"
-file = "mistral-ocr-4-1.svg"
+file = "models/mistral-ocr-4-1.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/ocr.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1380,7 +1381,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mistral Small 4"
-file = "mistral-small-4.svg"
+file = "models/mistral-small-4.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Small.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1392,7 +1393,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "svg"
 conversion = "original"
 name = "Mixedbread"
-file = "mixedbread.svg"
+file = "organizations/mixedbread.svg"
 website = "https://www.mixedbread.com/"
 source = "https://www.mixedbread.com/images/brand/logos/logo.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1404,7 +1405,7 @@ notes = "官网公开媒体包独立图形，用于文章、演示和合作材�
 source_format = "svg"
 conversion = "original"
 name = "Motif Technologies"
-file = "motif-technologies.svg"
+file = "organizations/motif-technologies.svg"
 website = "https://motiftech.io/en/"
 source = "https://motiftech.io/icon.svg?7a665e46bb21634b"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1413,7 +1414,7 @@ license_url = "https://motiftech.io/en/terms-of-use/"
 notes = "官方 SVG favicon 原有 CSS 指定浅黑深白；转为等效静态两变体，路径和颜色不变。 仅用于真实品牌的识别，不暗示背书；再分发授权未明确，不表示已获许可。权利归对应权利人。"
 
 [logos.motif-technologies.variants]
-dark = "motif-technologies-dark.svg"
+dark = "organizations/motif-technologies-dark.svg"
 
 [logos.motif-technologies.variant_sources]
 dark = "https://motiftech.io/icon.svg?7a665e46bb21634b"
@@ -1422,7 +1423,7 @@ dark = "https://motiftech.io/icon.svg?7a665e46bb21634b"
 source_format = "svg"
 conversion = "original"
 name = "Nex AGI"
-file = "nex-agi.svg"
+file = "organizations/nex-agi.svg"
 website = "https://nex-agi.com/"
 source = "https://nex-agi.com/favicon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1434,7 +1435,7 @@ notes = "上海创智学院 Nex 官方网站 favicon，独立图形，原始 SVG
 source_format = "svg"
 conversion = "original"
 name = "OpenBMB"
-file = "openbmb.svg"
+file = "organizations/openbmb.svg"
 website = "https://openbmb.cn/"
 source = "https://openbmb.cn/favicon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1446,7 +1447,7 @@ notes = "机构官网 favicon；保留 MiniCPM 独立模型映射优先级。 �
 source_format = "svg"
 conversion = "original"
 name = "Pixilab AI"
-file = "pixilabai.svg"
+file = "organizations/pixilabai.svg"
 website = "https://pixilab.ai/l/en-US/"
 source = "https://pixilab.ai/favicon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1458,7 +1459,7 @@ notes = "官网独立彩色 favicon；与 Blink 研发机构对应。 仅用于�
 source_format = "svg"
 conversion = "original"
 name = "Pixtral Large"
-file = "pixtral-large.svg"
+file = "models/pixtral-large.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/Icon-Model-Pixtral-1.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1470,7 +1471,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 source_format = "png"
 conversion = "original"
 name = "PLaMo"
-file = "plamo.png"
+file = "models/plamo.png"
 website = "https://plamo.preferredai.jp/"
 source = "https://plamo.preferredai.jp/plm_b_full_rgb.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1482,7 +1483,7 @@ notes = "官方 PLaMo 独立品牌图形；PFN 公司图形另有使用限制，
 source_format = "png"
 conversion = "original"
 name = "Prime Intellect"
-file = "prime-intellect.png"
+file = "organizations/prime-intellect.png"
 website = "https://www.primeintellect.ai/"
 source = "https://www.primeintellect.ai/icons/logo-icon.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1494,7 +1495,7 @@ notes = "官网图标路径 /icons/logo-icon.png，800px 原始 PNG。 仅用于
 source_format = "png"
 conversion = "original"
 name = "Pruna AI"
-file = "pruna.png"
+file = "organizations/pruna.png"
 website = "https://www.pruna.ai/"
 source = "https://framerusercontent.com/images/wxKEp77qXD8k0nzQaAs9eStJON8.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1506,7 +1507,7 @@ notes = "官方 Logo Kit 页面所用触屏图标，真实品牌原样；媒体�
 source_format = "png"
 conversion = "original"
 name = "Qwen"
-file = "qwen.png"
+file = "models/qwen.png"
 website = "https://qwen.ai/"
 source = "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png"
 license = "RESTRICTED: official Qwen mark; service terms prohibit unauthorized reproduction, modification and publication; referential identification only"
@@ -1519,7 +1520,7 @@ preferred_background = "light"
 source_format = "svg"
 conversion = "original"
 name = "Riverflow"
-file = "riverflow.svg"
+file = "models/riverflow.svg"
 website = "https://www.riverflow.ai/"
 source = "https://www.riverflow.ai/favicon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1531,7 +1532,7 @@ notes = "官方 Riverflow 品牌 favicon，仅映射已核实 Sourceful 的 Rive
 source_format = "svg"
 conversion = "original"
 name = "Sesame"
-file = "sesame.svg"
+file = "organizations/sesame.svg"
 website = "https://www.sesame.com/"
 source = "https://www.sesame.com/favicon.svg?v=3"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1543,7 +1544,7 @@ notes = "官方原始 favicon。使用条款保留 IP，未见单独素材分发
 source_format = "jpeg"
 conversion = "original"
 name = "The Biological Computing Co."
-file = "tbc.png"
+file = "organizations/tbc.png"
 website = "https://www.tbc.co/"
 source = "https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1555,7 +1556,7 @@ notes = "官方 256px 黑底触屏 JPEG 无放大转换为 PNG，保留原像素
 source_format = "svg"
 conversion = "original"
 name = "Voxtral TTS"
-file = "voxtral-tts.svg"
+file = "models/voxtral-tts.svg"
 website = "https://mistral.ai/"
 source = "https://mistral.ai/cms-media/api/media/file/voxtral-tts-icon.svg"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
@@ -1565,7 +1566,7 @@ notes = "官方品牌页公布的原始模型像素 SVG，严格按页面标记�
 
 [logos.302ai]
 name = "302.AI"
-file = "302ai.svg"
+file = "organizations/302ai.svg"
 website = "https://doc.302.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/302ai/logo.svg"
 source_format = "svg"
@@ -1578,7 +1579,7 @@ preferred_background = "light"
 
 [logos.abliteratedllm]
 name = "AbliteratedLLM"
-file = "abliteratedllm.svg"
+file = "organizations/abliteratedllm.svg"
 website = "https://abliteratedllm.dev/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/abliteratedllm/logo.svg"
 source_format = "svg"
@@ -1591,7 +1592,7 @@ preferred_background = "light"
 
 [logos.abliteration-ai]
 name = "abliteration.ai"
-file = "abliteration-ai.svg"
+file = "organizations/abliteration-ai.svg"
 website = "https://docs.abliteration.ai/models"
 source = "https://abliteration.ai/icon.svg"
 source_format = "svg"
@@ -1604,7 +1605,7 @@ preferred_background = "light"
 
 [logos.adaption]
 name = "Adaption"
-file = "adaption.svg"
+file = "organizations/adaption.svg"
 website = "https://docs.adaptionlabs.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/adaption/logo.svg"
 source_format = "svg"
@@ -1617,7 +1618,7 @@ preferred_background = "light"
 
 [logos.adzuki]
 name = "Adzuki AI"
-file = "adzuki.svg"
+file = "organizations/adzuki.svg"
 website = "https://adzukiai.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/adzuki/logo.svg"
 source_format = "svg"
@@ -1630,7 +1631,7 @@ preferred_background = "light"
 
 [logos.agentrouter]
 name = "AgentRouter"
-file = "agentrouter.svg"
+file = "organizations/agentrouter.svg"
 website = "https://agentrouter.org/docs/opencode.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/agentrouter/logo.svg"
 source_format = "svg"
@@ -1643,7 +1644,7 @@ preferred_background = "light"
 
 [logos.agnes]
 name = "Agnes AI"
-file = "agnes.svg"
+file = "organizations/agnes.svg"
 website = "https://agnes-ai.com/en/docs/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/agnes/logo.svg"
 source_format = "svg"
@@ -1656,7 +1657,7 @@ preferred_background = "light"
 
 [logos.ai-router]
 name = "AI-ROUTER"
-file = "ai-router.svg"
+file = "organizations/ai-router.svg"
 website = "https://ai-router.dev/openai-compatible-api-gateway/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ai-router/logo.svg"
 source_format = "svg"
@@ -1669,7 +1670,7 @@ preferred_background = "light"
 
 [logos.aiand]
 name = "ai&"
-file = "aiand.svg"
+file = "organizations/aiand.svg"
 website = "https://docs.aiand.com/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aiand/logo.svg"
 source_format = "svg"
@@ -1682,7 +1683,7 @@ preferred_background = "light"
 
 [logos.aigrow]
 name = "AIGROW"
-file = "aigrow.svg"
+file = "organizations/aigrow.svg"
 website = "https://aigrow.gg/ai-api/guide"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aigrow/logo.svg"
 source_format = "svg"
@@ -1695,7 +1696,7 @@ preferred_background = "light"
 
 [logos.aihubmix]
 name = "AIHubMix"
-file = "aihubmix.svg"
+file = "organizations/aihubmix.svg"
 website = "https://docs.aihubmix.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aihubmix/logo.svg"
 source_format = "svg"
@@ -1708,7 +1709,7 @@ preferred_background = "light"
 
 [logos.aimlapi]
 name = "AI/ML API"
-file = "aimlapi.svg"
+file = "organizations/aimlapi.svg"
 website = "https://docs.aimlapi.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aimlapi/logo.svg"
 source_format = "svg"
@@ -1721,7 +1722,7 @@ preferred_background = "light"
 
 [logos.aipg]
 name = "AI Power Grid"
-file = "aipg.svg"
+file = "organizations/aipg.svg"
 website = "https://aipowergrid.io/docs/integrations"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aipg/logo.svg"
 source_format = "svg"
@@ -1734,7 +1735,7 @@ preferred_background = "light"
 
 [logos.aistupidlevel]
 name = "AI Stupid Level"
-file = "aistupidlevel.svg"
+file = "organizations/aistupidlevel.svg"
 website = "https://aistupidlevel.info/router/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aistupidlevel/logo.svg"
 source_format = "svg"
@@ -1747,7 +1748,7 @@ preferred_background = "light"
 
 [logos.aixy]
 name = "Aixy"
-file = "aixy.svg"
+file = "organizations/aixy.svg"
 website = "https://docs.aixy-gateway.com/integrations/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aixy/logo.svg"
 source_format = "svg"
@@ -1760,7 +1761,7 @@ preferred_background = "light"
 
 [logos.aki-io]
 name = "AKI.IO"
-file = "aki-io.svg"
+file = "organizations/aki-io.svg"
 website = "https://aki.io/docs/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/aki-io/logo.svg"
 source_format = "svg"
@@ -1773,7 +1774,7 @@ preferred_background = "light"
 
 [logos.ambient]
 name = "Ambient"
-file = "ambient.svg"
+file = "organizations/ambient.svg"
 website = "https://ambient.xyz"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ambient/logo.svg"
 source_format = "svg"
@@ -1786,7 +1787,7 @@ preferred_background = "light"
 
 [logos.amd]
 name = "AMD Token Factory (China)"
-file = "amd.svg"
+file = "organizations/amd.svg"
 website = "https://developer.amd.com.cn/radeon/tokenfactory"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/amd/logo.svg"
 source_format = "svg"
@@ -1799,7 +1800,7 @@ preferred_background = "light"
 
 [logos.anonrouter]
 name = "AnonRouter"
-file = "anonrouter.svg"
+file = "organizations/anonrouter.svg"
 website = "https://docs.anonrouter.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/anonrouter/logo.svg"
 source_format = "svg"
@@ -1812,7 +1813,7 @@ preferred_background = "light"
 
 [logos.anyapi]
 name = "AnyAPI"
-file = "anyapi.svg"
+file = "organizations/anyapi.svg"
 website = "https://docs.anyapi.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/anyapi/logo.svg"
 source_format = "svg"
@@ -1825,7 +1826,7 @@ preferred_background = "light"
 
 [logos.apiko]
 name = "APIKO"
-file = "apiko.svg"
+file = "organizations/apiko.svg"
 website = "https://apiko.app/docs/introduction"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/apiko/logo.svg"
 source_format = "svg"
@@ -1838,7 +1839,7 @@ preferred_background = "light"
 
 [logos.aider]
 name = "Aider"
-file = "aider.png"
+file = "benchmarks/aider.png"
 website = "https://aider.chat/"
 source = "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/assets/icons/apple-touch-icon.png"
 source_format = "png"
@@ -1852,7 +1853,7 @@ notes = "官方站点源码的 180px 触屏图标。横向字标依赖本地字�
 
 [logos.apodex]
 name = "Apodex"
-file = "apodex.png"
+file = "organizations/apodex.png"
 website = "https://www.apodex.com/"
 source = "https://framerusercontent.com/images/NRIb1Fkhdp2SFH7PMIaS3huQKlU.png"
 source_format = "png"
@@ -1862,12 +1863,12 @@ license = "UNCONFIRMED: official site artwork; redistribution permission not ver
 license_url = "https://www.apodex.com/"
 rights = "unconfirmed"
 preferred_background = "light"
-variants = { dark = "apodex-dark.png" }
+variants = { dark = "organizations/apodex-dark.png" }
 variant_sources = { dark = "https://framerusercontent.com/images/j5cdLhBXncGBDWZbjptw28mfd1U.png" }
 
 [logos.arena]
 name = "Arena"
-file = "arena.png"
+file = "benchmarks/arena.png"
 website = "https://arena.ai/"
 source = "https://arena.ai/apple-touch-icon.png"
 source_format = "png"
@@ -1880,7 +1881,7 @@ preferred_background = "light"
 
 [logos.artificial-analysis]
 name = "Artificial Analysis"
-file = "artificial-analysis.svg"
+file = "benchmarks/artificial-analysis.svg"
 website = "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
 source = "https://artificialanalysis.ai/img/logo-icon.svg"
 source_format = "svg"
@@ -1894,7 +1895,7 @@ notes = "Artificial Analysis 官方图标；与 GDPval-AA 共用。"
 
 [logos.atomic-chat]
 name = "Atomic Chat"
-file = "atomic-chat.svg"
+file = "organizations/atomic-chat.svg"
 website = "https://atomic.chat"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/atomic-chat/logo.svg"
 source_format = "png"
@@ -1908,7 +1909,7 @@ notes = "从上游 SVG 提取 200×200 PNG，按原色、圆角和四条对称�
 
 [logos.augure]
 name = "Augure"
-file = "augure.svg"
+file = "organizations/augure.svg"
 website = "https://augureai.ca/docs/api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/augure/logo.svg"
 source_format = "svg"
@@ -1921,7 +1922,7 @@ preferred_background = "light"
 
 [logos.auriko]
 name = "Auriko"
-file = "auriko.svg"
+file = "organizations/auriko.svg"
 website = "https://docs.auriko.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/auriko/logo.svg"
 source_format = "svg"
@@ -1934,7 +1935,7 @@ preferred_background = "light"
 
 [logos.autarcho]
 name = "Autarcho"
-file = "autarcho.svg"
+file = "organizations/autarcho.svg"
 website = "https://autarcho.com/use/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/autarcho/logo.svg"
 source_format = "svg"
@@ -1947,7 +1948,7 @@ preferred_background = "light"
 
 [logos.bee]
 name = "Bee by HEOSSI"
-file = "bee.svg"
+file = "organizations/bee.svg"
 website = "https://bee.heossi.com/docs/sdks"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/bee/logo.svg"
 source_format = "svg"
@@ -1960,7 +1961,7 @@ preferred_background = "light"
 
 [logos.benchcad]
 name = "BenchCAD"
-file = "benchcad.svg"
+file = "benchmarks/benchcad.svg"
 website = "https://benchcad.com/"
 source = "https://benchcad.com/assets/img/favicon.svg?v=2"
 source_format = "svg"
@@ -1973,7 +1974,7 @@ preferred_background = "light"
 
 [logos.berget]
 name = "Berget.AI"
-file = "berget.svg"
+file = "organizations/berget.svg"
 website = "https://api.berget.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/berget/logo.svg"
 source_format = "svg"
@@ -1986,7 +1987,7 @@ preferred_background = "light"
 
 [logos.blueclaw]
 name = "Blue Claw"
-file = "blueclaw.svg"
+file = "organizations/blueclaw.svg"
 website = "https://blueclaw.network"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/blueclaw/logo.svg"
 source_format = "svg"
@@ -1999,7 +2000,7 @@ preferred_background = "light"
 
 [logos.bothub]
 name = "Bothub"
-file = "bothub.svg"
+file = "organizations/bothub.svg"
 website = "https://bothub.ru/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/bothub/logo.svg"
 source_format = "svg"
@@ -2012,7 +2013,7 @@ preferred_background = "light"
 
 [logos.boundless]
 name = "Boundless"
-file = "boundless.svg"
+file = "organizations/boundless.svg"
 website = "https://inference.boundless.network/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/boundless/logo.svg"
 source_format = "svg"
@@ -2025,7 +2026,7 @@ preferred_background = "light"
 
 [logos.bumo]
 name = "Bumo Router"
-file = "bumo.svg"
+file = "organizations/bumo.svg"
 website = "https://bumo.ai/docs/api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/bumo/logo.svg"
 source_format = "svg"
@@ -2038,7 +2039,7 @@ preferred_background = "light"
 
 [logos.byteplus]
 name = "BytePlus ModelArk"
-file = "byteplus.svg"
+file = "organizations/byteplus.svg"
 website = "https://docs.byteplus.com/en/docs/ModelArk/1529329"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/byteplus/logo.svg"
 source_format = "svg"
@@ -2051,7 +2052,7 @@ preferred_background = "light"
 
 [logos.cais]
 name = "Center for AI Safety"
-file = "cais.svg"
+file = "organizations/cais.svg"
 website = "https://www.safe.ai/"
 source = "https://cdn.prod.website-files.com/63fe96aeda6bea77ac7d3000/69cf08b22029149dfc7085f7_CAIS%20Logomark%20256.png"
 source_format = "png"
@@ -2065,7 +2066,7 @@ notes = "VTracer 1.1.0，原图单色 #00ADFF，透明背景。"
 
 [logos.cedarllm]
 name = "CedarLLM"
-file = "cedarllm.svg"
+file = "organizations/cedarllm.svg"
 website = "https://cedarllm.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cedarllm/logo.svg"
 source_format = "svg"
@@ -2078,7 +2079,7 @@ preferred_background = "light"
 
 [logos.cerebras]
 name = "Cerebras"
-file = "cerebras.svg"
+file = "organizations/cerebras.svg"
 website = "https://inference-docs.cerebras.ai/models/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cerebras/logo.svg"
 source_format = "svg"
@@ -2091,7 +2092,7 @@ preferred_background = "light"
 
 [logos.cheapaimodel]
 name = "cheapaimodel"
-file = "cheapaimodel.svg"
+file = "organizations/cheapaimodel.svg"
 website = "https://cheapaimodel.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cheapaimodel/logo.svg"
 source_format = "svg"
@@ -2104,7 +2105,7 @@ preferred_background = "light"
 
 [logos.cheapest-token]
 name = "CheapestToken"
-file = "cheapest-token.svg"
+file = "organizations/cheapest-token.svg"
 website = "https://cheapest-token.com/docs/opencode"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cheapest-token/logo.svg"
 source_format = "svg"
@@ -2117,7 +2118,7 @@ preferred_background = "light"
 
 [logos.cheapllm]
 name = "cheapllm.shop"
-file = "cheapllm.svg"
+file = "organizations/cheapllm.svg"
 website = "https://cheapllm.shop/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cheapllm/logo.svg"
 source_format = "svg"
@@ -2130,7 +2131,7 @@ preferred_background = "light"
 
 [logos.chutes]
 name = "Chutes"
-file = "chutes.svg"
+file = "organizations/chutes.svg"
 website = "https://chutes.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/chutes.svg"
 source_format = "svg"
@@ -2143,7 +2144,7 @@ preferred_background = "light"
 
 [logos.clarifai]
 name = "Clarifai"
-file = "clarifai.svg"
+file = "organizations/clarifai.svg"
 website = "https://docs.clarifai.com/compute/inference/"
 source = "https://github.com/anomalyco/models.dev/blob/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers/clarifai/logo.svg"
 source_format = "svg"
@@ -2156,7 +2157,7 @@ preferred_background = "light"
 
 [logos.claudinio]
 name = "Claudinio"
-file = "claudinio.svg"
+file = "organizations/claudinio.svg"
 website = "https://claudin.io"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/claudinio/logo.svg"
 source_format = "svg"
@@ -2169,7 +2170,7 @@ preferred_background = "light"
 
 [logos.cline]
 name = "Cline"
-file = "cline.svg"
+file = "organizations/cline.svg"
 website = "https://docs.cline.bot/getting-started/clinepass"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cline.svg"
 source_format = "svg"
@@ -2182,7 +2183,7 @@ preferred_background = "light"
 
 [logos.cloudcode]
 name = "CloudCode.ONE"
-file = "cloudcode.svg"
+file = "organizations/cloudcode.svg"
 website = "https://cloudcode.one"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cloudcode/logo.svg"
 source_format = "svg"
@@ -2195,7 +2196,7 @@ preferred_background = "light"
 
 [logos.cloudferro-sherlock]
 name = "CloudFerro Sherlock"
-file = "cloudferro-sherlock.svg"
+file = "organizations/cloudferro-sherlock.svg"
 website = "https://docs.cloudferro.com/en/latest/sherlock/sherlock.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/cloudferro-sherlock/logo.svg"
 source_format = "svg"
@@ -2208,7 +2209,7 @@ preferred_background = "light"
 
 [logos.commandcode]
 name = "CommandCode"
-file = "commandcode.svg"
+file = "organizations/commandcode.svg"
 website = "https://commandcode.ai/docs/provider"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/commandcode/logo.svg"
 source_format = "svg"
@@ -2221,7 +2222,7 @@ preferred_background = "light"
 
 [logos.concentrate]
 name = "Concentrate"
-file = "concentrate.svg"
+file = "organizations/concentrate.svg"
 website = "https://concentrate.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/concentrate/logo.svg"
 source_format = "svg"
@@ -2234,7 +2235,7 @@ preferred_background = "light"
 
 [logos.confidential-ai]
 name = "Confidential AI"
-file = "confidential-ai.svg"
+file = "organizations/confidential-ai.svg"
 website = "https://confidential.ai/docs/inference-api/get-started"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/confidential-ai/logo.svg"
 source_format = "svg"
@@ -2247,7 +2248,7 @@ preferred_background = "light"
 
 [logos.coralbricks]
 name = "CoralBricks"
-file = "coralbricks.svg"
+file = "organizations/coralbricks.svg"
 website = "https://www.coralbricks.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/coralbricks/logo.svg"
 source_format = "svg"
@@ -2260,7 +2261,7 @@ preferred_background = "light"
 
 [logos.crossmodel]
 name = "CrossModel"
-file = "crossmodel.svg"
+file = "organizations/crossmodel.svg"
 website = "https://www.crossmodel.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/crossmodel/logo.svg"
 source_format = "svg"
@@ -2273,7 +2274,7 @@ preferred_background = "light"
 
 [logos.crusoe]
 name = "Crusoe"
-file = "crusoe.svg"
+file = "organizations/crusoe.svg"
 website = "https://docs.crusoe.ai/serverless-inference/overview/index.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/crusoe/logo.svg"
 source_format = "svg"
@@ -2286,7 +2287,7 @@ preferred_background = "light"
 
 [logos.daoxe]
 name = "DaoXE"
-file = "daoxe.svg"
+file = "organizations/daoxe.svg"
 website = "https://daoxe.com/pricing"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/daoxe/logo.svg"
 source_format = "svg"
@@ -2299,7 +2300,7 @@ preferred_background = "light"
 
 [logos.databricks]
 name = "Databricks"
-file = "databricks.svg"
+file = "organizations/databricks.svg"
 website = "https://docs.databricks.com/aws/en/machine-learning/foundation-models/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/databricks/logo.svg"
 source_format = "svg"
@@ -2312,7 +2313,7 @@ preferred_background = "light"
 
 [logos.datacurve]
 name = "Datacurve"
-file = "datacurve.svg"
+file = "benchmarks/datacurve.svg"
 website = "https://deepswe.datacurve.ai/"
 source = "https://deepswe.datacurve.ai/favicon.svg"
 source_format = "svg"
@@ -2326,7 +2327,7 @@ notes = "DeepSWE 官网 favicon，图形为 Datacurve 标识。"
 
 [logos.decisionmodels]
 name = "Decision Models"
-file = "decisionmodels.svg"
+file = "organizations/decisionmodels.svg"
 website = "https://decisionmodels.io/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/decisionmodels/logo.svg"
 source_format = "svg"
@@ -2339,7 +2340,7 @@ preferred_background = "light"
 
 [logos.deepinfra]
 name = "Deep Infra"
-file = "deepinfra.svg"
+file = "organizations/deepinfra.svg"
 website = "https://deepinfra.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/deepinfra/logo.svg"
 source_format = "svg"
@@ -2352,7 +2353,7 @@ preferred_background = "light"
 
 [logos.digitalocean]
 name = "DigitalOcean"
-file = "digitalocean.svg"
+file = "organizations/digitalocean.svg"
 website = "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/digitalocean/logo.svg"
 source_format = "svg"
@@ -2365,7 +2366,7 @@ preferred_background = "light"
 
 [logos.dothoosh]
 name = "DotHoosh"
-file = "dothoosh.svg"
+file = "organizations/dothoosh.svg"
 website = "https://gateway.dothoosh.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/dothoosh/logo.svg"
 source_format = "svg"
@@ -2378,7 +2379,7 @@ preferred_background = "light"
 
 [logos.doubleword]
 name = "Doubleword"
-file = "doubleword.svg"
+file = "organizations/doubleword.svg"
 website = "https://docs.doubleword.ai/inference-api/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/doubleword/logo.svg"
 source_format = "svg"
@@ -2391,7 +2392,7 @@ preferred_background = "light"
 
 [logos.drun]
 name = "D.Run (China)"
-file = "drun.svg"
+file = "organizations/drun.svg"
 website = "https://www.d.run"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/drun/logo.svg"
 source_format = "svg"
@@ -2404,7 +2405,7 @@ preferred_background = "light"
 
 [logos.ebcloud]
 name = "EBCloud"
-file = "ebcloud.svg"
+file = "organizations/ebcloud.svg"
 website = "https://docs.ebtech.com/ai/model-api.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ebcloud/logo.svg"
 source_format = "svg"
@@ -2417,7 +2418,7 @@ preferred_background = "light"
 
 [logos.echo]
 name = "Echo"
-file = "echo.svg"
+file = "organizations/echo.svg"
 website = "https://app.tracerml.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/echo/logo.svg"
 source_format = "svg"
@@ -2430,7 +2431,7 @@ preferred_background = "light"
 
 [logos.edenai]
 name = "Eden AI"
-file = "edenai.svg"
+file = "organizations/edenai.svg"
 website = "https://docs.edenai.co"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/edenai/logo.svg"
 source_format = "svg"
@@ -2443,7 +2444,7 @@ preferred_background = "light"
 
 [logos.empiriolabs]
 name = "EmpirioLabs AI"
-file = "empiriolabs.svg"
+file = "organizations/empiriolabs.svg"
 website = "https://docs.empiriolabs.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/empiriolabs/logo.svg"
 source_format = "svg"
@@ -2456,7 +2457,7 @@ preferred_background = "light"
 
 [logos.engy]
 name = "engy"
-file = "engy.svg"
+file = "organizations/engy.svg"
 website = "https://engy.ai/pricing"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/engy/logo.svg"
 source_format = "svg"
@@ -2469,7 +2470,7 @@ preferred_background = "light"
 
 [logos.entrim]
 name = "Entrim"
-file = "entrim.svg"
+file = "organizations/entrim.svg"
 website = "https://docs.entrim.ai/model-api/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/entrim/logo.svg"
 source_format = "svg"
@@ -2482,7 +2483,7 @@ preferred_background = "light"
 
 [logos.evroc]
 name = "evroc"
-file = "evroc.svg"
+file = "organizations/evroc.svg"
 website = "https://docs.evroc.com/products/think/think.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/evroc/logo.svg"
 source_format = "svg"
@@ -2495,7 +2496,7 @@ preferred_background = "light"
 
 [logos.ezkielyna]
 name = "Ezkielyna"
-file = "ezkielyna.svg"
+file = "organizations/ezkielyna.svg"
 website = "https://ezkielyna.store/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ezkielyna/logo.svg"
 source_format = "svg"
@@ -2508,7 +2509,7 @@ preferred_background = "light"
 
 [logos.fastrouter]
 name = "FastRouter"
-file = "fastrouter.svg"
+file = "organizations/fastrouter.svg"
 website = "https://fastrouter.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/fastrouter/logo.svg"
 source_format = "svg"
@@ -2521,7 +2522,7 @@ preferred_background = "light"
 
 [logos.fiftyx]
 name = "50X"
-file = "fiftyx.svg"
+file = "organizations/fiftyx.svg"
 website = "https://ai.50x.energy/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/fiftyx/logo.svg"
 source_format = "svg"
@@ -2534,7 +2535,7 @@ preferred_background = "light"
 
 [logos.fortytwo]
 name = "Fortytwo"
-file = "fortytwo.svg"
+file = "organizations/fortytwo.svg"
 website = "https://docs.fortytwo.network/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/fortytwo/logo.svg"
 source_format = "svg"
@@ -2547,7 +2548,7 @@ preferred_background = "light"
 
 [logos.freemodel]
 name = "FreeModel"
-file = "freemodel.svg"
+file = "organizations/freemodel.svg"
 website = "https://freemodel.dev"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/freemodel/logo.svg"
 source_format = "svg"
@@ -2560,7 +2561,7 @@ preferred_background = "light"
 
 [logos.frequency]
 name = "Frequency"
-file = "frequency.svg"
+file = "organizations/frequency.svg"
 website = "https://docs.miraiminds.co/v2/llm"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/frequency/logo.svg"
 source_format = "svg"
@@ -2573,7 +2574,7 @@ preferred_background = "light"
 
 [logos.friendli]
 name = "Friendli"
-file = "friendli.svg"
+file = "organizations/friendli.svg"
 website = "https://friendli.ai/docs/guides/serverless_endpoints/introduction"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/friendli/logo.svg"
 source_format = "svg"
@@ -2586,7 +2587,7 @@ preferred_background = "light"
 
 [logos.frogbot]
 name = "FrogBot"
-file = "frogbot.svg"
+file = "organizations/frogbot.svg"
 website = "https://docs.frogbot.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/frogbot/logo.svg"
 source_format = "svg"
@@ -2599,7 +2600,7 @@ preferred_background = "light"
 
 [logos.gisoo]
 name = "Gisoo"
-file = "gisoo.svg"
+file = "organizations/gisoo.svg"
 website = "https://gisoo.pro/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/gisoo/logo.svg"
 source_format = "svg"
@@ -2612,7 +2613,7 @@ preferred_background = "light"
 
 [logos.github-copilot]
 name = "GitHub Copilot"
-file = "github-copilot.svg"
+file = "organizations/github-copilot.svg"
 website = "https://docs.github.com/en/copilot"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/github-copilot/logo.svg"
 source_format = "svg"
@@ -2625,7 +2626,7 @@ preferred_background = "light"
 
 [logos.gitlab]
 name = "GitLab Duo"
-file = "gitlab.svg"
+file = "organizations/gitlab.svg"
 website = "https://docs.gitlab.com/user/duo_agent_platform/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/gitlab/logo.svg"
 source_format = "svg"
@@ -2638,7 +2639,7 @@ preferred_background = "light"
 
 [logos.gmicloud]
 name = "GMI Cloud"
-file = "gmicloud.svg"
+file = "organizations/gmicloud.svg"
 website = "https://www.gmicloud.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gmicloud.svg"
 source_format = "svg"
@@ -2651,7 +2652,7 @@ preferred_background = "light"
 
 [logos.graphn]
 name = "GraphN"
-file = "graphn.svg"
+file = "organizations/graphn.svg"
 website = "https://graphn.ai/docs/getting-started"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/graphn/logo.svg"
 source_format = "svg"
@@ -2664,7 +2665,7 @@ preferred_background = "light"
 
 [logos.greenpt]
 name = "GreenPT"
-file = "greenpt.svg"
+file = "organizations/greenpt.svg"
 website = "https://docs.greenpt.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/greenpt/logo.svg"
 source_format = "svg"
@@ -2677,7 +2678,7 @@ preferred_background = "light"
 
 [logos.groq]
 name = "Groq"
-file = "groq.svg"
+file = "organizations/groq.svg"
 website = "https://console.groq.com/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/groq/logo.svg"
 source_format = "svg"
@@ -2690,7 +2691,7 @@ preferred_background = "light"
 
 [logos.harbor]
 name = "Harbor"
-file = "harbor.png"
+file = "benchmarks/harbor.png"
 website = "https://www.harborframework.com/"
 source = "https://www.harborframework.com/favicon.ico"
 source_format = "ico"
@@ -2704,7 +2705,7 @@ notes = "ICO 最大帧，未放大。"
 
 [logos.helicone]
 name = "Helicone"
-file = "helicone.svg"
+file = "organizations/helicone.svg"
 website = "https://helicone.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/helicone/logo.svg"
 source_format = "svg"
@@ -2717,7 +2718,7 @@ preferred_background = "light"
 
 [logos.hetzner]
 name = "Hetzner"
-file = "hetzner.svg"
+file = "organizations/hetzner.svg"
 website = "https://docs.hetzner.com/ai/inference-api/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/hetzner/logo.svg"
 source_format = "svg"
@@ -2730,7 +2731,7 @@ preferred_background = "light"
 
 [logos.hopper]
 name = "Hopper"
-file = "hopper.svg"
+file = "organizations/hopper.svg"
 website = "https://withhopper.com/agents/deepseek-v4.1-flash-1017"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/hopper/logo.svg"
 source_format = "svg"
@@ -2743,7 +2744,7 @@ preferred_background = "light"
 
 [logos.hostinger-router]
 name = "Hostinger Router"
-file = "hostinger-router.svg"
+file = "organizations/hostinger-router.svg"
 website = "https://www.hostinger.com/ai-router"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/hostinger-router/logo.svg"
 source_format = "svg"
@@ -2756,7 +2757,7 @@ preferred_background = "light"
 
 [logos.hpc-ai]
 name = "HPC-AI"
-file = "hpc-ai.png"
+file = "organizations/hpc-ai.png"
 website = "https://www.hpc-ai.com/doc/docs/quickstart/"
 source = "https://www.hpc-ai.com/favicon_en.ico"
 source_format = "png"
@@ -2769,7 +2770,7 @@ preferred_background = "light"
 
 [logos.hubris]
 name = "Hubris"
-file = "hubris.svg"
+file = "organizations/hubris.svg"
 website = "https://hubris.pro/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/hubris/logo.svg"
 source_format = "svg"
@@ -2782,7 +2783,7 @@ preferred_background = "light"
 
 [logos.huggingface]
 name = "Hugging Face"
-file = "huggingface.svg"
+file = "organizations/huggingface.svg"
 website = "https://huggingface.co/docs/inference-providers"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/huggingface/logo.svg"
 source_format = "svg"
@@ -2795,7 +2796,7 @@ preferred_background = "light"
 
 [logos.humain]
 name = "HUMAIN"
-file = "humain.svg"
+file = "organizations/humain.svg"
 website = "https://platform.node.humain.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/humain/logo.svg"
 source_format = "svg"
@@ -2808,7 +2809,7 @@ preferred_background = "light"
 
 [logos.humanitys-last-exam]
 name = "Humanity's Last Exam"
-file = "humanitys-last-exam.svg"
+file = "benchmarks/humanitys-last-exam.svg"
 website = "https://lastexam.ai/"
 source = "https://lastexam.ai/_next/static/media/hle_logo.42325f6d.svg"
 source_format = "svg"
@@ -2822,7 +2823,7 @@ notes = "HLE 官网原始版本 Logo，非 HLE-Diamond。"
 
 [logos.hyper]
 name = "Charm Hyper"
-file = "hyper.svg"
+file = "organizations/hyper.svg"
 website = "https://hyper.charm.land"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/hyper/logo.svg"
 source_format = "svg"
@@ -2835,7 +2836,7 @@ preferred_background = "light"
 
 [logos.impossibl]
 name = "Impossibl"
-file = "impossibl.svg"
+file = "organizations/impossibl.svg"
 website = "https://impossibl.com/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/impossibl/logo.svg"
 source_format = "svg"
@@ -2848,7 +2849,7 @@ preferred_background = "light"
 
 [logos.inceptron]
 name = "Inceptron"
-file = "inceptron.svg"
+file = "organizations/inceptron.svg"
 website = "https://docs.inceptron.io"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inceptron/logo.svg"
 source_format = "svg"
@@ -2861,7 +2862,7 @@ preferred_background = "light"
 
 [logos.inco]
 name = "Inco"
-file = "inco.svg"
+file = "organizations/inco.svg"
 website = "https://platform.inco.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inco/logo.svg"
 source_format = "svg"
@@ -2874,7 +2875,7 @@ preferred_background = "light"
 
 [logos.infer]
 name = "Infer by Flow7"
-file = "infer.svg"
+file = "organizations/infer.svg"
 website = "https://infer.flow7.org/opencode"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/infer/logo.svg"
 source_format = "svg"
@@ -2887,7 +2888,7 @@ preferred_background = "light"
 
 [logos.inferall]
 name = "InferAll"
-file = "inferall.svg"
+file = "organizations/inferall.svg"
 website = "https://inferall.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inferall/logo.svg"
 source_format = "svg"
@@ -2900,7 +2901,7 @@ preferred_background = "light"
 
 [logos.inference-coop]
 name = "Inference Cooperative"
-file = "inference-coop.svg"
+file = "organizations/inference-coop.svg"
 website = "https://inference.coop"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inference-coop/logo.svg"
 source_format = "svg"
@@ -2913,7 +2914,7 @@ preferred_background = "light"
 
 [logos.inferenceapis]
 name = "Inference APIs"
-file = "inferenceapis.svg"
+file = "organizations/inferenceapis.svg"
 website = "https://inferenceapis.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inferenceapis/logo.svg"
 source_format = "svg"
@@ -2926,7 +2927,7 @@ preferred_background = "light"
 
 [logos.inferris]
 name = "Inferris"
-file = "inferris.svg"
+file = "organizations/inferris.svg"
 website = "https://inferris.ai/developers.md"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inferris/logo.svg"
 source_format = "svg"
@@ -2939,7 +2940,7 @@ preferred_background = "light"
 
 [logos.infersia]
 name = "Infersia"
-file = "infersia.svg"
+file = "organizations/infersia.svg"
 website = "https://infersia.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/infersia/logo.svg"
 source_format = "svg"
@@ -2952,7 +2953,7 @@ preferred_background = "light"
 
 [logos.inferx]
 name = "InferX"
-file = "inferx.svg"
+file = "organizations/inferx.svg"
 website = "https://model.inferx.net/catalog/endpoints"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/inferx/logo.svg"
 source_format = "svg"
@@ -2965,7 +2966,7 @@ preferred_background = "light"
 
 [logos.infomaniak]
 name = "Infomaniak"
-file = "infomaniak.svg"
+file = "organizations/infomaniak.svg"
 website = "https://www.infomaniak.com/en/hosting/ai-services/open-source-models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/infomaniak/logo.svg"
 source_format = "svg"
@@ -2978,7 +2979,7 @@ preferred_background = "light"
 
 [logos.io-net]
 name = "IO.NET"
-file = "io-net.svg"
+file = "organizations/io-net.svg"
 website = "https://io.net/docs/guides/intelligence/io-intelligence"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/io-net/logo.svg"
 source_format = "svg"
@@ -2991,7 +2992,7 @@ preferred_background = "light"
 
 [logos.isoquant]
 name = "Isoquant"
-file = "isoquant.svg"
+file = "organizations/isoquant.svg"
 website = "https://isoquant.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/isoquant/logo.svg"
 source_format = "svg"
@@ -3004,7 +3005,7 @@ preferred_background = "light"
 
 [logos.iteracompute]
 name = "IteraCompute"
-file = "iteracompute.svg"
+file = "organizations/iteracompute.svg"
 website = "https://iteracompute.com/docs.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/iteracompute/logo.svg"
 source_format = "svg"
@@ -3017,7 +3018,7 @@ preferred_background = "light"
 
 [logos.jalapeno]
 name = "Jalapeno Cloud"
-file = "jalapeno.svg"
+file = "organizations/jalapeno.svg"
 website = "https://www.jalapeno-cloud.ai/docs/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/jalapeno/logo.svg"
 source_format = "svg"
@@ -3030,7 +3031,7 @@ preferred_background = "light"
 
 [logos.jiekou]
 name = "Jiekou.AI"
-file = "jiekou.svg"
+file = "organizations/jiekou.svg"
 website = "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/jiekou/logo.svg"
 source_format = "svg"
@@ -3043,7 +3044,7 @@ preferred_background = "light"
 
 [logos.joingonka]
 name = "JoinGonka"
-file = "joingonka.svg"
+file = "organizations/joingonka.svg"
 website = "https://gate.joingonka.ai/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/joingonka/logo.svg"
 source_format = "svg"
@@ -3056,7 +3057,7 @@ preferred_background = "light"
 
 [logos.jzstoken]
 name = "JZSTOKEN"
-file = "jzstoken.svg"
+file = "organizations/jzstoken.svg"
 website = "https://jzstoken.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/jzstoken/logo.svg"
 source_format = "svg"
@@ -3069,7 +3070,7 @@ preferred_background = "light"
 
 [logos.keln]
 name = "Keln"
-file = "keln.svg"
+file = "organizations/keln.svg"
 website = "https://docs.keln.ai/models-pricing/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/keln/logo.svg"
 source_format = "svg"
@@ -3082,7 +3083,7 @@ preferred_background = "light"
 
 [logos.kenari]
 name = "Kenari"
-file = "kenari.svg"
+file = "organizations/kenari.svg"
 website = "https://kenari.id/docs"
 source = "https://kenari.id/favicon.svg"
 source_format = "svg"
@@ -3095,7 +3096,7 @@ preferred_background = "light"
 
 [logos.kilo]
 name = "Kilo Gateway"
-file = "kilo.svg"
+file = "organizations/kilo.svg"
 website = "https://kilo.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/kilo/logo.svg"
 source_format = "svg"
@@ -3108,7 +3109,7 @@ preferred_background = "light"
 
 [logos.kimchi]
 name = "Kimchi Inference"
-file = "kimchi.svg"
+file = "organizations/kimchi.svg"
 website = "https://docs.kimchi.dev/docs/model-apis-pricing"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/kimchi/logo.svg"
 source_format = "svg"
@@ -3121,7 +3122,7 @@ preferred_background = "light"
 
 [logos.kitani]
 name = "Kitani"
-file = "kitani.svg"
+file = "organizations/kitani.svg"
 website = "https://kitani.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/kitani/logo.svg"
 source_format = "svg"
@@ -3134,7 +3135,7 @@ preferred_background = "light"
 
 [logos.klavo]
 name = "Klavo AI"
-file = "klavo.svg"
+file = "organizations/klavo.svg"
 website = "https://ai.klavo.ru/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klavo/logo.svg"
 source_format = "svg"
@@ -3147,7 +3148,7 @@ preferred_background = "light"
 
 [logos.klingai]
 name = "Kling AI"
-file = "klingai.svg"
+file = "models/klingai.svg"
 website = "https://kling.ai/document-api/guides/get-started/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klingai/logo.svg"
 source_format = "svg"
@@ -3161,7 +3162,7 @@ preferred_background = "light"
 
 [logos.klokintegration]
 name = "klokintegration.se"
-file = "klokintegration.svg"
+file = "organizations/klokintegration.svg"
 website = "https://klokintegration.se/docs/ai-api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/klokintegration/logo.svg"
 source_format = "svg"
@@ -3174,7 +3175,7 @@ preferred_background = "light"
 
 [logos.korouter]
 name = "KoRouter"
-file = "korouter.svg"
+file = "organizations/korouter.svg"
 website = "https://korouter.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/korouter/logo.svg"
 source_format = "svg"
@@ -3187,7 +3188,7 @@ preferred_background = "light"
 
 [logos.kosmik]
 name = "Kosmik Compute"
-file = "kosmik.svg"
+file = "organizations/kosmik.svg"
 website = "https://api.koscompute.com/docs/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/kosmik/logo.svg"
 source_format = "svg"
@@ -3200,7 +3201,7 @@ preferred_background = "light"
 
 [logos.kunavo]
 name = "Kunavo"
-file = "kunavo.svg"
+file = "organizations/kunavo.svg"
 website = "https://kunavo.com/docs/quickstart?utm_source=models.dev&utm_medium=directory"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/kunavo/logo.svg"
 source_format = "svg"
@@ -3213,7 +3214,7 @@ preferred_background = "light"
 
 [logos.lilac]
 name = "Lilac"
-file = "lilac.svg"
+file = "organizations/lilac.svg"
 website = "https://docs.getlilac.com/inference/models"
 source = "https://github.com/anomalyco/models.dev/blob/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers/lilac/logo.svg"
 source_format = "svg"
@@ -3226,7 +3227,7 @@ preferred_background = "light"
 
 [logos.lithosai]
 name = "LithosAI"
-file = "lithosai.svg"
+file = "organizations/lithosai.svg"
 website = "https://docs.lithosai.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/lithosai/logo.svg"
 source_format = "svg"
@@ -3239,7 +3240,7 @@ preferred_background = "light"
 
 [logos.llmgateway]
 name = "DevPass (LLM Gateway)"
-file = "llmgateway.svg"
+file = "organizations/llmgateway.svg"
 website = "https://llmgateway.io/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/llmgateway/logo.svg"
 source_format = "svg"
@@ -3252,7 +3253,7 @@ preferred_background = "light"
 
 [logos.llmtech]
 name = "LLM Tech"
-file = "llmtech.svg"
+file = "organizations/llmtech.svg"
 website = "https://llmtech.eu/models/qwen3.8-27b"
 source = "https://github.com/anomalyco/models.dev/blob/c6cf55c3ed6ca56cccaaa639c4b19b996a705ded/providers/llmtech/logo.svg"
 source_format = "svg"
@@ -3265,7 +3266,7 @@ preferred_background = "light"
 
 [logos.llmtr]
 name = "LLMTR"
-file = "llmtr.svg"
+file = "organizations/llmtr.svg"
 website = "https://llmtr.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/llmtr/logo.svg"
 source_format = "svg"
@@ -3278,7 +3279,7 @@ preferred_background = "light"
 
 [logos.lmstudio]
 name = "LMStudio"
-file = "lmstudio.svg"
+file = "organizations/lmstudio.svg"
 website = "https://lmstudio.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/lmstudio/logo.svg"
 source_format = "svg"
@@ -3291,7 +3292,7 @@ preferred_background = "light"
 
 [logos.logits]
 name = "Logits"
-file = "logits.svg"
+file = "organizations/logits.svg"
 website = "https://logits.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/logits/logo.svg"
 source_format = "svg"
@@ -3304,7 +3305,7 @@ preferred_background = "light"
 
 [logos.lowrouter]
 name = "LowRouter"
-file = "lowrouter.svg"
+file = "organizations/lowrouter.svg"
 website = "https://lowrouter.ai/docs/models/available"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/lowrouter/logo.svg"
 source_format = "svg"
@@ -3317,7 +3318,7 @@ preferred_background = "light"
 
 [logos.lucidquery]
 name = "LucidQuery"
-file = "lucidquery.svg"
+file = "organizations/lucidquery.svg"
 website = "https://lucidquery.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/lucidquery/logo.svg"
 source_format = "svg"
@@ -3330,7 +3331,7 @@ preferred_background = "light"
 
 [logos.lyceum]
 name = "Lyceum"
-file = "lyceum.svg"
+file = "organizations/lyceum.svg"
 website = "https://docs.lyceum.technology/docs/inference/serverless"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/lyceum/logo.svg"
 source_format = "svg"
@@ -3343,7 +3344,7 @@ preferred_background = "light"
 
 [logos.lynkr]
 name = "Lynkr"
-file = "lynkr.svg"
+file = "organizations/lynkr.svg"
 website = "https://github.com/Fast-Editor/Lynkr"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/lynkr/logo.svg"
 source_format = "svg"
@@ -3356,7 +3357,7 @@ preferred_background = "light"
 
 [logos.magicpath]
 name = "MagicPath"
-file = "magicpath.png"
+file = "organizations/magicpath.png"
 website = "https://www.magicpath.ai/"
 source = "https://www.magicpath.ai/favicon.ico"
 source_format = "ico"
@@ -3370,7 +3371,7 @@ notes = "ICO 最大帧，未放大。"
 
 [logos.mallard]
 name = "Mallard AI"
-file = "mallard.svg"
+file = "organizations/mallard.svg"
 website = "https://mallardai.co.uk/docs/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/mallard/logo.svg"
 source_format = "svg"
@@ -3383,7 +3384,7 @@ preferred_background = "light"
 
 [logos.meganova]
 name = "Meganova"
-file = "meganova.svg"
+file = "organizations/meganova.svg"
 website = "https://docs.meganova.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/meganova/logo.svg"
 source_format = "svg"
@@ -3396,7 +3397,7 @@ preferred_background = "light"
 
 [logos.melious]
 name = "Melious"
-file = "melious.svg"
+file = "organizations/melious.svg"
 website = "https://melious.ai/docs/reference/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/melious/logo.svg"
 source_format = "svg"
@@ -3409,7 +3410,7 @@ preferred_background = "light"
 
 [logos.merge-gateway]
 name = "Merge Gateway"
-file = "merge-gateway.svg"
+file = "organizations/merge-gateway.svg"
 website = "https://docs.merge.dev/merge-gateway"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/merge-gateway/logo.svg"
 source_format = "svg"
@@ -3422,7 +3423,7 @@ preferred_background = "light"
 
 [logos.mixlayer]
 name = "Mixlayer"
-file = "mixlayer.svg"
+file = "organizations/mixlayer.svg"
 website = "https://docs.mixlayer.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/mixlayer/logo.svg"
 source_format = "svg"
@@ -3435,7 +3436,7 @@ preferred_background = "light"
 
 [logos.moark]
 name = "Moark"
-file = "moark.svg"
+file = "organizations/moark.svg"
 website = "https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/moark/logo.svg"
 source_format = "svg"
@@ -3448,7 +3449,7 @@ preferred_background = "light"
 
 [logos.modal]
 name = "Modal"
-file = "modal.svg"
+file = "organizations/modal.svg"
 website = "https://modal.com/docs/guide/endpoints"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/modal/logo.svg"
 source_format = "svg"
@@ -3461,7 +3462,7 @@ preferred_background = "light"
 
 [logos.model-oracle-ai]
 name = "Model Oracle AI"
-file = "model-oracle-ai.svg"
+file = "organizations/model-oracle-ai.svg"
 website = "https://modeloracle.com/setup/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/model-oracle-ai/logo.svg"
 source_format = "svg"
@@ -3474,7 +3475,7 @@ preferred_background = "light"
 
 [logos.modeldial]
 name = "ModelDial"
-file = "modeldial.svg"
+file = "benchmarks/modeldial.svg"
 website = "https://modeldial.com/"
 source = "https://modeldial.com/brand/modeldial-b1-micro-32.svg"
 source_format = "svg"
@@ -3485,12 +3486,12 @@ license_url = "https://modeldial.com/"
 rights = "unconfirmed"
 preferred_background = "light"
 notes = "按官方内嵌媒体查询拆分两种原色，移除动态样式。"
-variants = { dark = "modeldial-dark.svg" }
+variants = { dark = "benchmarks/modeldial-dark.svg" }
 variant_sources = { dark = "https://modeldial.com/brand/modeldial-b1-micro-32.svg" }
 
 [logos.modelis]
 name = "Modelis"
-file = "modelis.svg"
+file = "organizations/modelis.svg"
 website = "https://modelishub.com/pricing"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/modelis/logo.svg"
 source_format = "svg"
@@ -3503,7 +3504,7 @@ preferred_background = "light"
 
 [logos.modelscope]
 name = "ModelScope"
-file = "modelscope.svg"
+file = "organizations/modelscope.svg"
 website = "https://modelscope.cn/docs/model-service/API-Inference/intro"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/modelscope/logo.svg"
 source_format = "svg"
@@ -3516,7 +3517,7 @@ preferred_background = "light"
 
 [logos.modular]
 name = "Modular"
-file = "modular.svg"
+file = "organizations/modular.svg"
 website = "https://docs.modular.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/modular/logo.svg"
 source_format = "svg"
@@ -3529,7 +3530,7 @@ preferred_background = "light"
 
 [logos.moneo]
 name = "Moneo"
-file = "moneo.svg"
+file = "organizations/moneo.svg"
 website = "https://moneo.one/api.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/moneo/logo.svg"
 source_format = "svg"
@@ -3542,7 +3543,7 @@ preferred_background = "light"
 
 [logos.moondream]
 name = "Moondream"
-file = "moondream.png"
+file = "models/moondream.png"
 website = "https://moondream.ai/"
 source = "https://moondream.ai/apple-touch-icon.png"
 source_format = "png"
@@ -3555,7 +3556,7 @@ preferred_background = "light"
 
 [logos.munito]
 name = "Munito AI"
-file = "munito.svg"
+file = "organizations/munito.svg"
 website = "https://docs.munito.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/munito/logo.svg"
 source_format = "svg"
@@ -3568,7 +3569,7 @@ preferred_background = "light"
 
 [logos.nan]
 name = "NaN"
-file = "nan.svg"
+file = "organizations/nan.svg"
 website = "https://nan.builders/docs/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nan/logo.svg"
 source_format = "svg"
@@ -3581,7 +3582,7 @@ preferred_background = "light"
 
 [logos.nano-gpt]
 name = "NanoGPT"
-file = "nano-gpt.svg"
+file = "organizations/nano-gpt.svg"
 website = "https://docs.nano-gpt.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nano-gpt/logo.svg"
 source_format = "svg"
@@ -3594,7 +3595,7 @@ preferred_background = "light"
 
 [logos.nearai]
 name = "NEAR AI Cloud"
-file = "nearai.svg"
+file = "organizations/nearai.svg"
 website = "https://docs.near.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nearai/logo.svg"
 source_format = "svg"
@@ -3607,7 +3608,7 @@ preferred_background = "light"
 
 [logos.nebius]
 name = "Nebius Token Factory"
-file = "nebius.svg"
+file = "organizations/nebius.svg"
 website = "https://docs.tokenfactory.nebius.com/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nebius/logo.svg"
 source_format = "svg"
@@ -3620,7 +3621,7 @@ preferred_background = "light"
 
 [logos.neon]
 name = "Neon"
-file = "neon.svg"
+file = "organizations/neon.svg"
 website = "https://neon.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/neon/logo.svg"
 source_format = "svg"
@@ -3633,7 +3634,7 @@ preferred_background = "light"
 
 [logos.neosmith]
 name = "NeoSmith"
-file = "neosmith.svg"
+file = "organizations/neosmith.svg"
 website = "https://neosmith.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/neosmith/logo.svg"
 source_format = "svg"
@@ -3646,7 +3647,7 @@ preferred_background = "light"
 
 [logos.neuralwatt]
 name = "Neuralwatt"
-file = "neuralwatt.svg"
+file = "organizations/neuralwatt.svg"
 website = "https://portal.neuralwatt.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/neuralwatt/logo.svg"
 source_format = "svg"
@@ -3659,7 +3660,7 @@ preferred_background = "light"
 
 [logos.nodecode]
 name = "Nodecode"
-file = "nodecode.svg"
+file = "organizations/nodecode.svg"
 website = "https://nodecode.ai/docs/cyber"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nodecode/logo.svg"
 source_format = "svg"
@@ -3672,7 +3673,7 @@ preferred_background = "light"
 
 [logos.nokeep]
 name = "nokeep"
-file = "nokeep.svg"
+file = "organizations/nokeep.svg"
 website = "https://nokeep.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nokeep/logo.svg"
 source_format = "svg"
@@ -3685,7 +3686,7 @@ preferred_background = "light"
 
 [logos.nova]
 name = "Nova"
-file = "nova.svg"
+file = "models/nova.svg"
 website = "https://nova.amazon.com/dev/documentation"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/nova/logo.svg"
 source_format = "svg"
@@ -3699,7 +3700,7 @@ preferred_background = "light"
 
 [logos.novita-ai]
 name = "Novita AI"
-file = "novita-ai.svg"
+file = "organizations/novita-ai.svg"
 website = "https://novita.ai/docs/guides/introduction"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/novita-ai/logo.svg"
 source_format = "svg"
@@ -3712,7 +3713,7 @@ preferred_background = "light"
 
 [logos.oathbreaker]
 name = "Oathbreaker AI"
-file = "oathbreaker.svg"
+file = "organizations/oathbreaker.svg"
 website = "https://oathbreaker.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/oathbreaker/logo.svg"
 source_format = "svg"
@@ -3725,7 +3726,7 @@ preferred_background = "light"
 
 [logos.obscurify]
 name = "Obscurify.ai"
-file = "obscurify.svg"
+file = "organizations/obscurify.svg"
 website = "https://obscurify.ai/api-docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/obscurify/logo.svg"
 source_format = "svg"
@@ -3738,7 +3739,7 @@ preferred_background = "light"
 
 [logos.oci]
 name = "OCI Generative AI"
-file = "oci.svg"
+file = "organizations/oci.svg"
 website = "https://docs.oracle.com/en-us/iaas/Content/generative-ai/pretrained-models.htm"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/oci/logo.svg"
 source_format = "svg"
@@ -3751,7 +3752,7 @@ preferred_background = "light"
 
 [logos.ofox]
 name = "Ofox"
-file = "ofox.svg"
+file = "organizations/ofox.svg"
 website = "https://ofox.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ofox/logo.svg"
 source_format = "svg"
@@ -3764,7 +3765,7 @@ preferred_background = "light"
 
 [logos.ollama-cloud]
 name = "Ollama Cloud"
-file = "ollama-cloud.svg"
+file = "organizations/ollama-cloud.svg"
 website = "https://docs.ollama.com/cloud"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ollama-cloud/logo.svg"
 source_format = "svg"
@@ -3777,7 +3778,7 @@ preferred_background = "light"
 
 [logos.opencode]
 name = "OpenCode"
-file = "opencode.svg"
+file = "organizations/opencode.svg"
 website = "https://opencode.ai/v2/docs/console/models/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/opencode/logo.svg"
 source_format = "svg"
@@ -3790,7 +3791,7 @@ preferred_background = "light"
 
 [logos.openreason]
 name = "OpenReason"
-file = "openreason.svg"
+file = "organizations/openreason.svg"
 website = "https://openreason.app/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/openreason/logo.svg"
 source_format = "svg"
@@ -3803,7 +3804,7 @@ preferred_background = "light"
 
 [logos.openrouter]
 name = "OpenRouter"
-file = "openrouter.svg"
+file = "organizations/openrouter.svg"
 website = "https://openrouter.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/openrouter/logo.svg"
 source_format = "svg"
@@ -3816,7 +3817,7 @@ preferred_background = "light"
 
 [logos.opper]
 name = "Opper"
-file = "opper.svg"
+file = "organizations/opper.svg"
 website = "https://opper.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/opper/logo.svg"
 source_format = "svg"
@@ -3829,7 +3830,7 @@ preferred_background = "light"
 
 [logos.orcarouter]
 name = "OrcaRouter"
-file = "orcarouter.png"
+file = "organizations/orcarouter.png"
 website = "https://docs.orcarouter.ai"
 source = "https://orcarouter.ai/orca-logo-classic.png"
 source_format = "png"
@@ -3842,7 +3843,7 @@ preferred_background = "light"
 
 [logos.orion-llms]
 name = "Orion LLMs"
-file = "orion-llms.png"
+file = "models/orion-llms.png"
 website = "https://substrate.ai/"
 source = "https://substrate.ai/wp-content/uploads/2026/09/logo-llm-orion-1.png"
 source_format = "png"
@@ -3855,7 +3856,7 @@ preferred_background = "light"
 
 [logos.osworld]
 name = "OSWorld"
-file = "osworld.svg"
+file = "benchmarks/osworld.svg"
 website = "https://osworld-v2.xlang.ai/"
 source = "https://osworld-v2.xlang.ai/static/images/favicon.png"
 source_format = "png"
@@ -3869,7 +3870,7 @@ notes = "OSWorld 2.0 官网 PNG 图标矢量化版本，200×200，黑色图形�
 
 [logos.outerlabs]
 name = "Outer Labs"
-file = "outerlabs.svg"
+file = "organizations/outerlabs.svg"
 website = "https://outerlabs.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/outerlabs/logo.svg"
 source_format = "svg"
@@ -3882,7 +3883,7 @@ preferred_background = "light"
 
 [logos.paraloncloud]
 name = "ParalonCloud"
-file = "paraloncloud.svg"
+file = "organizations/paraloncloud.svg"
 website = "https://paraloncloud.com/docs/inference-api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/paraloncloud/logo.svg"
 source_format = "svg"
@@ -3895,7 +3896,7 @@ preferred_background = "light"
 
 [logos.pareto]
 name = "Pareto Inference"
-file = "pareto.svg"
+file = "organizations/pareto.svg"
 website = "https://docs.paretoinference.com/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/pareto/logo.svg"
 source_format = "svg"
@@ -3908,7 +3909,7 @@ preferred_background = "light"
 
 [logos.pendra]
 name = "Pendra"
-file = "pendra.svg"
+file = "organizations/pendra.svg"
 website = "https://pendra.ai/docs/integrations/opencode"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/pendra/logo.svg"
 source_format = "svg"
@@ -3921,7 +3922,7 @@ preferred_background = "light"
 
 [logos.phala]
 name = "Phala"
-file = "phala.svg"
+file = "organizations/phala.svg"
 website = "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/confidential-ai-api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/phala/logo.svg"
 source_format = "svg"
@@ -3934,7 +3935,7 @@ preferred_background = "light"
 
 [logos.phase]
 name = "Phase Router"
-file = "phase.svg"
+file = "organizations/phase.svg"
 website = "https://router.phase.xyz/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/phase/logo.svg"
 source_format = "svg"
@@ -3947,7 +3948,7 @@ preferred_background = "light"
 
 [logos.pioneer]
 name = "Pioneer"
-file = "pioneer.svg"
+file = "organizations/pioneer.svg"
 website = "https://agent.fastino.ai/llms.txt"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/pioneer/logo.svg"
 source_format = "svg"
@@ -3960,7 +3961,7 @@ preferred_background = "light"
 
 [logos.poe]
 name = "Poe"
-file = "poe.svg"
+file = "organizations/poe.svg"
 website = "https://creator.poe.com/docs/external-applications/openai-compatible-api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/poe/logo.svg"
 source_format = "svg"
@@ -3973,7 +3974,7 @@ preferred_background = "light"
 
 [logos.powerspring]
 name = "Powerspring"
-file = "powerspring.svg"
+file = "organizations/powerspring.svg"
 website = "https://powerspring.eu/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/powerspring/logo.svg"
 source_format = "svg"
@@ -3986,7 +3987,7 @@ preferred_background = "light"
 
 [logos.primalabs]
 name = "PrimaLabs"
-file = "primalabs.svg"
+file = "organizations/primalabs.svg"
 website = "https://docs.primalabs.ai/inference/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/primalabs/logo.svg"
 source_format = "svg"
@@ -3999,7 +4000,7 @@ preferred_background = "light"
 
 [logos.privatemode-ai]
 name = "Privatemode"
-file = "privatemode-ai.svg"
+file = "organizations/privatemode-ai.svg"
 website = "https://docs.privatemode.ai/models/overview/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/privatemode-ai/logo.svg"
 source_format = "svg"
@@ -4012,7 +4013,7 @@ preferred_background = "light"
 
 [logos.proxystacks]
 name = "ProxyStacks Relay"
-file = "proxystacks.svg"
+file = "organizations/proxystacks.svg"
 website = "https://proxystacks.com/en/docs/opencode"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/proxystacks/logo.svg"
 source_format = "svg"
@@ -4025,7 +4026,7 @@ preferred_background = "light"
 
 [logos.qihang-ai]
 name = "QiHang"
-file = "qihang-ai.svg"
+file = "organizations/qihang-ai.svg"
 website = "https://www.qhaigc.net/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/qihang-ai/logo.svg"
 source_format = "svg"
@@ -4038,7 +4039,7 @@ preferred_background = "light"
 
 [logos.qiniu-ai]
 name = "Qiniu"
-file = "qiniu-ai.svg"
+file = "organizations/qiniu-ai.svg"
 website = "https://developer.qiniu.com/aitokenapi"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/qiniu-ai/logo.svg"
 source_format = "svg"
@@ -4051,7 +4052,7 @@ preferred_background = "light"
 
 [logos.rayline]
 name = "Rayline"
-file = "rayline.svg"
+file = "organizations/rayline.svg"
 website = "https://docs.rayline.ai/tools/opencode"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/rayline/logo.svg"
 source_format = "svg"
@@ -4064,7 +4065,7 @@ preferred_background = "light"
 
 [logos.refuseless]
 name = "Refuseless"
-file = "refuseless.svg"
+file = "organizations/refuseless.svg"
 website = "https://docs.refuseless.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/refuseless/logo.svg"
 source_format = "svg"
@@ -4077,7 +4078,7 @@ preferred_background = "light"
 
 [logos.regolo-ai]
 name = "Regolo AI"
-file = "regolo-ai.svg"
+file = "organizations/regolo-ai.svg"
 website = "https://docs.regolo.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/regolo-ai/logo.svg"
 source_format = "svg"
@@ -4091,7 +4092,7 @@ notes = "仅移除编辑器元数据。"
 
 [logos.requesty]
 name = "Requesty"
-file = "requesty.png"
+file = "organizations/requesty.png"
 website = "https://www.requesty.ai/"
 source = "https://www.requesty.ai/apple-icon.png"
 source_format = "png"
@@ -4104,7 +4105,7 @@ preferred_background = "light"
 
 [logos.resemble-ai]
 name = "Resemble AI"
-file = "resemble-ai.png"
+file = "organizations/resemble-ai.png"
 website = "https://www.resemble.ai/"
 source = "https://cdn.prod.website-files.com/69bc3de63d285e297507b3ef/6b22b3cd6a369c4936759263_resemble%20webclip.png"
 source_format = "png"
@@ -4117,7 +4118,7 @@ preferred_background = "light"
 
 [logos.routing-run]
 name = "routing.run"
-file = "routing-run.svg"
+file = "organizations/routing-run.svg"
 website = "https://app.routing.run/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/routing-run/logo.svg"
 source_format = "svg"
@@ -4130,7 +4131,7 @@ preferred_background = "light"
 
 [logos.ruapi]
 name = "RuAPI"
-file = "ruapi.svg"
+file = "organizations/ruapi.svg"
 website = "https://www.ruapi.ai/pricing?lng=en"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ruapi/logo.svg"
 source_format = "svg"
@@ -4143,7 +4144,7 @@ preferred_background = "light"
 
 [logos.runcrate]
 name = "Runcrate"
-file = "runcrate.svg"
+file = "organizations/runcrate.svg"
 website = "https://www.runcrate.ai/docs/models/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/runcrate/logo.svg"
 source_format = "svg"
@@ -4156,7 +4157,7 @@ preferred_background = "light"
 
 [logos.runinfra]
 name = "RunInfra"
-file = "runinfra.svg"
+file = "organizations/runinfra.svg"
 website = "https://www.rightnowai.co/docs/open-models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/runinfra/logo.svg"
 source_format = "svg"
@@ -4169,7 +4170,7 @@ preferred_background = "light"
 
 [logos.sagg]
 name = "SAGG"
-file = "sagg.svg"
+file = "organizations/sagg.svg"
 website = "https://api.privatedeskai.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/sagg/logo.svg"
 source_format = "svg"
@@ -4182,7 +4183,7 @@ preferred_background = "light"
 
 [logos.salad-cloud]
 name = "SaladCloud AI Gateway"
-file = "salad-cloud.svg"
+file = "organizations/salad-cloud.svg"
 website = "https://docs.salad.com/ai-gateway/explanation/overview"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/salad-cloud/logo.svg"
 source_format = "svg"
@@ -4195,7 +4196,7 @@ preferred_background = "light"
 
 [logos.sambanova]
 name = "SambaNova"
-file = "sambanova.svg"
+file = "organizations/sambanova.svg"
 website = "https://docs.sambanova.ai/cloud/docs/get-started/supported-models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/sambanova/logo.svg"
 source_format = "svg"
@@ -4208,7 +4209,7 @@ preferred_background = "light"
 
 [logos.sandbase]
 name = "SandBase"
-file = "sandbase.svg"
+file = "organizations/sandbase.svg"
 website = "https://www.sandbase.ai/docs/model-api-reference/llm-models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/sandbase/logo.svg"
 source_format = "svg"
@@ -4221,7 +4222,7 @@ preferred_background = "light"
 
 [logos.saygm]
 name = "SayGM"
-file = "saygm.svg"
+file = "organizations/saygm.svg"
 website = "https://saygm.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/saygm/logo.svg"
 source_format = "svg"
@@ -4234,7 +4235,7 @@ preferred_background = "light"
 
 [logos.scale-ai]
 name = "Scale AI"
-file = "scale-ai.svg"
+file = "benchmarks/scale-ai.svg"
 website = "https://scale.com/"
 source = "https://scale.com/favicon.svg"
 source_format = "svg"
@@ -4245,12 +4246,12 @@ license_url = "https://scale.com/"
 rights = "unconfirmed"
 preferred_background = "light"
 notes = "按官方内嵌媒体查询拆分两种原色，移除动态样式。"
-variants = { dark = "scale-ai-dark.svg" }
+variants = { dark = "benchmarks/scale-ai-dark.svg" }
 variant_sources = { dark = "https://scale.com/favicon.svg" }
 
 [logos.scaleway]
 name = "Scaleway"
-file = "scaleway.svg"
+file = "organizations/scaleway.svg"
 website = "https://www.scaleway.com/en/docs/generative-apis/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/scaleway/logo.svg"
 source_format = "svg"
@@ -4263,7 +4264,7 @@ preferred_background = "light"
 
 [logos.scnet-token-plan]
 name = "SCNet Token Plan"
-file = "scnet-token-plan.svg"
+file = "organizations/scnet-token-plan.svg"
 website = "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/scnet-token-plan/logo.svg"
 source_format = "svg"
@@ -4276,7 +4277,7 @@ preferred_background = "light"
 
 [logos.scx-ai]
 name = "SCX.ai"
-file = "scx-ai.svg"
+file = "organizations/scx-ai.svg"
 website = "https://platform.scx.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/scx-ai/logo.svg"
 source_format = "svg"
@@ -4289,7 +4290,7 @@ preferred_background = "light"
 
 [logos.siliconflow]
 name = "SiliconFlow"
-file = "siliconflow.svg"
+file = "organizations/siliconflow.svg"
 website = "https://cloud.siliconflow.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/siliconflow/logo.svg"
 source_format = "svg"
@@ -4302,7 +4303,7 @@ preferred_background = "light"
 
 [logos.snowflake-cortex]
 name = "Snowflake Cortex"
-file = "snowflake-cortex.svg"
+file = "organizations/snowflake-cortex.svg"
 website = "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-rest-api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/snowflake-cortex/logo.svg"
 source_format = "svg"
@@ -4315,7 +4316,7 @@ preferred_background = "light"
 
 [logos.sokkan]
 name = "SOKKAN Router"
-file = "sokkan.svg"
+file = "organizations/sokkan.svg"
 website = "https://router.sokkan.ch/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/sokkan/logo.svg"
 source_format = "svg"
@@ -4328,7 +4329,7 @@ preferred_background = "light"
 
 [logos.sparrowcodes]
 name = "SparrowCodes"
-file = "sparrowcodes.svg"
+file = "organizations/sparrowcodes.svg"
 website = "https://sparrowcodes.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/sparrowcodes/logo.svg"
 source_format = "svg"
@@ -4341,7 +4342,7 @@ preferred_background = "light"
 
 [logos.stackit]
 name = "STACKIT"
-file = "stackit.svg"
+file = "organizations/stackit.svg"
 website = "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/stackit/logo.svg"
 source_format = "svg"
@@ -4354,7 +4355,7 @@ preferred_background = "light"
 
 [logos.standardcompute]
 name = "Standard Compute"
-file = "standardcompute.svg"
+file = "organizations/standardcompute.svg"
 website = "https://docs.standardcompute.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/standardcompute/logo.svg"
 source_format = "svg"
@@ -4367,7 +4368,7 @@ preferred_background = "light"
 
 [logos.steadyrouter]
 name = "SteadyRouter"
-file = "steadyrouter.svg"
+file = "organizations/steadyrouter.svg"
 website = "https://www.steadyrouter.com/site/docs.html?utm_source=models.dev"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/steadyrouter/logo.svg"
 source_format = "svg"
@@ -4380,7 +4381,7 @@ preferred_background = "light"
 
 [logos.stepping-stone]
 name = "stepping stone AG"
-file = "stepping-stone.svg"
+file = "organizations/stepping-stone.svg"
 website = "https://www.stepping-stone.ch/en/products/artificial-intelligence"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/stepping-stone/logo.svg"
 source_format = "svg"
@@ -4393,7 +4394,7 @@ preferred_background = "light"
 
 [logos.subconscious]
 name = "Subconscious"
-file = "subconscious.svg"
+file = "organizations/subconscious.svg"
 website = "https://docs.subconscious.dev"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/subconscious/logo.svg"
 source_format = "svg"
@@ -4406,7 +4407,7 @@ preferred_background = "light"
 
 [logos.submodel]
 name = "submodel"
-file = "submodel.svg"
+file = "organizations/submodel.svg"
 website = "https://submodel.gitbook.io"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/submodel/logo.svg"
 source_format = "svg"
@@ -4419,7 +4420,7 @@ preferred_background = "light"
 
 [logos.substrate-ai]
 name = "Substrate AI"
-file = "substrate-ai.png"
+file = "organizations/substrate-ai.png"
 website = "https://substrate.ai/"
 source = "https://substrate.ai/wp-content/uploads/2022/03/logo_substrate-300x136.png"
 source_format = "png"
@@ -4432,7 +4433,7 @@ preferred_background = "light"
 
 [logos.superbot-gg]
 name = "superbot"
-file = "superbot-gg.svg"
+file = "organizations/superbot-gg.svg"
 website = "https://superbot.gg/api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/superbot-gg/logo.svg"
 source_format = "svg"
@@ -4445,7 +4446,7 @@ preferred_background = "light"
 
 [logos.surge-ai]
 name = "Surge AI"
-file = "surge-ai.png"
+file = "benchmarks/surge-ai.png"
 website = "https://surgehq.ai/"
 source = "https://cdn.prod.website-files.com/68dc970bd6e945ea3fb0f426/6a5b7e196502d0e9dd4580fa_surge-favicon.png"
 source_format = "png"
@@ -4458,7 +4459,7 @@ preferred_background = "light"
 
 [logos.synthetic]
 name = "Synthetic"
-file = "synthetic.svg"
+file = "organizations/synthetic.svg"
 website = "https://synthetic.new/"
 source = "https://synthetic.new/favicon.svg"
 source_format = "svg"
@@ -4472,7 +4473,7 @@ notes = "补充与原画布等大的 viewBox。"
 
 [logos.synthorai]
 name = "Synthorai"
-file = "synthorai.svg"
+file = "organizations/synthorai.svg"
 website = "https://synthorai.io/docs/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/synthorai/logo.svg"
 source_format = "svg"
@@ -4485,7 +4486,7 @@ preferred_background = "light"
 
 [logos.teamorouter]
 name = "TeamoRouter"
-file = "teamorouter.svg"
+file = "organizations/teamorouter.svg"
 website = "https://teamorouter.com/docs/api-integration"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/teamorouter/logo.svg"
 source_format = "svg"
@@ -4498,7 +4499,7 @@ preferred_background = "light"
 
 [logos.teapot-router]
 name = "Teapot Router"
-file = "teapot-router.svg"
+file = "organizations/teapot-router.svg"
 website = "https://teapotrouter.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/teapot-router/logo.svg"
 source_format = "svg"
@@ -4511,7 +4512,7 @@ preferred_background = "light"
 
 [logos.tempr]
 name = "Tempr Gateway"
-file = "tempr.svg"
+file = "organizations/tempr.svg"
 website = "https://temprhq.io/docs/gateway-reference.html"
 source = "https://temprhq.io/assets/favicon.svg"
 source_format = "svg"
@@ -4524,7 +4525,7 @@ preferred_background = "light"
 
 [logos.tencent-coding-plan]
 name = "Tencent Coding Plan (China)"
-file = "tencent-coding-plan.svg"
+file = "organizations/tencent-coding-plan.svg"
 website = "https://cloud.tencent.com/document/product/1772/128947"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tencent-coding-plan/logo.svg"
 source_format = "svg"
@@ -4537,7 +4538,7 @@ preferred_background = "light"
 
 [logos.tencent-tokenhub]
 name = "Tencent TokenHub"
-file = "tencent-tokenhub.svg"
+file = "organizations/tencent-tokenhub.svg"
 website = "https://cloud.tencent.com/document/product/1823/130050"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tencent-tokenhub/logo.svg"
 source_format = "svg"
@@ -4550,7 +4551,7 @@ preferred_background = "light"
 
 [logos.tensorx]
 name = "TensorX"
-file = "tensorx.svg"
+file = "organizations/tensorx.svg"
 website = "https://docs.tensorx.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tensorx/logo.svg"
 source_format = "svg"
@@ -4563,7 +4564,7 @@ preferred_background = "light"
 
 [logos.tenstorrent]
 name = "Tenstorrent"
-file = "tenstorrent.svg"
+file = "organizations/tenstorrent.svg"
 website = "https://console.tenstorrent.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tenstorrent/logo.svg"
 source_format = "svg"
@@ -4576,7 +4577,7 @@ preferred_background = "light"
 
 [logos.terminal-bench]
 name = "Terminal-Bench"
-file = "terminal-bench.svg"
+file = "benchmarks/terminal-bench.svg"
 website = "https://www.tbench.ai/"
 source = "https://www.tbench.ai/fav.png"
 source_format = "png"
@@ -4590,7 +4591,7 @@ notes = "官网 PNG 图标矢量化版本，512×512，保留黑底白色终端�
 
 [logos.terminal-bench-science]
 name = "Terminal-Bench-Science"
-file = "terminal-bench-science.svg"
+file = "benchmarks/terminal-bench-science.svg"
 website = "https://terminal-bench-science.ai/"
 source = "https://terminal-bench-science.ai/favicon.svg?v=7"
 source_format = "svg"
@@ -4604,7 +4605,7 @@ notes = "独立官网 SVG favicon；另附从官方仓库 PNG 矢量化的完整
 
 [logos.the-grid-ai]
 name = "The Grid AI"
-file = "the-grid-ai.svg"
+file = "organizations/the-grid-ai.svg"
 website = "https://thegrid.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/the-grid-ai/logo.svg"
 source_format = "svg"
@@ -4617,7 +4618,7 @@ preferred_background = "light"
 
 [logos.therouter]
 name = "TheRouter"
-file = "therouter.svg"
+file = "organizations/therouter.svg"
 website = "https://therouter.ai/docs/quickstart/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/therouter/logo.svg"
 source_format = "svg"
@@ -4630,7 +4631,7 @@ preferred_background = "light"
 
 [logos.tinfoil]
 name = "Tinfoil"
-file = "tinfoil.svg"
+file = "organizations/tinfoil.svg"
 website = "https://docs.tinfoil.sh"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tinfoil/logo.svg"
 source_format = "svg"
@@ -4643,7 +4644,7 @@ preferred_background = "light"
 
 [logos.toapis]
 name = "ToAPIs"
-file = "toapis.svg"
+file = "organizations/toapis.svg"
 website = "https://docs.toapis.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/toapis/logo.svg"
 source_format = "svg"
@@ -4656,7 +4657,7 @@ preferred_background = "light"
 
 [logos.togetherai]
 name = "Together AI"
-file = "togetherai.svg"
+file = "organizations/togetherai.svg"
 website = "https://docs.together.ai/docs/serverless-models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/togetherai/logo.svg"
 source_format = "svg"
@@ -4669,7 +4670,7 @@ preferred_background = "light"
 
 [logos.tokengo]
 name = "TokenGo"
-file = "tokengo.svg"
+file = "organizations/tokengo.svg"
 website = "https://www.tokengo.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tokengo/logo.svg"
 source_format = "svg"
@@ -4682,7 +4683,7 @@ preferred_background = "light"
 
 [logos.tokenharbor]
 name = "Token Harbor"
-file = "tokenharbor.svg"
+file = "organizations/tokenharbor.svg"
 website = "https://tokenharbor.ai/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tokenharbor/logo.svg"
 source_format = "svg"
@@ -4695,7 +4696,7 @@ preferred_background = "light"
 
 [logos.tokenify]
 name = "Tokenify"
-file = "tokenify.svg"
+file = "organizations/tokenify.svg"
 website = "https://www.tokenify.dev/docs/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tokenify/logo.svg"
 source_format = "svg"
@@ -4708,7 +4709,7 @@ preferred_background = "light"
 
 [logos.tokenlab]
 name = "TokenLab"
-file = "tokenlab.svg"
+file = "organizations/tokenlab.svg"
 website = "https://tokenlab.sh/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tokenlab/logo.svg"
 source_format = "svg"
@@ -4721,7 +4722,7 @@ preferred_background = "light"
 
 [logos.tokenrouter]
 name = "TokenRouter"
-file = "tokenrouter.svg"
+file = "organizations/tokenrouter.svg"
 website = "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tokenrouter/logo.svg"
 source_format = "svg"
@@ -4734,7 +4735,7 @@ preferred_background = "light"
 
 [logos.tokenwatt]
 name = "TokenWatt"
-file = "tokenwatt.svg"
+file = "organizations/tokenwatt.svg"
 website = "https://www.tokenwatt.io/api.html"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/tokenwatt/logo.svg"
 source_format = "svg"
@@ -4747,7 +4748,7 @@ preferred_background = "light"
 
 [logos.trustedrouter]
 name = "TrustedRouter"
-file = "trustedrouter.svg"
+file = "organizations/trustedrouter.svg"
 website = "https://trustedrouter.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/trustedrouter/logo.svg"
 source_format = "svg"
@@ -4760,7 +4761,7 @@ preferred_background = "light"
 
 [logos.trustedtokens]
 name = "TrustedTokens"
-file = "trustedtokens.svg"
+file = "organizations/trustedtokens.svg"
 website = "https://trustedtokens.eu/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/trustedtokens/logo.svg"
 source_format = "svg"
@@ -4773,7 +4774,7 @@ preferred_background = "light"
 
 [logos.umans-ai]
 name = "Umans AI"
-file = "umans-ai.svg"
+file = "organizations/umans-ai.svg"
 website = "https://app.umans.ai/offers/code/docs/orgs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/umans-ai/logo.svg"
 source_format = "svg"
@@ -4786,7 +4787,7 @@ preferred_background = "light"
 
 [logos.uncensuredai]
 name = "UncensuredAI"
-file = "uncensuredai.svg"
+file = "organizations/uncensuredai.svg"
 website = "https://uncensuredai.com/en/api/reference"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/uncensuredai/logo.svg"
 source_format = "svg"
@@ -4799,7 +4800,7 @@ preferred_background = "light"
 
 [logos.unorouter]
 name = "UnoRouter"
-file = "unorouter.svg"
+file = "organizations/unorouter.svg"
 website = "https://unorouter.com/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/unorouter/logo.svg"
 source_format = "svg"
@@ -4812,7 +4813,7 @@ preferred_background = "light"
 
 [logos.unrestricted]
 name = "Unrestricted"
-file = "unrestricted.svg"
+file = "organizations/unrestricted.svg"
 website = "https://unrestricted.sh/reference"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/unrestricted/logo.svg"
 source_format = "svg"
@@ -4825,7 +4826,7 @@ preferred_background = "light"
 
 [logos.uplinkswitch]
 name = "UplinkSwitch"
-file = "uplinkswitch.svg"
+file = "organizations/uplinkswitch.svg"
 website = "https://uplinkswitch.ai/models"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/uplinkswitch/logo.svg"
 source_format = "svg"
@@ -4838,7 +4839,7 @@ preferred_background = "light"
 
 [logos.vals-ai]
 name = "Vals AI"
-file = "vals-ai.svg"
+file = "benchmarks/vals-ai.svg"
 website = "https://www.vals.ai/"
 source = "https://www.vals.ai/favicon-dark.svg"
 source_format = "svg"
@@ -4848,12 +4849,12 @@ license = "UNCONFIRMED: official site artwork; redistribution permission not ver
 license_url = "https://www.vals.ai/"
 rights = "unconfirmed"
 preferred_background = "light"
-variants = { dark = "vals-ai-dark.svg" }
+variants = { dark = "benchmarks/vals-ai-dark.svg" }
 variant_sources = { dark = "https://www.vals.ai/favicon-light.svg" }
 
 [logos.vancine]
 name = "Vancine"
-file = "vancine.svg"
+file = "organizations/vancine.svg"
 website = "https://vancine.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/vancine/logo.svg"
 source_format = "svg"
@@ -4866,7 +4867,7 @@ preferred_background = "light"
 
 [logos.venice]
 name = "Venice AI"
-file = "venice.svg"
+file = "organizations/venice.svg"
 website = "https://docs.venice.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/venice/logo.svg"
 source_format = "svg"
@@ -4879,7 +4880,7 @@ preferred_background = "light"
 
 [logos.vercel]
 name = "Vercel AI Gateway"
-file = "vercel.svg"
+file = "organizations/vercel.svg"
 website = "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/vercel/logo.svg"
 source_format = "svg"
@@ -4892,7 +4893,7 @@ preferred_background = "light"
 
 [logos.verda]
 name = "Verda"
-file = "verda.svg"
+file = "organizations/verda.svg"
 website = "https://docs.verda.com/inference/quickstart/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/verda/logo.svg"
 source_format = "svg"
@@ -4905,7 +4906,7 @@ preferred_background = "light"
 
 [logos.volcengine]
 name = "Volcengine Ark"
-file = "volcengine.svg"
+file = "organizations/volcengine.svg"
 website = "https://www.volcengine.com/docs/82379/1330310"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/volcengine/logo.svg"
 source_format = "svg"
@@ -4918,7 +4919,7 @@ preferred_background = "light"
 
 [logos.vultr]
 name = "Vultr"
-file = "vultr.svg"
+file = "organizations/vultr.svg"
 website = "https://api.vultrinference.com/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/vultr/logo.svg"
 source_format = "svg"
@@ -4931,7 +4932,7 @@ preferred_background = "light"
 
 [logos.wafer]
 name = "Wafer"
-file = "wafer.svg"
+file = "organizations/wafer.svg"
 website = "https://docs.wafer.ai/serverless/models"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/wafer.svg"
 source_format = "svg"
@@ -4944,7 +4945,7 @@ preferred_background = "light"
 
 [logos.wallaby]
 name = "Wallaby"
-file = "wallaby.svg"
+file = "organizations/wallaby.svg"
 website = "https://wallabytoken.com/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/wallaby/logo.svg"
 source_format = "svg"
@@ -4957,7 +4958,7 @@ preferred_background = "light"
 
 [logos.wally]
 name = "Wally"
-file = "wally.svg"
+file = "organizations/wally.svg"
 website = "https://docs.runanywhere.ai/wally-cloud/api"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/wally/logo.svg"
 source_format = "svg"
@@ -4970,7 +4971,7 @@ preferred_background = "light"
 
 [logos.wandb]
 name = "CoreWeave"
-file = "wandb.svg"
+file = "organizations/wandb.svg"
 website = "https://docs.coreweave.com/products/inference/serverless"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/wandb/logo.svg"
 source_format = "svg"
@@ -4983,7 +4984,7 @@ preferred_background = "light"
 
 [logos.watt]
 name = "Watt Cloud"
-file = "watt.png"
+file = "organizations/watt.png"
 website = "https://www.watt-cloud.com/docs/"
 source = "https://www.watt-cloud.com/favicon-watt.ico"
 source_format = "ico"
@@ -4997,7 +4998,7 @@ notes = "ICO 原尺寸提取，不放大。"
 
 [logos.xlang]
 name = "XLANG Lab"
-file = "xlang.png"
+file = "organizations/xlang.png"
 website = "https://xlang.ai/"
 source = "https://xlang.ai/favicon/white-on-black/apple-touch-icon.png"
 source_format = "png"
@@ -5010,7 +5011,7 @@ preferred_background = "light"
 
 [logos.xpersona]
 name = "Xpersona"
-file = "xpersona.svg"
+file = "organizations/xpersona.svg"
 website = "https://www.xpersona.co/docs"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/xpersona/logo.svg"
 source_format = "svg"
@@ -5023,7 +5024,7 @@ preferred_background = "light"
 
 [logos.xxapi]
 name = "xxapi"
-file = "xxapi.svg"
+file = "organizations/xxapi.svg"
 website = "https://docs.xxapi.ai/opencode"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/xxapi/logo.svg"
 source_format = "svg"
@@ -5036,7 +5037,7 @@ preferred_background = "light"
 
 [logos.zapier]
 name = "Zapier"
-file = "zapier.png"
+file = "organizations/zapier.png"
 website = "https://zapier.com/benchmarks"
 source = "https://zapier.com/favicon.ico"
 source_format = "ico"
@@ -5050,7 +5051,7 @@ notes = "ICO 原尺寸提取，不放大。"
 
 [logos.zeldoc]
 name = "Zeldoc"
-file = "zeldoc.svg"
+file = "organizations/zeldoc.svg"
 website = "https://docs.zeldoc.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/zeldoc/logo.svg"
 source_format = "svg"
@@ -5063,7 +5064,7 @@ preferred_background = "light"
 
 [logos.zenifra]
 name = "Zenifra"
-file = "zenifra.svg"
+file = "organizations/zenifra.svg"
 website = "https://docs.zenifra.com"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/zenifra/logo.svg"
 source_format = "svg"
@@ -5076,7 +5077,7 @@ preferred_background = "light"
 
 [logos.zenmux]
 name = "ZenMux"
-file = "zenmux.svg"
+file = "organizations/zenmux.svg"
 website = "https://docs.zenmux.ai"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/zenmux/logo.svg"
 source_format = "svg"
@@ -5089,7 +5090,7 @@ preferred_background = "light"
 
 [logos.zerogpu]
 name = "ZeroGPU"
-file = "zerogpu.svg"
+file = "organizations/zerogpu.svg"
 website = "https://docs.zerogpu.ai/docs/model-catalog"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/zerogpu/logo.svg"
 source_format = "svg"
@@ -5102,7 +5103,7 @@ preferred_background = "light"
 
 [logos.zro]
 name = "Zro"
-file = "zro.svg"
+file = "organizations/zro.svg"
 website = "https://zro.moonmath.ai/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/zro/logo.svg"
 source_format = "svg"
@@ -5115,7 +5116,7 @@ preferred_background = "light"
 
 [logos.anthracite-org]
 preferred_background = "light"
-file = "anthracite-org.png"
+file = "organizations/anthracite-org.png"
 license = "UNCONFIRMED: Anthracite collective logo, rights reserved"
 license_url = "https://opencollective.com/anthracite-org"
 name = "Anthracite"
@@ -5129,7 +5130,7 @@ source_format = "png"
 
 [logos.deepreinforce]
 preferred_background = "light"
-file = "deepreinforce.png"
+file = "organizations/deepreinforce.png"
 license = "UNCONFIRMED: DeepReinforce / Ornith AI site icon, rights reserved"
 license_url = "https://github.com/ornith-ai"
 name = "DeepReinforce (Ornith AI)"
@@ -5143,7 +5144,7 @@ source_format = "png"
 
 [logos.k2-fsa]
 preferred_background = "light"
-file = "k2-fsa.png"
+file = "organizations/k2-fsa.png"
 license = "Apache-2.0 (k2 project artwork), trademark rights reserved"
 license_url = "https://github.com/k2-fsa/k2/blob/1e5678ee158044affeef522c8416e6bb5a2a3c12/LICENSE"
 name = "k2-fsa"
@@ -5157,7 +5158,7 @@ source_format = "png"
 
 [logos.lightonai]
 preferred_background = "light"
-file = "lightonai.svg"
+file = "organizations/lightonai.svg"
 license = "UNCONFIRMED: © Copyright LightOn 2026, rights reserved"
 license_url = "https://www.lighton.ai/legal-notice"
 name = "LightOn"
@@ -5170,7 +5171,7 @@ conversion = "original"
 source_format = "svg"
 
 [logos.ovis]
-file = "ovis.png"
+file = "models/ovis.png"
 license = "Apache-2.0 (Copyright (C) 2024 AIDC-AI), trademark rights reserved"
 license_url = "https://github.com/ATH-MaaS/Ovis/blob/e1916bf3cb0ca123e71ab173ff4463df5c3a71b5/LICENSE"
 name = "Ovis"
@@ -5184,7 +5185,7 @@ conversion = "original"
 source_format = "png"
 
 [logos.sdaia]
-file = "sdaia.png"
+file = "organizations/sdaia.png"
 license = "UNCONFIRMED: official brand asset; redistribution rights not established; trademarks reserved"
 license_url = "https://iclr.cc/media/iclr-2025/Slides/29915_pEnSYrM.pdf#page=1"
 name = "Saudi Data & AI Authority"
@@ -5198,7 +5199,7 @@ conversion = "extracted"
 source_format = "pdf"
 
 [logos.swiss-ai]
-file = "swiss-ai.png"
+file = "organizations/swiss-ai.png"
 license = "UNCONFIRMED: © 2026 ETH AI Center & EPFL AI Center; redistribution permission not confirmed"
 license_url = "https://swiss-ai.org/"
 name = "Swiss AI Initiative"
@@ -5212,7 +5213,7 @@ conversion = "original"
 source_format = "png"
 
 [logos.tngtech]
-file = "tngtech.png"
+file = "organizations/tngtech.png"
 license = "UNCONFIRMED: © 2026 TNG Technology Consulting GmbH; redistribution permission not confirmed"
 license_url = "https://www.tngtech.com/en/imprint/"
 name = "TNG Technology Consulting GmbH"
@@ -5227,7 +5228,7 @@ source_format = "png"
 
 [logos.alibaba]
 name = "Alibaba Group"
-file = "alibaba.png"
+file = "organizations/alibaba.png"
 website = "https://www.alibabagroup.com/"
 source = "https://ali-home-data.oss-cn-hangzhou.aliyuncs.com/ecms-files/886024452/227dd295-99df-4f13-86b8-767b17c69c04.png"
 source_format = "png"
@@ -5241,7 +5242,7 @@ notes = "集团媒体库英文竖版标志；云服务另用 aliyun。媒体素�
 
 [logos.aliyun]
 name = "Alibaba Cloud"
-file = "aliyun.svg"
+file = "organizations/aliyun.svg"
 website = "https://www.alibabacloud.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/alibabacloud-color.svg"
 source_format = "svg"
@@ -5255,7 +5256,7 @@ notes = "未核实独立再分发授权。仅供识别，不表示获得商标�
 
 [logos.allenai]
 name = "Ai2"
-file = "allenai.svg"
+file = "organizations/allenai.svg"
 website = "https://allenai.org/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/ai2-color.svg"
 source_format = "svg"
@@ -5269,7 +5270,7 @@ notes = "第9节限制品牌标识使用。仅供识别，不表示获得商标�
 
 [logos.amazon]
 name = "Amazon"
-file = "amazon.png"
+file = "organizations/amazon.png"
 website = "https://aws.amazon.com/"
 source = "https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png"
 source_format = "png"
@@ -5283,7 +5284,7 @@ notes = "第三方文字引用许可不包括图形。仅供识别，不表示�
 
 [logos.amd-tokenlab]
 name = "AMD Token Lab"
-file = "amd-tokenlab.png"
+file = "organizations/amd-tokenlab.png"
 website = "https://notebooks.amd.com/tokenlab"
 source = "https://notebooks.amd.com/static/265667150_AMD_Token_Lab_Lockup_RGB_Blk.png"
 source_format = "png"
@@ -5294,12 +5295,12 @@ license_url = "https://notebooks.amd.com/tokenlab"
 rights = "unconfirmed"
 preferred_background = "light"
 notes = "未核实独立再分发授权。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "amd-tokenlab-dark.png" }
+variants = { dark = "organizations/amd-tokenlab-dark.png" }
 variant_sources = { dark = "https://notebooks.amd.com/static/265667150_AMD_Token_Lab_Lockup_RGB_Wht.png" }
 
 [logos.anthropic]
 name = "Anthropic"
-file = "anthropic.svg"
+file = "organizations/anthropic.svg"
 website = "https://www.anthropic.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/anthropic.svg"
 source_format = "svg"
@@ -5313,7 +5314,7 @@ notes = "品牌指引要求预先批准。仅供识别，不表示获得商标�
 
 [logos.ath-maas]
 name = "ATH-MaaS"
-file = "ath-maas.png"
+file = "organizations/ath-maas.png"
 website = "https://huggingface.co/ATH-MaaS"
 source = "https://cdn-avatars.huggingface.co/v1/production/uploads/666a9d46a638e57bb7907929/CRc-9MCuH2q9hjTScyTPE.png"
 source_format = "webp"
@@ -5327,7 +5328,7 @@ notes = "官方 HF 组织标识由 WebP 无损转存为 PNG，非个人头像。
 
 [logos.azure]
 name = "Microsoft Azure"
-file = "azure.svg"
+file = "organizations/azure.svg"
 website = "https://azure.microsoft.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/azure-color.svg"
 source_format = "svg"
@@ -5341,7 +5342,7 @@ notes = "图形商标须单独授权。仅供识别，不表示获得商标授�
 
 [logos.bedrock]
 name = "Amazon Bedrock"
-file = "bedrock.svg"
+file = "organizations/bedrock.svg"
 website = "https://aws.amazon.com/bedrock/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/bedrock-color.svg"
 source_format = "svg"
@@ -5355,7 +5356,7 @@ notes = "第三方文字引用许可不包括图形。仅供识别，不表示�
 
 [logos.bria]
 name = "Bria AI"
-file = "bria.svg"
+file = "organizations/bria.svg"
 website = "https://bria.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/briaai-color.svg"
 source_format = "svg"
@@ -5369,7 +5370,7 @@ notes = "网站内容限指定个人用途。仅供识别，不表示获得商�
 
 [logos.canopylabs]
 name = "Canopy Labs"
-file = "canopylabs.svg"
+file = "organizations/canopylabs.svg"
 website = "https://canopylabs.ai/"
 source = "https://canopylabs.ai/logo.svg"
 source_format = "svg"
@@ -5383,7 +5384,7 @@ notes = "商标使用须书面同意。仅供识别，不表示获得商标授�
 
 [logos.cartesia]
 name = "Cartesia"
-file = "cartesia.svg"
+file = "organizations/cartesia.svg"
 website = "https://www.cartesia.ai/"
 source = "https://cartesia.ai/favicon.svg"
 source_format = "svg"
@@ -5397,7 +5398,7 @@ notes = "第4.2节限制复制标识。仅供识别，不表示获得商标授�
 
 [logos.claude]
 name = "Claude"
-file = "claude.svg"
+file = "models/claude.svg"
 website = "https://claude.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg"
 source_format = "svg"
@@ -5411,7 +5412,7 @@ notes = "品牌指引要求预先批准。仅供识别，不表示获得商标�
 
 [logos.cloudflare]
 name = "Cloudflare"
-file = "cloudflare.svg"
+file = "organizations/cloudflare.svg"
 website = "https://www.cloudflare.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cloudflare-color.svg"
 source_format = "svg"
@@ -5425,7 +5426,7 @@ notes = "标志使用须书面授权。仅供识别，不表示获得商标授�
 
 [logos.cohere]
 name = "Cohere"
-file = "cohere.svg"
+file = "organizations/cohere.svg"
 website = "https://cohere.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/cohere-color.svg"
 source_format = "svg"
@@ -5439,7 +5440,7 @@ notes = "第 9 节限制标识使用。仅供识别，不表示获得商标授�
 
 [logos.cortecs]
 name = "Cortecs"
-file = "cortecs.png"
+file = "organizations/cortecs.png"
 website = "https://cortecs.ai/"
 source = "https://cortecs.ai/favicon.ico"
 source_format = "ico"
@@ -5453,7 +5454,7 @@ notes = "从官方 ICO 提取 48px 最大帧。未核实独立再分发授权。
 
 [logos.damo]
 name = "Alibaba DAMO Academy"
-file = "damo.png"
+file = "organizations/damo.png"
 website = "https://damo.alibaba.com/"
 source = "https://img.alicdn.com/tfs/TB11wf2XwDqK1RjSZSyXXaxEVXa-64-64.png"
 source_format = "png"
@@ -5467,7 +5468,7 @@ notes = "仅用于 https://huggingface.co/thenlper/gte-base 和 https://huggingf
 
 [logos.deepseek]
 name = "DeepSeek"
-file = "deepseek.svg"
+file = "organizations/deepseek.svg"
 website = "https://www.deepseek.com/"
 source = "https://raw.githubusercontent.com/deepseek-ai/awesome-deepseek-integration/main/docs/_logo%20svg/ICON.svg"
 source_format = "svg"
@@ -5481,7 +5482,7 @@ notes = "官方 ICON.svg，静态化原配色。项目 CC0 不授予商标权。
 
 [logos.doubao]
 name = "Doubao"
-file = "doubao.svg"
+file = "models/doubao.svg"
 website = "https://www.doubao.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/doubao-color.svg"
 source_format = "svg"
@@ -5495,7 +5496,7 @@ notes = "仅用于模型来源明确标注 doubao-seed 的版本。见 https://a
 
 [logos.elorian-labs]
 name = "Elorian Labs"
-file = "elorian-labs.svg"
+file = "organizations/elorian-labs.svg"
 website = "https://elorian.ai/"
 source = "https://elorian.ai/assets/favicon.svg"
 source_format = "svg"
@@ -5506,12 +5507,12 @@ license_url = "https://platform.elorian.ai/terms"
 rights = "restricted"
 preferred_background = "light"
 notes = "服务素材分发和公开展示受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "elorian-labs-dark.svg" }
+variants = { dark = "organizations/elorian-labs-dark.svg" }
 variant_sources = { dark = "https://elorian.ai/assets/favicon.svg" }
 
 [logos.fireworks]
 name = "Fireworks AI"
-file = "fireworks.svg"
+file = "organizations/fireworks.svg"
 website = "https://fireworks.ai/"
 source = "https://fireworks.ai/icon.svg?26fd47f5c5eddcac"
 source_format = "svg"
@@ -5525,7 +5526,7 @@ notes = "站点知识产权复制受限。仅供识别，不表示获得商标�
 
 [logos.gemini]
 name = "Gemini"
-file = "gemini.svg"
+file = "models/gemini.svg"
 website = "https://gemini.google.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg"
 source_format = "svg"
@@ -5539,7 +5540,7 @@ notes = "企业及产品图标须申请许可。仅供识别，不表示获得�
 
 [logos.google]
 name = "Google"
-file = "google.svg"
+file = "organizations/google.svg"
 website = "https://www.google.com/"
 source = "https://www.gstatic.com/images/branding/productlogos/googleg/v6/24px.svg"
 source_format = "svg"
@@ -5553,7 +5554,7 @@ notes = "企业及产品图标须申请许可。仅供识别，不表示获得�
 
 [logos.hailuo]
 name = "Hailuo"
-file = "hailuo.svg"
+file = "models/hailuo.svg"
 website = "https://hailuoai.video/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/hailuo-color.svg"
 source_format = "svg"
@@ -5567,7 +5568,7 @@ notes = "图形商标需要事先书面同意。仅供识别，不表示获得�
 
 [logos.happyhorse]
 name = "HappyHorse"
-file = "happyhorse.svg"
+file = "models/happyhorse.svg"
 website = "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/happyhorse.svg"
 source_format = "svg"
@@ -5581,7 +5582,7 @@ notes = "服务协议限制复制标志。仅供识别，不表示获得商标�
 
 [logos.happywan]
 name = "HappyWan"
-file = "happywan.svg"
+file = "models/happywan.svg"
 website = "https://www.happywan.com/"
 source = "https://www.happywan.com/icon.svg?icon.3owuqr659wit-.svg"
 source_format = "svg"
@@ -5595,7 +5596,7 @@ notes = "服务协议限定内容使用范围。仅供识别，不表示获得�
 
 [logos.huawei]
 name = "Huawei"
-file = "huawei.svg"
+file = "organizations/huawei.svg"
 website = "https://www.huawei.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/huawei-color.svg"
 source_format = "svg"
@@ -5609,7 +5610,7 @@ notes = "标志使用须书面许可。仅供识别，不表示获得商标授�
 
 [logos.ibm]
 name = "IBM"
-file = "ibm.svg"
+file = "organizations/ibm.svg"
 website = "https://www.ibm.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/ibm.svg"
 source_format = "svg"
@@ -5623,7 +5624,7 @@ notes = "图形商标使用须申请。仅供识别，不表示获得商标授�
 
 [logos.inworld]
 name = "Inworld"
-file = "inworld.svg"
+file = "organizations/inworld.svg"
 website = "https://inworld.ai/"
 source = "https://inworld.ai/media/brand/kit/inworld-icon-black.svg"
 source_format = "svg"
@@ -5634,12 +5635,12 @@ license_url = "https://inworld.ai/brand"
 rights = "restricted"
 preferred_background = "light"
 notes = "媒体包有适用对象限制。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "inworld-dark.svg" }
+variants = { dark = "organizations/inworld-dark.svg" }
 variant_sources = { dark = "https://inworld.ai/media/brand/kit/inworld-icon-white.svg" }
 
 [logos.kimi]
 name = "Kimi"
-file = "kimi.svg"
+file = "models/kimi.svg"
 website = "https://www.kimi.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/kimi-color.svg"
 source_format = "svg"
@@ -5653,7 +5654,7 @@ notes = "限编辑、媒体和非商业宣传用途。仅供识别，不表示�
 
 [logos.leonardo]
 name = "Leonardo.Ai"
-file = "leonardo.png"
+file = "organizations/leonardo.png"
 website = "https://leonardo.ai/"
 source = "https://docs.leonardo.ai/apple-touch-icon.png"
 source_format = "png"
@@ -5667,7 +5668,7 @@ notes = "未核实独立再分发授权。仅供识别，不表示获得商标�
 
 [logos.liquid]
 name = "Liquid AI"
-file = "liquid.svg"
+file = "organizations/liquid.svg"
 website = "https://www.liquid.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/liquid.svg"
 source_format = "svg"
@@ -5681,7 +5682,7 @@ notes = "标识须事先书面批准。仅供识别，不表示获得商标授�
 
 [logos.literal-labs]
 name = "Literal Labs"
-file = "literal-labs.png"
+file = "organizations/literal-labs.png"
 website = "https://www.literal-labs.ai/"
 source = "https://www.literal-labs.ai/images/favicon/apple-touch-icon.png"
 source_format = "png"
@@ -5695,7 +5696,7 @@ notes = "限自用或媒体报道。仅供识别，不表示获得商标授权�
 
 [logos.meta]
 name = "Meta"
-file = "meta.svg"
+file = "organizations/meta.svg"
 website = "https://ai.meta.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/meta-color.svg"
 source_format = "svg"
@@ -5709,7 +5710,7 @@ notes = "公司标识使用须批准。仅供识别，不表示获得商标授�
 
 [logos.microsoft]
 name = "Microsoft"
-file = "microsoft.svg"
+file = "organizations/microsoft.svg"
 website = "https://www.microsoft.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/microsoft-color.svg"
 source_format = "svg"
@@ -5723,7 +5724,7 @@ notes = "图形商标须单独授权。仅供识别，不表示获得商标授�
 
 [logos.mimo]
 name = "Xiaomi MiMo"
-file = "mimo.svg"
+file = "models/mimo.svg"
 website = "https://mimo.xiaomi.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/xiaomimimo.svg"
 source_format = "svg"
@@ -5737,7 +5738,7 @@ notes = "第 6.3 条要求事先书面同意。仅供识别，不表示获得商
 
 [logos.minimax]
 name = "MiniMax"
-file = "minimax.svg"
+file = "organizations/minimax.svg"
 website = "https://www.minimax.io/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/minimax-color.svg"
 source_format = "svg"
@@ -5751,7 +5752,7 @@ notes = "权限不可转让，超出适用场景须批准。仅供识别，不�
 
 [logos.moore-threads]
 name = "Moore Threads"
-file = "moore-threads.png"
+file = "organizations/moore-threads.png"
 website = "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/"
 source = "https://www.mthreads.com/favicon/apple-touch-icon.png"
 source_format = "png"
@@ -5765,7 +5766,7 @@ notes = "夸娥云官方套餐文档明确为 Moore Threads AI Coding Plan，使
 
 [logos.nace-ai]
 name = "Nace AI"
-file = "nace-ai.svg"
+file = "organizations/nace-ai.svg"
 website = "https://www.nace.ai/"
 source = "https://raw.githubusercontent.com/nace-ai/open-webui-nace/709cc2a582457e7796c9801f35091e492a85d7a0/docs/assets/nace-logo-black.svg"
 source_format = "svg"
@@ -5776,12 +5777,12 @@ license_url = "https://www.nace.ai/policies/terms-of-service"
 rights = "restricted"
 preferred_background = "light"
 notes = "官方仓库 MIT，适用品牌条款另见 license_url。第10节要求许可，服务调用例外未核实。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "nace-ai-dark.svg" }
+variants = { dark = "organizations/nace-ai-dark.svg" }
 variant_sources = { dark = "https://raw.githubusercontent.com/nace-ai/open-webui-nace/709cc2a582457e7796c9801f35091e492a85d7a0/docs/assets/nace-logo-white.svg" }
 
 [logos.nvidia]
 name = "NVIDIA"
-file = "nvidia.svg"
+file = "organizations/nvidia.svg"
 website = "https://www.nvidia.com/"
 source = "https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/nvidia-brochure/images/nvidia-logo-black.svg"
 source_format = "svg"
@@ -5795,7 +5796,7 @@ notes = "有授权、完整组合及最小尺寸限制。仅供识别，不表�
 
 [logos.openai]
 name = "OpenAI"
-file = "openai.svg"
+file = "organizations/openai.svg"
 website = "https://openai.com/"
 source = "https://assets.ctfassets.net/kftzwdyauwt9/1HZOG40P2AQ264b9J2jklX/c16adce3ceff2f2c98669a1c5e100dd9/OpenAI-logos.zip"
 source_format = "svg"
@@ -5806,12 +5807,12 @@ license_url = "https://openai.com/brand/"
 rights = "restricted"
 preferred_background = "light"
 notes = "官方品牌包 Blossom 黑白两版，保留安全边距。用途限于明确允许的场景。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "openai-dark.svg" }
+variants = { dark = "organizations/openai-dark.svg" }
 variant_sources = { dark = "https://assets.ctfassets.net/kftzwdyauwt9/1HZOG40P2AQ264b9J2jklX/c16adce3ceff2f2c98669a1c5e100dd9/OpenAI-logos.zip" }
 
 [logos.ovh]
 name = "OVHcloud"
-file = "ovh.svg"
+file = "organizations/ovh.svg"
 website = "https://www.ovhcloud.com/"
 source = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a8025098676ee4f1713c825/providers/ovhcloud/logo.svg"
 source_format = "svg"
@@ -5825,7 +5826,7 @@ notes = "官方标志使用须书面许可。仅供识别，不表示获得商�
 
 [logos.paperinstruments]
 name = "Paper Instruments"
-file = "paperinstruments.svg"
+file = "organizations/paperinstruments.svg"
 website = "https://www.paperinstruments.com/"
 source = "https://www.paperinstruments.com/favicon.svg"
 source_format = "svg"
@@ -5839,7 +5840,7 @@ notes = "未核实独立再分发授权。仅供识别，不表示获得商标�
 
 [logos.particle-ai]
 name = "Particle AI"
-file = "particle-ai.png"
+file = "organizations/particle-ai.png"
 website = "https://particle.ai/"
 source = "https://cdn.prod.website-files.com/6ace8efc702b317d7a00de14/6ace8efc702b317d7a00dfac_Webclip.png"
 source_format = "png"
@@ -5853,7 +5854,7 @@ notes = "宣传使用品牌须书面同意。仅供识别，不表示获得商�
 
 [logos.pfnet]
 name = "Preferred Networks"
-file = "pfnet.svg"
+file = "organizations/pfnet.svg"
 website = "https://www.preferred.jp/"
 source = "https://www.preferred.jp/images/common/logo.svg"
 source_format = "svg"
@@ -5867,7 +5868,7 @@ notes = "标志使用须申请。仅供识别，不表示获得商标授权或�
 
 [logos.prism-ml]
 name = "PrismML"
-file = "prism-ml.png"
+file = "organizations/prism-ml.png"
 website = "https://prismml.com/"
 source = "https://cdn.prod.website-files.com/697a3312d33c2cc715ec3899/69cc2465f1715bb4a2a56ca1_webclip.png"
 source_format = "png"
@@ -5881,7 +5882,7 @@ notes = "未核实独立再分发授权。仅供识别，不表示获得商标�
 
 [logos.quiverai]
 name = "QuiverAI"
-file = "quiverai.svg"
+file = "organizations/quiverai.svg"
 website = "https://quiver.ai/"
 source = "https://www.quiver.ai/favicon.svg"
 source_format = "svg"
@@ -5895,7 +5896,7 @@ notes = "服务内容复制和分发受限。仅供识别，不表示获得商�
 
 [logos.radixark]
 name = "RadixArk"
-file = "radixark.png"
+file = "organizations/radixark.png"
 website = "https://www.radixark.com/"
 source = "https://www.radixark.com/images/radixark-favicon.png"
 source_format = "png"
@@ -5909,7 +5910,7 @@ notes = "商标使用需要书面许可。仅供识别，不表示获得商标�
 
 [logos.rekaai]
 name = "Reka AI"
-file = "rekaai.svg"
+file = "organizations/rekaai.svg"
 website = "https://reka.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/reka.svg"
 source_format = "svg"
@@ -5923,7 +5924,7 @@ notes = "第4.2节限制第三方产品中的使用。仅供识别，不表示�
 
 [logos.relace]
 name = "Relace"
-file = "relace.svg"
+file = "organizations/relace.svg"
 website = "https://relace.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/relace.svg"
 source_format = "svg"
@@ -5937,7 +5938,7 @@ notes = "服务素材分发受限。仅供识别，不表示获得商标授权�
 
 [logos.sap]
 name = "SAP"
-file = "sap.svg"
+file = "organizations/sap.svg"
 website = "https://www.sap.com/"
 source = "https://www.sap.com/dam/application/shared/logos/sap-logo-svg.svg"
 source_format = "svg"
@@ -5951,7 +5952,7 @@ notes = "未核实独立再分发授权。仅供识别，不表示获得商标�
 
 [logos.sarvam]
 name = "Sarvam AI"
-file = "sarvam.svg"
+file = "organizations/sarvam.svg"
 website = "https://www.sarvam.ai/"
 source = "https://www.sarvam.ai/favicon.svg"
 source_format = "svg"
@@ -5962,12 +5963,12 @@ license_url = "https://www.sarvam.ai/brand-guidelines"
 rights = "restricted"
 preferred_background = "light"
 notes = "权限不可转让，产品界面使用受限。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "sarvam-dark.svg" }
+variants = { dark = "organizations/sarvam-dark.svg" }
 variant_sources = { dark = "https://www.sarvam.ai/favicon.svg" }
 
 [logos.sensetime]
 name = "SenseTime"
-file = "sensetime.png"
+file = "organizations/sensetime.png"
 website = "https://www.sensetime.com/en/"
 source = "https://www.sensetime.com/assets/logo-frame10.png"
 source_format = "png"
@@ -5981,7 +5982,7 @@ notes = "商汤科技研发的 SenseNova 品牌仍按家族优先显示。未核
 
 [logos.sourceful]
 name = "Sourceful"
-file = "sourceful.svg"
+file = "organizations/sourceful.svg"
 website = "https://sourceful.com/"
 source = "https://sourceful.com/"
 source_format = "html"
@@ -5995,7 +5996,7 @@ notes = "官网页头 SVG 首个独立圆形路径，边界为 0 0 50 50，原�
 
 [logos.stabilityai]
 name = "Stability AI"
-file = "stabilityai.svg"
+file = "organizations/stabilityai.svg"
 website = "https://stability.ai/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/stability-color.svg"
 source_format = "svg"
@@ -6009,7 +6010,7 @@ notes = "商标须事先许可。仅供识别，不表示获得商标授权或�
 
 [logos.stanford]
 name = "Stanford University"
-file = "stanford.png"
+file = "organizations/stanford.png"
 website = "https://identity.stanford.edu/"
 source = "https://www-media.stanford.edu/assets/favicon/favicon-192x192.png"
 source_format = "png"
@@ -6023,7 +6024,7 @@ notes = "校方标志用于校方活动，第三方使用受限。仅供识别�
 
 [logos.subquadratic]
 name = "Subquadratic"
-file = "subquadratic.svg"
+file = "organizations/subquadratic.svg"
 website = "https://subq.ai/"
 source = "https://subq.ai/favicon.svg"
 source_format = "svg"
@@ -6037,7 +6038,7 @@ notes = "公开使用标志要求书面同意。仅供识别，不表示获得�
 
 [logos.tencent]
 name = "Tencent"
-file = "tencent.svg"
+file = "organizations/tencent.svg"
 website = "https://www.tencent.com/"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/tencent-color.svg"
 source_format = "svg"
@@ -6051,7 +6052,7 @@ notes = "限指定个人或编辑用途。仅供识别，不表示获得商标�
 
 [logos.tether-data]
 name = "Tether Data"
-file = "tether-data.svg"
+file = "organizations/tether-data.svg"
 website = "https://tether.io/data"
 source = "https://tether.io/wp-content/themes/tether-io-theme/assets/images/data/icon-data.svg"
 source_format = "svg"
@@ -6065,7 +6066,7 @@ notes = "官网 Data 部门页头独立图形，非 USDt 代币图案。品牌�
 
 [logos.thinkingmachines]
 name = "Thinking Machines Lab"
-file = "thinkingmachines.png"
+file = "organizations/thinkingmachines.png"
 website = "https://thinkingmachines.ai/"
 source = "https://thinkingmachines.ai/images/apple-touch-icon.png"
 source_format = "png"
@@ -6079,7 +6080,7 @@ notes = "出版宣传中使用品牌特征需书面同意。仅供识别，不�
 
 [logos.trendyol]
 name = "Trendyol"
-file = "trendyol.png"
+file = "organizations/trendyol.png"
 website = "https://www.trendyol.com/"
 source = "https://cdn-avatars.huggingface.co/v1/production/uploads/61f3e7560d42e7d665ceead4/xkpBpAVeNIXSLevPQ67mk.png"
 source_format = "webp"
@@ -6093,7 +6094,7 @@ notes = "官方 HF 组织标志，原始 WebP 转 PNG。未核实独立再分发
 
 [logos.twelvelabs]
 name = "TwelveLabs"
-file = "twelvelabs.svg"
+file = "organizations/twelvelabs.svg"
 website = "https://www.twelvelabs.io/"
 source = "https://www.twelvelabs.io/favicon.svg"
 source_format = "svg"
@@ -6104,12 +6105,12 @@ license_url = "https://www.twelvelabs.io/legal/tm-usage-guidelines"
 rights = "restricted"
 preferred_background = "light"
 notes = "机构及模型标志均要求书面同意。仅供识别，不表示获得商标授权或背书。收到权利人异议或限制条款更新即撤除。"
-variants = { dark = "twelvelabs-dark.svg" }
+variants = { dark = "organizations/twelvelabs-dark.svg" }
 variant_sources = { dark = "https://www.twelvelabs.io/favicon.svg" }
 
 [logos.vertexai]
 name = "Vertex AI"
-file = "vertexai.svg"
+file = "organizations/vertexai.svg"
 website = "https://cloud.google.com/vertex-ai"
 source = "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/vertexai-color.svg"
 source_format = "svg"
@@ -6123,7 +6124,7 @@ notes = "企业及产品图标须申请许可。仅供识别，不表示获得�
 
 [logos.xiaomi]
 name = "Xiaomi"
-file = "xiaomi.png"
+file = "organizations/xiaomi.png"
 website = "https://www.mi.com/"
 source = "https://i02.appmifile.com/i18n/scm/favicon.png"
 source_format = "png"

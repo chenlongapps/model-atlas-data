@@ -4,17 +4,23 @@
 
 ## 源数据与解析
 
-- `logos/`：本地安全静态 SVG 或 PNG；资源 ID 为小写英文及连字符，不为每个模型版本复制图片。
-- `logos.toml`：资源元数据、精确映射及来源。机构以模型路径的一级目录为键；模型品牌以 `<lab>/<family>` 为键，family 必须来自对应 TOML 中的真实值。无 family 或新 family 可以回退机构，不根据模型标题猜测。
+- `logos/logos.toml`：统一资源索引、元数据、精确映射及来源；所有 `file`、`variants` 和 `variant_sources` 之外的本地路径均相对于 `logos/`。
+- `logos/models/`：模型品牌、模型家族及独立模型标识。
+- `logos/organizations/`：模型研发机构、研究实验室、企业、开源研究组织、API 服务商、推理及托管平台。
+- `logos/benchmarks/`：Benchmark 评测项目、评测机构、评测平台及排行榜。
+- 资源主分类由物理目录唯一决定，`logos.toml` 不重复维护分类字段；构建写入 JSON 的 `category` 为 `model`、`organization` 或 `benchmark`。
+- 资源 ID 为小写英文及连字符，不为每个模型版本复制图片。主文件与所有变体必须位于同一分类目录，禁止直接放在 `logos/` 根目录或新增未定义目录。
+- 机构以模型路径的一级目录为键；模型品牌以 `<lab>/<family>` 为键，family 必须来自对应 TOML 中的真实值。无 family 或新 family 可以回退机构，不根据模型标题猜测。
 - 不改变任何模型/Benchmark 源数据。机构别名只有在确认实际身份时才可复用同一个资源 ID；同名品牌不是同一机构。
 - `[models]`（可选）使用完整模型稳定 ID 覆盖；之后依次尝试 `[families]`、`[labs]`，全缺返回 JSON null。没有独立标识的各版本只用机构标识。
+- 同一 Logo 可被多个机构、模型或评测映射引用，但只存储一份；引用不改变资源自身分类。评测主办方回退、模型机构回退或服务商复用都不用于推断分类。
 
 示例（仅说明结构）：
 
 ```toml
 [logos.example]
 name = "Example"
-file = "example.svg"
+file = "organizations/example.svg"
 website = "https://example.org/"
 source = "https://example.org/brand/example.svg"
 license = "MIT; trademark rights remain with owner"
@@ -24,7 +30,7 @@ notes = "已核实图标来源，仅用于描述性识别。"
 
 [logos.example-restricted]
 name = "Example Restricted"
-file = "example-restricted.svg"
+file = "models/example-restricted.svg"
 website = "https://example.org/"
 source = "https://example.org/brand/official.svg"
 license = "RESTRICTED: 官方条款禁止未经授权复制；仅作描述性识别"
@@ -33,16 +39,19 @@ license_url = "https://example.org/terms"
 notes = "依据服务条款商标条款；收到权利人异议或条款更新即撤除。"
 
 [logos.example.variants]
-dark = "example-dark.svg"
+dark = "organizations/example-dark.svg"
 
 [labs]
 example = "example"
 
 [families]
-"example/specific-family" = "example"
+"example/specific-family" = "example-restricted"
 
 [models]
 "example/specific-model" = "example"
+
+[benchmarks]
+"example-benchmark" = "example-restricted"
 ```
 
 `rights` 是权利状态的记录，不是授权结论：
@@ -60,16 +69,16 @@ example = "example"
 
 ## 服务商与评测
 
-`provider_catalog` 和 `organization_catalog` 记录确切 ID、名称、文档或官网，以及未收录原因。服务商以 Models.dev 的 ID 和 Android 历史 ID 为准，含点号的键必须加引号。评测机构使用本库稳定 ID，可包含独立榜单维护方。新映射必须先核查身份及图形，不按名称自动匹配。来源快照见[覆盖率](logo-coverage.md)。
+`provider_catalog` 和 `organization_catalog` 记录确切 ID、名称、文档或官网，以及未收录原因。服务商以 Models.dev 的 ID 和 Android 历史 ID 为准，含点号的键必须加引号。评测机构使用本库稳定 ID，可包含独立榜单维护方。新映射必须先核查身份及图形，不按名称自动匹配。来源快照见[覆盖率](logo-coverage.md)。映射只决定引用关系：评测机构资源仍按品牌主体放入 `benchmarks/`；企业、大学或 API 平台即使被用作主办方回退，也仍属于 `organizations/`。
 
 - `[providers]`、`[organizations]` 和 `[benchmarks]` 都把对象 ID 映射到资源 ID。
 - `[benchmark_hosts]` 把没有核实独立标识的评测 ID 映射到评测机构 ID。与直接映射互斥。构建将两种结果合并为 JSON 的 `benchmarks`，保留 `benchmark_hosts` 说明回退。归档 ID 来自 `archive/benchmarks`，只提供图标查询，不恢复成绩或定义。
 - `conversion` 可用 original、extracted、traced、ai-assisted、manual。original 允许清理编辑器信息、规范根尺寸或空白，来源可能是图标库。source_format 记录原始载体或转换输入格式，verified_at 是本次素材核查日期，旧记录未确定则不补日期。
-- [Explorer 预览](https://chenlongapps.github.io/model-atlas-data/#/logos) 支持按类型、格式、处理方式和 ID 检索。打开卡片查看来源、变体、权限与引用，勾选“隐藏对比底板”检查原图对比度。只看缺失时按对象列出，家族缺失仅表示无独立标识。
+- [Explorer 预览](https://chenlongapps.github.io/model-atlas-data/#/logos) 顶部按资源主分类筛选（模型 / 机构与供应商 / Benchmark），并支持按映射类型、格式、处理方式和 ID 检索；分类与搜索可同时生效，状态保存在 URL。打开卡片查看来源、变体、权限与引用，勾选“隐藏对比底板”检查原图对比度。只看缺失时按对象列出，家族缺失仅表示无独立标识。
 
 ## 发布和使用
 
-构建产生 `logos.json` 与 `logos/{id}.svg` / `logos/{id}.png`（及可用变体），与模型数据一起发布。路径均相对于发布根目录（GitHub Pages 通常有项目子路径）。例如：
+构建产生 `logos.json` 与 `logos/models/{id}.svg`、`logos/organizations/{id}.svg`、`logos/benchmarks/{id}.svg`（或 `.png`，含可用变体），与模型数据一起发布。源目录与发布目录一致；构建另外在 `logos/{id}.svg` 生成旧扁平路径兼容别名，内容与主资源相同，避免已有外链失效。兼容别名不是源资源，也不进入 `logos.json` 的默认路径。路径均相对于发布根目录（GitHub Pages 通常有项目子路径）。例如：
 
 ```js
 const base = new URL("https://chenlongapps.github.io/model-atlas-data/");
@@ -89,7 +98,7 @@ JSON 字段：
 | 字段 | 含义 |
 | --- | --- |
 | schema_version | 当前为 1 |
-| logos | 资源 ID → 元数据、路径、许可、`rights` 分级及可选变体 |
+| logos | 资源 ID → 元数据、主分类 `category`、路径、许可、`rights` 分级及可选变体 |
 | labs | 精确机构 ID → 资源 ID |
 | families | 精确 `<lab>/<family>` → 资源 ID |
 | overrides | 人工指定的完整模型 ID → 资源 ID |
@@ -99,7 +108,7 @@ JSON 字段：
 | catalog | 服务商、评测机构、评测的名称与链接，评测含 archived 标记 |
 | missing | 六类未覆盖的对象 ID 数组 |
 
-默认文件的 `file` 和 `variants.dark/light/monochrome` 仍是相对路径字符串。默认元数据 `sha256`（小写十六进制）、`size`（字节）、`format`（svg 或 png）位于资源对象，变体对应字段取自 `variant_info[theme]`。ID 是 logos 对象的键。Android 应容忍未知字段和旧版缺省值，按路径解析、校验并缓存，不能按 ID 拼接扩展名。例如：
+默认文件的 `file` 和 `variants.dark/light/monochrome` 仍是相对路径字符串；主分类 `category` 取 `model`、`organization` 或 `benchmark`，由源物理目录唯一决定。默认元数据 `sha256`（小写十六进制）、`size`（字节）、`format`（svg 或 png）位于资源对象，变体对应字段取自 `variant_info[theme]`。ID 是 logos 对象的键。Android 应容忍未知字段和旧版缺省值，按路径解析、校验并缓存，不能按 ID 拼接扩展名。例如：
 
 ```js
 const mark = index.logos[index.providers?.["openrouter"]]
@@ -119,7 +128,7 @@ Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退�
 
 ## 校验与版权
 
-运行 `python3 scripts/validate.py`、`python3 scripts/build.py` 后检查 dist。构建验证 TOML、文件、ID、映射、重复字节、未引用资产、安全 SVG、PNG 文件结构和输出目录；生成 manifest 时再检查索引和文件字节，不允许陈旧或额外资源混入发布。浮点图形/浏览器实际显示及商标、授权关系须人工核实。单独使用 `python3 scripts/build.py --json-only --output /path/to/new-release` 避免旧资源遗留。
+运行 `python3 scripts/validate.py`、`python3 scripts/build.py` 后检查 dist。构建验证 TOML、文件、ID、映射、重复字节、未引用资产、安全 SVG、PNG 文件结构和输出目录；并要求所有资源位于 `models/`、`organizations/`、`benchmarks/` 之一，拒绝根目录图片、未定义或嵌套分类目录、路径越界、主文件与变体跨目录、未引用或孤立文件。生成的 `logos.json` 路径必须与发布文件（含旧扁平兼容别名）一致。生成 manifest 时再检查索引和文件字节，不允许陈旧或额外资源混入发布。浮点图形/浏览器实际显示及商标、授权关系须人工核实。单独使用 `python3 scripts/build.py --json-only --output /path/to/new-release` 避免旧资源遗留。
 
 所有标志的商标权、版权及品牌规范归相应权利人。仅用于识别模型及发布机构，不暗示合作、认可或商标授权。第三方图标库的代码/资产许可不是商标许可，也不是矢量化官方商标的通用授权。
 

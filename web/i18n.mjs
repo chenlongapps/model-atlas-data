@@ -2,6 +2,7 @@
 export const messages = {
   en: {
     logoUnavailable: 'Verified logo unavailable · initials only',
+    logoAll: 'All', logoModels: 'Models', logoOrganizations: 'Organizations & providers', logoBenchmarks: 'Benchmarks', logoCategoryFilter: 'Filter logos by category',
     models: 'Models', benchmarks: 'Benchmarks', modelIntro: 'Explore model profiles and their original benchmark results.', benchmarkIntro: 'Explore evaluation definitions, methodology and reported model results.',
     searchModels: 'Search name, model ID or lab', searchBenchmarks: 'Search name, ID, category or organization', allLabs: 'All organizations', allWeights: 'All weights', allCategories: 'All categories',
     open: 'Open', closed: 'Closed', unknown: 'Unknown', newest: 'Release: newest first', oldest: 'Release: oldest first', clear: 'Clear', empty: 'No results found.', previous: 'Previous', next: 'Next',
@@ -46,6 +47,7 @@ export const messages = {
   },
   'zh-CN': {
     logoUnavailable: '暂无已核实 Logo · 机构缩写占位',
+    logoAll: '全部', logoModels: '模型', logoOrganizations: '机构与供应商', logoBenchmarks: 'Benchmark', logoCategoryFilter: '按分类筛选 Logo',
     models: '模型', benchmarks: '评测', modelIntro: '浏览模型档案及其原始评测成绩。', benchmarkIntro: '浏览评测定义、方法及已公布的模型成绩。',
     searchModels: '搜索名称、模型 ID 或机构', searchBenchmarks: '搜索名称、ID、类别或机构', allLabs: '所有机构', allWeights: '所有权重状态', allCategories: '所有类别',
     open: '开放', closed: '未开放', unknown: '未知', newest: '发布日期：从新到旧', oldest: '发布日期：从旧到新', clear: '清除', empty: '未找到结果。', previous: '上一页', next: '下一页',

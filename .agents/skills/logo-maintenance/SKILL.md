@@ -7,11 +7,11 @@ description: Review and maintain ModelAtlas lab and model-brand logos when model
 
 先读仓库 AGENTS.md、docs/logos.md、docs/logo-coverage.md。仅处理模型研发机构和模型品牌；不把 API 服务商、母公司或模型基座当作开发机构，也不修改模型资料、分数及版本。
 
-1. 用 Python tomllib 读取所有 `models/<lab>/<model-id>.toml`，按真实路径和存在的 `family` 字段列出机构、家族、模型。与 `logos.toml` 和核验清单比较，优先补新增及缺失品牌；不能由名称模糊猜测。
-2. 逐机构及品牌查官网、品牌指南、媒体包、官方仓库，确认当前标识和身份。可参考 Lobe Icons、Models.dev 和 Simple Icons，但核对实际素材来源、许可、官方视觉与商标指南；保留原许可及版权声明。收录门槛只看素材真实可追溯、身份与映射准确，授权状况只记录不拦截：开源许可或官方条款明确允许识别性使用的标 `rights = "clear"`；真实但授权未明确的用 `license = "UNCONFIRMED: ..."`、`rights = "unconfirmed"`；条款明确禁止使用或再分发、或须审批而未获批准的用 `license = "RESTRICTED: ..."`、`rights = "restricted"`，并在 notes 记录条款依据与撤除条件。`license_url` 指向实际查阅的官方来源/条款。不得声称已获得授权，不因放宽而伪造、重绘或改色；如权利人明确异议或更新禁止条款，撤除相关资源与映射。
+1. 用 Python tomllib 读取所有 `models/<lab>/<model-id>.toml`，按真实路径和存在的 `family` 字段列出机构、家族、模型。与 `logos/logos.toml` 和核验清单比较，优先补新增及缺失品牌；不能由名称模糊猜测。
+2. 逐机构及品牌查官网、品牌指南、媒体包、官方仓库，确认当前标识和身份。按实际品牌主体选择唯一分类目录：模型品牌/家族/独立模型 → `logos/models/`；研发机构、研究实验室、企业、开源组织、API 服务商、推理及托管平台 → `logos/organizations/`；Benchmark 项目、评测机构、评测平台及排行榜 → `logos/benchmarks/`。同一标识只存一份，跨类型引用复用映射；评测回退不改变资源分类，主文件与变体必须同目录。可参考 Lobe Icons、Models.dev 和 Simple Icons，但核对实际素材来源、许可、官方视觉与商标指南；保留原许可及版权声明。收录门槛只看素材真实可追溯、身份与映射准确，授权状况只记录不拦截：开源许可或官方条款明确允许识别性使用的标 `rights = "clear"`；真实但授权未明确的用 `license = "UNCONFIRMED: ..."`、`rights = "unconfirmed"`；条款明确禁止使用或再分发、或须审批而未获批准的用 `license = "RESTRICTED: ..."`、`rights = "restricted"`，并在 notes 记录条款依据与撤除条件。`license_url` 指向实际查阅的官方来源/条款。不得声称已获得授权，不因放宽而伪造、重绘或改色；如权利人明确异议或更新禁止条款，撤除相关资源与映射。
 3. 优先独立、原色、透明的 SVG；不重绘、不改色。必要时选官方高清透明 PNG，不放大冒充高清，不包装位图为 SVG。仅使用被动自包含的安全 SVG，拒绝脚本、外部引用和不安全 CSS。保留官方变体及各自来源；无独立 logo 时按已核实的机构映射回退，不重复写同一图。
-4. 每完成一批，记录官网、资产出处、许可、精确映射和未覆盖原因到 `docs/logo-coverage.md`。检查确实新增/变更的家族，不自动覆盖已核实素材；同内容复用 ID。新增或调整 `logos.toml`，只在需要时修改 `logos/`。未确认的映射省略。
-5. 运行 `python3 scripts/validate.py`、`python3 scripts/build.py`、`python3 scripts/validate.py --check-results`、现有 Python 和 Web 测试。实际用浏览器渲染新资产，逐一检查 24/32/48px 浅/深背景、比例、清晰度、透明可见性、品牌匹配；单色图应使用可读底色，不自行改官方色。临时预览不提交。
+4. 每完成一批，记录官网、资产出处、许可、精确映射和未覆盖原因到 `docs/logo-coverage.md`。检查确实新增/变更的家族，不自动覆盖已核实素材；同内容复用 ID。新增或调整 `logos/logos.toml`，并只把资源放入对应分类目录。未确认的映射省略。
+5. 运行 `python3 scripts/validate.py`、`python3 scripts/build.py`、`python3 scripts/validate.py --check-results`、现有 Python 和 Web 测试。确认构建后的 `logos.json` 每个资源都有 `category`，源文件与发布路径一致，旧扁平路径兼容别名可用。实际用浏览器渲染新资产，逐一检查 24/32/48px 浅/深背景、比例、清晰度、透明可见性、品牌匹配；单色图应使用可读底色，不自行改官方色。临时预览不提交。
 6. 再核对默认分支最新状态，保证无关模型、Benchmark 和已有映射未改；按用户要求提交 PR，不擅自合并或公开额外素材。不运行来自素材库的代码，不创建自动爬虫；联网识别由 Agent 完成。
 
 构建不访问网络，不能替代品牌授权和图形真实性核验。缺失为正常状态，客户端自行使用占位图。

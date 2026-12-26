@@ -3,7 +3,7 @@ from datetime import date
 import hashlib
 import json
 import math
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
 import struct
 import tomllib
@@ -13,6 +13,9 @@ import zlib
 
 ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 RIGHTS = {"clear", "unconfirmed", "restricted"}
+CATEGORY_DIRECTORIES = {"model": "models", "organization": "organizations", "benchmark": "benchmarks"}
+CATEGORY_BY_DIRECTORY = {directory: category for category, directory in CATEGORY_DIRECTORIES.items()}
+LOGO_SPEC = Path("logos/logos.toml")
 SVG_NS = "http://www.w3.org/2000/svg"
 XLINK_NS = "http://www.w3.org/1999/xlink"
 MAX_BYTES = 4 * 1024 * 1024
@@ -156,21 +159,51 @@ def benchmark_catalog(root):
     return result
 
 
+def logo_relative_path(file, identifier, variant="default"):
+    """Assets live in exactly one category directory; variants share their parent."""
+    stem = identifier if variant == "default" else f"{identifier}-{variant}"
+    require(isinstance(file, str) and file == PurePosixPath(file).as_posix()
+            and "\\" not in file and not PurePosixPath(file).is_absolute(),
+            f"{identifier}: invalid asset path")
+    parts = PurePosixPath(file).parts
+    require(".." not in parts and "." not in parts, f"{identifier}: invalid asset path")
+    require(len(parts) == 2 and parts[0] in CATEGORY_BY_DIRECTORY,
+            f"{identifier}: logo assets must be stored in {', '.join(CATEGORY_DIRECTORIES.values())}")
+    require(parts[1] in {f"{stem}.svg", f"{stem}.png"},
+            f"{identifier}: invalid filename {file!r}")
+    return parts
+
+
+def publication_files(files):
+    """Publish canonical category paths and flat aliases for existing public URLs."""
+    published = dict(files)
+    for name, content in files.items():
+        prefix, separator, relative = name.partition("logos/")
+        if not separator or relative.count("/") != 1:
+            continue
+        alias = f"logos/{relative.split('/', 1)[1]}"
+        require(published.get(alias, content) == content, f"{alias}: conflicting legacy alias")
+        published.setdefault(alias, content)
+    return published
+
+
 def load(root, models):
     """Return (index, relative file bytes); optional only for legacy/test source trees."""
-    spec, directory = root / "logos.toml", root / "logos"
-    require(not spec.is_symlink() and not directory.is_symlink(), "logos: symlinks prohibited")
+    directory = root / "logos"
+    spec = directory / "logos.toml"
+    require(not directory.is_symlink() and not spec.is_symlink(), "logos: symlinks prohibited")
     if not spec.exists():
-        require(not directory.exists(), "logos/: missing logos.toml")
+        require(not directory.exists() or not any(path.is_file() for path in directory.rglob("*")),
+                "logos/: missing logos.toml")
         return None, {}
-    require(spec.is_file() and directory.is_dir(), "logos: expected TOML and asset directory")
+    require(spec.is_file(), "logos: expected logos/logos.toml")
     with spec.open("rb") as stream:
         data = tomllib.load(stream)
     sections = ("logos", "labs", "families", "models", "providers", "organizations",
                 "benchmarks", "provider_catalog", "organization_catalog", "benchmark_hosts")
-    require(not data.keys() - set(sections), "logos.toml: unknown section")
+    require(not data.keys() - set(sections), "logos/logos.toml: unknown section")
     tables = [data.get(key, {}) for key in sections]
-    require(all(isinstance(value, dict) for value in tables), "logos.toml: expected tables")
+    require(all(isinstance(value, dict) for value in tables), "logos/logos.toml: expected tables")
     (logos, labs, families, overrides, providers, organizations, benchmarks,
      provider_catalog, organization_catalog, hosts) = tables
     for catalog in (provider_catalog, organization_catalog):
@@ -224,10 +257,13 @@ def load(root, models):
         require(isinstance(variant_sources, dict) and variant_sources.keys() <= variants.keys()
                 and all(https(v) for v in variant_sources.values()), f"{identifier}: invalid variant sources")
         details = {}
+        category = None
         for variant, file in [("default", asset["file"]), *variants.items()]:
-            stem = identifier if variant == "default" else f"{identifier}-{variant}"
-            require(isinstance(file, str) and file in {f"{stem}.svg", f"{stem}.png"},
-                    f"{identifier}: invalid filename {file!r}")
+            parts = logo_relative_path(file, identifier, variant)
+            variant_category = CATEGORY_BY_DIRECTORY[parts[0]]
+            require(category in (None, variant_category),
+                    f"{identifier}: variants must stay in the same category directory")
+            category = variant_category
             path = directory / file
             require(path.is_file() and not path.is_symlink(), f"{identifier}: missing/symlink file {file}")
             content = path.read_bytes()
@@ -243,12 +279,29 @@ def load(root, models):
             require(relative not in files, f"{file}: duplicate filename")
             files[relative] = content
             details[variant] = {"sha256": digest, "size": len(content), "format": path.suffix[1:]}
-        index[identifier] = {**asset, "file": f"logos/{asset['file']}", **details.pop("default")}
+        index[identifier] = {**asset, "category": category,
+                             "file": f"logos/{asset['file']}", **details.pop("default")}
         if variants:
             index[identifier]["variant_info"] = details
             index[identifier]["variants"] = {k: f"logos/{v}" for k, v in variants.items()}
-    actual = {f"logos/{path.name}" for path in directory.iterdir()}
-    require(actual == files.keys(), f"logos: unreferenced or invalid assets {sorted(actual - files.keys())}")
+    actual = set()
+    for path in directory.rglob("*"):
+        require(not path.is_symlink(), f"{path}: symlinks prohibited")
+        if path.is_dir():
+            relative = path.relative_to(directory).as_posix()
+            require("/" not in relative, f"logos/{relative}: nested asset directories are not allowed")
+            require(relative in CATEGORY_BY_DIRECTORY, f"logos/{relative}: undefined category directory {relative}")
+        elif path.is_file() and path != spec:
+            actual.add(path.relative_to(directory).as_posix())
+    expected = {name[len("logos/"):] for name in files}
+    for relative in sorted(actual - expected):
+        top = relative.split("/", 1)[0]
+        if "/" not in relative:
+            raise ValueError(f"logos/{relative}: logo assets must not be stored directly in logos/; "
+                             f"use {', '.join(CATEGORY_DIRECTORIES.values())}/")
+        require(top in CATEGORY_BY_DIRECTORY, f"logos/{relative}: undefined category directory {top}")
+        require(relative.count("/") == 1, f"logos/{relative}: nested asset directories are not allowed")
+    require(actual == expected, f"logos: unreferenced or invalid assets {sorted(actual - expected)}")
     valid_labs = {key.split("/", 1)[0] for key in models}
     valid_families = {f"{key.split('/', 1)[0]}/{model['family']}" for key, model in models.items()
                       if isinstance(model.get("family"), str) and model["family"]}
@@ -292,7 +345,7 @@ def load(root, models):
 
 def output_files(root, output):
     """Manifest validation: published assets must exactly match built index and source bytes."""
-    spec = root / "logos.toml"
+    spec = root / "logos" / "logos.toml"
     model_path = output / "models.json"
     if not spec.exists():
         require(not (output / "logos.json").exists() and not (output / "logos").exists() and not (output / "third-party-notices.txt").exists(),
@@ -302,9 +355,15 @@ def output_files(root, output):
     index, files = load(root, models)
     files["logos.json"] = (json.dumps(index, ensure_ascii=False, allow_nan=False,
                                     sort_keys=True, indent=2) + "\n").encode("utf-8")
+    files = publication_files(files)
     directory = output / "logos"
     require(not directory.is_symlink() and directory.is_dir(), "missing/unsafe logo output directory")
-    require({f"logos/{p.name}" for p in directory.iterdir()} == {name for name in files if name.startswith("logos/")},
+    actual = set()
+    for path in directory.rglob("*"):
+        require(not path.is_symlink(), f"{path}: unsafe symlink in logo output")
+        if path.is_file():
+            actual.add(path.relative_to(output).as_posix())
+    require(actual == {name for name in files if name.startswith("logos/")},
             "logo output file set mismatch")
     for name, content in files.items():
         target = output / name
