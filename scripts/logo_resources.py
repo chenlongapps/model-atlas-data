@@ -210,13 +210,13 @@ def load(root, models):
     for key, model in models.items():
         lab = key.split("/", 1)[0]
         resolved[key] = overrides.get(key, families.get(f"{lab}/{model.get('family', '')}", labs.get(lab)))
-    notice = root / "LICENSE.logos"
+    notice = root / "docs/third-party-notices.txt"
     if logos or notice.exists() or notice.is_symlink():
         require(not notice.is_symlink() and notice.is_file(), "unsafe logo license notice")
         content = notice.read_bytes()
         require(0 < len(content) <= MAX_BYTES, "invalid logo license notice")
         content.decode("utf-8")
-        files["LICENSE.logos"] = content
+        files["third-party-notices.txt"] = content
     return {"schema_version": 1, "logos": index, "labs": labs, "families": families,
             "overrides": overrides, "models": resolved}, files
 
@@ -226,7 +226,7 @@ def output_files(root, output):
     spec = root / "logos.toml"
     model_path = output / "models.json"
     if not spec.exists():
-        require(not (output / "logos.json").exists() and not (output / "logos").exists() and not (output / "LICENSE.logos").exists(),
+        require(not (output / "logos.json").exists() and not (output / "logos").exists() and not (output / "third-party-notices.txt").exists(),
                 "unexpected logo output without source")
         return {}
     models = json.loads(model_path.read_text(encoding="utf-8"))

@@ -55,7 +55,7 @@ dist/
   benchmark-results.json   # { "benchmarks": { ... }, "uncategorized": { ... } }
   logos.json               # 静态图标索引与最终模型映射
   logos/                   # 本地 SVG / PNG
-  LICENSE.logos            # 素材版权与许可说明
+  third-party-notices.txt            # 素材版权与许可说明
   i18n/
     zh-CN.json       # 保留原本地化表结构
 ```
