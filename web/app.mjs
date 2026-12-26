@@ -1,3 +1,4 @@
+import { showLogos } from './logos.mjs';
 import { modelLab, routeFor, parseRoute, filterModels, filterBenchmarks, sortEntries, sortBenchmarkResults, description, loadData } from './data.mjs';
 import { messages, resolveLanguage, descriptionLocale } from './i18n.mjs';
 import { createModelLogo } from './logo.mjs';
@@ -224,6 +225,7 @@ function render(scroll = true) {
     if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
   if (route.kind === 'notfound') notFound();
+  else if (route.kind === 'logos') showLogos(main, data.logos, language, el, T);
   else if (route.id === undefined) listing(route.kind);
   else if (route.kind === 'models') modelDetail(route.id);
   else benchmarkDetail(route.id);

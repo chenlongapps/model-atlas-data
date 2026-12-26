@@ -1382,3 +1382,16 @@ test('custom selects support keyboard, selection, dismissal and a single open li
     globalThis.window = previousWindow;
   }
 });
+
+test('logo gallery keeps entity types distinct and excludes null resolutions', async () => {
+  const { logoGroups } = await import('../web/logos.mjs');
+  assert.deepEqual(parseRoute(routeFor('logos')), { kind: 'logos' });
+  assert.deepEqual(parseRoute('#/logos/unknown'), { kind: 'notfound' });
+  const { groups, links } = logoGroups({
+    logos: { mark: {} }, missing: { models: ['b/x'], providers: [], labs: [] },
+    models: { 'a/x': 'mark', 'b/x': null }, labs: { a: 'mark' }, providers: { a: 'mark' }
+  });
+  assert.equal(groups[0].total, 2);
+  assert.equal(groups[0].covered, 1);
+  assert.deepEqual(links.get('mark').map(item => item.kind), ['models', 'providers', 'labs']);
+});
