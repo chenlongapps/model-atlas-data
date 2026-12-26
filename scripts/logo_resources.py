@@ -1,4 +1,5 @@
 """Deterministic, offline logo validation and publication. No fetching or fuzzy matching."""
+from datetime import date
 import hashlib
 import json
 import math
@@ -100,6 +101,7 @@ def validate_svg(data):
                             f"SVG: prohibited CSS property {prop}")
                 require(not re.search(r"image-set\s*\(|expression\s*\(", value, re.I),
                         "SVG: prohibited CSS function")
+            require("/*" not in value, "SVG: CSS comments prohibited")
             require(not re.search(r"[\\@]|(?:https?|data|javascript|file):|//", value, re.I),
                     "SVG: external/encoded reference prohibited")
             for match in URL_PATTERN.finditer(value):
@@ -139,6 +141,21 @@ def validate_png(data):
     raise ValueError("PNG: missing IEND")
 
 
+def benchmark_catalog(root):
+    """Keep archived IDs addressable without publishing archived scores or definitions."""
+    result = {}
+    for folder in ("benchmarks", "archive/benchmarks"):
+        require(not (root / folder).is_symlink(), f"{folder}: unsafe catalog")
+        for path in sorted((root / folder).glob("*.toml")):
+            require(not path.is_symlink(), f"{path}: unsafe definition")
+            definition = tomllib.loads(path.read_text(encoding="utf-8"))
+            key = definition.get("id")
+            require(nonempty(key) and nonempty(definition.get("name")) and key not in result, f"{path}: invalid or duplicate benchmark ID")
+            result[key] = {"name": definition["name"], "archived": folder != "benchmarks",
+                           "organization": definition.get("organization"), "website": definition.get("url")}
+    return result
+
+
 def load(root, models):
     """Return (index, relative file bytes); optional only for legacy/test source trees."""
     spec, directory = root / "logos.toml", root / "logos"
@@ -149,20 +166,43 @@ def load(root, models):
     require(spec.is_file() and directory.is_dir(), "logos: expected TOML and asset directory")
     with spec.open("rb") as stream:
         data = tomllib.load(stream)
-    require(not data.keys() - {"logos", "labs", "families", "models"},
-            "logos.toml: unknown section")
-    tables = {key: data.get(key, {}) for key in ("logos", "labs", "families", "models")}
-    require(all(isinstance(value, dict) for value in tables.values()), "logos.toml: expected tables")
-    logos, labs, families, overrides = (tables[k] for k in ("logos", "labs", "families", "models"))
+    sections = ("logos", "labs", "families", "models", "providers", "organizations",
+                "benchmarks", "provider_catalog", "organization_catalog", "benchmark_hosts")
+    require(not data.keys() - set(sections), "logos.toml: unknown section")
+    tables = [data.get(key, {}) for key in sections]
+    require(all(isinstance(value, dict) for value in tables), "logos.toml: expected tables")
+    (logos, labs, families, overrides, providers, organizations, benchmarks,
+     provider_catalog, organization_catalog, hosts) = tables
+    for catalog in (provider_catalog, organization_catalog):
+        for key, entry in catalog.items():
+            require(re.fullmatch(r"[a-z0-9]+(?:[-.][a-z0-9]+)*", key)
+                    and isinstance(entry, dict) and nonempty(entry.get("name"))
+                    and https(entry.get("website")) and not entry.keys() - {"name", "website", "reason"}
+                    and ("reason" not in entry or nonempty(entry["reason"])), f"invalid logo identity: {key}")
+    definitions = benchmark_catalog(root)
+    for key, host in hosts.items():
+        require(key in definitions and isinstance(host, str) and host in organization_catalog
+                and key not in benchmarks, f"invalid or ambiguous benchmark fallback: {key}")
     files, hashes = {}, {}
     index = {}
     for identifier, asset in sorted(logos.items()):
         require(ID.fullmatch(identifier) is not None and isinstance(asset, dict), f"invalid logo ID: {identifier}")
         required = {"name", "file", "website", "source", "license", "license_url"}
-        require(required <= asset.keys() and not asset.keys() - (required | {"notes", "variants", "variant_sources", "preferred_background", "rights"}),
+        optional = {"notes", "variants", "variant_sources", "preferred_background", "rights",
+                    "conversion", "source_format", "verified_at"}
+        require(required <= asset.keys() <= (required | optional),
                 f"{identifier}: missing/unknown metadata")
         require(all(nonempty(asset[k]) for k in required), f"{identifier}: invalid metadata")
         require(all(https(asset[k]) for k in ("website", "source", "license_url")), f"{identifier}: invalid HTTPS URL")
+        require(asset.get("conversion", "original") in
+                ("original", "extracted", "traced", "ai-assisted", "manual"), f"{identifier}: invalid conversion")
+        if "source_format" in asset:
+            require(asset["source_format"] in ("svg", "png", "ico", "jpeg", "html", "webp", "pdf", "eps", "ai"),
+                    f"{identifier}: invalid source format")
+        if "verified_at" in asset:
+            verified = asset["verified_at"]
+            require(isinstance(verified, str) and date.fromisoformat(verified).isoformat() == verified,
+                    f"{identifier}: invalid verification date")
         if "notes" in asset:
             require(nonempty(asset["notes"]), f"{identifier}: invalid notes")
         # Rights grading is a record, not a permission: RESTRICTED assets are kept for
@@ -183,6 +223,7 @@ def load(root, models):
         variant_sources = asset.get("variant_sources", {})
         require(isinstance(variant_sources, dict) and variant_sources.keys() <= variants.keys()
                 and all(https(v) for v in variant_sources.values()), f"{identifier}: invalid variant sources")
+        details = {}
         for variant, file in [("default", asset["file"]), *variants.items()]:
             stem = identifier if variant == "default" else f"{identifier}-{variant}"
             require(isinstance(file, str) and file in {f"{stem}.svg", f"{stem}.png"},
@@ -201,8 +242,10 @@ def load(root, models):
             relative = f"logos/{file}"
             require(relative not in files, f"{file}: duplicate filename")
             files[relative] = content
-        index[identifier] = {**asset, "file": f"logos/{asset['file']}"}
+            details[variant] = {"sha256": digest, "size": len(content), "format": path.suffix[1:]}
+        index[identifier] = {**asset, "file": f"logos/{asset['file']}", **details.pop("default")}
         if variants:
+            index[identifier]["variant_info"] = details
             index[identifier]["variants"] = {k: f"logos/{v}" for k, v in variants.items()}
     actual = {f"logos/{path.name}" for path in directory.iterdir()}
     require(actual == files.keys(), f"logos: unreferenced or invalid assets {sorted(actual - files.keys())}")
@@ -211,7 +254,9 @@ def load(root, models):
                       if isinstance(model.get("family"), str) and model["family"]}
     used = set()
     for mapping, valid, label in [(labs, valid_labs, "labs"), (families, valid_families, "families"),
-                                  (overrides, models.keys(), "models")]:
+                                  (overrides, models.keys(), "models"), (providers, provider_catalog, "providers"),
+                                  (organizations, organization_catalog, "organizations"),
+                                  (benchmarks, definitions, "benchmarks")]:
         for key, identifier in mapping.items():
             require(key in valid, f"{label}: unknown identity {key}")
             require(isinstance(identifier, str) and identifier in logos, f"{label}.{key}: unknown logo")
@@ -228,8 +273,21 @@ def load(root, models):
         require(0 < len(content) <= MAX_BYTES, "invalid logo license notice")
         content.decode("utf-8")
         files["third-party-notices.txt"] = content
-    return {"schema_version": 1, "logos": index, "labs": labs, "families": families,
-            "overrides": overrides, "models": resolved}, files
+    display = dict(benchmarks)
+    for key, host in hosts.items():
+        require(host in organizations, f"{key}: missing host logo")
+        display[key] = organizations[host]
+    catalog = {"providers": provider_catalog, "organizations": organization_catalog, "benchmarks": definitions}
+    mappings = {"labs": labs, "families": families, "models": resolved, "providers": providers,
+                "organizations": organizations, "benchmarks": display}
+    identities = {"labs": valid_labs, "families": valid_families, "models": models.keys(),
+                  "providers": provider_catalog.keys(), "organizations": organization_catalog.keys(),
+                  "benchmarks": definitions.keys()}
+    missing = {kind: sorted(key for key in keys if not mappings[kind].get(key))
+               for kind, keys in identities.items()}
+    return {"schema_version": 1, "logos": index, **mappings, "catalog": catalog,
+            "missing": missing, "benchmark_hosts": hosts,
+            "overrides": overrides}, files
 
 
 def output_files(root, output):

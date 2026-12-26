@@ -76,6 +76,45 @@ class LogoTests(unittest.TestCase):
         self.assertEqual((self.out / "logos/lab.svg").read_bytes(), SVG)
         self.assertNotIn("logo", json.loads((self.out / "models.json").read_text())["lab/normal"])
 
+    def test_logo_catalog_and_file_integrity(self):
+        self.write(self.root / "archive/benchmarks/legacy.toml", 'id = "legacy"\nname = "Old test"')
+        self.write(self.root / "logos.toml", SPEC + """
+[provider_catalog]
+"provider.ai" = { name = "Provider", website = "https://example.org/" }
+[providers]
+"provider.ai" = "lab"
+[organization_catalog]
+host = { name = "Host", website = "https://example.org/" }
+[organizations]
+host = "brand"
+[benchmark_hosts]
+legacy = "host"
+""")
+        self.build()
+        index = json.loads((self.out / "logos.json").read_text())
+        self.assertEqual(index["schema_version"], 1)
+        self.assertEqual(index["providers"], {"provider.ai": "lab"})
+        self.assertEqual(index["benchmarks"], {"legacy": "brand"})
+        self.assertTrue(index["catalog"]["benchmarks"]["legacy"]["archived"])
+        self.assertEqual(index["missing"]["models"], ["other/missing"])
+        self.assertEqual(index["missing"]["families"], ["lab/brand-family-v2"])
+        asset = index["logos"]["brand"]
+        for path, info in [(asset["file"], asset), (asset["variants"]["dark"], asset["variant_info"]["dark"])]:
+            content = (self.out / path).read_bytes()
+            self.assertEqual(info["size"], len(content))
+            self.assertEqual(info["sha256"], hashlib.sha256(content).hexdigest())
+            self.assertEqual(info["format"], "svg")
+
+    def test_invalid_new_metadata_and_identity(self):
+        for section in ("providers", "organizations", "benchmarks", "benchmark_hosts"):
+            with self.subTest(section=section), self.assertRaises(ValueError):
+                self.write(self.root / "logos.toml", SPEC + f'\n[{section}]\nunknown = "brand"')
+                self.build()
+        for key in ("verified_at", "conversion", "source_format"):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                self.write(self.root / "logos.toml", SPEC.replace("[logos.lab]", f'[logos.lab]\n{key} = "invalid"'))
+                self.build()
+
     def test_invalid_mapping_and_missing_assets(self):
         spec = self.root / "logos.toml"
         spec.write_text(SPEC.replace('"lab/brand-family"', '"lab/nonexistent"'))
