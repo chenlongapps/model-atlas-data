@@ -4,8 +4,8 @@
 
 | 文档 | 用途 |
 | --- | --- |
-| [机构与模型品牌 Logo](logos.md) | 静态资源、映射、许可与维护 |
-| [Logo 核验清单](logo-coverage.md) | 按机构记录证据、覆盖及待补原因 |
+| [统一 Logo 索引](logos.md) | 静态资源、映射、许可与维护 |
+| [Logo 核验清单](logo-coverage.md) | 六类覆盖率、缺口与逐机构证据 |
 | [数据规范](data-format.md) | 模型、参数量、成绩、成本、定义、汇总与本地化 |
 | [开发与校验](development.md) | 环境、测试、TOML / JSON 构建及检查边界 |
 | [网页与发布](publishing.md) | 本地预览、图表解读、Pages 部署及 manifest |

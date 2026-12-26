@@ -1,4 +1,4 @@
-# 机构与模型品牌 Logo
+# ModelAtlas 统一 Logo 索引
 
 [文档导航](README.md) · [逐机构核验清单](logo-coverage.md)
 
@@ -58,6 +58,15 @@ example = "example"
 
 如无变体则省略 variants。变体文件采用 `<id>-dark.svg`、`<id>-light.png` 或 `<id>-monochrome.svg` 等，元数据 notes 记录具体变体的实际下载地址和适用条件；variant_sources 可为每个变体提供精确来源 URL。`preferred_background` 是默认素材实际小尺寸渲染观察的对比度提示（light/dark），不是强制改色；客户端选择官方深浅变体优先，否则使用此提示的中性底色。logo 不可用时客户端无需读取其他第三方图标服务。
 
+## 服务商与评测
+
+`provider_catalog` 和 `organization_catalog` 记录确切 ID、名称、文档或官网，以及未收录原因。服务商以 Models.dev 的 ID 和 Android 历史 ID 为准，含点号的键必须加引号。评测机构使用本库稳定 ID，可包含独立榜单维护方。新映射必须先核查身份及图形，不按名称自动匹配。来源快照见[覆盖率](logo-coverage.md)。
+
+- `[providers]`、`[organizations]` 和 `[benchmarks]` 都把对象 ID 映射到资源 ID。
+- `[benchmark_hosts]` 把没有核实独立标识的评测 ID 映射到评测机构 ID。与直接映射互斥。构建将两种结果合并为 JSON 的 `benchmarks`，保留 `benchmark_hosts` 说明回退。归档 ID 来自 `archive/benchmarks`，只提供图标查询，不恢复成绩或定义。
+- `conversion` 可用 original、extracted、traced、ai-assisted、manual。original 允许清理编辑器信息、规范根尺寸或空白，来源可能是图标库。source_format 记录原始载体或转换输入格式，verified_at 是本次素材核查日期，旧记录未确定则不补日期。
+- [Explorer 预览](https://chenlongapps.github.io/model-atlas-data/#/logos) 支持按类型、格式、处理方式和 ID 检索。打开卡片查看来源、变体、权限与引用，勾选“隐藏对比底板”检查原图对比度。只看缺失时按对象列出，家族缺失仅表示无独立标识。
+
 ## 发布和使用
 
 构建产生 `logos.json` 与 `logos/{id}.svg` / `logos/{id}.png`（及可用变体），与模型数据一起发布。路径均相对于发布根目录（GitHub Pages 通常有项目子路径）。例如：
@@ -85,6 +94,24 @@ JSON 字段：
 | families | 精确 `<lab>/<family>` → 资源 ID |
 | overrides | 人工指定的完整模型 ID → 资源 ID |
 | models | 所有模型稳定 ID → 最终资源 ID 或 null |
+| providers / organizations / benchmarks | 精确对象 ID → 资源 ID，未收录的键省略 |
+| benchmark_hosts | 通过主办方回退的评测 ID → 机构 ID |
+| catalog | 服务商、评测机构、评测的名称与链接，评测含 archived 标记 |
+| missing | 六类未覆盖的对象 ID 数组 |
+
+默认文件的 `file` 和 `variants.dark/light/monochrome` 仍是相对路径字符串。默认元数据 `sha256`（小写十六进制）、`size`（字节）、`format`（svg 或 png）位于资源对象，变体对应字段取自 `variant_info[theme]`。ID 是 logos 对象的键。Android 应容忍未知字段和旧版缺省值，按路径解析、校验并缓存，不能按 ID 拼接扩展名。例如：
+
+```js
+const mark = index.logos[index.providers?.["openrouter"]]
+if (mark) {
+  const path = mark.variants?.dark ?? mark.file
+  const info = mark.variants?.dark ? mark.variant_info.dark : mark
+  const url = new URL(path, "https://chenlongapps.github.io/model-atlas-data/")
+  console.log(url.href, info.format, info.sha256, info.size)
+}
+```
+
+单色图在深色界面可能不可见。优先使用对应主题变体，否则使用 preferred_background 的底板，缺省为浅色。保持比例，不做自动着色。SVG 应通过支持 viewBox、蒙版、裁剪、渐变及 currentColor 的解码器加载。图标库许可和品牌使用许可分别核查。
 
 Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退至带提示的中性机构缩写占位（非真实品牌图标）；图表不再请求第三方 Logo 服务。Android 可直接解析 models 和 logos；选择 dark/light 变体后按相对路径加载。只有存在可核验的官方变体才提供，单色标识若与背景对比不足，使用原色和适当中性底色或文字占位。
 
@@ -96,8 +123,6 @@ Web Explorer 现使用同一索引与本地路径，缺失或加载失败回退�
 
 所有标志的商标权、版权及品牌规范归相应权利人。仅用于识别模型及发布机构，不暗示合作、认可或商标授权。第三方图标库的代码/资产许可不是商标许可，也不是矢量化官方商标的通用授权。
 
-收录门槛只看**素材是否真实可追溯**与**身份是否准确**：官方页面、官方媒体包或官方仓库的原始素材，身份、品牌版本与映射经核验即可收录，授权状况只记录、不拦截。素材真实但授权未明确的，`license` 写 `UNCONFIRMED:`，`license_url` 指向实际查阅的官方来源或条款；条款明确禁止或须批准而未获批准的，`license` 写 `RESTRICTED:` 并标注 `rights = "restricted"`，同时在 `notes` 记录条款依据。两者都不得表述为已获许可。
+本次扩充未新增明确受禁或须批准的图形。已有 restricted 资源保留并在覆盖率报告单独列出，收到权利人异议及时撤除。来源可信而授权未明确时标记 UNCONFIRMED 与 unconfirmed。clear 记录具体文件许可，不保证所有商标场景均获许可。转换不改变权利状态。见[第三方许可声明](third-party-notices.txt)。
 
-`restricted` 资产属于有意的风险承担：官方条款仍可能构成合同约束，权利人可要求撤除；收到明确限制、异议或条款更新时应立即移除相关资源与映射，无需等待确认。此项不改变图形真实性与身份规则——不重绘、不改色、不放大位图冒充高清、不把位图包装成 SVG、不用个人头像或其他公司标识顶替、不能用第三方图标库绕开明确限制。保留每个实际素材的来源、许可说明和必要版权文本；Lobe Icons、Models.dev、Simple Icons 等素材如被采用，见[第三方许可声明](third-party-notices.txt) 及 `logos.toml` 中的逐项记录；需要其他用途时请自行取得相应品牌权利。
-
-后续维护遵循 [Logo 维护 Skill](../.agents/skills/logo-maintenance/SKILL.md)，按真实来源逐项核验而不是自动猜测或批量拷贝图标库。
+按[维护技能](../.agents/skills/logo-maintenance/SKILL.md)核验，更新后运行 `python3 scripts/build.py` 和 `python3 scripts/logo_coverage.py`。后者仅更新报告中历史核验记录之前的内容，清单和来源快照须随外部目录变更复核。使用 Chrome 在浅深底色按 24、32、48、128 px 对照检查，保留原色及安全间距。横向字标如 Orion LLMs、Substrate AI 小尺寸文字较难辨认，客户端可同时展示名称。
