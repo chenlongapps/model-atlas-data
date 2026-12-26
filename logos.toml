@@ -1836,6 +1836,20 @@ license_url = "https://github.com/anomalyco/models.dev/blob/e6f49335744537cf5a80
 rights = "clear"
 preferred_background = "light"
 
+[logos.aider]
+name = "Aider"
+file = "aider.png"
+website = "https://aider.chat/"
+source = "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/assets/icons/apple-touch-icon.png"
+source_format = "png"
+conversion = "original"
+verified_at = "2026-12-26"
+license = "Apache-2.0 (Aider website artwork); trademarks reserved"
+license_url = "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/LICENSE.txt"
+rights = "clear"
+preferred_background = "light"
+notes = "官方站点源码的 180px 触屏图标。横向字标依赖本地字体，保留原始图标的像素与辉光效果。"
+
 [logos.apodex]
 name = "Apodex"
 file = "apodex.png"
@@ -5707,6 +5721,7 @@ levanto = "levanto"
 "zro" = "zro"
 
 [organizations]
+"aider" = "aider"
 "arena" = "arena"
 "artificial-analysis" = "artificial-analysis"
 "benchcad" = "benchcad"
@@ -5740,7 +5755,7 @@ levanto = "levanto"
 "vals-index-v2.3" = "vals-ai"
 
 [organization_catalog]
-"aider" = { name = "Aider", website = "https://aider.chat/", reason = "官网 assets/logo.svg 依赖文本和动态样式，尚无可安全复用的小图。" }
+"aider" = { name = "Aider", website = "https://aider.chat/" }
 "arena" = { name = "Arena", website = "https://arena.ai/" }
 "artificial-analysis" = { name = "Artificial Analysis", website = "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index" }
 "benchcad" = { name = "BenchCAD", website = "https://benchcad.com/" }
@@ -5750,7 +5765,7 @@ levanto = "levanto"
 "modeldial" = { name = "ModelDial", website = "https://modeldial.com/" }
 "openrouter" = { name = "OpenRouter", website = "https://openrouter.ai/models" }
 "scale-ai" = { name = "Scale AI", website = "https://scale.com/" }
-"stanford" = { name = "Stanford University", website = "https://identity.stanford.edu/", reason = "校方品牌使用受限，未取得使用许可。" }
+"stanford" = { name = "Stanford University", website = "https://identity.stanford.edu/visual-identity/overview/", reason = "校方品牌使用受限，未取得使用许可。" }
 "surge-ai" = { name = "Surge AI", website = "https://surgehq.ai/" }
 "vals-ai" = { name = "Vals AI", website = "https://www.vals.ai/" }
 "xlang" = { name = "XLANG Lab", website = "https://xlang.ai/" }
