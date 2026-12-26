@@ -48,6 +48,8 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 - `logos/organizations/`：研发机构、研究实验室、企业、开源组织、API 服务商、推理及托管平台。
 - `logos/benchmarks/`：Benchmark 项目、评测机构、评测平台及排行榜。
 
+SVG 根元素不得设固定宽高或内联尺寸，必须有有效正方形 viewBox；按实际透明渲染边界检查居中、视觉留白和深浅变体，优先仅调整画布，保留品牌原比例、矢量精度、底板及官方安全区域。使用 `python3 scripts/normalize_logos.py --check` 和 `python3 scripts/validate.py --check-logo-render` 验证非空渲染。详见 [SVG 尺寸规范](docs/logos.md#svg-尺寸与可见边界规范)。
+
 主文件与所有变体位于同一分类目录；同一资源只存储一次，跨类型引用通过 `logos/logos.toml` 映射复用。评测机构的回退映射不改变资源自身分类；模型与机构共用标识时按品牌主体决定。不得把图片直接放在 `logos/` 根目录或新增未定义分类目录。
 
 收录门槛只看素材是否真实可追溯、身份与映射是否准确；授权状况只记录不拦截：真实但授权未确认的标 `UNCONFIRMED` 与 `rights = "unconfirmed"`，条款明确禁止或须批准而未获批准的标 `RESTRICTED` 与 `rights = "restricted"`，并在 notes 记录条款依据和撤除条件。优先官方独立标识；模型展示按 `[models]`、`[families]`、`[labs]` 优先级解析，跨目录复用只写映射、不复制资源；家族无独立标识但有已核实的品牌复用或机构回退时不算缺失（口径见 `docs/logos.md`）。仍不收录或伪造：无官方依据的仿造图、重绘改色、个人头像、其他公司或产品标识顶替；不混淆 API 服务商或基础模型来源。收到权利人异议或条款更新立即撤除。变更时更新 [核验清单](docs/logo-coverage.md)、保留许可，并验证浅深色小尺寸实际渲染。

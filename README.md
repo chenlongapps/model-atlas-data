@@ -52,7 +52,7 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 - 按名称、版本和指标关联定义。每个已定义评测的 `results` 按分数排列。未能唯一匹配定义的成绩按原名放入 `uncategorized`，沿用原有顺序。格式和排序规则见[成绩汇总](docs/data-format.md#benchmark-成绩汇总)。
 - 构建检查不证明来源真实性或许可。Models.dev 的 [MIT 声明](LICENSE.models-dev)不覆盖第三方评测数据及模型权重，分发前须核对[许可与待核实事项](docs/review-notes.md)。
 
-Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos.json` 的 `rights` 字段记录每个素材的权利状态（`clear` / `unconfirmed` / `restricted`），`restricted` 表示条款明确禁止或须审批而未获批准、仅按描述性识别使用，收到权利人异议即撤除。详见 [Logo 资源规范](docs/logos.md)。
+Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos.json` 的 `rights` 字段记录每个素材的权利状态（`clear` / `unconfirmed` / `restricted`），`restricted` 表示条款明确禁止或须审批而未获批准、仅按描述性识别使用，收到权利人异议即撤除。SVG 采用无固定显示尺寸的正方形 viewBox；客户端按比例负责最终尺寸，保留官方安全区域。详见 [Logo 资源规范](docs/logos.md)。
 
 ## 维护数据
 
