@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2026-11-24"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 4.876
+sources = ["https://huggingface.co/allenai/Molmo3-4B"]
+notes = "Card gives no total. Counted from the fixed release at 5df8da1: 4,876,182,016 F32 tensors including the vision tower, with tie_word_embeddings false."
+
 [modalities]
 input = ["text", "image", "video"]
 output = ["text"]

@@ -18,6 +18,11 @@ open_weights = true
 release_date = "2026-02-03"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.9
+sources = ["https://huggingface.co/zai-org/GLM-OCR"]
+notes = "Card: 0.9B parameters (GLM-V encoder plus a GLM-0.5B decoder). The fixed BF16 release at 2e85a62 counts 1,325,258,240; the difference is not explained by the card."
+
 [modalities]
 input = ["application/pdf", "image/jpeg", "image/png"]
 output = ["text"]

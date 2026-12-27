@@ -19,6 +19,11 @@ open_weights = true
 release_date = "2026-12-07"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 2
+sources = ["https://huggingface.co/CohereLabs/cohere-transcribe-2.0"]
+notes = "Card: 2B parameters; the fixed BF16 release counts 2,147,302,279."
+
 [modalities]
 input = ["audio/flac", "audio/mpeg", "audio/ogg", "audio/wav"]
 output = ["text"]

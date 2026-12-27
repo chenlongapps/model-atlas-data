@@ -10,6 +10,12 @@ open_weights = true
 release_date = "2026-11-02"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 1600
+active_billion = 48
+sources = ["https://huggingface.co/meituan-longcat/LongCat-2.5"]
+notes = "Card: 1.6T total with approximately 48B activated per token. Not derived from the BF16 release, which counts 1.78T tensors including embedding and auxiliary modules."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp", "image/gif"]
 output = ["text"]

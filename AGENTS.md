@@ -33,6 +33,8 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 ### 参数量
 
+新增或更新 `open_weights = true` 的模型时，对本次涉及的模型使用 [parameter-maintenance](.agents/skills/parameter-maintenance/SKILL.md) 核验参数量。独立收集、复查或预览参数量时也使用该 Skill。遵守用户指定的修改范围；Models.dev 自动同步仍按下文的上游同步规则执行。
+
 使用 `[metadata.modelatlas.parameters]`，详见 [README 参数量规范](README.md#模型参数量)及[组件兼容策略](README.md#组件参数量及兼容策略)。
 
 - `total_billion`（完整模型总量）和 `active_billion`（每 token 激活量）单位为 B，须为有限正数；有数值时 `sources` 须为非空 HTTP(S) URL 数组，可选 `notes`。

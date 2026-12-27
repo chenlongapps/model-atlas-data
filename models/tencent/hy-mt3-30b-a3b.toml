@@ -15,6 +15,12 @@ open_weights = true
 release_date = "2026-11-24"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 30
+active_billion = 3
+sources = ["https://huggingface.co/tencent/Hy-MT3-30B-A3B"]
+notes = "Card: 30B-A3B with 3B activated parameters per token; the fixed BF16 release counts 30,064,719,872."
+
 [modalities]
 input = ["text"]
 output = ["text"]

@@ -21,6 +21,12 @@ open_weights = true
 release_date = "2026-12-11"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 26.4
+active_billion = 5.4
+sources = ["https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"]
+notes = "Card: 26.4B total with 5.4B active per token. The active count includes looping: 3.4B on a single pass plus about 1.0B per extra pass, with three passes."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

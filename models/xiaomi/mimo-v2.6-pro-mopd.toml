@@ -15,6 +15,12 @@ open_weights = true
 license = "MIT"
 release_date = "2026-09-27"
 
+[metadata.modelatlas.parameters]
+total_billion = 1020
+active_billion = 42
+sources = ["https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD"]
+notes = "Card architecture section: sparse MoE with 1.02T total and 42B activated parameters."
+
 [modalities]
 input = [
   "text",

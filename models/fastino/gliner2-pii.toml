@@ -21,6 +21,11 @@ open_weights = true
 release_date = "2026-05-10"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.31
+sources = ["https://huggingface.co/fastino/gliner2-privacy-filter-PII-multi"]
+notes = "Card describes the base GLiNER2 as 205M parameters but states no total for this fine-tune. The fixed release at bb79244 counts 307,098,645 F32 tensors across encoder, span head, classifier and counting heads; the difference from 205M is unexplained."
+
 [modalities]
 input = ["text"]
 output = ["text"]

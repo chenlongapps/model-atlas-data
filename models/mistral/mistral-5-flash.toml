@@ -18,6 +18,12 @@ open_weights = true
 release_date = "2026-12-17"
 license = "Mistral 5 Ecosystem Open-Weight License"
 
+[metadata.modelatlas.parameters]
+total_billion = 422.1
+active_billion = 24.1
+sources = ["https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"]
+notes = "Card tables: 422.1B total and 24.1B active parameters for the NemoChonk Flash preview."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp", "image/gif"]
 output = ["text"]

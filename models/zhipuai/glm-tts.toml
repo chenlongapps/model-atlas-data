@@ -16,6 +16,11 @@ open_weights = true
 release_date = "2025-12-10"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 1.5
+sources = ["https://arxiv.org/abs/2512.14291", "https://huggingface.co/zai-org/GLM-TTS"]
+notes = "Paper: the open-source GLM-TTS release has 1.5B parameters."
+
 [modalities]
 input = ["text"]
 output = ["audio/wav", "audio/pcm"]

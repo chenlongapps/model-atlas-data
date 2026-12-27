@@ -14,6 +14,11 @@ open_weights = true
 release_date = "2025-12-15"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.35
+sources = ["https://huggingface.co/ResembleAI/chatterbox-turbo"]
+notes = "Card and repository table: 350M-parameter architecture."
+
 [modalities]
 input = ["text"]
 output = ["audio"]

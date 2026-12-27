@@ -14,6 +14,11 @@ open_weights = true
 release_date = "2026-07-20"
 license = "OpenMDW-1.1"
 
+[metadata.modelatlas.parameters]
+total_billion = 31
+sources = ["https://huggingface.co/nvidia/Ising-Calibration-1.5-31B-BF16"]
+notes = "Card: approximately 31B parameters; the fixed BF16 release counts 31,273,088,876."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg"]
 output = ["text"]

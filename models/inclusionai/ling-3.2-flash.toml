@@ -18,6 +18,12 @@ open_weights = true
 release_date = "2026-11-05"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 560
+active_billion = 25
+sources = ["https://huggingface.co/inclusionAI/Ling-3.2-flash"]
+notes = "Card: 560B total and 25B active per token for the native multimodal MoE."
+
 [modalities]
 input = ["text", "image", "video"]
 output = ["text"]

@@ -12,6 +12,11 @@ open_weights = true
 release_date = "2024-12-18"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.278
+sources = ["https://huggingface.co/ibm-granite/granite-embedding-278m-multilingual"]
+notes = "Card table: 278M parameters; the fixed BF16 release counts 278,043,648."
+
 [modalities]
 input = ["text"]
 output = ["embedding"]

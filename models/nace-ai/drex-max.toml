@@ -17,6 +17,11 @@ open_weights = true
 release_date = "2026-10-14"
 license = "Nace.AI Open RAIL-M"
 
+[metadata.modelatlas.parameters]
+total_billion = 26.09
+sources = ["https://huggingface.co/nace-ai/drex-max-v1"]
+notes = "Card labels it 27B. Counted from the fixed release at 0f43808: 26,085,330,160 backbone plus vision, plus a 1,305,600 readout head that is not a full-vocabulary lm_head."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp"]
 output = ["decision"]

@@ -33,6 +33,12 @@ open_weights = true
 release_date = "2026-09-18"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 320
+active_billion = 18
+sources = ["https://huggingface.co/zai-org/GLM-5.3-Flash", "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash.md"]
+notes = "FlashX serves the published GLM-5.3-Flash weights at 200 tokens/s. The 320B total and 18B active figures are the card's for those weights; no separately published FlashX checkpoint exists."
+
 [modalities]
 input = ["text", "image/jpeg", "image/png", "video/mp4", "video/x-matroska", "video/quicktime", "application/pdf"]
 output = ["text"]

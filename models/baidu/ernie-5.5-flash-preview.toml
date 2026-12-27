@@ -9,6 +9,12 @@ open_weights = true
 release_date = "2026-11-11"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 280
+active_billion = 14
+sources = ["https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"]
+notes = "Card: 280B total with 14B active per token."
+
 [modalities]
 input = ["text"]
 output = ["text"]

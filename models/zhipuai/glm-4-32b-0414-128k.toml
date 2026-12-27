@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2025-04-14"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 32
+sources = ["https://huggingface.co/zai-org/GLM-4-32B-0414"]
+notes = "Card: 32 billion parameters; the fixed BF16 release counts 32,566,081,536."
+
 [modalities]
 input = ["text"]
 output = ["text"]

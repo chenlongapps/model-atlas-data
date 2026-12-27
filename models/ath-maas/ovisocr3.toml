@@ -17,6 +17,11 @@ open_weights = true
 release_date = "2026-10-21"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.8
+sources = ["https://huggingface.co/ATH-MaaS/OvisOCR3"]
+notes = "Card: unified 0.8B multimodal model built on Qwen3.5-0.8B; the fixed BF16 release counts 852,985,920."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

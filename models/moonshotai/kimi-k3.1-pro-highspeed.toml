@@ -16,6 +16,18 @@ open_weights = true
 release_date = "2026-10-23"
 license = "Kimi K3.1 Pro License"
 
+[metadata.modelatlas.parameters]
+total_billion = 2800
+active_billion = 104
+sources = ["https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md"]
+notes = "Same Kimi K3.1 Pro weights served at 2-3x output speed, mirrored from models/moonshotai/kimi-k3.1-pro.toml. Official MoE architecture specifications: 2.8T total (converted to B) and 104B activated, not exact serialized tensor counts. The separately listed vision encoder is not added to the reported total."
+
+[[metadata.modelatlas.parameters.components]]
+name = "MoonViT-V2"
+total_billion = 0.401
+sources = ["https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md"]
+notes = "Vision encoder only; official 401M converted to B."
+
 [modalities]
 input = [
   "text",

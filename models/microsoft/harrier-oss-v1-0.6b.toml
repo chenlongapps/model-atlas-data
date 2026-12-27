@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2026-03-30"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.6
+sources = ["https://huggingface.co/microsoft/harrier-oss-v1-0.6b"]
+notes = "Card table: 0.6B parameters; the fixed BF16 release counts 596,049,920."
+
 [modalities]
 input = ["text"]
 output = ["embedding"]

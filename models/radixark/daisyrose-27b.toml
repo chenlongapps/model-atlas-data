@@ -16,6 +16,12 @@ open_weights = true
 release_date = "2026-11-18"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 27.8
+active_billion = 27
+sources = ["https://huggingface.co/RadixArk/DaisyRose-27B"]
+notes = "Card: 27.8B total including a 0.46B vision encoder and a 0.42B multi-token-prediction head; it lists 27B activated."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

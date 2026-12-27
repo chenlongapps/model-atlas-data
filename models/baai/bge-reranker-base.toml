@@ -11,6 +11,11 @@ open_weights = true
 release_date = "2023-09-12"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.278
+sources = ["https://huggingface.co/BAAI/bge-reranker-base"]
+notes = "Card gives no count; the fixed release at 2cfc18c counts 278,044,417 (XLM-R base encoder plus classifier)."
+
 [modalities]
 input = ["text"]
 output = ["reranking"]

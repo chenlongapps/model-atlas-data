@@ -9,6 +9,12 @@ open_weights = true
 release_date = "2026-12-01"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 3.336
+active_billion = 0.5
+sources = ["https://huggingface.co/baidu/Unlimited-SVG"]
+notes = "Card discloses only about 0.5B activated per token. The total is counted from the single BF16 safetensors header at 63a509c (3,336,106,240)."
+
 [modalities]
 input = ["image/jpeg", "image/png", "image/bmp"]
 output = ["text"]

@@ -17,6 +17,11 @@ open_weights = true
 release_date = "2026-12-01"
 license = "Literal Labs Non-Production Licence 1.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 9.32
+sources = ["https://huggingface.co/literal-labs/whittle-9b"]
+notes = "Card: 9.32B ternary weights covering the language model, embedding, output head and MTP head. The optional Qwen3.5-9B vision tower is not included."
+
 [modalities]
 input = ["text", "image/bmp", "image/jpeg", "image/png", "image/tiff", "image/webp", "image/heic"]
 output = ["text"]

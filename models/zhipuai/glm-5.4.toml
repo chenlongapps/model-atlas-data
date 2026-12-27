@@ -14,6 +14,12 @@ open_weights = true
 release_date = "2026-11-23"
 license = "GLM-5.4 License"
 
+[metadata.modelatlas.parameters]
+total_billion = 754
+active_billion = 40
+sources = ["https://artificialanalysis.ai/models/glm-5-4", "https://huggingface.co/zai-org/GLM-5.4"]
+notes = "Card describes the Loop Transformer without a parameter count. Artificial Analysis lists 754B total and 40B active; the fixed release at e123c58 mixes FP8 and BF16 tensors totaling about 754B."
+
 [modalities]
 input = ["text", "image/jpeg", "image/png", "video/mp4", "video/x-matroska", "video/quicktime", "application/pdf"]
 output = ["text"]

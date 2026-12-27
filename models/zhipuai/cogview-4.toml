@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2025-03-04"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 6
+sources = ["https://huggingface.co/zai-org/CogView4-6B"]
+notes = "Card and checkpoint name: CogView4-6B. The fixed release's diffusion transformer counts 6,369,118,272, with a separate 8.78B text encoder and 406M VAE in the same pipeline."
+
 [modalities]
 input = ["text"]
 output = ["image"]

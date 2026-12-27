@@ -15,6 +15,11 @@ open_weights = true
 release_date = "2026-11-24"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 27.36
+sources = ["https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"]
+notes = "Card: 24.35B language (64 blocks) + 0.47B vision tower + 2.54B embedding/lm-head = 27.36B total. Ternary GGUF, so it is not estimated from file size or packed element counts."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

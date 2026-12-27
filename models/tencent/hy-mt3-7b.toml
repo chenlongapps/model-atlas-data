@@ -16,6 +16,11 @@ open_weights = true
 release_date = "2026-11-24"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 7
+sources = ["https://huggingface.co/tencent/Hy-MT3-7B"]
+notes = "Family card lists 1.8B, 7B and 30B-A3B sizes; the fixed BF16 release counts 7,504,568,320."
+
 [modalities]
 input = ["text"]
 output = ["text"]

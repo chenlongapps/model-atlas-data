@@ -12,6 +12,11 @@ open_weights = true
 release_date = "2026-10-06"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 4.54
+sources = ["https://huggingface.co/lightonai/LightOnOCR-3-4B"]
+notes = "Card gives no total; counted from the fixed BF16 release at b71010f (4,539,265,536, tie_word_embeddings true)."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

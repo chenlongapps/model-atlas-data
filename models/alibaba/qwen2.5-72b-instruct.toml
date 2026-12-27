@@ -11,6 +11,11 @@ open_weights = true
 release_date = "2024-09-19"
 license = "Qwen"
 
+[metadata.modelatlas.parameters]
+total_billion = 72.7
+sources = ["https://huggingface.co/Qwen/Qwen2.5-72B-Instruct"]
+notes = "Card: Number of Parameters 72.7B; the fixed BF16 release counts 72,706,203,648."
+
 [modalities]
 input = ["text"]
 output = ["text"]

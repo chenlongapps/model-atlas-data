@@ -12,6 +12,11 @@ open_weights = true
 release_date = "2025-11-26"
 license = "Apache 2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 6
+sources = ["https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"]
+notes = "Card: 6B-parameter family. The fixed release's diffusion transformer counts 6,154,908,736, with a separate 4.02B text encoder and 83.8M VAE in the same pipeline."
+
 [modalities]
 input = ["text"]
 output = ["image"]

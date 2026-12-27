@@ -16,6 +16,11 @@ open_weights = true
 release_date = "2026-12-03"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.85
+sources = ["https://huggingface.co/qvac/VisionPsy2-850M"]
+notes = "Card: about 850M parameters; the fixed BF16 release counts 852,985,920."
+
 [modalities]
 input = ["text", "image/bmp", "image/jpeg", "image/png", "image/tiff", "image/webp", "image/heic"]
 output = ["text"]

@@ -37,6 +37,12 @@ open_weights = true
 release_date = "2026-10-30"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 560
+active_billion = 25
+sources = ["https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"]
+notes = "Card: 560B total and 25B active per token."
+
 [modalities]
 input = ["text"]
 output = ["text"]

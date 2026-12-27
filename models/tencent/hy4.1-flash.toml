@@ -24,6 +24,36 @@ open_weights = true
 release_date = "2026-12-24"
 license = "Tencent Hy License, Version 1.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 220
+active_billion = 12
+sources = ["https://huggingface.co/tencent/Hy4.1-flash"]
+notes = "Card: 220B total including 64B Engram parameters, with 12B active per token. Its own breakdown lists 155.5B backbone, 63.5B Engram, 0.43B ViT and 0.85B DFly2.1 (220.28B before the card's rounding), with 11.3B text + 0.43B vision active."
+
+[[metadata.modelatlas.parameters.components]]
+name = "Language backbone"
+total_billion = 155.5
+sources = ["https://huggingface.co/tencent/Hy4.1-flash"]
+notes = "42-layer backbone excluding Engram, ViT and DFly2.1."
+
+[[metadata.modelatlas.parameters.components]]
+name = "Engram n-gram embedding"
+total_billion = 63.5
+sources = ["https://huggingface.co/tencent/Hy4.1-flash"]
+notes = "Learned bigram and trigram tables retrieved by hash lookup."
+
+[[metadata.modelatlas.parameters.components]]
+name = "Vision encoder"
+total_billion = 0.43
+sources = ["https://huggingface.co/tencent/Hy4.1-flash"]
+notes = "SigLIP2-So400m-Patch16-Res512 adapted encoder."
+
+[[metadata.modelatlas.parameters.components]]
+name = "DFly2.1"
+total_billion = 0.85
+sources = ["https://huggingface.co/tencent/Hy4.1-flash"]
+notes = "Auxiliary module listed separately by the card; not added to any parent figure here."
+
 [modalities]
 input = ["text", "image/jpeg", "image/png", "image/webp", "image/gif"]
 output = ["text"]

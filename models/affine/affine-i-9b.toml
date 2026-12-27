@@ -17,6 +17,11 @@ open_weights = true
 release_date = "2026-12-18"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 9.4
+sources = ["https://huggingface.co/affine-sn120/Affine-I-9B"]
+notes = "Card: about 9.4B including the vision encoder in BF16; the fixed release at 0936636 counts 9,409,813,744 tensors."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

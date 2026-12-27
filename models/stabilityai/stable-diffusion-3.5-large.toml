@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2024-10-22"
 license = "Stability AI Community License"
 
+[metadata.modelatlas.parameters]
+total_billion = 8.1
+sources = ["https://stability.ai/news/introducing-stable-diffusion-3-5", "https://huggingface.co/stabilityai/stable-diffusion-3.5-large"]
+notes = "Stability announcement: 8.1 billion parameters; the Hub release reports about 8B across MMDiT, text encoders and VAE."
+
 [modalities]
 input = ["text", "image/jpeg", "image/png", "image/webp"]
 output = ["image/jpeg", "image/png", "image/webp"]

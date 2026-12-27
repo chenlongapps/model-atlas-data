@@ -15,6 +15,12 @@ open_weights = true
 release_date = "2026-10-28"
 license = "OpenMDW-1.1"
 
+[metadata.modelatlas.parameters]
+total_billion = 34
+active_billion = 4.3
+sources = ["https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"]
+notes = "Card: 34B total including the audio encoder, with 4.3B active."
+
 [modalities]
 input = ["text", "audio/wav", "audio/flac", "audio/mpeg", "audio/ogg"]
 output = ["text"]

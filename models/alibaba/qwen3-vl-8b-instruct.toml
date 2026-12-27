@@ -15,6 +15,11 @@ open_weights = true
 release_date = "2025-10-15"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 8.77
+sources = ["https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"]
+notes = "Card gives no total; counted from the fixed BF16 release at 0c351dd (8,767,123,696 including the vision tower, tie_word_embeddings false)."
+
 [modalities]
 input = ["text", "image/bmp", "image/jpeg", "image/png", "image/tiff", "image/webp", "image/heic", "video/mp4", "video/x-msvideo", "video/x-matroska", "video/quicktime", "video/x-flv", "video/x-ms-wmv"]
 output = ["text"]

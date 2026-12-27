@@ -12,6 +12,12 @@ open_weights = true
 release_date = "2026-10-13"
 license = "LFM Open License v1.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 24
+active_billion = 2.45
+sources = ["https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"]
+notes = "Card: total parameters 24.0B and active parameters 2.45B; the A2B name is rounded."
+
 [modalities]
 input = ["text"]
 output = ["text"]

@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2025-12-19"
 license = "nvidia-open-model-license"
 
+[metadata.modelatlas.parameters]
+total_billion = 8.767
+sources = ["https://huggingface.co/nvidia/Cosmos-Reason2-8B"]
+notes = "Card: Cosmos-Reason2-8B has 8,767,123,696 parameters."
+
 [modalities]
 input = ["text", "image/jpeg", "image/png", "video"]
 output = ["text"]

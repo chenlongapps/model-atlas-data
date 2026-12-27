@@ -14,6 +14,11 @@ open_weights = true
 release_date = "2026-05-28"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.96
+sources = ["https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6"]
+notes = "Card gives no total; counted from the fixed BF16 release at 806a2fa (958,588,736, tie_word_embeddings false)."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

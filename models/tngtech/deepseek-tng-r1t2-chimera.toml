@@ -11,6 +11,11 @@ open_weights = true
 release_date = "2025-07-02"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 671
+sources = ["https://huggingface.co/tngtech/DeepSeek-TNG-R1T2-Chimera"]
+notes = "Card: a 671B model, a three-parent merge in the DeepSeek V3-0324 and R1 lineage. No active-parameter count is published."
+
 [modalities]
 input = ["text"]
 output = ["text"]

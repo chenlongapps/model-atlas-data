@@ -14,6 +14,11 @@ open_weights = true
 release_date = "2026-10-20"
 license = "OpenMDW-1.1"
 
+[metadata.modelatlas.parameters]
+total_billion = 8.38
+sources = ["https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16"]
+notes = "Card: 8.38B parameters."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg"]
 output = ["reranking"]

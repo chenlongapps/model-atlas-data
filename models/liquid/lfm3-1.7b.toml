@@ -15,6 +15,11 @@ open_weights = true
 release_date = "2026-10-27"
 license = "LFM Open License v1.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 1.73
+sources = ["https://huggingface.co/LiquidAI/LFM3-1.7B"]
+notes = "Card table: 1.73B parameters; the fixed BF16 release counts 1,728,801,536."
+
 [modalities]
 input = ["text"]
 output = ["text"]

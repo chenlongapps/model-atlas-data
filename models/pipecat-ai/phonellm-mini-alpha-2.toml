@@ -17,6 +17,11 @@ open_weights = true
 release_date = "2026-10-15"
 license = "BSD-2-Clause"
 
+[metadata.modelatlas.parameters]
+total_billion = 31.58
+sources = ["https://huggingface.co/pipecat-ai/phonellm-mini-alpha-2"]
+notes = "Card gives no count; this is a full-parameter SFT of Nemotron 3 Nano 30B-A3B. Counted from the fixed BF16 release at 05553ce (31,577,937,344, tie_word_embeddings false)."
+
 [modalities]
 input = ["text"]
 output = ["text"]

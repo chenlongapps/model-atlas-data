@@ -15,6 +15,12 @@ open_weights = true
 release_date = "2026-05-14"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 1000
+active_billion = 63
+sources = ["https://artificialanalysis.ai/models/ring-2-6-1t", "https://huggingface.co/inclusionAI/Ring-2.6-1T"]
+notes = "Card describes a trillion-parameter flagship without exact counts. Artificial Analysis lists 1T total and 63B active per token."
+
 [modalities]
 input = ["text"]
 output = ["text"]

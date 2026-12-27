@@ -16,6 +16,11 @@ open_weights = true
 release_date = "2026-11-12"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 26.55
+sources = ["https://huggingface.co/perplexity-ai/pplx-decider-v1.3"]
+notes = "Card gives no rounded total. The fixed release at 1e8da83 counts 26,553,453,808 for the backbone plus vision tower, and the separate 255-row decision readout adds 1,305,600 (26.5548B in total)."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp"]
 output = ["decision"]

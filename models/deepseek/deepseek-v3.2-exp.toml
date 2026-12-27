@@ -13,6 +13,12 @@ open_weights = true
 release_date = "2025-09-29"
 license = "MIT License"
 
+[metadata.modelatlas.parameters]
+total_billion = 685
+active_billion = 37
+sources = ["https://artificialanalysis.ai/models/deepseek-v3-2-0925", "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp"]
+notes = "Artificial Analysis lists 685B total and 37B active for DeepSeek V3.2 Exp. The checkpoint is FP8, so it is not counted from tensor metadata."
+
 [modalities]
 input = ["text"]
 output = ["text"]

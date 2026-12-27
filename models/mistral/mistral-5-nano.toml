@@ -18,6 +18,12 @@ open_weights = true
 release_date = "2026-12-17"
 license = "Mistral 5 Ecosystem Open-Weight License"
 
+[metadata.modelatlas.parameters]
+total_billion = 95.2
+active_billion = 6.7
+sources = ["https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"]
+notes = "Card: 95.2B total and 6.7B active parameters for the NemoChonk Nano preview."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp", "image/gif"]
 output = ["text"]

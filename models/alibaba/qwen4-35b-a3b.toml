@@ -14,6 +14,12 @@ open_weights = true
 release_date = "2026-12-04"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 56.8
+active_billion = 3
+sources = ["https://huggingface.co/Qwen/Qwen4-35B-A3B"]
+notes = "Card: 35B with 3B activated, plus 20B n-gram embedding and 2B multi-token-prediction head. The fixed BF16 release at c93e56b counts 56,823,261,808 tensors, consistent with the stated 35 + 20 + 2 breakdown."
+
 [modalities]
 input = ["text", "image/bmp", "image/jpeg", "image/png", "image/tiff", "image/webp", "image/heic", "video/mp4", "video/x-msvideo", "video/x-matroska", "video/quicktime", "video/x-flv", "video/x-ms-wmv"]
 output = ["text"]

@@ -18,6 +18,12 @@ open_weights = true
 release_date = "2026-11-24"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 124
+active_billion = 5.5
+sources = ["https://huggingface.co/inclusionAI/Ling-3.2-air"]
+notes = "Card: 124B total and 5.5B active per token."
+
 [modalities]
 input = ["text", "image", "video"]
 output = ["text"]

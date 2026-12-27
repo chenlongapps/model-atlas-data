@@ -15,6 +15,11 @@ open_weights = true
 release_date = "2026-12-15"
 license = "OpenMDW-1.1"
 
+[metadata.modelatlas.parameters]
+total_billion = 8.49
+sources = ["https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"]
+notes = "Card: 8.49B (8.49 x 10^9) parameters; the fixed BF16 release counts 8,489,553,920."
+
 [modalities]
 input = ["text"]
 output = ["decision"]

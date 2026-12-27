@@ -15,6 +15,12 @@ open_weights = true
 release_date = "2026-12-18"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 284
+active_billion = 13
+sources = ["https://huggingface.co/PrimeIntellect/INTELLECT-4"]
+notes = "Card: 284B total and 13B active per token for the MoE post-trained from DeepSeek-V4-Flash-Base."
+
 [modalities]
 input = ["text"]
 output = ["text"]

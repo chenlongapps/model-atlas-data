@@ -19,6 +19,12 @@ open_weights = true
 release_date = "2026-07-07"
 license = "Moondream Model License 1.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 9
+active_billion = 2
+sources = ["https://huggingface.co/moondream/moondream3.1-9B-A2B"]
+notes = "Card: 9B total with 2B active parameters."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

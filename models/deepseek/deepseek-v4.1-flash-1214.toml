@@ -13,6 +13,12 @@ knowledge = "2025-05"
 release_date = "2026-12-14"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 552
+active_billion = 16
+sources = ["https://artificialanalysis.ai/models/deepseek-v4-1-flash", "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
+notes = "Family figure kept per project decision as for V4.1 Flash 1017: 552B is backbone-only and excludes Engram conditional memory and visual modules. The 1214 card does not restate parameter counts; Artificial Analysis lists 552B total and 16B active for this snapshot."
+
 [modalities]
 input = ["text", "image/jpeg", "image/png", "image/gif", "image/webp"]
 output = ["text"]

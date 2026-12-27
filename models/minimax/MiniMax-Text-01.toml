@@ -12,6 +12,12 @@ open_weights = true
 release_date = "2025-01-15"
 license = "MiniMax Model License"
 
+[metadata.modelatlas.parameters]
+total_billion = 456
+active_billion = 45.9
+sources = ["https://huggingface.co/MiniMaxAI/MiniMax-Text-01"]
+notes = "Card: 456B total with 45.9B activated per token."
+
 [modalities]
 input = ["text"]
 output = ["text"]

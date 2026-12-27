@@ -14,6 +14,11 @@ open_weights = true
 release_date = "2025-09-04"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.5
+sources = ["https://huggingface.co/ResembleAI/chatterbox"]
+notes = "Card and repository table: 0.5B, a 0.5B Llama backbone."
+
 [modalities]
 input = ["text"]
 output = ["audio"]

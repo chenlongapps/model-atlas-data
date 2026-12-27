@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2026-06-25"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 4.83
+sources = ["https://huggingface.co/XiaofengAlg/MechVL-4B-RL"]
+notes = "Card gives no total; counted from the fixed release at 6320e81 (4,826,771,968 BF16, tie_word_embeddings true)."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

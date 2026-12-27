@@ -13,6 +13,11 @@ open_weights = true
 release_date = "2026-07-27"
 license = "nvidia-open-model-license"
 
+[metadata.modelatlas.parameters]
+total_billion = 4.18
+sources = ["https://huggingface.co/nvidia/Riva-Translate-4B-Instruct-v2"]
+notes = "Card gives no total; counted from the fixed BF16 release at 040d958 (4,179,704,832, tie_word_embeddings true). Built on Mistral-NeMo-12B-Base per the card."
+
 [modalities]
 input = ["text"]
 output = ["text"]

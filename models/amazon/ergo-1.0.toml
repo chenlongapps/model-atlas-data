@@ -15,6 +15,12 @@ knowledge = "2026-06"
 release_date = "2026-12-01"
 license = "Amazon Ergo Open-Weights License"
 
+[metadata.modelatlas.parameters]
+total_billion = 1100
+active_billion = 55
+sources = ["https://huggingface.co/Amazon-FMR/Ergo"]
+notes = "Card: 1.1T total with 55B active per token. Not derived from the release, which mixes BF16 (about 21B), F32 and a 1.08T-entry U8 table."
+
 [modalities]
 input = ["text"]
 output = ["text"]

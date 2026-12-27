@@ -16,6 +16,11 @@ open_weights = true
 release_date = "2026-12-11"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 57.04
+sources = ["https://huggingface.co/Cloudflare/clef-2"]
+notes = "Card states no total. Counted from the fixed BF16 release at 0fe0dd3: 56.93B backbone (Qwen4-35B-A3B including its vision encoder and n-gram tables) plus a 0.109B joint schema head. 35B-A3B is the backbone designation, not the serialized size."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg", "image/webp"]
 output = ["text"]

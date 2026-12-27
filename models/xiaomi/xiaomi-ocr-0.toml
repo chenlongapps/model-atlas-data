@@ -16,6 +16,11 @@ open_weights = true
 release_date = "2026-09-30"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 0.8
+sources = ["https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"]
+notes = "Card: only 0.8B parameters; the fixed BF16 release counts 873,438,784."
+
 [modalities]
 input = ["text", "image"]
 output = ["text"]

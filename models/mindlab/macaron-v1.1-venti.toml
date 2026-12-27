@@ -14,6 +14,11 @@ open_weights = true
 release_date = "2026-09-22"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 752
+sources = ["https://huggingface.co/mindlab-research/Macaron-V1.1"]
+notes = "Card: 752B release label, a 744B GLM-5.3 base plus four 2B LoRA specialists stored separately. This is not a single serialized checkpoint and no active count is published."
+
 [modalities]
 input = ["text"]
 output = ["text"]
