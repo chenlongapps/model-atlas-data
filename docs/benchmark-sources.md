@@ -26,7 +26,7 @@
 | [ModelDial 中文理解与写作](https://modeldial.com/data/writing-leaderboard.json) | `axis-release-6e69cdfe-63ad-44c8-b7be-60a90650f22a`，2026-12-18 17:07:59.504 | `cycle_id` = `zh-writing-22-v1-api-v1-action-feedback-50-50-v3`。理解、输出各四项，各占 50% |
 
 - 编程榜 [官方公告](https://modeldial.com/about) 于 2026-11-30 公开命名 V3，使用 `version = "V3"`；写作榜没有正式公开版本，省略字段。上表的 policy、cycle、batch/snapshot 保留作为实际评分条件的依据，而非版本值。每轮同步必须确认对应政策和周期均未变化；若变化或无法获取，不得仅凭公开版本匹配而覆盖历史成绩或混合新旧条件。
-- [方法](https://modeldial.com/method) · [API](https://modeldial.com/agent) · [同步步骤](../.agents/skills/benchmark-sync/references/leaderboards.md#modeldial)。两榜均为百分制点数。快照发布时间、模型发布日期及单轴测试日期均不能代替综合评测日期。
+- [方法](https://modeldial.com/method) · [API](https://modeldial.com/agent) · [同步步骤](../.agents/skills/model-sync/references/leaderboards.md#modeldial)。两榜均为百分制点数。快照发布时间、模型发布日期及单轴测试日期均不能代替综合评测日期。
 - 编程榜显示 72 个模型、126 个配置。剔除 `hiddenModelIds` 和空总分后，JSON 另有 [GPT-6 Luna](https://modeldial.com/models/gpt-6-luna) 的 `codex-local` medium 总分；详情页 medium 是缺自主交付成绩的 `cloudflare-reference`，不互借费用。写作榜显示 46 个模型，独立发布的 JSON 另有 Qwen4-Max-Preview。两条均按快照保留，不能据此复原官网排名。
 - 编程参考费用为后端、前端、自主交付的整次 API 合计（`USD/evaluation`），按配置读取 `complete` 或 `estimated`，可能含估算。`partial` 和 `unknown` 不作总费用。Nemotron 3 Ultra 的 `:free` 路由三项及总额均明确为 0。费用与成绩源相同。写作快照无费用；GLM-5.4 总分含发布方的一题参考补值，已在 `variant` 标明。
 - 身份核对：`deepseek-flash` 按榜单名称对应 1017；0910 对应 9 月 10 日首版；V4 Flash、Pro 按 `modelReleaseDates` 对应 0731、0813。`MiniMax-M78` 对应榜单标明的 MiniMax M4；`kimi-for-coding` 对应 [9 月 11 日发布的 K2.8 Preview](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#k2-8-preview-september-11-2026)；[TRAE 揭晓的 Kuka-T](https://tech.ifeng.com/c/8yuBxkTvHIC) 对应 Coze 2.2 Turbo，保留原路由。滚动别名后续须重新核对。
@@ -37,13 +37,13 @@
 
 同步范围限已有模型的 Index 总分及每项加权任务成本。以本地 5.0.1 和目标版本中已核实的单一配置链接为起点，核对模型名称、档位和变体。新模型、未知或多义链接、条件不一致的记录需人工核实。保留历史版本，不删除缺失数据，不导入零成本。已标明整数精度的官方摘要可用同一配置、舍入相符的精确分数补齐。其他同版分数冲突保留原值并报告。
 
-统一使用 [benchmark-sync](../.agents/skills/benchmark-sync/SKILL.md) 处理 AA 快照。仓库不再提供下载器。已有获准使用的 TOML 快照和对应的官方 Index 页面 HTML 时，可在仓库根目录预览（Python 3.11+，需 `tomlkit`）：
+统一使用 [model-sync](../.agents/skills/model-sync/SKILL.md) 的评测专项处理 AA 快照。仓库不再提供下载器。已有获准使用的 TOML 快照和对应的官方 Index 页面 HTML 时，可在仓库根目录预览（Python 3.11+，需 `tomlkit`）：
 
 ```sh
 python3 -B scripts/sync_artificial_analysis.py snapshot.toml index.html
 ```
 
-将示例路径替换为实际文件。脚本要求 `[snapshot]` 格式版本为 1、来源为 `https://artificialanalysis.ai/models`、成本单位为 `USD/weighted task`，且带时区的 `downloaded_at` 距当前不足一小时。页面标题须匹配脚本指定的本地定义。旧快照可按 [AA 核验规则](../.agents/skills/benchmark-sync/references/leaderboards.md#artificial-analysis-intelligence-index) 人工比对，不修改时间或补造元数据。`--apply` 会写入全部计划变更，预览时勿加。
+将示例路径替换为实际文件。脚本要求 `[snapshot]` 格式版本为 1、来源为 `https://artificialanalysis.ai/models`、成本单位为 `USD/weighted task`，且带时区的 `downloaded_at` 距当前不足一小时。页面标题须匹配脚本指定的本地定义。旧快照可按 [AA 核验规则](../.agents/skills/model-sync/references/leaderboards.md#artificial-analysis-intelligence-index) 人工比对，不修改时间或补造元数据。`--apply` 会写入全部计划变更，预览时勿加。
 
 若官方标题、快照格式或配置结构变化，检查[导入脚本](../scripts/sync_artificial_analysis.py)及[测试](../tests/test_sync_artificial_analysis.py)。Index 升版须核对官方方法、按仓库规则确认新定义及翻译，再更新脚本引用和匹配范围。
 

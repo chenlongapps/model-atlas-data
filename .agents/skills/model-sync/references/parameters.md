@@ -1,15 +1,10 @@
----
-name: parameter-maintenance
-description: 联网收集、补齐和复核 ModelAtlas 开源及开放权重模型的总参数量、每 token 激活量和组件参数量。新增或更新开放权重模型时使用；支持增量、全量、按机构/家族/模型筛选、激活量专项、未披露复查和只读预览，同步参数量台账。
----
-
 # 开放权重模型参数量维护
 
 从仓库根目录执行。先读 `AGENTS.md`、`docs/data-format.md` 的参数量规范、`docs/model-parameters.md` 的核验方法，以及 `docs/model-parameters-status.md` 的状态规则和相关人工记录。参数及其来源只维护在模型 TOML。
 
 ## 1. 确定范围
 
-先看 `git status --short`，保留已有工作。运行 `python3 scripts/parameters_status.py --check` 获取当前统计。退出码 1 表示台账需要更新，继续从源文件选取目标；退出码 2 表示读取或解析失败，先查明原因，不能按空结果处理。
+运行 `python3 -B scripts/parameters_status.py --check` 获取当前统计。退出码 1 表示台账需要更新，继续从源文件选取目标；退出码 2 表示读取或解析失败，先查明原因，不能按空结果处理。
 
 用 Python `tomllib` 扫描 `models/**/*.toml`，仅选 `open_weights = true`，ID 取相对 `models/` 的路径去掉 `.toml`。可复用 `scripts/parameters_status.py` 的 `load_models`、`load_overrides` 和 `status_for`。台账可能滞后，结合源字段和人工结论判断；两者冲突时列出差异。按发布日期倒序、同日按 ID 排序，缺日期排最后。
 
@@ -18,7 +13,6 @@ description: 联网收集、补齐和复核 ModelAtlas 开源及开放权重模�
 - **全量**：逐项复查已有数值、统计范围、来源有效性和缺失字段，保留项目已明确决定的例外。人工标记不适用的单列说明。
 - **激活量专项**：重点查 MoE 等架构的每 token 激活量，只更新该字段及对应来源、说明。
 - **未披露复查**：检查仅组件记录、台账未披露项及相关人工备注，查找后续发布的完整规格或可核实检查点。
-- **只读预览**可叠加以上模式：照常联网核验，输出逐项拟议差异和依据后停止。不得写文件、运行构建或刷新台账。
 
 范围筛选先于专项筛选。大批量按机构或家族分批，记录已查和剩余 ID；遇到访问限制时继续处理独立目标。
 
@@ -30,34 +24,27 @@ description: 联网收集、补齐和复核 ModelAtlas 开源及开放权重模�
 4. 对比原记录，区分名义规模、完整检查点、语言骨干、视觉编码器、辅助模块与有效参数。保留官方近似精度和限制，预填充与解码分开说明。不同口径无法用单个字段准确表达时保留可核实说明，不任选一个数值。既有特例不能推广到其他版本。
 5. 来源冲突时先查版本、修订和统计范围。只有证据能解释旧值错误时才修正并报告新旧值。未解决时保留原记录，列出双方来源和疑点。访问失败、未找到证据与官方未披露分开报告。
 
-## 3. 写入与验证
+## 3. 参数变更计划
 
-仅修改目标模型的 `[metadata.modelatlas.parameters]` 和其 `[[metadata.modelatlas.parameters.components]]`。保留无关字段、注释和有效来源，不改权重标记、描述、成绩或许可。只读模式在此之前停止。
+参数任务仅生成目标模型的 `[metadata.modelatlas.parameters]` 和其 `[[metadata.modelatlas.parameters.components]]` 的差异。保留无关字段、注释和有效来源，交给[主流程](../SKILL.md)统一写入。
 
 - `total_billion` 记录完整总量，`active_billion` 记录明确披露的每 token 激活量。统一为 B，保留来源精度，须为有限正数。两项独立核实，Dense 也不默认相等。未知省略，不填零或创建空表。
 - 组件使用唯一非空 `name`，至少一个已核实数值，禁止嵌套。仅能核实组件时只写组件，不求和补父表。
 - 每个含数值的表都有独立的非空 HTTP(S) `sources` 数组。用 `notes` 解释来源对应关系、近似值、统计边界、固定版本和排除项。
 
-有模型改动时依次执行：
+## 4. 构建后的参数核对与台账
 
-```sh
-python3 scripts/validate.py
-python3 scripts/build.py
-python3 scripts/validate.py --check-results
-```
-
-逐一比较已改模型的 TOML 参数表与 `dist/models.json` 中对应 ID 的参数对象（可用 `load_dist` 和 `dist_parameters`）。发现不一致时报告，不手改生成物。参数变更不应改变 Benchmark 汇总；检查意外差异，不覆盖用户工作。
+逐一比较已改模型的 TOML 参数表与 `dist/models.json` 中对应 ID 的参数对象（可用 `load_dist` 和 `dist_parameters`）。发现不一致时报告，不手改生成物。
 
 模型参数变更或明确要求刷新台账时，按仓库默认口径执行：
 
 ```sh
 python3 scripts/parameters_status.py
 python3 scripts/parameters_status.py --check
-git diff --check
 ```
 
 脚本会重算全仓统计，报告其中与本次目标无关的历史差异。保留人工记录、核验日期和发布状态，不手改生成区。仅明确要求台账显示已构建时，生成和检查两条命令都追加 `--dist dist/models.json`。构建通过不能证明已发布或来源正确。
 
-## 4. 报告
+## 5. 报告
 
 列出模式与范围、实际核验数、补录及修正的模型 ID、数值变化和证据 URL，分别报告总量与激活量覆盖率变化。预览标明拟议值。列出仅组件、跳过、冲突、待人工确认和未处理项，以及实际执行的检查与结果。区分脚本扫描数量与联网核验数量。

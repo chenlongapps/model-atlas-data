@@ -18,6 +18,8 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 ## 工作流程
 
+用户要求同步模型数据时使用 [model-sync](.agents/skills/model-sync/SKILL.md)，默认联合增量更新已收录评测的成绩、成本、正式版本和开放权重模型参数量。明确指定专项或只读预览时遵守相应范围。Models.dev 自动同步仍按下文的上游同步规则执行。
+
 1. 检查已有模型、成绩及相关 Benchmark 定义，确认身份和版本。
 2. 核实来源、成绩、评测条件和许可，检查重复与冲突。
 3. 修改源文件；不要无故重写结构、批量重命名或新增数据库等复杂工具。
@@ -33,7 +35,7 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 ### 参数量
 
-新增或更新 `open_weights = true` 的模型时，对本次涉及的模型使用 [parameter-maintenance](.agents/skills/parameter-maintenance/SKILL.md) 核验参数量。独立收集、复查或预览参数量时也使用该 Skill。遵守用户指定的修改范围；Models.dev 自动同步仍按下文的上游同步规则执行。
+新增或更新 `open_weights = true` 的模型时，对本次涉及的模型使用 [model-sync](.agents/skills/model-sync/SKILL.md) 的参数专项核验参数量。独立收集、复查或预览参数量时也使用该专项。已在执行同步时按本轮范围处理，不重复触发。
 
 使用 `[metadata.modelatlas.parameters]`，详见 [README 参数量规范](README.md#模型参数量)及[组件兼容策略](README.md#组件参数量及兼容策略)。
 
