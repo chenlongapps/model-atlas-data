@@ -14,6 +14,12 @@ open_weights = true
 release_date = "2025-09-22"
 license = "MIT License"
 
+[metadata.modelatlas.parameters]
+total_billion = 671
+active_billion = 37
+sources = ["https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus", "https://huggingface.co/deepseek-ai/DeepSeek-V3"]
+notes = "The Terminus card explicitly confirms the same model structure as DeepSeek-V3. The official V3 nominal main model is 671B total and 37B active per token; the separately described 14B MTP module in the V3 distribution is not included in the main-model count."
+
 [modalities]
 input = ["text"]
 output = ["text"]

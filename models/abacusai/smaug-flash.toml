@@ -16,6 +16,12 @@ open_weights = true
 release_date = "2026-09-10"
 license = "MIT"
 
+[metadata.modelatlas.parameters]
+total_billion = 284
+active_billion = 13
+sources = ["https://huggingface.co/abacusai/Smaug-Flash", "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731", "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark", "https://openrouter.ai/api/v1/models"]
+notes = "Abacus.AI explicitly confirms the exact 0731 checkpoint layout and that only MLA attention matrices change; other weights including DSpark remain identical. Nominal model scale 284B/13B is reported for the exact July version by OpenRouter and for its official DSpark architecture by DeepSeek; not an expanded serialized package count."
+
 [modalities]
 input = ["text"]
 output = ["text"]

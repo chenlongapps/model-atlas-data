@@ -62,3 +62,12 @@ variant = "candidate_id=ant-ling:Ling-3.3-flash:max"
 cost = 4.473329
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+# Official inclusionAI model card reports an integer Index v5.1.1 score of 41.
+# The card does not specify the effort, fallback configuration, or cost for this aggregate.
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 41
+metric = "index score"
+version = "5.1.1"
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
