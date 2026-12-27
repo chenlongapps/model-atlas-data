@@ -40,3 +40,19 @@ url = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
 label = "Model card"
 url = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
 type = "model_card"
+
+# ModelDial Radar (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), https://modeldial.com/leaderboard/coding.
+# Snapshot overall-6d127cf308181163c02225ed, 2026-12-26T09:05:16.626Z; selected and converted to TOML, raw score/cost unchanged.
+# Official Ant Ling API model ID matches Ling-3.3-flash: https://developer.ant-ling.com/zh-CN/docs/api-reference
+# The published configuration uses the Ant Ling route at max effort; no inference harness or overall evaluation date asserted.
+# All three component API costs are complete; token coverage is partial.
+[[benchmarks]]
+name = "ModelDial Coding"
+score = 48.9
+metric = "overall score"
+version = "V3"
+effort = "max"
+variant = "candidate_id=ant-ling:Ling-3.3-flash:max"
+cost = 4.473329
+cost_unit = "USD/evaluation"
+source = "https://modeldial.com/data/overview.json"

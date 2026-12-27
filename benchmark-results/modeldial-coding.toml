@@ -853,6 +853,19 @@ variant = "candidate_id=codex-local:gpt-6.1-terra:medium"
 version = "V3"
 
 [[results]]
+model_id = "inclusionai/ling-3.3-flash"
+[results.result]
+name = "ModelDial Coding"
+score = 48.9
+cost = 4.473329
+cost_unit = "USD/evaluation"
+effort = "max"
+metric = "overall score"
+source = "https://modeldial.com/data/overview.json"
+variant = "candidate_id=ant-ling:Ling-3.3-flash:max"
+version = "V3"
+
+[[results]]
 model_id = "minimax/MiniMax-M3.1-Flash"
 [results.result]
 name = "ModelDial Coding"
