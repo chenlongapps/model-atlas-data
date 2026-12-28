@@ -124,3 +124,27 @@ variant = "candidate_id=openrouter:anthropic/claude-opus-5.6:max"
 cost = 274.980716
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+# Vals Index v2.3: official Reasoning Effort chart, full benchmark; stderr = 1.235.
+# Publisher report notes fallback to older Claude models on some tasks; not a no-fallback result.
+[[benchmarks]]
+name = "Vals Index"
+score = 69.381
+cost = 9.437535
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "low"
+source = "https://www.vals.ai/benchmarks/vals_index"
+
+# Vals Index v2.3: official Reasoning Effort chart, full benchmark; stderr = 1.302.
+# Publisher report notes fallback to older Claude models on some tasks; not a no-fallback result.
+[[benchmarks]]
+name = "Vals Index"
+score = 68.661
+cost = 27.295963
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "max"
+source = "https://www.vals.ai/benchmarks/vals_index"

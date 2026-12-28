@@ -174,3 +174,47 @@ metric = "overall score"
 effort = "max"
 variant = "model_id=gpt-6.3-astra; configuration_id=sha256:038bcecd7d026e4d74bc6dd56fc8d89384547138d2580b75ae9f65d18dfc0aa0"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+
+# Vals Index v2.3: official Reasoning Effort chart, full benchmark; stderr = 1.292.
+[[benchmarks]]
+name = "Vals Index"
+score = 56.283
+cost = 1.677081
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "low"
+source = "https://www.vals.ai/benchmarks/vals_index"
+
+# Vals Index v2.3: official Reasoning Effort chart, full benchmark; stderr = 1.243.
+[[benchmarks]]
+name = "Vals Index"
+score = 66.119
+cost = 3.311336
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "medium"
+source = "https://www.vals.ai/benchmarks/vals_index"
+
+# Vals Index v2.3: official Reasoning Effort chart, full benchmark; stderr = 1.188.
+[[benchmarks]]
+name = "Vals Index"
+score = 67.956
+cost = 5.30533
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "high"
+source = "https://www.vals.ai/benchmarks/vals_index"
+
+# Vals Index v2.3: official Reasoning Effort chart, full benchmark; stderr = 1.181.
+[[benchmarks]]
+name = "Vals Index"
+score = 69.175
+cost = 7.656046
+cost_unit = "USD/test"
+metric = "performance score"
+version = "2.3"
+effort = "xhigh"
+source = "https://www.vals.ai/benchmarks/vals_index"

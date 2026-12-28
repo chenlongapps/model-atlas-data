@@ -61,6 +61,18 @@ source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 version = "2.3"
 
 [[results]]
+model_id = "anthropic/claude-opus-5-6"
+[results.result]
+name = "Vals Index"
+score = 69.381
+cost = 9.437535
+cost_unit = "USD/test"
+effort = "low"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
+version = "2.3"
+
+[[results]]
 model_id = "google/gemini-4-carbon"
 [results.result]
 name = "Vals Index"
@@ -70,6 +82,30 @@ cost_unit = "USD/test"
 effort = "high"
 metric = "performance score"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+version = "2.3"
+
+[[results]]
+model_id = "openai/gpt-6.3-astra"
+[results.result]
+name = "Vals Index"
+score = 69.175
+cost = 7.656046
+cost_unit = "USD/test"
+effort = "xhigh"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
+version = "2.3"
+
+[[results]]
+model_id = "anthropic/claude-opus-5-6"
+[results.result]
+name = "Vals Index"
+score = 68.661
+cost = 27.295963
+cost_unit = "USD/test"
+effort = "max"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
 version = "2.3"
 
 [[results]]
@@ -97,6 +133,42 @@ source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 version = "2.3"
 
 [[results]]
+model_id = "openai/gpt-6.3-astra"
+[results.result]
+name = "Vals Index"
+score = 67.956
+cost = 5.30533
+cost_unit = "USD/test"
+effort = "high"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
+version = "2.3"
+
+[[results]]
+model_id = "anthropic/claude-sonnet-5-6"
+[results.result]
+name = "Vals Index"
+score = 67.542
+cost = 17.870664
+cost_unit = "USD/test"
+effort = "max"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
+version = "2.3"
+
+[[results]]
+model_id = "anthropic/claude-sonnet-5-6"
+[results.result]
+name = "Vals Index"
+score = 67.44
+cost = 8.906108
+cost_unit = "USD/test"
+effort = "xhigh"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
+version = "2.3"
+
+[[results]]
 model_id = "google/gemini-4-hydrogen"
 [results.result]
 name = "Vals Index"
@@ -118,6 +190,18 @@ cost_unit = "USD/test"
 effort = "max"
 metric = "performance score"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+version = "2.3"
+
+[[results]]
+model_id = "openai/gpt-6.3-astra"
+[results.result]
+name = "Vals Index"
+score = 66.119
+cost = 3.311336
+cost_unit = "USD/test"
+effort = "medium"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
 version = "2.3"
 
 [[results]]
@@ -154,6 +238,18 @@ cost_unit = "USD/test"
 effort = "max"
 metric = "performance score"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+version = "2.3"
+
+[[results]]
+model_id = "anthropic/claude-sonnet-5-6"
+[results.result]
+name = "Vals Index"
+score = 62.56
+cost = 2.767884
+cost_unit = "USD/test"
+effort = "low"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
 version = "2.3"
 
 [[results]]
@@ -312,6 +408,18 @@ effort = "max"
 metric = "performance score"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 variant = "Amazon Bedrock"
+version = "2.3"
+
+[[results]]
+model_id = "openai/gpt-6.3-astra"
+[results.result]
+name = "Vals Index"
+score = 56.283
+cost = 1.677081
+cost_unit = "USD/test"
+effort = "low"
+metric = "performance score"
+source = "https://www.vals.ai/benchmarks/vals_index"
 version = "2.3"
 
 [[results]]
