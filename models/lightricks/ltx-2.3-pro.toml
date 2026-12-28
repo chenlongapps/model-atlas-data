@@ -40,3 +40,9 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[metadata.modelatlas.parameters.components]]
+name = "Audiovisual diffusion transformer"
+total_billion = 22
+sources = ["https://www.floyo.ai/workflows/ltx-2-3-pro-image-to-video-bhi8xfzbdrth", "https://www.oxen.ai/ai/models/ltx-2-3-pro", "https://github.com/Lightricks/LTX-Desktop/blob/main/docs/models-and-loras.md"]
+notes = "Nominal transformer size reported for the exact hosted LTX-2.3 Pro API tier by Floyo and Oxen; Lightricks documents Pro as API-only, distinct from the local Fast checkpoints. The provider specifications do not establish the full pipeline parameter count, activation count, or identity with any downloadable checkpoint."
