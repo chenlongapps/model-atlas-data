@@ -31,6 +31,26 @@ source = "https://modeldial.com/data/writing-leaderboard.json"
 variant = "model_id=gemini-4-neon; configuration_id=sha256:84948aa294e1788bb087e8efb02a6cb7e2d9d2294428c56f4375e0347a703a16"
 
 [[results]]
+model_id = "anthropic/claude-opus-5-6"
+[results.result]
+name = "ModelDial Writing"
+score = 91.35653409090908
+effort = "max"
+metric = "overall score"
+source = "https://modeldial.com/data/writing-leaderboard.json"
+variant = "model_id=anthropic/claude-opus-5.6; configuration_id=sha256:d16cced641b492bf9429774df81bb1f157e5196e3d4a0135e85fff608bf435c8; score_origin=local_sol_max_review"
+
+[[results]]
+model_id = "anthropic/claude-sonnet-5-6"
+[results.result]
+name = "ModelDial Writing"
+score = 89.4749053030303
+effort = "max"
+metric = "overall score"
+source = "https://modeldial.com/data/writing-leaderboard.json"
+variant = "model_id=anthropic/claude-sonnet-5.6; configuration_id=sha256:2bc40962e2f9de851c3a747eb7a97b0788875c7fa7600845c55f41cbafa2cd4e; score_origin=local_sol_max_review"
+
+[[results]]
 model_id = "google/gemini-helium"
 [results.result]
 name = "ModelDial Writing"
@@ -119,6 +139,16 @@ effort = "max"
 metric = "overall score"
 source = "https://modeldial.com/data/writing-leaderboard.json"
 variant = "model_id=gpt-6-astra; configuration_id=sha256:156693c6330e075c06e0855c3df69540a85389e0a7a0fba0d9456486594417c3; reviewed_result"
+
+[[results]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[results.result]
+name = "ModelDial Writing"
+score = 81.09611742424242
+effort = "max"
+metric = "overall score"
+source = "https://modeldial.com/data/writing-leaderboard.json"
+variant = "model_id=k3.2-flash; configuration_id=sha256:6a585876ca3301eac76aca0cf056b5351ab93444a81d9d71e7821dc45be9b45c; score_origin=worker_evaluation"
 
 [[results]]
 model_id = "alibaba/qwen3.8-max"
@@ -319,6 +349,16 @@ effort = "max"
 metric = "overall score"
 source = "https://modeldial.com/data/writing-leaderboard.json"
 variant = "model_id=step-5; configuration_id=sha256:9afb06930f4d4932286c0d6d37ff32cb3a40bfe5c45e09f3a2d1aeea95f2d74d; local_sol_max_review; Original papers graded with frozen rules"
+
+[[results]]
+model_id = "tencent/hy4.1-flash"
+[results.result]
+name = "ModelDial Writing"
+score = 72.42897727272727
+effort = "high"
+metric = "overall score"
+source = "https://modeldial.com/data/writing-leaderboard.json"
+variant = "model_id=tencent/hy4.1-flash; configuration_id=sha256:6dd98a1c348df79d99047acac690836c00d389a16680902b1d95e46d160d3655; score_origin=worker_evaluation"
 
 [[results]]
 model_id = "alibaba/qwen4-35b-a3b"

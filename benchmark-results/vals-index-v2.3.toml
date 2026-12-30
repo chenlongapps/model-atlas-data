@@ -265,6 +265,18 @@ source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
 version = "2.3"
 
 [[results]]
+model_id = "alibaba/qwen4-max"
+[results.result]
+name = "Vals Index"
+score = 62.498
+cost = 9.173668
+cost_unit = "USD/test"
+effort = "xhigh"
+metric = "performance score"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.yey9EhY8.json"
+version = "2.3"
+
+[[results]]
 model_id = "minimax/MiniMax-M4"
 [results.result]
 name = "Vals Index"

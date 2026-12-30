@@ -150,3 +150,12 @@ metric = "performance score"
 version = "2.3"
 effort = "max"
 source = "https://www.vals.ai/benchmarks/vals_index"
+
+# ModelDial writing cycle zh-writing-22-v1-api-v1-action-feedback-50-50-v3; snapshot axis-release-f9036030-647e-43c8-bae3-04f3cfa55f25.
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 89.4749053030303
+metric = "overall score"
+effort = "max"
+variant = "model_id=anthropic/claude-sonnet-5.6; configuration_id=sha256:2bc40962e2f9de851c3a747eb7a97b0788875c7fa7600845c55f41cbafa2cd4e; score_origin=local_sol_max_review"
+source = "https://modeldial.com/data/writing-leaderboard.json"

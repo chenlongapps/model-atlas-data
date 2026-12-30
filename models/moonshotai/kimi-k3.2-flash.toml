@@ -75,3 +75,12 @@ variant = "candidate_id=kimi:k3.2-flash:max"
 cost = 2.541601
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+# ModelDial writing cycle zh-writing-22-v1-api-v1-action-feedback-50-50-v3; snapshot axis-release-f9036030-647e-43c8-bae3-04f3cfa55f25.
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 81.09611742424242
+metric = "overall score"
+effort = "max"
+variant = "model_id=k3.2-flash; configuration_id=sha256:6a585876ca3301eac76aca0cf056b5351ab93444a81d9d71e7821dc45be9b45c; score_origin=worker_evaluation"
+source = "https://modeldial.com/data/writing-leaderboard.json"

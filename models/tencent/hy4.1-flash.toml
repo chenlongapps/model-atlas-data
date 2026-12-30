@@ -104,7 +104,16 @@ score = 47.32
 metric = "overall score"
 version = "V3"
 effort = "high"
-variant = "candidate_id=mac-gateway:workbuddy/hy4flash-dev:high; WorkBuddy beta route, exact checkpoint undisclosed"
+variant = "candidate_id=evaluated:tencent/hy4.1-flash:high; formerly mac-gateway:workbuddy/hy4flash-dev:high; publisher relabelled same run, exact checkpoint undisclosed"
 cost = 0.472598
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+# ModelDial writing cycle zh-writing-22-v1-api-v1-action-feedback-50-50-v3; snapshot axis-release-f9036030-647e-43c8-bae3-04f3cfa55f25.
+[[benchmarks]]
+name = "ModelDial Writing"
+score = 72.42897727272727
+metric = "overall score"
+effort = "high"
+variant = "model_id=tencent/hy4.1-flash; configuration_id=sha256:6dd98a1c348df79d99047acac690836c00d389a16680902b1d95e46d160d3655; score_origin=worker_evaluation"
+source = "https://modeldial.com/data/writing-leaderboard.json"
