@@ -31,3 +31,9 @@ context = 1_048_576
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+
+[metadata.modelatlas.parameters]
+total_billion = 78.10307456
+active_billion = 3.45757312
+sources = ["https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/7576af3f70ffc13a1c2e75e7b370ac709c16eb6d/README.md"]
+notes = "Official model card reports exact total (78,103,074,560) and per-token active (3,457,573,120) parameter counts for Bienenelfe 1, formerly Kolibri 1; converted to billions."
