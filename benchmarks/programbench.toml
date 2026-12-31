@@ -9,6 +9,6 @@ scoring = "The score counts fully solved tasks. Passing at least 95% of tests is
 capabilities = ["software-engineering", "coding"]
 format = "interactive"
 verified_on = "2026-12-31"
-description = "Agents reconstruct software behavior from a reference program. Tests check how closely the new implementation behaves like the original."
+description = "Agents reconstruct the behavior of reference software, then hidden tests verify the new implementation. Full resolution requires satisfying all tests, emphasizing functional equivalence rather than the similarity of the source code."
 min_score = 0
 max_score = 100

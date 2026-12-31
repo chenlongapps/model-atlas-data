@@ -12,6 +12,6 @@ capabilities = ["agent", "tool-use", "real-world"]
 format = "interactive"
 verified_on = "2026-12-31"
 sources = ["https://huggingface.co/zai-org/GLM-5.3"]
-description = "Agents carry out requests across simulated workplace applications. The environment checks whether the requested changes took effect."
+description = "Agents fulfill realistic business requests involving multiple simulated workplace applications. Automated assertions inspect the resulting application state; the pass@1 measure focuses on completing the required workflow in a single attempt."
 min_score = 0
 max_score = 100

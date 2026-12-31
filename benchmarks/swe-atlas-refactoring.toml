@@ -10,6 +10,6 @@ scoring = "Tests check regressions and review criteria assess the refactor. Pass
 capabilities = ["software-engineering", "coding", "agent"]
 format = "interactive"
 verified_on = "2026-12-31"
-description = "An agent restructures a repository for readability and maintenance while keeping its observable behavior intact."
+description = "Agents restructure existing software repositories to improve readability or performance while preserving observable functionality. The evaluation targets maintainable code changes and architectural understanding rather than implementing unrelated features from scratch."
 min_score = 0
 max_score = 100

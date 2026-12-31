@@ -12,6 +12,6 @@ capabilities = ["coding", "agent", "software-engineering"]
 format = "interactive"
 verified_on = "2026-12-31"
 sources = ["https://github.com/harbor-framework/terminal-bench/releases"]
-description = "Agents use a shell to inspect an environment, run commands and leave a working solution. Task-specific checks inspect the result."
+description = "Tests terminal agents on the 2.1 revision of the second-edition task collection. Fixes address ambiguous instructions, changing dependencies and resource mismatches so task-specific tests better reflect actual completion."
 min_score = 0
 max_score = 100

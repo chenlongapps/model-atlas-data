@@ -11,6 +11,6 @@ format = "dataset"
 verified_on = "2026-12-31"
 modalities = ["image", "text"]
 aliases = ["ZeroBench-main"]
-description = "Difficult visual questions require several reasoning steps over image details. This series tracks success on the main questions."
+description = "Challenging visual questions require multiple reasoning steps grounded in image details. The main-question score evaluates whether models reach the complete correct answer, rather than scoring only easier decomposed subquestions."
 min_score = 0
 max_score = 100

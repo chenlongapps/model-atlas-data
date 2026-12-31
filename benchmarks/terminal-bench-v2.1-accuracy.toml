@@ -12,6 +12,6 @@ capabilities = ["agent", "coding", "software-engineering"]
 format = "interactive"
 verified_on = "2026-12-31"
 sources = ["https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"]
-description = "In the 2.1 environment, an agent must translate task instructions into shell actions. Tests check the state left by the agent."
+description = "Uses the 2.1 revision of Terminal-Bench to evaluate complex command-line work. Correctness is determined by checks of task outcomes in environments revised to resolve known problems with the earlier edition."
 min_score = 0
 max_score = 100

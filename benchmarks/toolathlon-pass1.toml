@@ -9,6 +9,6 @@ scoring = "Pass@1 measures the chance of completing the task in one attempt. Com
 capabilities = ["tool-use", "agent"]
 format = "interactive"
 verified_on = "2026-12-31"
-description = "An agent must coordinate tools across several applications in one run. The original suite tests long chains of actions."
+description = "Agents coordinate several tools across applications to satisfy realistic multi-step requests in a single run. Pass@1 captures the ability to complete an entire workflow without selecting a successful attempt from multiple retries."
 min_score = 0
 max_score = 100

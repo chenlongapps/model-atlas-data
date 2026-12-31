@@ -13,6 +13,6 @@ format = "dataset"
 verified_on = "2026-12-31"
 datasets = ["Hard Subset: 40 of 70 problems"]
 methodology = "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
-description = "Artificial Analysis selects 40 of the 70 physics problems in CritPt v2. A model can use code to assist with calculations."
+description = "Artificial Analysis selects 40 difficult problems from CritPt v2's 70 research-level physics challenges. Models can execute code to assist with calculations, and pass@1 captures single-attempt solution success."
 min_score = 0
 max_score = 100

@@ -2,7 +2,7 @@ id = "chartography"
 name = "Chartography"
 category = "multimodal"
 popularity = 0.49
-description = "Evaluates visual reading, domain interpretation, and multi-step chart reasoning using charts from specialized fields and expert-written questions. Official materials describe 100 tasks but do not specify a semantic version; tool-use conditions and multiple-sampling metrics must be recorded separately."
+description = "Evaluates specialized chart understanding using 100 expert-designed tasks. Models must extract visual data, interpret domain-specific information and combine multiple chart elements to reason about quantities, patterns and relationships."
 
 organization = "Surge AI"
 metric = "accuracy (mean; Pass@1)"

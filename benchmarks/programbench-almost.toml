@@ -10,6 +10,6 @@ capabilities = ["software-engineering", "coding"]
 format = "interactive"
 verified_on = "2026-12-31"
 sources = ["https://research.meta.ai/static/muse-wonder-model-card"]
-description = "Agents reproduce the behavior of an existing program. Hidden tests check how often the replacement matches the reference implementation."
+description = "Agents recreate the behavior of an existing program and are graded using hidden tests. The near-completion measure counts rollouts passing at least 95% of the tests, recognizing implementations that are almost fully functional."
 min_score = 0
 max_score = 100

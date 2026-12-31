@@ -10,6 +10,6 @@ scoring = "Higher scores indicate more effective tests under the project checks.
 capabilities = ["software-engineering", "coding", "agent"]
 format = "interactive"
 verified_on = "2026-12-31"
-description = "Models write tests for working software. The evaluation asks whether those tests exercise real behavior and improve coverage."
+description = "Agents inspect real production repositories and write missing tests for specified workflows or behaviors. Tasks include unit, integration and end-to-end acceptance testing, emphasizing meaningful verification of actual software behavior."
 min_score = 0
 max_score = 100

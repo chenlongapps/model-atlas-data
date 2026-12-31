@@ -3,7 +3,7 @@ name = "AutomationBench"
 version = "1.0.6"
 category = "agent"
 popularity = 0.62
-description = "Evaluates agents' ability to complete cross-application workflows in simulated business applications, using the percentage of tasks for which all assertions pass as the primary metric. The official leaderboard uses a separate, held-out private task set; results on the public task set should not be treated as equivalent."
+description = "Tests agents completing cross-application workflows in simulated business applications. Every specified assertion must pass for a task to count as successful, so the evaluation emphasizes reliable end-to-end changes rather than partially completed actions."
 
 organization = "Zapier"
 metric = "task_completed_correctly"

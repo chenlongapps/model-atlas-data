@@ -12,6 +12,6 @@ capabilities = ["science", "coding", "agent"]
 format = "interactive"
 verified_on = "2026-12-31"
 metric_aliases = ["share of tasks passed (pass@1)"]
-description = "Agents use a terminal to complete scientific workflows, including simulations and data analysis. Tests inspect the resulting artifacts."
+description = "Agents use a terminal to complete expert-designed scientific workflows, including simulations and data analysis. Task-specific tests inspect the produced artifacts; pass@1 focuses on completing a workflow in one attempt."
 min_score = 0
 max_score = 100

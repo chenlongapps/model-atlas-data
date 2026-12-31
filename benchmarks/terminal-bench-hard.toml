@@ -12,6 +12,6 @@ capabilities = ["agent", "coding"]
 format = "interactive"
 verified_on = "2026-12-31"
 sources = ["https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct/benchmarks"]
-description = "The Hard selection tests whether an agent can complete challenging command-line tasks. Artificial Analysis later narrowed this selection to 44 tasks."
+description = "Uses a difficult historical subset of Terminal-Bench tasks to test agents' real command-line abilities, including software compilation, system configuration and data processing. Programmatic verification checks whether requested changes were achieved."
 min_score = 0
 max_score = 100

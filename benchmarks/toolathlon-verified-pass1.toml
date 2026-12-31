@@ -10,6 +10,6 @@ capabilities = ["tool-use", "agent"]
 format = "interactive"
 verified_on = "2026-12-31"
 aliases = ["Toolathlon Verified"]
-description = "An agent must coordinate tools across several applications in one run. The Verified set uses reviewed instructions and evaluators."
+description = "Uses Toolathlon's reviewed task collection, with verified instructions and evaluators, to test agent coordination across applications. Pass@1 captures completing the required multi-step workflow on an individual attempt."
 min_score = 0
 max_score = 100

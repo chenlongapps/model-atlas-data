@@ -10,6 +10,6 @@ scoring = "A guardrail violation zeros the task. Otherwise the score reflects th
 capabilities = ["agent", "tool-use"]
 format = "interactive"
 verified_on = "2026-12-31"
-description = "Agents coordinate business applications under explicit restrictions. The recorded unversioned runs use the private set of 657 tasks."
+description = "Tests agents coordinating multiple simulated business applications on a private set of 657 workflow tasks. It rewards progress toward objectives when the workflow remains within specified operational restrictions, rather than requiring every objective for credit."
 min_score = 0
 max_score = 100

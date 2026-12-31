@@ -3,7 +3,7 @@ name = "SWE-bench Pro"
 version = "2.0.0"
 category = "coding"
 popularity = 0.92
-description = "Evaluates agents' ability to solve long-horizon software engineering tasks in real-world codebases using hidden tests. The V2 default configuration contains 642 tasks; the HARD subset and the original 731-task V1 configuration are different datasets and should not be combined with the default configuration."
+description = "Tests agents on 642 real-world repository issues in the default second-edition task set. Hidden tests verify whether submitted patches resolve the reported problems, targeting multi-file, long-horizon software engineering rather than isolated snippets."
 
 organization = "Scale AI"
 metric = "task resolution rate"
