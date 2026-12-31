@@ -1,0 +1,15 @@
+id = "swe-atlas-refactoring"
+name = "SWE-Atlas Refactoring"
+category = "software-engineering"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://labs.scale.com/leaderboard/sweatlas-refactoring"
+organization = "Scale AI"
+scoring = "Tests check regressions and review criteria assess the refactor. Passing the old tests alone need not earn full marks."
+capabilities = ["software-engineering", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent restructures a repository for readability and maintenance while keeping its observable behavior intact."
+min_score = 0
+max_score = 100

@@ -1,0 +1,14 @@
+id = "hle-verified"
+name = "HLE-Verified"
+category = "knowledge"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2602.13964"
+scoring = "Accuracy counts correct answers on the reviewed set. Its selection and corrections differ from the original exam and HLE-Diamond."
+capabilities = ["knowledge", "reasoning", "multimodal"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "Researchers rechecked and revised questions from Humanity’s Last Exam to reduce ambiguity and errors in the reference answers."
+min_score = 0
+max_score = 100

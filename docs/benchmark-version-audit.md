@@ -6,15 +6,15 @@
 
 | 定义 ID | 原版本 | 新版本 | 证据 / 说明 |
 | --- | --- | --- | --- |
-| [automationbench-v1.0.6](../archive/benchmarks/automationbench-v1.0.6.toml) | `1.0.6` | `1.0.6` | [正式发布，保持历史版本](https://github.com/zapier/AutomationBench/blob/main/CHANGELOG.md) |
-| [chartography](../archive/benchmarks/chartography.toml) | `unspecified` | 省略 | [未明确正式版本；省略](https://surgehq.ai/benchmarks/chartography) |
-| [deepswe-v1.1](../archive/benchmarks/deepswe-v1.1.toml) | `1.1` | `1.1` | [正式发布，保持历史版本](https://deepswe.datacurve.ai/blog/deepswe-v1-1) |
-| [gdpval-aa-v2.1](../archive/benchmarks/gdpval-aa-v2.1.toml) | `2.1` | `2.1` | [正式发布，保持历史版本](https://artificialanalysis.ai/evaluations/gdpval-aa) |
-| [humanitys-last-exam](../archive/benchmarks/humanitys-last-exam.toml) | `unspecified` | 省略 | [未明确正式版本；省略](https://lastexam.ai/) |
-| [osworld-v2.1](../archive/benchmarks/osworld-v2.1.toml) | `osworld-v2.1` | `osworld-v2.1` | [正式发布，保持历史版本](https://github.com/xlang-ai/OSWorld-V2/blob/main/benchmark_releases/osworld-v2.1.json) |
-| [swe-bench-pro-v2](../archive/benchmarks/swe-bench-pro-v2.toml) | `2.0.0` | `2.0.0` | [正式发布，保持历史版本](https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro) |
-| [terminal-bench-science-v0.1](../archive/benchmarks/terminal-bench-science-v0.1.toml) | `0.1.0` | `0.1.0` | [正式发布，保持历史版本](https://www.tbench.ai/news/terminal-bench-science-0-1) |
-| [terminal-bench-v4](../archive/benchmarks/terminal-bench-v4.toml) | `4.0.0` | `4.0.0` | [正式发布，保持历史版本](https://github.com/harbor-framework/terminal-bench/releases) |
+| [automationbench-v1.0.6](../benchmarks/automationbench-v1.0.6.toml) | `1.0.6` | `1.0.6` | [正式发布，保持历史版本](https://github.com/zapier/AutomationBench/blob/main/CHANGELOG.md) |
+| [chartography](../benchmarks/chartography.toml) | `unspecified` | 省略 | [未明确正式版本；省略](https://surgehq.ai/benchmarks/chartography) |
+| [deepswe-v1.1](../benchmarks/deepswe-v1.1.toml) | `1.1` | `1.1` | [正式发布，保持历史版本](https://deepswe.datacurve.ai/blog/deepswe-v1-1) |
+| [gdpval-aa-v2.1](../benchmarks/gdpval-aa-v2.1.toml) | `2.1` | `2.1` | [正式发布，保持历史版本](https://artificialanalysis.ai/evaluations/gdpval-aa) |
+| [humanitys-last-exam](../benchmarks/humanitys-last-exam.toml) | `unspecified` | 省略 | [未明确正式版本；省略](https://lastexam.ai/) |
+| [osworld-v2.1](../benchmarks/osworld-v2.1.toml) | `osworld-v2.1` | `osworld-v2.1` | [正式发布，保持历史版本](https://github.com/xlang-ai/OSWorld-V2/blob/main/benchmark_releases/osworld-v2.1.json) |
+| [swe-bench-pro-v2](../benchmarks/swe-bench-pro-v2.toml) | `2.0.0` | `2.0.0` | [正式发布，保持历史版本](https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro) |
+| [terminal-bench-science-v0.1](../benchmarks/terminal-bench-science-v0.1.toml) | `0.1.0` | `0.1.0` | [正式发布，保持历史版本](https://www.tbench.ai/news/terminal-bench-science-0-1) |
+| [terminal-bench-v4](../benchmarks/terminal-bench-v4.toml) | `4.0.0` | `4.0.0` | [正式发布，保持历史版本](https://github.com/harbor-framework/terminal-bench/releases) |
 | [artificial-analysis-intelligence-index-v5.1.1](../benchmarks/artificial-analysis-intelligence-index-v5.1.1.toml) | `5.1.1` | `5.1.1` | [正式发布，保持历史版本](https://artificialanalysis.ai/methodology/intelligence-benchmarking) |
 | [modeldial-coding](../benchmarks/modeldial-coding.toml) | `five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130` | `V3` | [2026-11-30 公告正式命名 V3](https://modeldial.com/about) |
 | [modeldial-writing](../benchmarks/modeldial-writing.toml) | `zh-writing-22-v1-api-v1-action-feedback-50-50-v3` | 省略 | [未明确正式版本；省略](https://modeldial.com/leaderboard/writing) |

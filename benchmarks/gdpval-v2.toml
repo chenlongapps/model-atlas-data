@@ -1,0 +1,17 @@
+id = "gdpval-v2"
+name = "GDPval"
+category = "professional-work"
+metric = "task score (%)"
+unit = "percent"
+higher_is_better = true
+url = "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+version = "2"
+organization = "OpenAI"
+scoring = "A higher task score reflects better performance on the internal assignments. This percentage cannot be interpreted as a win rate or an Elo rating."
+capabilities = ["professional-work", "real-world"]
+format = "real-world"
+verified_on = "2026-12-31"
+datasets = ["OpenAI internal"]
+description = "OpenAI draws extended assignments from real projects in fields such as finance, design and consulting. A model must carry a workflow through to a deliverable."
+min_score = 0
+max_score = 100

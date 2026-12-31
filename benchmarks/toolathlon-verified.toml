@@ -1,0 +1,15 @@
+id = "toolathlon-verified"
+name = "Toolathlon-Verified"
+category = "agent"
+metric = "success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/hkust-nlp/Toolathlon"
+scoring = "The rate counts successful tasks under the revised checks. Changes to the evaluator can change scores even for similar actions."
+capabilities = ["agent", "tool-use"]
+format = "interactive"
+verified_on = "2026-12-31"
+released_on = "2026-06-30"
+description = "The reviewed Toolathlon release aligns task instructions, expected outcomes and evaluators for multi-step tool use."
+min_score = 0
+max_score = 100

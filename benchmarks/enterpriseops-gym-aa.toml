@@ -1,0 +1,16 @@
+id = "enterpriseops-gym-aa"
+name = "EnterpriseOps-Gym-AA"
+category = "agent"
+metric = "strict pass@1 success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+organization = "Artificial Analysis"
+scoring = "Checks inspect the final system state for each attempt. The strict success rate depends on meeting task requirements, with tool discovery excluded in this setting."
+capabilities = ["agent", "tool-use", "real-world"]
+format = "interactive"
+verified_on = "2026-12-31"
+sources = ["https://huggingface.co/datasets/ServiceNow-AI/EnterpriseOps-Gym", "https://arxiv.org/abs/2603.13594"]
+description = "Artificial Analysis evaluates an independent implementation of ServiceNow’s enterprise workflows. The necessary tools are supplied for tasks across eight domains."
+min_score = 0
+max_score = 100

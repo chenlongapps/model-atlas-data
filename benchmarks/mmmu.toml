@@ -1,0 +1,17 @@
+id = "mmmu"
+name = "MMMU"
+category = "multimodal"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2311.16502"
+scoring = "Accuracy measures correct answers. Compare the same split and answer extraction rules, especially for open-ended questions."
+capabilities = ["multimodal", "knowledge"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+full_name = "Massive Multi-discipline Multimodal Understanding and Reasoning"
+description = "College-level questions combine specialist knowledge with visual material such as charts, diagrams and illustrations."
+min_score = 0
+max_score = 100
+detail = "For example, an answer may depend on both a detail in a diagram and a concept from the course. An error can come from reading the image or applying the relevant knowledge."

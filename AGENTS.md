@@ -20,9 +20,11 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 按模型或机构收集、审计研发方官方自测成绩时使用 [official-benchmark-sync](.agents/skills/official-benchmark-sync/SKILL.md)。允许保留未定义成绩。按实际执行者记录来源分类，旧记录不推断。
 
-发现或收录新 Benchmark、扩展评测分类和历史版本、整理未分类成绩或专项回填历史成绩时使用 [benchmark-discovery](.agents/skills/benchmark-discovery/SKILL.md)。默认增量，发现和预览只读。用户明确要求收录新评测时按指定范围核验并新增定义。收录不受 Android 展示限制。新定义自动进入 model-sync 日常轮查。
+发现或收录新 Benchmark、扩展评测分类和历史版本、整理未分类成绩或专项回填历史成绩时使用 [benchmark-discovery](.agents/skills/benchmark-discovery/SKILL.md)。默认增量，发现和预览只读。写入模式自动核验并收录可靠定义。收录不受 Android 展示限制。新定义自动进入 model-sync 日常轮查。
 
 用户要求同步模型数据时使用 [model-sync](.agents/skills/model-sync/SKILL.md)，默认联合增量更新已收录评测的成绩、成本、正式版本和开放权重模型参数量。明确指定专项或只读预览时遵守相应范围。Models.dev 自动同步仍按下文的上游同步规则执行。
+
+涉及评测的 Agent 写入任务收集后、构建前自动执行 `$benchmark-maintenance incremental`，带上未落盘候选。Models.dev Python 导入仅排队，Agent 承担检索核验。只读和明确限定的专项遵守原范围。
 
 1. 检查已有模型、成绩及相关 Benchmark 定义，确认身份和版本。
 2. 核实来源、成绩、评测条件和许可，检查重复与冲突。
@@ -81,7 +83,7 @@ SVG 根元素不得设固定宽高或内联尺寸，必须有有效正方形 vie
 
 ## Benchmark 定义与排行榜
 
-- **仅用户明确要求或确认后才能新增定义。** 优先复用已有定义；缺少定义时仍可保留已核实的原始成绩并报告未映射情况，不为消除构建警告或补齐分项创建定义。
+- **[benchmark-maintenance](.agents/skills/benchmark-maintenance/SKILL.md) 已获持续授权。** 自动创建和修正证据充分的定义、双语介绍、元数据、版本、精确别名及映射，无需逐项确认。保留历史 ID、成绩与版本，证据不足时排队重试。 优先复用已有定义；缺少定义时仍可保留已核实的原始成绩并报告未映射情况，独立子项按独立任务或评分依据核验，不为消除构建警告创建定义。
 - `benchmarks/` 是 ModelAtlas 专有定义，不是 Models.dev 模型 Schema。须包含稳定唯一的 `id`、正式 `name`、`category`、`metric`、`unit` 和 `higher_is_better`，需要时补充描述、来源和方法。定义和成绩的 `version` 均可省略：仅填写实际评测所属的、官方明确发布的版本。无正式版本、无法确认或仅有内部政策/周期/批次/快照/修订标识时不填；不得使用占位符。原始口径标识保留在来源、实验条件或核验说明，不作为版本。
 - 不猜测版本、指标、单位或评分方向，不将综合指数标为单一能力测试；规则不兼容的版本分别定义。构建按名称、版本和必要的指标信息映射成绩；不明确时报告。
 - 排行榜是派生数据：按版本、指标和测试条件划分可比组，排除可比性无法确认的成绩，再按正确方向排序。不混合不兼容的版本、数据集、工具或环境，不自动选最高分、不将缺失成绩视为零，不将本地排名称为官方完整排名。条件不足时保留原始成绩，不强制排名。
@@ -89,14 +91,14 @@ SVG 根元素不得设固定宽高或内联尺寸，必须有有效正方形 vie
 
 ## 国际化
 
-`i18n/<语言>.toml` 的 `[model.descriptions]` 以模型 ID（`<lab>/<model-id>`）为键，`[benchmark.description]` 以 Benchmark 定义的 `id` 为键。
+`i18n/<语言>.toml` 的 `[model.descriptions]` 以模型 ID（`<lab>/<model-id>`）为键，`[benchmark.description]` 以及可选的 `[benchmark.detail]`、`[benchmark.scoring]` 均以 Benchmark 定义的 `id` 为键。
 
 新增、修改、重命名或删除模型及 Benchmark 定义时，同步新增、更新、迁移或删除受影响的本地化条目；新增有描述的模型或定义时，为已有语言文件补充翻译。翻译须符合源数据及已核实事实，不编造或遗漏关键条件；无法准确翻译时报告。仅修改成绩等不影响描述的内容时无需改动本地化。Models.dev 自动同步的例外见下节。
 
 ## 上游同步
 
 - 同步前比较差异；无法确认的冲突或 Schema 不兼容须报告，不得自动合并。除下述规则外，不覆盖已验证的本地补充。
-- Models.dev 自动同步可导入基本字段合法的新模型，并仅保留校验通过且能唯一匹配现有定义的 Benchmark 成绩。无法映射或不合法的成绩逐条跳过并报告，不猜测版本或指标，不创建定义；不改动已有模型的 Benchmark。已有模型的基本字段跟随上游当前明确提供的值，不依赖旧上游基线；上游缺失的字段、本地独有补充和已有成绩保留。
+- Models.dev 自动同步可导入基本字段合法的新模型，并仅保留校验通过且能唯一匹配现有定义的 Benchmark 成绩。无法映射或不合法的成绩逐条跳过并报告，不猜测版本或指标，由工作流排队交给 benchmark-maintenance 自动核验创建定义；不改动已有模型的 Benchmark。已有模型的基本字段跟随上游当前明确提供的值，不依赖旧上游基线；上游缺失的字段、本地独有补充和已有成绩保留。
 - 新模型保留上游原文描述，按 Index-Translate → deep-translator（Google）→ Argos Translate 顺序尝试简体中文翻译，不覆盖已有本地化条目。全部失败仍导入原文并报告，后续人工补齐，不自动补翻已有模型。
 - 已有模型的描述若存在本地化条目，自动同步须保留旧描述并报告，待人工同步翻译后再更新。其他新增和修改仍遵循上述国际化规则。
 - Models.dev 自动同步工作流先核对暂存的模型和翻译，再重新生成、校验并暂存汇总 TOML，和本次源文件变化一起提交。

@@ -1,0 +1,15 @@
+id = "androidworld"
+name = "AndroidWorld"
+category = "computer-use"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/google-research/android_world"
+organization = "Google Research"
+scoring = "Programmatic checks inspect app state to determine success. Compare the same app versions, action budget and task selection."
+capabilities = ["computer-use", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent operates Android applications in an emulator. Changing task parameters requires it to adapt its actions to each request."
+min_score = 0
+max_score = 100

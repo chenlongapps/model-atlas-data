@@ -183,6 +183,24 @@ def validate_definition(data):
     require(SLUG.fullmatch(data["id"]), "id: invalid Benchmark ID")
     require(type(data.get("higher_is_better")) is bool, "higher_is_better: required boolean")
     fields(data, {key: str for key in ("description", "organization", "url", "methodology")}, "benchmark")
+    fields(data, {key: str for key in ("detail", "scoring", "format", "full_name", "license",
+                                        "verified_on", "released_on", "version_released_on")}, "benchmark")
+    for key in ("verified_on", "released_on", "version_released_on"):
+        if key in data:
+            require(date.fromisoformat(data[key]).isoformat() == data[key], f"{key}: expected YYYY-MM-DD")
+    for key in ("aliases", "metric_aliases", "datasets", "capabilities", "languages", "modalities", "sources"):
+        if key not in data:
+            continue
+        values = data[key]
+        require(isinstance(values, list) and values and all(map(text, values))
+                and len(set(values)) == len(values), f"{key}: expected unique nonempty strings")
+        if key == "sources":
+            require(all(map(http_url, values)), "sources: expected HTTP(S) URLs")
+        if key in ("aliases", "metric_aliases"):
+            require(data["name" if key == "aliases" else "metric"] not in values, f"{key}: redundant alias")
+    if "min_score" in data and "max_score" in data:
+        require(number(data["min_score"]) and number(data["max_score"])
+                and data["min_score"] < data["max_score"], "invalid score range")
     if "popularity" in data:
         require(number(data["popularity"]) and 0 <= data["popularity"] <= 1,
                 "popularity: expected a finite number between 0 and 1")
@@ -244,14 +262,19 @@ def check_references(models, definitions, locales):
         label = f"i18n/{language}.toml"
         fields(data, {"model": dict, "benchmark": dict}, label)
         for section, key, sources in (("model", "descriptions", models),
-                                      ("benchmark", "description", definitions)):
+                                      ("benchmark", "description", definitions),
+                                      ("benchmark", "detail", definitions),
+                                      ("benchmark", "scoring", definitions)):
             tables = data.get(section, {})
             fields(tables, {key: dict}, f"{label}:{section}")
             translations = tables.get(key, {})
             for identifier, value in translations.items():
                 require(identifier in sources, f"{label}:{section}.{key}: unknown ID {identifier}")
                 require(text(value), f"{label}:{section}.{key}.{identifier}: expected a nonempty string")
-            missing = sum("description" in source and identifier not in translations
+                if key in ("detail", "scoring"):
+                    require(key in sources[identifier], f"{label}: missing source {key} for {identifier}")
+            source_key = "description" if section == "model" else key
+            missing = sum(source_key in source and identifier not in translations
                           for identifier, source in sources.items())
             if missing:
                 warnings.append(f"{label}: 缺少 {missing} 个 {section} 描述翻译（允许缺失，不填充回退值）。")
@@ -260,6 +283,11 @@ def check_references(models, definitions, locales):
 
 def build(root, output, *, write_results=True):
     models, definitions, locales = load_sources(root)
+    index = benchmark_results.definition_index(definitions.items())
+    for selector, ids in benchmark_results.selector_conflicts(index):
+        if any(selector[0] != definitions[i]["name"] or selector[2] != definitions[i]["metric"]
+               for i in ids):
+            raise ValueError(f"ambiguous benchmark alias: {selector} {ids}")
     results, warnings = benchmark_results.collect_results(models, definitions)
     warnings.extend(check_references(models, definitions, locales))
     documents = {Path("models.json"): models, Path("benchmarks.json"): definitions,

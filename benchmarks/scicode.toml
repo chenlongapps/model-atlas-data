@@ -1,0 +1,16 @@
+id = "scicode"
+name = "SciCode"
+category = "science"
+metric = "percent correct"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2407.13168"
+scoring = "Tests check the computed outputs. Compare scores for main problems and subproblems separately, with the same background information supplied."
+capabilities = ["science", "coding"]
+format = "dataset"
+verified_on = "2026-12-31"
+methodology = "https://scicode-bench.github.io/"
+description = "Researchers broke 80 scientific programming problems into 338 subproblems. Solving them requires turning domain reasoning into executable code."
+min_score = 0
+max_score = 100
+modalities = ["text"]

@@ -1,0 +1,16 @@
+id = "mmmu-pro"
+name = "MMMU-Pro"
+category = "multimodal"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2409.02813"
+scoring = "The fraction correct depends on the input format. Distinguish standard questions from the vision-only presentation and check the number of choices."
+capabilities = ["multimodal", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+aliases = ["MMMU Pro"]
+description = "A harder MMMU variant filters questions answerable without images and increases distractors to test dependence on visual evidence."
+min_score = 0
+max_score = 100

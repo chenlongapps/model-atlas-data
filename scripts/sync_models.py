@@ -177,7 +177,7 @@ def validate_benchmark(result, definitions_by_key):
     if "cost_source" in result:
         require("cost" in result and url(result["cost_source"]),
                 "benchmark.cost_source: expected an HTTP(S) URL and cost")
-    # No aliases, version normalization, or inferred metrics/default versions.
+    # Only declared aliases and versions. Never infer a metric or default version.
     require("metric" in result, "benchmark definition mapping requires an explicit metric")
     if "version" in result:
         require(benchmark_results.valid_version(result["version"]), "benchmark.version: omit unknown or placeholder versions")

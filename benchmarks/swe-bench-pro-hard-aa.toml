@@ -1,0 +1,16 @@
+id = "swe-bench-pro-hard-aa"
+name = "SWE-Bench Pro"
+category = "software-engineering"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
+organization = "Artificial Analysis"
+scoring = "Single-attempt success on the Hard-AA selection requires a verified fix. Keep it separate from the full public suite."
+capabilities = ["software-engineering", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+datasets = ["hard-aa"]
+description = "Artificial Analysis selected challenging repository repairs from SWE-bench Pro for its earlier coding agent evaluation."
+min_score = 0
+max_score = 100

@@ -11,3 +11,11 @@ max_score = 100
 
 url = "https://modeldial.com/leaderboard/writing"
 methodology = "https://modeldial.com/method"
+scoring = "The two halves carry equal weight. A model can compensate for weaker reading with stronger writing, so check both components and the task cycle."
+capabilities = ["writing", "chinese", "knowledge"]
+format = "composite"
+verified_on = "2026-12-31"
+languages = ["zh"]
+license = "CC BY 4.0 (public leaderboard data only)"
+sources = ["https://modeldial.com/data-license"]
+modalities = ["text"]

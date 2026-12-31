@@ -1,0 +1,16 @@
+id = "vibe-code-bench-v1.1"
+name = "Vibe Code Bench v1.1"
+category = "coding"
+metric = "test pass rate"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/vibe-code"
+version = "1.1"
+organization = "Vals AI"
+scoring = "The percentage counts tests passed. A change to the grader can alter results even when the generated applications remain unchanged."
+capabilities = ["coding", "agent", "web"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Models build applications from natural-language requirements. Tests exercise workflows to see which features actually work."
+min_score = 0
+max_score = 100

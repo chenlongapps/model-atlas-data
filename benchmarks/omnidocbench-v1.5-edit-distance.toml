@@ -1,0 +1,17 @@
+id = "omnidocbench-v1.5-edit-distance"
+name = "OmniDocBench"
+category = "vision"
+metric = "overall edit distance"
+unit = "edit distance"
+higher_is_better = false
+url = "https://github.com/opendatalab/OmniDocBench"
+version = "1.5"
+scoring = "Smaller distances are better. OpenAI reported this measure without tools. Keep it separate from the official higher-is-better composite."
+capabilities = ["vision", "multilingual"]
+format = "dataset"
+verified_on = "2026-12-31"
+methodology = "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/"
+version_released_on = "2025-09-25"
+min_score = 0
+description = "Document parsing is evaluated by comparing extracted content with references. The reported distance measures how much editing is needed to align the two."
+modalities = ["image", "text"]

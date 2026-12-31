@@ -4,19 +4,19 @@
 
 | 类别 | 总数 | 已覆盖 | 缺失 | 覆盖率 |
 |---|---:|---:|---:|---:|
-| 模型研发机构 | 150 | 135 | 15 | 90.00% |
-| 模型家族（最终可用 Logo） | 534 | 518 | 16 | 97.00% |
+| 模型研发机构 | 152 | 135 | 17 | 88.82% |
+| 模型家族（最终可用 Logo） | 537 | 519 | 18 | 96.65% |
 | API 服务商 | 344 | 341 | 3 | 99.13% |
-| 评测机构及榜单维护方 | 15 | 15 | 0 | 100.00% |
-| 评测项目（含主办方回退） | 14 | 14 | 0 | 100.00% |
-| 模型实际展示 | 1197 | 1179 | 18 | 98.50% |
-| 现行评测 | 5 | 5 | 0 | 100.00% |
-| 归档评测 | 9 | 9 | 0 | 100.00% |
-| 评测独立标识 | 14 | 5 | 9 | 35.71% |
+| 评测机构及榜单维护方 | 20 | 20 | 0 | 100.00% |
+| 评测项目（含主办方回退） | 186 | 108 | 78 | 58.06% |
+| 模型实际展示 | 1208 | 1187 | 21 | 98.26% |
+| 现行评测 | 186 | 108 | 78 | 58.06% |
+| 归档评测 | 0 | 0 | 0 | — |
+| 评测独立标识 | 186 | 21 | 165 | 11.29% |
 
 家族分母为真实 lab/family 组合，不含无 family 的模型。模型家族的「已覆盖/缺失」按最终可用 Logo/真正缺失统计，正常品牌复用和机构回退不计为缺失。评测按定义 ID 计数，含历史版本。评测机构为人工核验的独立目录，包含联办方和有成绩来源的榜单维护方，不把全部来源域名当作主办机构。
 
-- 463 个资源 ID，默认 SVG 460（99.35%），PNG 3。含变体共 486 个文件，合计 1,751,184 字节。
+- 463 个资源 ID，默认 SVG 460（99.35%），PNG 3。含变体共 486 个文件，合计 1,769,126 字节。
 - 主分类：模型 56，机构与供应商 393，Benchmark 14；合计 463，每个资源仅计一个主分类。
 - 默认 SVG 中官方原图 68，其他原图 316，提取 24，自动描摹 10，AI 辅助 42，人工重建 0。
 - 额外变体 dark 23，light 0，monochrome 0。默认文件不重复计入变体。原图允许无损清理，不表示拥有商标授权。
@@ -27,15 +27,15 @@
 
 | 指标 | 数量 | 占家族总数比例 | 含义 |
 |---|---:|---:|---|
-| 家族总数 | 534 | 100.00% | 实际存在的 lab/family 组合（不含无 family 的模型） |
-| 独立家族 Logo | 25 | 4.68% | 使用本家族专属、未与其他家族或服务商共享的模型目录 Logo |
-| 品牌 Logo 复用 | 118 | 22.10% | 使用对应模型品牌 Logo（含多家族共享品牌及已核实发布品牌图标复用） |
-| 机构 Logo 回退 | 375 | 70.22% | 使用研发机构或训练机构 Logo 回退（含显式引用机构目录资源） |
-| 最终可用 Logo | 518 | 97.00% | 独立家族 Logo、品牌 Logo 复用、机构 Logo 回退三者之和 |
-| 真正缺失 | 16 | 3.00% | 家族映射、统一模型覆盖与机构回退均无法找到 Logo 的家族 |
+| 家族总数 | 537 | 100.00% | 实际存在的 lab/family 组合（不含无 family 的模型） |
+| 独立家族 Logo | 25 | 4.66% | 使用本家族专属、未与其他家族或服务商共享的模型目录 Logo |
+| 品牌 Logo 复用 | 118 | 21.97% | 使用对应模型品牌 Logo（含多家族共享品牌及已核实发布品牌图标复用） |
+| 机构 Logo 回退 | 376 | 70.02% | 使用研发机构或训练机构 Logo 回退（含显式引用机构目录资源） |
+| 最终可用 Logo | 519 | 96.65% | 独立家族 Logo、品牌 Logo 复用、机构 Logo 回退三者之和 |
+| 真正缺失 | 18 | 3.35% | 家族映射、统一模型覆盖与机构回退均无法找到 Logo 的家族 |
 
-- 独立家族 Logo 覆盖率：**25/534（4.68%）**；最终可用 Logo 率：**518/534（97.00%）**。两者分别计算。
-- 恒等式：独立家族 Logo 25 + 品牌 Logo 复用 118 + 机构 Logo 回退 375 = 最终可用 518；最终可用 518 + 真正缺失 16 = 家族总数 534。每个家族只进入一个状态桶，不重复计数。
+- 独立家族 Logo 覆盖率：**25/537（4.66%）**；最终可用 Logo 率：**519/537（96.65%）**。两者分别计算。
+- 恒等式：独立家族 Logo 25 + 品牌 Logo 复用 118 + 机构 Logo 回退 376 = 最终可用 519；最终可用 519 + 真正缺失 18 = 家族总数 537。每个家族只进入一个状态桶，不重复计数。
 
 解析优先级与资源复用规则：
 
@@ -58,12 +58,12 @@
 | `aion-labs/aion-mini` | 机构 Logo 回退 | `aion-labs` | Aion Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `aion-labs/aion-rp` | 机构 Logo 回退 | `aion-labs` | Aion Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `aisingapore/sea-lion` | 机构 Logo 回退 | `aisingapore` | AI Singapore | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
-| `aleph-alpha/kolibri` | 机构 Logo 回退 | `aleph-alpha` | Aleph Alpha | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `aleph-alpha/kolibri` | 机构 Logo 回退 | `aleph-alpha` | Aleph Alpha | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `alibaba/gte` | 机构 Logo 回退 | `alibaba` | Alibaba Group | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `alibaba/happyhorse` | 独立家族 Logo | `happyhorse` | HappyHorse | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/happywan` | 独立家族 Logo | `happywan` | HappyWan | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/qwen` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 27 | 无 |
-| `alibaba/qwen-asr` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
+| `alibaba/qwen-asr` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 3 | 无 |
 | `alibaba/qwen-asr-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 4 | 无 |
 | `alibaba/qwen-audio` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
 | `alibaba/qwen-coder` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 5 | 无 |
@@ -73,7 +73,7 @@
 | `alibaba/qwen-embedding` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 5 | 无 |
 | `alibaba/qwen-embedding-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
 | `alibaba/qwen-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 6 | 无 |
-| `alibaba/qwen-image` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 3 | 无 |
+| `alibaba/qwen-image` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 4 | 无 |
 | `alibaba/qwen-image-pro` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/qwen-image-turbo` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
 | `alibaba/qwen-max` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 11 | 无 |
@@ -82,7 +82,7 @@
 | `alibaba/qwen-omni-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/qwen-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 4 | 无 |
 | `alibaba/qwen-reranker` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 3 | 无 |
-| `alibaba/qwen-tts` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
+| `alibaba/qwen-tts` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/qwen-tts-flash` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/qwen-tts-plus` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 2 | 无 |
 | `alibaba/qwen-turbo` | 品牌 Logo 复用 | `qwen` | Qwen | model（models/） | [families] 家族映射 | 1 | 无 |
@@ -203,7 +203,7 @@
 | `elevenlabs/elevenlabs-flash` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `elevenlabs/elevenlabs-multilingual` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `elevenlabs/elevenlabs-turbo` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
-| `elevenlabs/scribe` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
+| `elevenlabs/scribe` | 机构 Logo 回退 | `elevenlabs` | ElevenLabs | organization（organizations/） | [labs] 机构映射 | 4 | 无 |
 | `elorian-labs/glimpse` | 机构 Logo 回退 | `elorian-labs` | Elorian Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `essentialai/rnj` | 机构 Logo 回退 | `essentialai` | Essential AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `fireworks/ember` | 机构 Logo 回退 | `fireworks` | Fireworks AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
@@ -263,7 +263,7 @@
 | `inception/mercury-decide` | 机构 Logo 回退 | `inception` | Inception Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `inception/mercury-edit` | 机构 Logo 回退 | `inception` | Inception Labs | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `inclusionai/ling-air` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 1 | 无 |
-| `inclusionai/ling-flash` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 8 | 无 |
+| `inclusionai/ling-flash` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 9 | 无 |
 | `inclusionai/ling-tiny` | 品牌 Logo 复用 | `ling` | Ling / Ring (百灵) | model（models/） | [families] 家族映射 | 1 | 无 |
 | `inclusionai/lingsante` | 机构 Logo 回退 | `inclusionai` | inclusionAI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `inclusionai/ming-image` | 机构 Logo 回退 | `inclusionai` | inclusionAI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
@@ -440,7 +440,7 @@
 | `opendatalab/mineru` | 独立家族 Logo | `mineru` | MinerU | model（models/） | [families] 家族映射 | 1 | 无 |
 | `ovh/olala-mini` | 机构 Logo 回退 | `ovh` | OVHcloud | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `paddlepaddle/paddleocr` | 独立家族 Logo | `paddleocr` | PaddleOCR | model（models/） | [families] 家族映射 | 2 | 无 |
-| `paperinstruments/ultramarine` | 机构 Logo 回退 | `paperinstruments` | Paper Instruments | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `paperinstruments/ultramarine` | 机构 Logo 回退 | `paperinstruments` | Paper Instruments | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `particle-ai/particle` | 机构 Logo 回退 | `particle-ai` | Particle AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `perceptron/perceptron-mk` | 机构 Logo 回退 | `perceptron` | Perceptron | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `perplexity/pplx-decider` | 机构 Logo 回退 | `perplexity` | Perplexity | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
@@ -455,6 +455,7 @@
 | `phocinae/phocinae-largha` | 机构 Logo 回退 | `phocinae` | Phocinae | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `pipecat-ai/phonellm-mini` | 机构 Logo 回退 | `pipecat-ai` | Pipecat | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `pixilabai/blink` | 机构 Logo 回退 | `pixilabai` | Pixilab AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `pixverse/pixverse` | 真正缺失 | — | — | — | —（未解析到） | 2 | 无 |
 | `poolside/laguna-m` | 机构 Logo 回退 | `poolside` | Poolside | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `poolside/laguna-s` | 机构 Logo 回退 | `poolside` | Poolside | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `poolside/laguna-xs` | 机构 Logo 回退 | `poolside` | Poolside | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
@@ -484,6 +485,7 @@
 | `sakana/fugu-max` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `sakana/fugu-ultra` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 2 | 无 |
 | `sakana/sakana-namazu` | 机构 Logo 回退 | `sakana` | Sakana AI | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
+| `salesforce/sov-omni-mini` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
 | `sao10k/euryale` | 真正缺失 | — | — | — | —（未解析到） | 2 | 无 |
 | `sao10k/lunaris` | 真正缺失 | — | — | — | —（未解析到） | 1 | 无 |
 | `sarvam/sarvam` | 机构 Logo 回退 | `sarvam` | Sarvam AI | organization（organizations/） | [labs] 机构映射 | 3 | 无 |
@@ -510,6 +512,7 @@
 | `swiss-ai/apertus` | 独立家族 Logo | `apertus` | Apertus | model（models/） | [families] 家族映射 | 4 | 无 |
 | `tbc/mischief` | 机构 Logo 回退 | `tbc` | The Biological Computing Co. | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `tencent/hy` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 4 | 无 |
+| `tencent/hy-decision` | 机构 Logo 回退 | `tencent` | Tencent | organization（organizations/） | [labs] 机构映射 | 1 | 无 |
 | `tencent/hy-flash` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 2 | 无 |
 | `tencent/hy-image` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 1 | 无 |
 | `tencent/hy-mt` | 品牌 Logo 复用 | `hunyuan` | Tencent Hy (混元) | model（models/） | [families] 家族映射 | 6 | 无 |
@@ -657,6 +660,8 @@
 - `lykon` · [官网](https://huggingface.co/Lykon) · [核查依据](#audit-lykon)
 - `mancer` · [官网](https://mancer.tech/) · [核查依据](#audit-mancer)
 - `moondream` · [官网](https://moondream.ai/) · [核查依据](#audit-moondream)
+- `pixverse` · 需核实官网及品牌身份
+- `salesforce` · 需核实官网及品牌身份
 - `sao10k` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
 - `shibing624` · [官网](https://github.com/shibing624) · [核查依据](#audit-shibing624)
 - `thedrummer` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
@@ -675,6 +680,8 @@
 - `jaredpalmer/kev` · [官网](https://jaredpalmer.com/) · [核查依据](#audit-jaredpalmer)
 - `lykon/dreamshaper` · [官网](https://huggingface.co/Lykon) · [核查依据](#audit-lykon)
 - `mancer/weaver` · [官网](https://mancer.tech/) · [核查依据](#audit-mancer)
+- `pixverse/pixverse` · 需核实官网及品牌身份
+- `salesforce/sov-omni-mini` · 需核实官网及品牌身份
 - `sao10k/euryale` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
 - `sao10k/lunaris` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
 - `thedrummer/cydonia` · [官网](https://huggingface.co/TheDrummer) · [核查依据](#audit-thedrummer)
@@ -695,6 +702,9 @@
 - `jaredpalmer/kev-4b` · [官网](https://jaredpalmer.com/) · [核查依据](#audit-jaredpalmer)
 - `lykon/dreamshaper-8-lcm` · [官网](https://huggingface.co/Lykon) · [核查依据](#audit-lykon)
 - `mancer/weaver` · [官网](https://mancer.tech/) · [核查依据](#audit-mancer)
+- `pixverse/pixverse-v6` · 需核实官网及品牌身份
+- `pixverse/pixverse-v7` · 需核实官网及品牌身份
+- `salesforce/sov-omni-1-mini` · 需核实官网及品牌身份
 - `sao10k/l3-lunaris-8b` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
 - `sao10k/l3.1-euryale-70b` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
 - `sao10k/l3.3-euryale-70b` · [官网](https://huggingface.co/Sao10K) · [核查依据](#audit-sao10k)
@@ -716,18 +726,174 @@
 
 ### 评测项目（含主办方回退）
 
+- `agents-last-exam-v1.1` [Agents' Last Exam](https://agents-last-exam.org/leaderboard) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `agents-last-exam-v1.1-pass` [Agents' Last Exam](https://agents-last-exam.org/leaderboard) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `aime-2024-cons64` [AIME 2024](https://arxiv.org/pdf/2501.12948v2#page=61) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `aime-2024-pass1` [AIME 2024](https://arxiv.org/pdf/2501.12948v2#page=41) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `aime-2025` [AIME 2025](https://math-ai-org.github.io/aime25/) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `aime-2026` [AIME 2026](https://huggingface.co/meta-models/Muse-Glimmer-30B) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `aime-2026-avg16` [AIME 2026](https://huggingface.co/openpangu/openPangu-2.0-Flash) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `alpacaeval-v2` [AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `apex-agents-v1.1` [APEX-Agents](https://www.mercor.com/blog/introducing-apex-agents-1-1/) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `arc-agi-1` [ARC-AGI-1](https://arcprize.org/arc-agi/1) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `arc-agi-2` [ARC-AGI-2](https://arcprize.org/arc-agi/2) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `automationbench-v1.0.6-pass1` [AutomationBench](https://github.com/zapier/AutomationBench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `babyvision` [BabyVision](https://arxiv.org/abs/2601.06521) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `c-eval` [C-Eval](https://arxiv.org/abs/2305.08322) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `c-simpleqa-correct` [C-SimpleQA](https://arxiv.org/abs/2411.07140) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `chartography-pass1` [Chartography](https://surgehq.ai/benchmarks/chartography) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `charxiv-reasoning` [CharXiv Reasoning](https://arxiv.org/abs/2406.18521) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `charxiv-reasoning-pass1` [CharXiv Reasoning](https://arxiv.org/abs/2406.18521) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `chinese-simpleqa` [Chinese SimpleQA](https://arxiv.org/abs/2411.07140) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `cluewsc` [CLUEWSC](https://github.com/CLUEbenchmark/CLUE) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `codeforces-percentile` [Codeforces](https://arxiv.org/pdf/2501.12948v2#page=41) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `codeforces-rating` [Codeforces](https://arxiv.org/pdf/2501.12948v2#page=41) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `critpt-v2-full` [CritPt](https://artificialanalysis.ai/evaluations/critpt-v2) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `cursorbench-v3.2.0` [CursorBench](https://cursor.com/en-US/cursorbench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `cursorbench-v4.0` [CursorBench](https://cursor.com/en-US/cursorbench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `cursorbench-v4.1` [CursorBench](https://cursor.com/en-US/cursorbench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `drop` [DROP](https://arxiv.org/abs/1903.00161) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `frames` [FRAMES](https://arxiv.org/abs/2409.12941) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `frontiercode-v2` [FrontierCode](https://cognition.com/frontiercode) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `frontiermath` [FrontierMath](https://arxiv.org/abs/2411.04872) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `frontiermath-v2-tier-1-3` [FrontierMath](https://epoch.ai/frontiermath) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `frontiermath-v2-tier-4` [FrontierMath](https://epoch.ai/frontiermath) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `gpqa` [GPQA](https://arxiv.org/abs/2311.12022) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `gpqa-diamond` [GPQA Diamond](https://arxiv.org/abs/2311.12022) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `gpqa-diamond-pass1` [GPQA Diamond](https://arxiv.org/abs/2311.12022) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `hle-verified` [HLE-Verified](https://arxiv.org/abs/2602.13964) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `ifeval` [IFEval](https://arxiv.org/abs/2311.07911) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `jobbench` [JobBench](https://arxiv.org/abs/2605.26329) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `lab-bench-figqa` [LAB-Bench FigQA](https://arxiv.org/abs/2407.10362) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `livecodebench` [LiveCodeBench](https://arxiv.org/abs/2403.07974) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `livecodebench-cot` [LiveCodeBench](https://arxiv.org/pdf/2501.12948v2#page=41) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `livecodebench-v6-avg3` [LiveCodeBench V6](https://github.com/LiveCodeBench/LiveCodeBench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `livecodebench-v6-pass1` [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `longbench-v2` [LongBench](https://github.com/THUDM/LongBench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `lvbench-pass1` [LVBench](https://arxiv.org/abs/2406.08035) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `math` [MATH](https://arxiv.org/abs/2103.03874) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `matharena-apex` [MathArena Apex](https://matharena.ai/apex/) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `matharena-apex-shortlist` [MathArena Apex Shortlist](https://matharena.ai/?comp=apex--shortlist_2025) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mathvision` [MATH-Vision](https://arxiv.org/abs/2402.14804) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mmlu` [MMLU](https://arxiv.org/abs/2009.03300) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mmlu-pro` [MMLU-Pro](https://arxiv.org/abs/2406.01574) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mmlu-pro-em` [MMLU-Pro](https://arxiv.org/abs/2406.01574) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mmlu-redux` [MMLU-Redux](https://arxiv.org/abs/2406.04127) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mmmu` [MMMU](https://arxiv.org/abs/2311.16502) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `mmmu-pro` [MMMU-Pro](https://arxiv.org/abs/2409.02813) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `nl2repo-bench` [NL2Repo-Bench](https://proceedings.mlr.press/v306/ding26j.html) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `omnidocbench-v1.5` [OmniDocBench](https://github.com/opendatalab/OmniDocBench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `omnidocbench-v1.5-edit-distance` [OmniDocBench](https://github.com/opendatalab/OmniDocBench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `programbench` [ProgramBench](https://www.vals.ai/benchmarks/programbench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `programbench-almost` [ProgramBench](https://www.vals.ai/benchmarks/programbench) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `realworldqa` [RealWorldQA](https://huggingface.co/datasets/xai-org/RealworldQA) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `scicode` [SciCode](https://arxiv.org/abs/2407.13168) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `screenspot-pro` [ScreenSpot-Pro](https://arxiv.org/abs/2504.07981) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `simpleqa-verified` [SimpleQA Verified](https://arxiv.org/abs/2509.07968) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `swe-bench-multilingual` [SWE-bench Multilingual](https://www.swebench.com/multilingual.html) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `swe-bench-multimodal` [SWE-bench Multimodal](https://arxiv.org/abs/2410.03859) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `swe-bench-verified` [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `swe-bench-verified-avg3` [SWE-bench Verified](https://openai.com/index/introducing-swe-bench-verified/) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `tau2-telecom` [τ²-Bench Telecom](https://arxiv.org/abs/2506.07982) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `toolathlon` [Toolathlon](https://github.com/hkust-nlp/Toolathlon) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `toolathlon-pass1` [Toolathlon](https://github.com/hkust-nlp/Toolathlon) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `toolathlon-verified` [Toolathlon-Verified](https://github.com/hkust-nlp/Toolathlon) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `toolathlon-verified-pass1` [Toolathlon-Verified](https://github.com/hkust-nlp/Toolathlon) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `vending-bench-v2` [Vending-Bench](https://andonlabs.com/evals/vending-bench-2) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `video-mme` [Video-MME](https://arxiv.org/abs/2405.21075) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `webarena-avg5` [WebArena](https://arxiv.org/abs/2307.13854) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `wide-search` [WideSearch](https://arxiv.org/abs/2508.07999) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
+- `zerobench` [ZeroBench](https://arxiv.org/abs/2502.09696) · 未确认独立标识或可用主办方。复查官方品牌包、页头及高清站点图标。
 
 ### 仅有主办方标识的评测
 
+- `aa-3d-v1` [AA-3D](https://artificialanalysis.ai/articles/aa-3d) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-analystagent` [AA-AnalystAgent](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-briefcase-v1.1` [AA-Briefcase](https://artificialanalysis.ai/evaluations/aa-briefcase) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-briefcase-v1.1-rubric` [AA-Briefcase](https://artificialanalysis.ai/evaluations/aa-briefcase) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-coding-agent-index-v1.1` [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-coding-agent-index-v1.4` [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-coding-agent-index-v2.0` [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-coding-agent-index-v2.1` [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-coding-index` [Artificial Analysis Coding Index](https://artificialanalysis.ai/articles/north-mini-code-cohere-s-small-coding-focused-moe-model) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-lcr-v1.1` [AA-LCR](https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-omniscience-v1.1` [AA-Omniscience](https://artificialanalysis.ai/evaluations/omniscience) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-omniscience-v1.1-accuracy` [AA-Omniscience](https://artificialanalysis.ai/evaluations/omniscience) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aa-omniscience-v1.1-hallucination` [AA-Omniscience](https://artificialanalysis.ai/evaluations/omniscience) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `aider-polyglot` [Aider Polyglot](https://aider.chat/docs/leaderboards/) · 暂无已核实独立图标，使用 `aider`，后续复查项目发布页。
+- `androidworld` [AndroidWorld](https://github.com/google-research/android_world) · 暂无已核实独立图标，使用 `google`，后续复查项目发布页。
+- `anthropic-organic-chemistry` [Organic Chemistry](https://www.anthropic.com/claude-opus-4-6-system-card#page=46) · 暂无已核实独立图标，使用 `anthropic`，后续复查项目发布页。
+- `anthropic-phylogenetics` [Phylogenetics](https://www.anthropic.com/claude-opus-4-6-system-card#page=46) · 暂无已核实独立图标，使用 `anthropic`，后续复查项目发布页。
+- `anthropic-structural-biology` [Structural Biology](https://www.anthropic.com/claude-opus-4-6-system-card#page=46) · 暂无已核实独立图标，使用 `anthropic`，后续复查项目发布页。
+- `apex-agents-aa` [APEX-Agents-AA](https://artificialanalysis.ai/evaluations/apex-agents-aa) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v4.0` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v4.1` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v4.1.1` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v4.3` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v5` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v5.0` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `artificial-analysis-intelligence-index-v5.0.2` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
 - `artificial-analysis-intelligence-index-v5.1.1` [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `automationbench-aa` [AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `automationbench-aa-v1.0.6` [AutomationBench-AA](https://artificialanalysis.ai/evaluations/automationbench-aa) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
 - `automationbench-v1.0.6` [AutomationBench](https://zapier.com/benchmarks) · 暂无已核实独立图标，使用 `zapier`，后续复查项目发布页。
+- `benchcad-v2.1` [BenchCAD](https://benchcad.com/) · 暂无已核实独立图标，使用 `benchcad`，后续复查项目发布页。
+- `biomysterybench` [BioMysteryBench](https://www.vals.ai/benchmarks/biomysterybench) · 暂无已核实独立图标，使用 `anthropic`，后续复查项目发布页。
+- `browsecomp` [BrowseComp](https://openai.com/index/browsecomp/) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
 - `chartography` [Chartography](https://surgehq.ai/benchmarks/chartography) · 暂无已核实独立图标，使用 `surge-ai`，后续复查项目发布页。
+- `chartography-accuracy` [Chartography](https://surgehq.ai/benchmarks/chartography) · 暂无已核实独立图标，使用 `surge-ai`，后续复查项目发布页。
+- `code-migration-v1.1` [Code Migration v1.1](https://www.vals.ai/benchmarks/code-migration-v1-1) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `critpt-v2-hard` [CritPt v2 (Hard Subset)](https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `critpt-v2-hard-pass1` [CritPt](https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `deepsearchqa` [DeepSearchQA](https://huggingface.co/datasets/google/deepsearchqa) · 暂无已核实独立图标，使用 `google`，后续复查项目发布页。
 - `deepswe-v1.1` [DeepSWE](https://deepswe.datacurve.ai/) · 暂无已核实独立图标，使用 `datacurve`，后续复查项目发布页。
+- `deepswe-v1.1-resolved` [DeepSWE](https://deepswe.datacurve.ai/blog/deepswe-v1-1) · 暂无已核实独立图标，使用 `datacurve`，后续复查项目发布页。
+- `emb-v1.1` [EMB v1.1](https://www.vals.ai/benchmarks/emb-v1-1) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `enterpriseops-gym-aa` [EnterpriseOps-Gym-AA](https://artificialanalysis.ai/methodology/intelligence-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `finance-agent-v2.1` [Finance Agent v2.1](https://www.vals.ai/benchmarks/fabv2-1) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `gdm-mrcr-v2` [GDM-MRCR](https://github.com/google-deepmind/eval_hub/blob/master/eval_hub/mrcr_v2/README.md) · 暂无已核实独立图标，使用 `google`，后续复查项目发布页。
+- `gdp-pdf-aa` [GDP.pdf](https://artificialanalysis.ai/evaluations/gdp-pdf) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `gdpval` [GDPval](https://openai.com/index/gdpval/) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `gdpval-aa-v2` [GDPval-AA](https://artificialanalysis.ai/evaluations/gdpval-aa) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
 - `gdpval-aa-v2.1` [GDPval-AA](https://artificialanalysis.ai/evaluations/gdpval-aa) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `gdpval-v2` [GDPval](https://openai.com/index/introducing-gpt-6-2-astra-sol/) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `graphwalks` [GraphWalks](https://openai.com/index/gpt-4-1/) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `harvey-lab-aa-v1.1` [Harvey LAB-AA](https://artificialanalysis.ai/evaluations/harvey-lab-aa) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `healthbench` [HealthBench](https://arxiv.org/abs/2505.08775) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `healthbench-professional` [HealthBench Professional](https://arxiv.org/abs/2604.27470) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `hlab-vals-v1.1` [HLAB-Vals-1.1](https://www.vals.ai/benchmarks/hlab) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `humaneval` [HumanEval](https://arxiv.org/abs/2107.03374) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `ifbench` [IFBench](https://github.com/allenai/IFBench) · 暂无已核实独立图标，使用 `allenai`，后续复查项目发布页。
+- `immigration-bench` [Immigration Bench](https://www.vals.ai/benchmarks/immigration) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `legal-research-bench-v1` [Legal Research Bench](https://www.vals.ai/benchmarks/legal_research) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `math-500` [MATH-500](https://github.com/openai/prm800k) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `mcp-atlas` [MCP Atlas](https://labs.scale.com/leaderboard/mcp_atlas) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `mgsm` [MGSM](https://github.com/google-research/url-nlp/tree/main/mgsm) · 暂无已核实独立图标，使用 `google`，后续复查项目发布页。
+- `mmmlu` [MMMLU](https://huggingface.co/datasets/openai/MMMLU) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
 - `modeldial-coding` [ModelDial Coding](https://modeldial.com/leaderboard/coding) · 暂无已核实独立图标，使用 `modeldial`，后续复查项目发布页。
 - `modeldial-writing` [ModelDial Writing](https://modeldial.com/leaderboard/writing) · 暂无已核实独立图标，使用 `modeldial`，后续复查项目发布页。
+- `openai-mrcr-v2` [OpenAI MRCR](https://huggingface.co/datasets/openai/mrcr) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `openrca` [OpenRCA](https://github.com/microsoft/OpenRCA) · 暂无已核实独立图标，使用 `microsoft`，后续复查项目发布页。
+- `paperbench` [PaperBench](https://openai.com/index/paperbench/) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `proofbench-v1.1` [ProofBench v1.1](https://www.vals.ai/benchmarks/proof_bench) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `simpleqa` [SimpleQA](https://arxiv.org/abs/2411.04368) · 暂无已核实独立图标，使用 `openai`，后续复查项目发布页。
+- `swe-atlas-qna` [SWE-Atlas Codebase QnA](https://labs.scale.com/leaderboard/sweatlas-qna) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `swe-atlas-qna-pass1` [SWE-Atlas Codebase QnA](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `swe-atlas-refactoring` [SWE-Atlas Refactoring](https://labs.scale.com/leaderboard/sweatlas-refactoring) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `swe-atlas-tw` [SWE-Atlas Test Writing](https://labs.scale.com/leaderboard/sweatlas-tw) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `swe-bench-pro` [SWE-bench Pro](https://labs.scale.com/leaderboard/swe_bench_pro_public) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `swe-bench-pro-hard-aa` [SWE-Bench Pro](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
 - `swe-bench-pro-v2` [SWE-bench Pro](https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `swe-bench-pro-v2-hard` [SWE-bench Pro](https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro) · 暂无已核实独立图标，使用 `scale-ai`，后续复查项目发布页。
+- `tax-agent-bench` [Tax Agent Bench](https://www.vals.ai/benchmarks/tax_agent_bench) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `terminal-bench-hard` [Terminal-Bench Hard](https://artificialanalysis.ai/evaluations/terminalbench-hard) · 暂无已核实独立图标，使用 `artificial-analysis`，后续复查项目发布页。
+- `vals-finance-index-v1` [Vals Finance Index](https://www.vals.ai/benchmarks/finance_index) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `vals-index-v2.2` [Vals Index](https://www.vals.ai/benchmarks/vals_index) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
 - `vals-index-v2.3` [Vals Index](https://www.vals.ai/benchmarks/vals_index) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `vals-legal-index-v1` [Vals Legal Index](https://www.vals.ai/benchmarks/legal_index) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `vals-science-index-v1` [Vals Science Index](https://www.vals.ai/benchmarks/science_index) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `vibe-code-bench-1-100-v1.1` [Vibe Code Bench 1-100 v1.1](https://www.vals.ai/benchmarks/vcb-1-100-v1-1) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
+- `vibe-code-bench-v1.1` [Vibe Code Bench v1.1](https://www.vals.ai/benchmarks/vibe-code) · 暂无已核实独立图标，使用 `vals-ai`，后续复查项目发布页。
 
 ## 逐机构与家族核验记录
 
@@ -2073,3 +2239,7 @@
 5. Mistral 品牌页新出现的其他型号像素图标（如 `Crashstral`、`Leanstral`、`Timestral`、`Clipstral`、`Mistral Moderation 2`）本次未新增素材；若模型库后续加入对应型号，可按 `mistral.ai/brand/` 精确标签新增到 `logos/models/` 并做精确 `[models]` 或单型号家族映射。
 
 以上历史核验条目中的“按可用机构标志回退”在新口径下均计为机构 Logo 回退（可用），不再视为缺失；历史段落保留原始上下文，当前映射以 `logos/logos.toml` 和上方自动生成表为准。
+
+## Benchmark 定义恢复与机构回退（2026-12-31）
+
+本轮按[定义与来源清单](benchmark-maintenance.md)复用既有资产。Terminal-Bench 与其 Science 项目分别复用各自标识。Artificial Analysis、Vals AI 等按具体评测的维护方回退，Anthropic 自建任务按报告中的机构归属回退。未因厂商转载第三方成绩而改用厂商标识。未新增或修改图片，沿用 logos.toml 中各资源原有的来源与授权标记。

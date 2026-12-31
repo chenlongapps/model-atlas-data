@@ -75,8 +75,8 @@ export function filterModels(models, { query = '', lab = '', weights = '', sort 
 export function filterBenchmarks(definitions, { query = '', category = '' } = {}) {
   const term = query.trim().toLowerCase();
   return Object.entries(definitions || {}).filter(([id, d]) =>
-    `${id} ${d.name || ''} ${d.category || ''} ${d.organization || ''}`.toLowerCase().includes(term) &&
-    (!category || d.category === category)
+    `${id} ${d.name || ''} ${d.category || ''} ${d.organization || ''} ${d.full_name || ''} ${(d.aliases || []).join(' ')} ${(d.capabilities || []).join(' ')}`.toLowerCase().includes(term) &&
+    (!category || d.category === category || d.capabilities?.includes(category))
   ).sort(([a, x], [b, y]) => {
     // Editorial display priority, not a benchmark result; missing values stay last.
     const hasX = Number.isFinite(x.popularity) && x.popularity >= 0 && x.popularity <= 1;
@@ -120,15 +120,24 @@ export function buildIndex(models = {}, definitions = {}) {
     if (!hasValidVersion(definition)) continue;
     const aliases = Object.hasOwn(definition, 'version') ? (definition.compatible_versions || []).filter(validVersion) : [];
     for (const version of new Set([definition.version, ...aliases])) {
-      const k = key({ ...definition, version });
-      if (!lookup.has(k)) lookup.set(k, []);
-      lookup.get(k).push(id);
+      for (const name of [definition.name, ...(definition.aliases || [])]) {
+        for (const metric of [definition.metric, ...(definition.metric_aliases || [])]) {
+          const k = key({ name, version, metric });
+          if (!lookup.has(k)) lookup.set(k, []);
+          lookup.get(k).push(id);
+        }
+      }
     }
   }
   for (const [modelId, model] of Object.entries(models)) {
     const results = (Array.isArray(model.benchmarks) ? model.benchmarks : []).map(result => {
       // An omitted version matches only a definition with no version.
-      const candidates = result.name && hasValidVersion(result) && result.metric ? (lookup.get(key(result)) || []) : [];
+      let candidates = result.name && hasValidVersion(result) && result.metric ? (lookup.get(key(result)) || []) : [];
+      const scoped = candidates.filter(id => definitions[id].datasets?.includes(result.dataset));
+      candidates = scoped.length ? scoped : candidates.filter(id => !definitions[id].datasets);
+      if (candidates.length === 1 && Object.hasOwn(result, 'unit') && result.unit !== definitions[candidates[0]].unit) {
+        candidates = [];
+      }
       const status = candidates.length === 1 ? 'matched' : candidates.length > 1 ? 'ambiguous' : 'unmatched';
       const entry = { modelId, result, status, benchmarkId: status === 'matched' ? candidates[0] : undefined };
       if (entry.benchmarkId) byBenchmark.get(entry.benchmarkId).push(entry);

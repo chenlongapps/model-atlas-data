@@ -1,0 +1,17 @@
+id = "hlab-vals-v1.1"
+name = "HLAB-Vals-1.1"
+category = "professional-work"
+metric = "all-pass rate"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/hlab"
+version = "1.1"
+organization = "Vals AI"
+scoring = "Each judge requires every criterion to pass. The final rate averages their task pass rates. The separate Harvey LAB-AA evaluation adds a hallucination check."
+capabilities = ["professional-work", "agent"]
+format = "model-judge"
+verified_on = "2026-12-31"
+metric_aliases = ["Task Pass Rate"]
+description = "Vals evaluates an agent’s legal work on Harvey’s held-out tasks. Two model judges independently check each deliverable against the requirements."
+min_score = 0
+max_score = 100

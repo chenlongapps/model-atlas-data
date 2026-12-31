@@ -1,0 +1,16 @@
+id = "livecodebench-v6-avg3"
+name = "LiveCodeBench V6"
+category = "coding"
+metric = "Avg@3"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/LiveCodeBench/LiveCodeBench"
+scoring = "Average the success rate across three runs. Check the contest date window and language runtime before comparing scores."
+capabilities = ["coding", "reasoning"]
+format = "dynamic"
+verified_on = "2026-12-31"
+sources = ["https://huggingface.co/openpangu/openPangu-2.0-Flash"]
+description = "This evaluation draws contest tasks from the sixth release. A model generates programs whose output can be checked on test cases."
+min_score = 0
+max_score = 100
+modalities = ["text"]

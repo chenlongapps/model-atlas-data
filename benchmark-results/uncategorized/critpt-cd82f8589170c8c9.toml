@@ -2,29 +2,6 @@
 groups = []
 
 [[unranked]]
-model_id = "alibaba/qwen4-max"
-[unranked.result]
-name = "CritPt"
-score = 43
-dataset = "Hard Subset: 40 of 70 problems"
-effort = "xhigh"
-metric = "pass@1"
-source = "https://artificialanalysis.ai/models/qwen4-max"
-variant = "mean accuracy across five repeats; official grading server"
-version = "2"
-
-[[unranked]]
-model_id = "google/gemini-4-neon"
-[unranked.result]
-name = "CritPt"
-score = 77.4
-dataset = "Full set"
-effort = "Xhigh"
-metric = "accuracy"
-source = "https://openrouter.ai/google/gemini-4-neon-20261118"
-version = "2"
-
-[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "CritPt"

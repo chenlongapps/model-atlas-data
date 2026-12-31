@@ -1,0 +1,15 @@
+id = "charxiv-reasoning-pass1"
+name = "CharXiv Reasoning"
+category = "vision"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2406.18521"
+scoring = "This percentage measures single-attempt success. Check whether the model had tools and whether the annotations were corrected."
+capabilities = ["vision", "reasoning", "science"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "A model reads a figure from a scientific article and combines information from labels, curves and other visual details to answer a reasoning question."
+min_score = 0
+max_score = 100
+modalities = ["image", "text"]

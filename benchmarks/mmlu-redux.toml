@@ -1,0 +1,17 @@
+id = "mmlu-redux"
+name = "MMLU-Redux"
+category = "knowledge"
+metric = "EM"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2406.04127"
+scoring = "Exact match compares extracted answers to the reviewed key. The subset and annotation revision matter when interpreting differences."
+capabilities = ["knowledge", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+sources = ["https://arxiv.org/abs/2501.12948"]
+description = "Researchers rechecked a selection of MMLU questions for issues such as ambiguous wording and incorrect labels."
+min_score = 0
+max_score = 100
+languages = ["en"]

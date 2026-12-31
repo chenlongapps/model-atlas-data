@@ -1,0 +1,16 @@
+id = "apex-agents-v1.1"
+name = "APEX-Agents"
+category = "agent"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://www.mercor.com/blog/introducing-apex-agents-1-1/"
+version = "1.1"
+organization = "Mercor"
+scoring = "Pass@1 estimates the chance of meeting the requirements on one attempt. Compare the same task revision and agent tools."
+capabilities = ["agent", "professional-work", "real-world"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Mercor tests how agents use workplace information to deliver professional work in fields including law, consulting and investment banking."
+min_score = 0
+max_score = 100

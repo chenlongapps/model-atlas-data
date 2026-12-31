@@ -1,0 +1,15 @@
+id = "lab-bench-figqa"
+name = "LAB-Bench FigQA"
+category = "science"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2407.10362"
+scoring = "The percentage counts correct answers to figure questions. It cannot represent performance on the other biology tasks in the suite."
+capabilities = ["science", "vision"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+description = "This part of LAB-Bench asks models to interpret figures from biology research and choose answers using the visual evidence."
+min_score = 0
+max_score = 100

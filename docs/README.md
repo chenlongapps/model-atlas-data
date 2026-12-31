@@ -20,5 +20,5 @@
 
 - 新增规则写入对应专题，不另建重复规范；操作流程以仓库脚本和工作流为准。
 - 不在文档中维护模型总数、成绩副本、覆盖率或执行流水，这些内容容易过期；例外是持续更新的 [Logo 核验清单](logo-coverage.md) 和 [参数量收集状态](model-parameters-status.md)，其清单和覆盖率由 `scripts/parameters_status.py` 从 TOML 生成，可用 `--check` 校验。
-- 修改数据前先阅读 [AGENTS.md](../AGENTS.md)；未知字段省略，不为消除警告编造数据或新增定义。
+- 修改数据前先阅读 [AGENTS.md](../AGENTS.md) 和 [Benchmark 自动维护](benchmark-maintenance.md)；未知字段省略，不为消除警告编造数据或新增定义。
 - 临时采集报告不再单独保留；仍有影响的结论汇入专题或待核实事项，历史详情通过 Git 查询。

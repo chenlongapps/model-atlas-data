@@ -1,0 +1,14 @@
+id = "arc-agi-1"
+name = "ARC-AGI-1"
+category = "reasoning"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arcprize.org/arc-agi/1"
+scoring = "The output grid must match exactly. Compare the same test split, attempt allowance and computation budget."
+capabilities = ["reasoning", "vision"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "Examples show how one colored grid becomes another. A solver infers a rule and produces a new grid."
+min_score = 0
+max_score = 100

@@ -1,0 +1,16 @@
+id = "toolathlon"
+name = "Toolathlon"
+category = "agent"
+metric = "success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/hkust-nlp/Toolathlon"
+scoring = "Task checks assess success at the end of the workflow. Check the available tools and keep the Verified revision separate."
+capabilities = ["agent", "tool-use"]
+format = "interactive"
+verified_on = "2026-12-31"
+full_name = "The Tool Decathlon"
+aliases = ["Tool-Decathlon"]
+description = "Agents coordinate several tools over many steps to complete realistic requests involving multiple applications."
+min_score = 0
+max_score = 100

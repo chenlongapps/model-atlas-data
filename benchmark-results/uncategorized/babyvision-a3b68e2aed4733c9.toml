@@ -38,15 +38,6 @@ source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
 variant = "with tools"
 
 [[unranked]]
-model_id = "meta/muse-spark-1.1"
-[unranked.result]
-name = "BabyVision"
-score = 76.3
-date = "2026-07-09"
-metric = "accuracy"
-source = "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
-
-[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "BabyVision"

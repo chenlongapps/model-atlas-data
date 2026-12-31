@@ -1,0 +1,22 @@
+id = "osworld-v2.1"
+name = "OSWorld"
+version = "osworld-v2.1"
+category = "computer-use"
+popularity = 0.89
+description = "Evaluates agents' ability to complete long-horizon computer-use workflows in real desktop environments and applications. This definition uses binary task completion rate; partial credit is a different scoring measure and must not be conflated with completion rate."
+
+organization = "XLANG Lab"
+metric = "binary task completion rate"
+unit = "percent"
+higher_is_better = true
+
+url = "https://github.com/xlang-ai/OSWorld-V2"
+methodology = "https://arxiv.org/abs/2606.29537"
+scoring = "The percentage counts workflows completed in full. Check the task release, online access and action budget, particularly for the offline subset."
+capabilities = ["computer-use", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+compatible_versions = ["v2.1", "2.1"]
+min_score = 0
+max_score = 100
+detail = "For example, a user may need a document edited and saved in a particular location. A task can require several applications, and the final state matters even if the agent describes the right steps."

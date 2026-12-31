@@ -1,0 +1,15 @@
+id = "codeforces-percentile"
+name = "Codeforces"
+category = "coding"
+metric = "percentile"
+unit = "percentile"
+higher_is_better = true
+url = "https://arxiv.org/pdf/2501.12948v2#page=41"
+organization = "Codeforces"
+scoring = "A higher percentile means the result exceeds a larger share of participants. It does not measure the percentage of problems solved."
+capabilities = ["coding", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+methodology = "https://codeforces.com/"
+description = "Contest solutions are evaluated relative to a participant population. This view expresses placement as a percentile."
+modalities = ["text"]

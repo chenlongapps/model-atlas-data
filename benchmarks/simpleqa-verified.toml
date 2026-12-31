@@ -1,0 +1,17 @@
+id = "simpleqa-verified"
+name = "SimpleQA Verified"
+category = "factuality"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2509.07968"
+scoring = "Pass@1 measures success on one answer. Compare the same grading instructions and check whether external search was allowed."
+capabilities = ["factuality", "knowledge"]
+format = "dataset"
+verified_on = "2026-12-31"
+aliases = ["SimpleQA-Verified"]
+description = "A reviewed selection of short factual questions targets knowledge stored in a model, with ambiguous or unreliable items filtered out."
+min_score = 0
+max_score = 100
+languages = ["en"]
+modalities = ["text"]

@@ -1,0 +1,17 @@
+id = "finance-agent-v2.1"
+name = "Finance Agent v2.1"
+category = "professional-work"
+metric = "partial credit"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/fabv2-1"
+version = "2.1"
+organization = "Vals AI"
+scoring = "Missing any essential check earns zero. Otherwise checks are weighted by severity, so partial credit can differ substantially from the all-pass rate."
+capabilities = ["professional-work", "research"]
+format = "interactive"
+verified_on = "2026-12-31"
+metric_aliases = ["Partial Credit"]
+description = "An agent researches financial questions and computes figures. Grading distinguishes essential facts and numbers from secondary details."
+min_score = 0
+max_score = 100

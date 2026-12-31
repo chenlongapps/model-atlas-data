@@ -1,0 +1,17 @@
+id = "livecodebench-cot"
+name = "LiveCodeBench"
+category = "coding"
+metric = "Pass@1-COT"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/pdf/2501.12948v2#page=41"
+scoring = "Pass@1 measures single-attempt success under this prompt. The DeepSeek report covers August 2024 through January 2025."
+capabilities = ["coding", "reasoning"]
+format = "dynamic"
+verified_on = "2026-12-31"
+methodology = "https://github.com/LiveCodeBench/LiveCodeBench"
+description = "This protocol asks for stepwise reasoning before a program is submitted for contest problems. Automated tests check the solution."
+min_score = 0
+max_score = 100
+modalities = ["text"]
+sources = ["https://livecodebench.github.io/"]

@@ -1,0 +1,15 @@
+id = "swe-atlas-qna"
+name = "SWE-Atlas Codebase QnA"
+category = "software-engineering"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://labs.scale.com/leaderboard/sweatlas-qna"
+organization = "Scale AI"
+scoring = "Answers are scored against the requested behavior. Tool access and the maximum number of investigation steps matter."
+capabilities = ["software-engineering", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent traces code across files and inspects runtime behavior to answer questions about a repository."
+min_score = 0
+max_score = 100

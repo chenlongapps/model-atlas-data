@@ -2,22 +2,6 @@
 groups = []
 
 [[unranked]]
-model_id = "alibaba/qwen3.8-flash-next"
-[unranked.result]
-name = "Toolathlon-Verified"
-score = 73.5
-metric = "pass@1"
-source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
-
-[[unranked]]
-model_id = "alibaba/qwen3.8-max"
-[unranked.result]
-name = "Toolathlon-Verified"
-score = 72.5
-metric = "pass@1"
-source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
-
-[[unranked]]
 model_id = "deepseek/deepseek-v4-flash-0731"
 [unranked.result]
 name = "Toolathlon-Verified"
@@ -45,15 +29,6 @@ name = "Toolathlon-Verified"
 score = 74.1
 metric = "score"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
-
-[[unranked]]
-model_id = "meta/muse-spark-1.1"
-[unranked.result]
-name = "Toolathlon-Verified"
-score = 75.6
-date = "2026-07-09"
-metric = "success rate"
-source = "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
 
 [[unranked]]
 model_id = "meta/muse-spark-open"
@@ -89,12 +64,3 @@ score = 76.9
 metric = "score"
 source = "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
 variant = "MiMo-V2.6 Pro comparison column"
-
-[[unranked]]
-model_id = "zhipuai/glm-5.3"
-[unranked.result]
-name = "Toolathlon-Verified"
-score = 73
-metric = "pass@1"
-source = "https://huggingface.co/zai-org/GLM-5.3"
-variant = "max effort"

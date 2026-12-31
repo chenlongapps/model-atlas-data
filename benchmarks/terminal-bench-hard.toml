@@ -1,0 +1,17 @@
+id = "terminal-bench-hard"
+name = "Terminal-Bench Hard"
+category = "agent"
+metric = "success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/terminalbench-hard"
+methodology = "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+organization = "Artificial Analysis"
+scoring = "The success rate counts tasks solved. Verify the selection and limits before comparing historical results with each other or with a full suite."
+capabilities = ["agent", "coding"]
+format = "interactive"
+verified_on = "2026-12-31"
+sources = ["https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct/benchmarks"]
+description = "The Hard selection tests whether an agent can complete challenging command-line tasks. Artificial Analysis later narrowed this selection to 44 tasks."
+min_score = 0
+max_score = 100

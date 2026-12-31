@@ -1,0 +1,17 @@
+id = "agents-last-exam-v1.1-pass"
+name = "Agents' Last Exam"
+category = "agent"
+metric = "task pass rate"
+unit = "percent"
+higher_is_better = true
+url = "https://agents-last-exam.org/leaderboard"
+version = "1.1"
+scoring = "A task passes at 0.9 out of 1 or above. The percentage counts passing tasks, so small score changes near the cutoff can matter."
+capabilities = ["agent", "real-world"]
+format = "interactive"
+verified_on = "2026-12-31"
+methodology = "https://agents-last-exam.org/demo"
+metric_aliases = ["Pass Rate"]
+description = "This view of Agents' Last Exam measures how often an agent delivers work that meets a high fraction of the requirements."
+min_score = 0
+max_score = 100

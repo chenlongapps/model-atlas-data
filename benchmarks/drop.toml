@@ -1,0 +1,17 @@
+id = "drop"
+name = "DROP"
+category = "knowledge"
+metric = "F1"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/1903.00161"
+scoring = "F1 balances how much of the predicted answer is correct with how much of the reference it covers. Partial overlap can earn credit."
+capabilities = ["knowledge", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+full_name = "Discrete Reasoning Over Paragraphs"
+description = "Questions require reasoning over a passage, such as counting events, comparing quantities or finding the difference between two numbers."
+min_score = 0
+max_score = 100
+languages = ["en"]

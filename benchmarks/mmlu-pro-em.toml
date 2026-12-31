@@ -1,0 +1,17 @@
+id = "mmlu-pro-em"
+name = "MMLU-Pro"
+category = "knowledge"
+metric = "EM"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2406.01574"
+scoring = "EM counts exact matches. Formatting and extraction rules can turn an otherwise correct explanation into a mismatch."
+capabilities = ["knowledge", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+sources = ["https://arxiv.org/abs/2501.12948"]
+description = "Models select answers to multidisciplinary problems with additional distractors. This series uses exact matching of the selected answer."
+min_score = 0
+max_score = 100
+languages = ["en"]

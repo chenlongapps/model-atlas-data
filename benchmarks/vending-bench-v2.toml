@@ -1,0 +1,14 @@
+id = "vending-bench-v2"
+name = "Vending-Bench"
+category = "agent"
+metric = "bank balance (USD)"
+unit = "USD"
+higher_is_better = true
+url = "https://andonlabs.com/evals/vending-bench-2"
+version = "2"
+organization = "Andon Labs"
+scoring = "The metric is the final balance in dollars. Compare the same simulation rules and number of runs, since demand can vary."
+capabilities = ["agent", "real-world", "professional-work"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent runs a simulated vending business, balancing purchases, prices and inventory over a year."

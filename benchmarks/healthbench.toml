@@ -1,0 +1,14 @@
+id = "healthbench"
+name = "HealthBench"
+category = "professional-work"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2505.08775"
+organization = "OpenAI"
+scoring = "A model grader checks weighted criteria for each response. Penalties can reduce the score, and the judge and subset matter."
+capabilities = ["professional-work", "safety"]
+format = "model-judge"
+verified_on = "2026-12-31"
+description = "OpenAI uses 5,000 health conversations to check whether replies are useful and safe. Physicians specify what a good response should include or avoid."
+modalities = ["text"]

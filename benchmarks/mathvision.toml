@@ -1,0 +1,17 @@
+id = "mathvision"
+name = "MATH-Vision"
+category = "mathematics"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2402.14804"
+scoring = "Correct answers contribute to the percentage. Check for corrected annotations, since a revised key can change the result."
+capabilities = ["mathematics", "vision"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+aliases = ["MathVision"]
+methodology = "https://mathllm.github.io/mathvision/"
+description = "Competition mathematics problems include diagrams and visual patterns. Solvers must combine what is shown with mathematical reasoning."
+min_score = 0
+max_score = 100

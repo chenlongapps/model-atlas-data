@@ -1,0 +1,16 @@
+id = "mmmlu"
+name = "MMMLU"
+category = "multilingual"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://huggingface.co/datasets/openai/MMMLU"
+organization = "OpenAI"
+scoring = "Accuracy measures correct choices. Compare the same language selection and aggregation method, since an overall average can hide differences."
+capabilities = ["multilingual", "knowledge"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "Translated MMLU questions test subject knowledge across 14 non-English languages, allowing the same topic to be examined in different languages."
+min_score = 0
+max_score = 100
+modalities = ["text"]

@@ -1,0 +1,16 @@
+id = "anthropic-structural-biology"
+name = "Structural Biology"
+category = "science"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://www.anthropic.com/claude-opus-4-6-system-card#page=46"
+organization = "Anthropic"
+scoring = "Accuracy is reported separately for multiple choice and open responses. The presence of distractors changes the task."
+capabilities = ["science", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+datasets = ["Vendor-created: Anthropic / Structural Biology"]
+description = "Anthropic asks models to infer a biomolecule’s function from structural data and limited tools."
+min_score = 0
+max_score = 100

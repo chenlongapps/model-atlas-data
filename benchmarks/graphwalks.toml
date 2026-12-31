@@ -1,0 +1,17 @@
+id = "graphwalks"
+name = "GraphWalks"
+category = "long-context"
+metric = "F1"
+unit = "percent"
+higher_is_better = true
+url = "https://openai.com/index/gpt-4-1/"
+organization = "OpenAI"
+scoring = "F1 rewards returning the right set with few extra or missing nodes. Compare parent lookup and breadth-first traversal at matching context lengths."
+capabilities = ["long-context", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+aliases = ["Graphwalks"]
+description = "Models follow edges in a graph encoded in a long prompt, retrieving parent nodes or nodes reachable at a specified depth."
+min_score = 0
+max_score = 100

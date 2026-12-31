@@ -1,0 +1,22 @@
+id = "terminal-bench-v4"
+name = "Terminal-Bench"
+version = "4.0.0"
+compatible_versions = ["4.0"]
+category = "coding"
+popularity = 0.91
+description = "Evaluates agents' ability to perform tasks such as software development, scientific computing, security, and system administration in a sandboxed terminal; this version changes the task set, environments, and resource configurations."
+
+organization = "Terminal-Bench / Harbor"
+metric = "task resolution rate"
+unit = "percent"
+higher_is_better = true
+
+url = "https://www.tbench.ai/"
+methodology = "https://www.tbench.ai/news/terminal-bench-4-0"
+scoring = "The resolution rate is the share of tasks passing the verifier. Separate full and CPU-only runs and check agent, time limit and verifier revision."
+capabilities = ["agent", "coding", "software-engineering"]
+format = "interactive"
+verified_on = "2026-12-31"
+metric_aliases = ["resolution rate"]
+min_score = 0
+max_score = 100

@@ -1,0 +1,16 @@
+id = "vals-finance-index-v1"
+name = "Vals Finance Index"
+category = "professional-work"
+metric = "performance score"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/finance_index"
+version = "1"
+organization = "Vals AI"
+scoring = "Average the benchmarks within each sector, then weight investment and tax in a ratio of 1.6 to 0.5. A stronger sector can offset a weaker one."
+capabilities = ["professional-work", "agent"]
+format = "composite"
+verified_on = "2026-12-31"
+description = "Vals AI combines securities and investment work with tax tasks. Finance Agent and EMB inform the investment component."
+min_score = 0
+max_score = 100

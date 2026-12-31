@@ -1,0 +1,16 @@
+id = "proofbench-v1.1"
+name = "ProofBench v1.1"
+category = "mathematics"
+metric = "proof success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/proof_bench"
+version = "1.1"
+organization = "Vals AI"
+scoring = "A submitted proof must pass the Lean checker. Compare interaction budgets and toolchain versions, which affect opportunities to revise the proof."
+capabilities = ["mathematics", "reasoning", "coding"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Given an informal theorem and its Lean 4 statement, a model builds a formal proof that a computer can check."
+min_score = 0
+max_score = 100

@@ -1,0 +1,15 @@
+id = "apex-agents-aa"
+name = "APEX-Agents-AA"
+category = "agent"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/apex-agents-aa"
+organization = "Artificial Analysis"
+scoring = "Pass@1 estimates single-attempt success. The task selection and framework differ from the full Mercor run, so compare like configurations."
+capabilities = ["agent", "professional-work"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Artificial Analysis uses its Stirrup agent framework on 452 tasks selected from the public Mercor APEX-Agents release."
+min_score = 0
+max_score = 100

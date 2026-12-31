@@ -1,0 +1,16 @@
+id = "longbench-v2"
+name = "LongBench"
+category = "long-context"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/THUDM/LongBench"
+version = "2"
+scoring = "Correct choices contribute to the score. Truncation, retrieval and the mix of input lengths can change what the test measures."
+capabilities = ["long-context", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+description = "LongBench v2 poses multiple-choice questions over lengthy inputs such as documents, code and conversation histories."
+min_score = 0
+max_score = 100

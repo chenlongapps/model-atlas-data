@@ -1,0 +1,17 @@
+id = "c-simpleqa-correct"
+name = "C-SimpleQA"
+category = "chinese"
+metric = "Correct"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2411.07140"
+scoring = "The correct percentage uses all questions as its denominator. Excluding unanswered questions changes the measure."
+capabilities = ["chinese", "factuality"]
+format = "dataset"
+verified_on = "2026-12-31"
+languages = ["zh"]
+sources = ["https://arxiv.org/pdf/2501.12948v2#page=41"]
+description = "Short Chinese questions ask for specific facts across many subject areas. The evaluator distinguishes correct replies from errors and abstentions."
+min_score = 0
+max_score = 100
+modalities = ["text"]

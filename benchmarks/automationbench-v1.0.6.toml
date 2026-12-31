@@ -1,0 +1,21 @@
+id = "automationbench-v1.0.6"
+name = "AutomationBench"
+version = "1.0.6"
+category = "agent"
+popularity = 0.62
+description = "Evaluates agents' ability to complete cross-application workflows in simulated business applications, using the percentage of tasks for which all assertions pass as the primary metric. The official leaderboard uses a separate, held-out private task set; results on the public task set should not be treated as equivalent."
+
+organization = "Zapier"
+metric = "task_completed_correctly"
+unit = "percent"
+higher_is_better = true
+
+url = "https://zapier.com/benchmarks"
+methodology = "https://github.com/zapier/AutomationBench"
+scoring = "Every required check must pass for a task to count. Partial completion of objectives in AutomationBench-AA uses a different denominator."
+capabilities = ["agent", "tool-use", "real-world"]
+format = "interactive"
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 100
+detail = "For example, updating a record in one application may also require a corresponding change elsewhere. End-state checks inspect whether the required changes happened."

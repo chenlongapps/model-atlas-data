@@ -1,0 +1,16 @@
+id = "swe-atlas-qna-pass1"
+name = "SWE-Atlas Codebase QnA"
+category = "coding"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
+organization = "Scale AI"
+scoring = "Pass@1 measures performance in one attempt. Keep the judge and rubric revision fixed. The Scale leaderboard score uses a separately reported protocol."
+capabilities = ["coding", "software-engineering", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+sources = ["https://labs.scale.com/leaderboard/sweatlas-qna"]
+description = "Coding agents investigate repositories to answer technical questions about how different parts of a program interact."
+min_score = 0
+max_score = 100

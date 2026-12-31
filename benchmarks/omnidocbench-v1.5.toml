@@ -1,0 +1,16 @@
+id = "omnidocbench-v1.5"
+name = "OmniDocBench"
+category = "vision"
+metric = "overall"
+unit = "points"
+higher_is_better = true
+url = "https://github.com/opendatalab/OmniDocBench"
+version = "1.5"
+scoring = "The total averages text similarity on a 100-point scale, table structure similarity and formula matching. Raw edit distance runs in the opposite direction."
+capabilities = ["vision", "multilingual"]
+format = "dataset"
+verified_on = "2026-12-31"
+languages = ["zh", "en"]
+version_released_on = "2025-09-25"
+description = "Document pages in Chinese and English test how well systems extract text, tables and formulas while preserving their structure."
+modalities = ["image", "text"]

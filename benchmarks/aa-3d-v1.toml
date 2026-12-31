@@ -1,0 +1,14 @@
+id = "aa-3d-v1"
+name = "AA-3D"
+category = "human-preference"
+metric = "Elo"
+unit = "Elo points"
+higher_is_better = true
+url = "https://artificialanalysis.ai/articles/aa-3d"
+version = "1.0"
+organization = "Artificial Analysis"
+scoring = "Elo reflects preferences within a comparison pool. A change of opponents or voters can affect relative scores."
+capabilities = ["human-preference", "coding", "web"]
+format = "pairwise"
+verified_on = "2026-12-31"
+description = "Agents turn written briefs into interactive three.js scenes in an offline sandbox. Human reviewers explore and compare pairs of scenes blindly."

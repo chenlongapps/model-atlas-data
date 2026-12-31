@@ -56,7 +56,9 @@ Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos
 
 ## 维护数据
 
-修改前阅读 [AGENTS.md](AGENTS.md)，具体格式见[数据规范](docs/data-format.md)。成绩只在模型 TOML 的 `[[benchmarks]]` 中维护，修改后运行构建并提交生成的 TOML。未知项省略，保留有效来源、原始精度及条件。新增 Benchmark 定义须先获用户确认。
+修改前阅读 [AGENTS.md](AGENTS.md)，具体格式见[数据规范](docs/data-format.md)。成绩只在模型 TOML 的 `[[benchmarks]]` 中维护，修改后运行构建并提交生成的 TOML。未知项省略，保留有效来源、原始精度及条件。可靠的 Benchmark 定义、别名、版本与翻译已授权自动维护。
+
+[benchmark-maintenance](.agents/skills/benchmark-maintenance/SKILL.md) 支持 `full`、`incremental`、`audit`、`benchmark <id-or-name>`、`uncategorized`、`refresh` 和 `full dry-run`。在 Agent 中运行 `$benchmark-maintenance incremental` 续查。普通命令 `python3 -B scripts/benchmark_maintenance.py audit --json` 只读输出覆盖率、源链接、条件与候选，不能代替联网核验。见[维护流程及本轮清单](docs/benchmark-maintenance.md)和[兼容字段](docs/data-format.md#benchmark-定义与展示)。
 
 按模型查厂商自测成绩用 [official-benchmark-sync](.agents/skills/official-benchmark-sync/SKILL.md)，包括未定义的评测。来源分类见[成绩来源](docs/data-format.md#成绩来源)。例如
 

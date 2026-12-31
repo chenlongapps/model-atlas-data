@@ -38,9 +38,11 @@ python3 scripts/validate.py --check-results
 ```
 
 1. 有参数变化或明确要求刷新台账时，按[参数规则第 4 节](references/parameters.md)核对构建结果、生成并检查台账。单独刷新时跳过模型构建和测试。
-2. 有模型或定义变更时运行 `python3 -m unittest discover -s tests -v`。检查 `git diff --check`、`git status --short` 和 `git diff`，包括未跟踪汇总、解析值、映射、重复、警告和意外删除。汇总差异必须能由评测变更解释；只有升级允许预期的未分类变化。
+2. 有模型或定义变更时运行 `python3 -m unittest discover -s tests -v`。检查 `git diff --check`、`git status --short` 和 `git diff`，包括未跟踪汇总、解析值、映射、重复、警告和意外删除。汇总差异必须能由评测变更解释；核对升级和新增定义造成的未分类变化。
 3. 校验失败或有意外变化时报告并禁止提交。仅明确要求提交且检查通过时按路径暂存本次模型、相关定义、翻译、台账和全部受影响汇总（含新增和删除），复查 `git diff --cached --check` 和暂存差异。推送另需明确授权。因 [Models.dev 定时同步](../../../docs/models-dev-sync.md)，提交或推送前复核 HEAD、索引及目标远端分支；并发变化或拒推则停止，不强推、不自动变基、不重置他人工作。
 
 ## 4. 中文简报
 
 汇总模式、范围、去重模型数及路径，区分本地扫描、联网核验、拟变更和实际修改。按所选规则分别报告成绩、成本、版本升级、参数数值和覆盖率变化，列出主要来源 URL、冲突、许可限制、跳过及剩余项。说明构建、台账、校验、测试和 Git 状态，未执行注明原因。无差异时简报，保留失败和限制。默认不落盘报告。
+
+涉及评测的写入轮次，在收集后、构建前自动执行 [benchmark-maintenance incremental](../benchmark-maintenance/SKILL.md)，传入未落盘候选和缺项，复用同一次构建。只读或专项范围不扩写。

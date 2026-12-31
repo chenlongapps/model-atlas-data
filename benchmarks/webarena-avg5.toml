@@ -1,0 +1,15 @@
+id = "webarena-avg5"
+name = "WebArena"
+category = "web"
+metric = "Average@5"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2307.13854"
+scoring = "This protocol averages five attempts. Anthropic changed the fuzzy-match judge, so check the grader and distinguish averaging from taking the best attempt."
+capabilities = ["web", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+sources = ["https://www.anthropic.com/claude-opus-4-6-system-card#page=37"]
+description = "An agent navigates realistic websites to complete multi-step requests in shopping, content management and collaboration tools."
+min_score = 0
+max_score = 100

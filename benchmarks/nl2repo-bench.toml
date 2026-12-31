@@ -1,0 +1,16 @@
+id = "nl2repo-bench"
+name = "NL2Repo-Bench"
+category = "software-engineering"
+metric = "average test pass rate"
+unit = "percent"
+higher_is_better = true
+url = "https://proceedings.mlr.press/v306/ding26j.html"
+scoring = "The mean test pass rate credits partial implementations. Passing some tests does not imply an entire repository is correct."
+capabilities = ["software-engineering", "agent", "coding"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent starts with an empty workspace and a requirements document. It must design and implement an installable Python library."
+min_score = 0
+max_score = 100
+aliases = ["NL2Repo"]
+sources = ["https://huggingface.co/Qwen/Qwen3.8-27B"]

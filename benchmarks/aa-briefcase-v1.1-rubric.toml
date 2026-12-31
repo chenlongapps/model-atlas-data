@@ -1,0 +1,16 @@
+id = "aa-briefcase-v1.1-rubric"
+name = "AA-Briefcase"
+category = "professional-work"
+metric = "rubric pass rate"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/aa-briefcase"
+version = "1.1"
+organization = "Artificial Analysis"
+scoring = "This percentage measures success against rubric requirements. The combined Elo also uses comparisons of analysis and presentation quality."
+capabilities = ["professional-work", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Agents build professional work products from source files. Review criteria check instructions, evidence and conclusions."
+min_score = 0
+max_score = 100

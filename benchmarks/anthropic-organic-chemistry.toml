@@ -1,0 +1,16 @@
+id = "anthropic-organic-chemistry"
+name = "Organic Chemistry"
+category = "science"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://www.anthropic.com/claude-opus-4-6-system-card#page=46"
+organization = "Anthropic"
+scoring = "Accuracy counts correct answers in the reported setting. Check tool access and reasoning settings when comparing results."
+capabilities = ["science", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+datasets = ["Vendor-created: Anthropic / Organic Chemistry"]
+description = "Anthropic tests interpretation of chemical information across spectra, names and structural representations."
+min_score = 0
+max_score = 100

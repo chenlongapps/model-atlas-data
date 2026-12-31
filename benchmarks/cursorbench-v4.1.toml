@@ -1,0 +1,17 @@
+id = "cursorbench-v4.1"
+name = "CursorBench"
+category = "software-engineering"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://cursor.com/en-US/cursorbench"
+version = "4.1"
+organization = "Cursor"
+scoring = "Higher percentages indicate better performance on this task selection. Compare within the same release and agent setup, as tasks change between releases."
+capabilities = ["software-engineering", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+sources = ["https://cursor.com/blog/cursorbench"]
+description = "CursorBench 4.1 uses requests drawn from editor sessions. Agents infer what the developer intended and make changes that may span multiple files."
+min_score = 0
+max_score = 100

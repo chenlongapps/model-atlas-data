@@ -1,0 +1,15 @@
+id = "charxiv-reasoning"
+name = "CharXiv Reasoning"
+category = "vision"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2406.18521"
+scoring = "Accuracy counts correct reasoning answers. Keep descriptive questions separate and check the annotation revision and split."
+capabilities = ["vision", "reasoning", "science"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+description = "Models interpret charts from research papers and combine visual details to answer questions that can require several reasoning steps."
+min_score = 0
+max_score = 100

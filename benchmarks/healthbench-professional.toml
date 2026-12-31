@@ -1,0 +1,13 @@
+id = "healthbench-professional"
+name = "HealthBench Professional"
+category = "professional-work"
+metric = "length-normalized weighted rubric score"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2604.27470"
+organization = "OpenAI"
+scoring = "The weighted rubric score adjusts for response length. Compare it separately from ordinary HealthBench and unadjusted rubric scores."
+capabilities = ["professional-work", "safety"]
+format = "model-judge"
+verified_on = "2026-12-31"
+description = "Clinical conversations test how well a model supports healthcare professionals in their actual work, using requirements tailored to each case."

@@ -12,3 +12,10 @@ higher_is_better = true
 
 url = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
 methodology = "https://www.tbench.ai/news/terminal-bench-4-1"
+scoring = "The resolution rate is the share of tasks passing the verifier. Separate full and CPU-only runs and check agent, time limit and verifier revision."
+capabilities = ["agent", "coding", "software-engineering"]
+format = "interactive"
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 100
+detail = "The full and CPU-only selections contain 66 and 63 tasks respectively. A revised score can come from checking an existing submission again."

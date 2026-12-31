@@ -1,0 +1,17 @@
+id = "anthropic-phylogenetics"
+name = "Phylogenetics"
+category = "science"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://www.anthropic.com/claude-opus-4-6-system-card#page=46"
+organization = "Anthropic"
+scoring = "Accuracy counts correct interpretations. Access to visual input and analysis tools affects what evidence the model can use."
+capabilities = ["science", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+datasets = ["Vendor-created: Anthropic / Phylogenetics"]
+description = "Anthropic asks models to interpret evolutionary trees visually and reason about quantitative relationships in their structure."
+min_score = 0
+max_score = 100
+modalities = ["image", "text"]

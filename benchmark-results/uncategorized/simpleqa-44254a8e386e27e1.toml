@@ -2,19 +2,6 @@
 groups = []
 
 [[unranked]]
-model_id = "deepseek/deepseek-r1"
-[unranked.result]
-name = "SimpleQA"
-score = 30.1
-evaluator = "DeepSeek"
-metric = "Correct"
-published_date = "2026-01-04"
-source = "https://arxiv.org/pdf/2501.12948v2#page=41"
-source_type = "official"
-unit = "percent"
-variant = "max generation 32768 tokens; simple-evals prompt"
-
-[[unranked]]
 model_id = "openai/gpt-4o-mini"
 [unranked.result]
 name = "SimpleQA"

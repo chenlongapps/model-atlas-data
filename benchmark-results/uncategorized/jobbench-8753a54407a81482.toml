@@ -42,27 +42,6 @@ metric = "success rate"
 source = "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
 
 [[unranked]]
-model_id = "meta/muse-spark-1.2"
-[unranked.result]
-name = "JobBench"
-score = 61.6
-date = "2026-09-02"
-harness = "OpenCode"
-metric = "mean rubric score"
-source = "https://research.meta.ai/blog/introducing-muse-spark-1-3"
-variant = "xhigh effort"
-
-[[unranked]]
-model_id = "meta/muse-spark-1.3"
-[unranked.result]
-name = "JobBench"
-score = 64.9
-harness = "OpenCode"
-metric = "mean rubric score"
-source = "https://research.meta.ai/blog/introducing-muse-spark-1-3"
-variant = "max effort"
-
-[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "JobBench"

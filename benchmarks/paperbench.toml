@@ -1,0 +1,15 @@
+id = "paperbench"
+name = "PaperBench"
+category = "research"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://openai.com/index/paperbench/"
+organization = "OpenAI"
+scoring = "A hierarchy of weighted criteria gives credit for intermediate steps. A high score need not mean every experiment was replicated."
+capabilities = ["research", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent attempts to replicate machine learning papers by writing code, running experiments and reproducing reported results."
+min_score = 0
+max_score = 100

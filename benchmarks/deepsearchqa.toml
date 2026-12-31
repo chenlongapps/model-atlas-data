@@ -1,0 +1,17 @@
+id = "deepsearchqa"
+name = "DeepSearchQA"
+category = "research"
+metric = "F1"
+unit = "percent"
+higher_is_better = true
+url = "https://huggingface.co/datasets/google/deepsearchqa"
+organization = "Google DeepMind"
+scoring = "F1 balances precision and recall. Extra entries lower precision while missing valid entries lowers recall. Search budgets affect both."
+capabilities = ["research", "retrieval", "web"]
+format = "interactive"
+verified_on = "2026-12-31"
+modalities = ["text"]
+description = "Across 900 prompts, agents search for sets of answers that satisfy multiple conditions. Finding one plausible example may leave the list incomplete."
+min_score = 0
+max_score = 100
+license = "Apache-2.0 (DeepSearchQA dataset)"

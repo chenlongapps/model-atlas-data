@@ -1,0 +1,15 @@
+id = "gdpval-aa-v2"
+name = "GDPval-AA"
+category = "professional-work"
+metric = "Elo"
+unit = "Elo points"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/gdpval-aa"
+version = "2"
+organization = "Artificial Analysis"
+scoring = "Elo measures relative preference among compared outputs. Keep the comparison pool and judge revision fixed and separate v2 from v2.1."
+capabilities = ["professional-work", "agent"]
+format = "pairwise"
+verified_on = "2026-12-31"
+compatible_versions = ["v2"]
+description = "Artificial Analysis compares professional deliverables created by agents working on GDPval tasks in a common setup."

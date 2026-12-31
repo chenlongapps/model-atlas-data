@@ -1,0 +1,16 @@
+id = "benchcad-v2.1"
+name = "BenchCAD"
+category = "professional-work"
+metric = "score (0–1)"
+unit = "ratio"
+higher_is_better = true
+url = "https://benchcad.com/"
+version = "2.1"
+organization = "BenchCAD"
+scoring = "Higher scores on the zero-to-one scale indicate better performance. Compare standard runs without tools separately from lab-specific agent setups."
+capabilities = ["professional-work", "coding", "vision"]
+format = "dataset"
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 1
+description = "Models generate computer-aided designs with code. The Core evaluation covers 100 held-out cases across six tasks, including turning drawings into parts."

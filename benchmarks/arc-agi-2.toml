@@ -1,0 +1,14 @@
+id = "arc-agi-2"
+name = "ARC-AGI-2"
+category = "reasoning"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arcprize.org/arc-agi/2"
+scoring = "The output grid must match exactly. Compare the same test split, attempt allowance and computation budget."
+capabilities = ["reasoning", "vision"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "This second collection stresses combining rules, interpreting symbols and applying transformations in context to new colored grids."
+min_score = 0
+max_score = 100

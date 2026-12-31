@@ -105,6 +105,13 @@ jobs:
           python3 scripts/validate.py --check-results
           git add -A -- benchmark-results/
 
+      - name: Benchmark queue
+        run: |
+          git -C "$RUNNER_TEMP/models-dev" rev-parse HEAD
+          python3 -B scripts/benchmark_maintenance.py incremental --upstream "$RUNNER_TEMP/models-dev" | tee "$RUNNER_TEMP/benchmark-queue.txt"
+          echo '### Benchmark maintenance' >> "$GITHUB_STEP_SUMMARY"
+          head -n 1 "$RUNNER_TEMP/benchmark-queue.txt" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Commit and push verified data
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}

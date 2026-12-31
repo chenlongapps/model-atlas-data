@@ -1,0 +1,15 @@
+id = "codeforces-rating"
+name = "Codeforces"
+category = "coding"
+metric = "rating"
+unit = "rating"
+higher_is_better = true
+url = "https://arxiv.org/pdf/2501.12948v2#page=41"
+organization = "Codeforces"
+scoring = "A higher rating indicates stronger relative performance. Check the contest pool, submission limits and test cases before comparing estimates."
+capabilities = ["coding", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+methodology = "https://codeforces.com/"
+description = "Competitive programming tasks test whether a model can devise an algorithm and implement it under contest conditions. The reported rating estimates relative contest performance."
+modalities = ["text"]

@@ -1,0 +1,15 @@
+id = "aa-coding-agent-index-v2.1"
+name = "Artificial Analysis Coding Agent Index"
+category = "agent"
+metric = "index score"
+unit = "points"
+higher_is_better = true
+url = "https://artificialanalysis.ai/agents/coding-agents"
+version = "2.1"
+organization = "Artificial Analysis"
+scoring = "Each component uses three attempts per task and contributes one third of the index. Changing the agent harness can change the score even with the same model."
+capabilities = ["agent", "coding", "software-engineering"]
+format = "composite"
+verified_on = "2026-12-31"
+methodology = "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
+description = "Artificial Analysis combines three tests of software agents. FrontierCode-AA 2.0 covers repository changes, Terminal-Bench 4.1 tests terminal work and SWE-Atlas-QnA-AA asks questions about codebases."

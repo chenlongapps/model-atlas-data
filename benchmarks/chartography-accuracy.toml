@@ -1,0 +1,16 @@
+id = "chartography-accuracy"
+name = "Chartography"
+category = "vision"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://surgehq.ai/benchmarks/chartography"
+organization = "Surge AI"
+scoring = "Accuracy counts correct responses. A generic accuracy report may leave sampling unspecified. Check tool use and the number of attempts."
+capabilities = ["vision", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "Models answer questions about technical charts. Some require comparing several values and relating them to the subject of the chart."
+min_score = 0
+max_score = 100
+modalities = ["image", "text"]

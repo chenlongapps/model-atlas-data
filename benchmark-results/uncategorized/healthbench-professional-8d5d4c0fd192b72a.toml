@@ -17,23 +17,3 @@ date = "2026-07-24"
 metric = "score"
 source = "https://www.anthropic.com/claude-opus-5-system-card"
 variant = "max effort"
-
-[[unranked]]
-model_id = "meta/muse-wonder-1.0"
-[unranked.result]
-name = "HealthBench Professional"
-score = 60.5
-date = "2026-10-12"
-metric = "length-normalized weighted rubric score"
-source = "https://research.meta.ai/static/muse-wonder-model-card"
-variant = "max effort"
-
-[[unranked]]
-model_id = "meta/muse-wonder-full"
-[unranked.result]
-name = "HealthBench Professional"
-score = 62.3
-date = "2026-10-12"
-metric = "length-normalized weighted rubric score"
-source = "https://research.meta.ai/static/muse-wonder-model-card"
-variant = "max effort"

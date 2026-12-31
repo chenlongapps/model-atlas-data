@@ -1,11 +1,11 @@
 ---
 name: logo-maintenance
-description: Review and maintain ModelAtlas lab and model-brand logos when models are added, assets are missing, branding changes, or mappings are questioned. Research identities and rights online; use offline scripts to validate and publish.
+description: Review and maintain ModelAtlas benchmark, lab and model-brand logos when models are added, assets are missing, branding changes, or mappings are questioned. Research identities and rights online; use offline scripts to validate and publish.
 ---
 
 # Logo 维护
 
-先读仓库 AGENTS.md、docs/logos.md、docs/logo-coverage.md。仅处理模型研发机构和模型品牌；不把 API 服务商、母公司或模型基座当作开发机构，也不修改模型资料、分数及版本。
+先读仓库 AGENTS.md、docs/logos.md、docs/logo-coverage.md。处理模型研发机构、模型品牌、Benchmark 项目及发布机构；不把 API 服务商、母公司或模型基座当作开发机构，也不修改模型资料、分数及版本。
 
 1. 用 Python tomllib 读取所有 `models/<lab>/<model-id>.toml`，按真实路径和存在的 `family` 字段列出机构、家族、模型。与 `logos/logos.toml` 和核验清单比较，优先补新增及缺失品牌；不能由名称模糊猜测。
 2. 逐机构及品牌查官网、品牌指南、媒体包、官方仓库，确认当前标识和身份。按实际品牌主体选择唯一分类目录：模型品牌/家族/独立模型 → `logos/models/`；研发机构、研究实验室、企业、开源组织、API 服务商、推理及托管平台 → `logos/organizations/`；Benchmark 项目、评测机构、评测平台及排行榜 → `logos/benchmarks/`。同一标识只存一份，跨类型引用复用映射；评测回退不改变资源分类，主文件与变体必须同目录。可参考 Lobe Icons、Models.dev 和 Simple Icons，但核对实际素材来源、许可、官方视觉与商标指南；保留原许可及版权声明。收录门槛只看素材真实可追溯、身份与映射准确，授权状况只记录不拦截：开源许可或官方条款明确允许识别性使用的标 `rights = "clear"`；真实但授权未明确的用 `license = "UNCONFIRMED: ..."`、`rights = "unconfirmed"`；条款明确禁止使用或再分发、或须审批而未获批准的用 `license = "RESTRICTED: ..."`、`rights = "restricted"`，并在 notes 记录条款依据与撤除条件。`license_url` 指向实际查阅的官方来源/条款。不得声称已获得授权，不因放宽而伪造、重绘或改色；如权利人明确异议或更新禁止条款，撤除相关资源与映射。

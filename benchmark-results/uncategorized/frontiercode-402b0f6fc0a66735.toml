@@ -25,81 +25,6 @@ variant = "safeguards on"
 version = "2.0"
 
 [[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "FrontierCode"
-score = 38.4397474747475
-cost = 2.1165804247563167
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "Low"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/claude-fable-5-2-low"
-variant = "Default Fallback; three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "FrontierCode"
-score = 41.2984090909091
-cost = 2.6864489410815566
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "Medium"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/claude-fable-5-2-medium"
-variant = "Default Fallback; three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "FrontierCode"
-score = 49.1275757575758
-cost = 9.635322308119388
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "High"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/claude-fable-5-2-high"
-variant = "Default Fallback; three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "FrontierCode"
-score = 47.5810858585859
-cost = 21.41390231508486
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "Xhigh"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh"
-variant = "Default Fallback; three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "FrontierCode"
-score = 48.7597222222222
-cost = 43.3740716159139
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "Max"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/claude-fable-5-2"
-variant = "Default Fallback; three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
 model_id = "anthropic/claude-haiku-5-5"
 [unranked.result]
 name = "FrontierCode"
@@ -187,36 +112,6 @@ source = "https://deepmind.google/models/model-cards/gemini-4-neon/"
 version = "2.0"
 
 [[unranked]]
-model_id = "meta/muse-ember-1.0"
-[unranked.result]
-name = "FrontierCode"
-score = 27.1696212121212
-cost = 0.09612423523006064
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "Max"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/muse-ember"
-variant = "three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
-model_id = "meta/muse-ember-1.0"
-[unranked.result]
-name = "FrontierCode"
-score = 21.974898989899
-cost = 0.07630167588969705
-cost_unit = "USD/task"
-dataset = "132 tasks"
-effort = "Xhigh"
-harness = "Stirrup"
-metric = "weighted rubric score"
-source = "https://artificialanalysis.ai/models/muse-ember-xhigh"
-variant = "three attempts per task; blocking-check and anti-cheat gating; GPT-6 Luna (medium) judge; 500-turn cap"
-version = "2.0"
-
-[[unranked]]
 model_id = "openai/gpt-6-astra"
 [unranked.result]
 name = "FrontierCode"
@@ -225,34 +120,6 @@ dataset = "Extended"
 metric = "score"
 source = "https://openai.com/index/gpt-6-astra/"
 version = "1.1"
-
-[[unranked]]
-model_id = "openai/gpt-6.2-astra"
-[unranked.result]
-name = "FrontierCode"
-score = 44.2
-cost = 5.97
-cost_unit = "USD/rollout"
-dataset = "132 tasks"
-effort = "max"
-harness = "Codex"
-metric = "weighted rubric score"
-source = "https://cognition.com/frontiercode"
-version = "2.0"
-
-[[unranked]]
-model_id = "openai/gpt-6.2-sol"
-[unranked.result]
-name = "FrontierCode"
-score = 43.8
-cost = 1.29
-cost_unit = "USD/rollout"
-dataset = "132 tasks"
-effort = "max"
-harness = "Codex"
-metric = "weighted rubric score"
-source = "https://cognition.com/frontiercode"
-version = "2.0"
 
 [[unranked]]
 model_id = "openai/gpt-6.3-astra"

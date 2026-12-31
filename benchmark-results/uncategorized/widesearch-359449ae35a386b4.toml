@@ -2,15 +2,6 @@
 groups = []
 
 [[unranked]]
-model_id = "alibaba/qwen3.8-max"
-[unranked.result]
-name = "WideSearch"
-score = 81.9
-harness = "Qwen-Agent"
-metric = "average item F1"
-source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
-
-[[unranked]]
 model_id = "tencent/hy3"
 [unranked.result]
 name = "WideSearch"

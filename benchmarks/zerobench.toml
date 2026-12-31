@@ -1,0 +1,16 @@
+id = "zerobench"
+name = "ZeroBench"
+category = "vision"
+metric = "pass@5"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2502.09696"
+scoring = "Pass@5 measures the chance that at least one of five attempts succeeds. It does not measure consistency across all five."
+capabilities = ["vision", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+aliases = ["ZeroBench-main"]
+description = "Difficult visual questions require several reasoning steps over image details. This series tracks success on the main questions."
+min_score = 0
+max_score = 100

@@ -1,0 +1,17 @@
+id = "aa-omniscience-v1.1-accuracy"
+name = "AA-Omniscience"
+category = "factuality"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/omniscience"
+version = "1.1"
+organization = "Artificial Analysis"
+scoring = "All questions enter the denominator, including refusals. The separate net score additionally penalizes wrong answers."
+capabilities = ["factuality", "knowledge"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "A factual quiz spans six domains and 3,000 questions. This view asks how much of the entire test the model answers correctly."
+min_score = 0
+max_score = 100
+modalities = ["text"]

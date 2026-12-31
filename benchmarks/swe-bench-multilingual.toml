@@ -1,0 +1,16 @@
+id = "swe-bench-multilingual"
+name = "SWE-bench Multilingual"
+category = "software-engineering"
+metric = "resolved"
+unit = "percent"
+higher_is_better = true
+url = "https://www.swebench.com/multilingual.html"
+scoring = "The percentage counts patches that pass the required tests without breaking protected behavior. Check the agent, tools and number of attempts."
+capabilities = ["software-engineering", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+aliases = ["SWE-Bench Multilingual"]
+metric_aliases = ["Resolved", "percent resolved", "resolve rate"]
+description = "Agents fix 300 issues from 42 repositories across nine programming languages, testing how well software repair transfers across languages."
+min_score = 0
+max_score = 100

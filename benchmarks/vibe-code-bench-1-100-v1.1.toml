@@ -1,0 +1,16 @@
+id = "vibe-code-bench-1-100-v1.1"
+name = "Vibe Code Bench 1-100 v1.1"
+category = "coding"
+metric = "mean consecutive passing iteration percentage"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/vcb-1-100-v1-1"
+version = "1.1"
+organization = "Vals AI"
+scoring = "For each scenario divide consecutive successful iterations by planned iterations, then average over 50 scenarios. Early failures limit the score."
+capabilities = ["coding", "software-engineering", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent repeatedly modifies an application. Each request adds requirements while earlier behavior must continue to work."
+min_score = 0
+max_score = 100

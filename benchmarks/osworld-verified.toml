@@ -1,0 +1,15 @@
+id = "osworld-verified"
+name = "OSWorld-Verified"
+category = "computer-use"
+metric = "success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://os-world.github.io/"
+organization = "XLANG Lab"
+scoring = "Success is measured across tasks. Changes to the step limit, observation interface and desktop environment affect the rate."
+capabilities = ["computer-use", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Agents operate real desktop applications to reach requested states. The Verified revision repairs tasks and their evaluation setup."
+min_score = 0
+max_score = 100

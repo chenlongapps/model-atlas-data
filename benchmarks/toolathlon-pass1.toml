@@ -1,0 +1,14 @@
+id = "toolathlon-pass1"
+name = "Toolathlon"
+category = "tool-use"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/hkust-nlp/Toolathlon"
+scoring = "Pass@1 measures the chance of completing the task in one attempt. Compare the same task set and tool environment."
+capabilities = ["tool-use", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent must coordinate tools across several applications in one run. The original suite tests long chains of actions."
+min_score = 0
+max_score = 100

@@ -1,0 +1,16 @@
+id = "chinese-simpleqa"
+name = "Chinese SimpleQA"
+category = "chinese"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2411.07140"
+scoring = "Pass@1 assesses a single response. Check how alternative names, partial answers and refusals are graded."
+capabilities = ["chinese", "factuality"]
+format = "dataset"
+verified_on = "2026-12-31"
+languages = ["zh"]
+description = "Short Chinese questions probe factual recall across six broad topics and 99 subtopics. The answer must supply the requested fact."
+min_score = 0
+max_score = 100
+modalities = ["text"]

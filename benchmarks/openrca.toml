@@ -7,3 +7,11 @@ unit = "percent"
 higher_is_better = true
 url = "https://github.com/microsoft/OpenRCA"
 methodology = "https://openreview.net/forum?id=M4qNIzQYpd"
+scoring = "A partially correct diagnosis earns no credit for that case. Check whether the task asks for a component, time, cause or a combination."
+capabilities = ["software-engineering", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+organization = "Microsoft Research"
+min_score = 0
+max_score = 100
+detail = "For example, an anomaly may appear in several services at once. The task is to trace the observations to their origin. A downstream symptom alone may fail to explain the incident."

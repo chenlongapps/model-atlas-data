@@ -1546,3 +1546,15 @@ test('showLogos renders family status summary and cross-directory family cards i
   assert.equal(cards.length, 1);
   assert.ok(cards[0].children.some(c => c?.children?.includes('orphan/x')));
 });
+
+test('benchmark aliases, exact subsets, explicit units and capability filters agree with the builder', () => {
+  const exam = { ...definition, unit: 'percent', aliases: ['X'], metric_aliases: ['Accuracy'], capabilities: ['science'] };
+  const subset = { ...exam, datasets: ['Hard'], unit: 'points' };
+  const alias = { ...result, name: 'X', metric: 'Accuracy' };
+  const rows = [alias, { ...alias, dataset: 'Hard' }, { ...alias, dataset: 'Hard', unit: 'percent' },
+    { ...alias, version: '2' }, { ...alias, name: 'x' }, { ...alias, metric: 'F1' }];
+  const index = buildIndex({ lab: { benchmarks: rows } }, { exam, subset });
+  assert.deepEqual(index.byModel.get('lab').map(entry => entry.benchmarkId),
+    ['exam', 'subset', undefined, undefined, undefined, undefined]);
+  assert.equal(filterBenchmarks({ exam }, { query: 'X', category: 'science' }).length, 1);
+});

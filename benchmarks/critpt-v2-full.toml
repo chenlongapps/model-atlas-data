@@ -1,0 +1,17 @@
+id = "critpt-v2-full"
+name = "CritPt"
+category = "science"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/critpt-v2"
+version = "2"
+scoring = "Accuracy measures correct answers across the full set. Check code execution access and grading revisions. The hard selection changes the denominator."
+capabilities = ["science", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+datasets = ["Full set"]
+sources = ["https://critpt.com"]
+description = "The full second edition presents 70 research-level physics challenges. Models apply physical reasoning and calculation to obtain a checkable result."
+min_score = 0
+max_score = 100

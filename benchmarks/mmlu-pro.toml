@@ -1,0 +1,17 @@
+id = "mmlu-pro"
+name = "MMLU-Pro"
+category = "knowledge"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2406.01574"
+scoring = "Accuracy measures correct selections. Compare prompts and option counts within Pro, keeping the original MMLU separate."
+capabilities = ["knowledge", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+description = "A revision of MMLU adds more reasoning-intensive questions and expands the answer choices to make guessing less effective."
+min_score = 0
+max_score = 100
+languages = ["en"]
+detail = "A question can require several calculations before the model can select a plausible option. The larger option set changes the chance of guessing correctly, so even an equal percentage has a different interpretation from MMLU."

@@ -1,0 +1,15 @@
+id = "screenspot-pro"
+name = "ScreenSpot-Pro"
+category = "vision"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2504.07981"
+scoring = "A prediction succeeds when the indicated point falls within the target region. Image scaling can affect small targets."
+capabilities = ["vision", "computer-use"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+description = "The model receives a high-resolution screenshot of professional software and a request to locate a particular interface element."
+min_score = 0
+max_score = 100

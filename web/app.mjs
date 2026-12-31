@@ -132,7 +132,7 @@ function listing(kind) {
     output.replaceChildren(table(isModel ? [T.model, T.organization, T.release, T.weights, T.input, T.output, T.context, T.results] : [T.benchmark, T.version, T.category, T.metric, T.unit, T.includedModels, T.description], rows, '', sorting), pager);
   };
   const change = field => value => { s[field] = value; if (field === 'sort') s.sortField = ''; s.page = 1; update(); };
-  const choices = isModel ? [...new Set(Object.keys(collection).map(modelLab))].sort() : [...new Set(Object.values(collection).map(d => d.category).filter(Boolean))].sort();
+  const choices = isModel ? [...new Set(Object.keys(collection).map(modelLab))].sort() : [...new Set(Object.values(collection).flatMap(d => [d.category, ...(d.capabilities || [])]).filter(Boolean))].sort();
   const controls = [search(isModel ? T.searchModels : T.searchBenchmarks, s.query, change('query'))];
   if (isModel) controls.push(createSelect(T.organization, [['', T.allLabs], ...choices.map(v => [v, v])], s.lab, change('lab')),
     createSelect(T.weights, [['', T.allWeights], ['open', T.open], ['closed', T.closed], ['unknown', T.unknown]], s.weights, change('weights')),
@@ -203,10 +203,14 @@ function modelDetail(id) {
 function benchmarkDetail(id) {
   if (!Object.hasOwn(data.benchmarks, id)) return notFound();
   const b = data.benchmarks[id];
-  const links = [external(b.url, T.website), external(b.methodology, T.methodLink)].filter(Boolean);
+  const translated = descriptionLocale(language, data.locale)?.benchmark;
+  const intro = ['description', 'detail', 'scoring']
+    .map(field => translated?.[field]?.[id] || b[field]).filter(Boolean).join(' ');
+  const links = [external(b.url, T.website), external(b.methodology, T.methodLink),
+    ...(b.sources || []).map((source, i) => external(source, T.source + ' ' + (i + 1)))].filter(Boolean);
   const entries = sortBenchmarkResults(data.index.byBenchmark.get(id) || [], b);
   if (!chartStates.has(id)) chartStates.set(id, {});
-  main.replaceChildren(detailHeader('benchmarks', id, b.name, description(descriptionLocale(language, data.locale), 'benchmark', id, b.description)),
+  main.replaceChildren(detailHeader('benchmarks', id, b.name, intro),
     section(T.overview, facts([[T.benchmarkId, id], [T.version, b.version], [T.category, b.category], [T.organization, b.organization]])),
     section(T.definition, facts([[T.metric, b.metric], [T.unit, b.unit], [T.higherBetter, b.higher_is_better], [T.minScore, b.min_score], [T.maxScore, b.max_score]])),
     section(T.methodology, links.length ? el('div', { class: 'external-links' }, links) : el('p', {}, T.noLinks)),

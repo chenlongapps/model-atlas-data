@@ -1,0 +1,14 @@
+id = "jobbench"
+name = "JobBench"
+category = "professional-work"
+metric = "mean rubric score"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2605.26329"
+scoring = "The mean credits requirements met under task-specific checks. Partially meeting a rubric differs from completing an entire task."
+capabilities = ["professional-work", "agent", "real-world"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Experts identified work they would like to delegate. Agents use files in a workspace to tackle 130 tasks from 35 occupations."
+min_score = 0
+max_score = 100

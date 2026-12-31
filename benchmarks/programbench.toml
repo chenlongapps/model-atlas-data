@@ -1,0 +1,14 @@
+id = "programbench"
+name = "ProgramBench"
+category = "software-engineering"
+metric = "fully resolved rate"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/programbench"
+scoring = "The score counts fully solved tasks. Passing at least 95% of tests is a separate, less stringent threshold."
+capabilities = ["software-engineering", "coding"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Agents reconstruct software behavior from a reference program. Tests check how closely the new implementation behaves like the original."
+min_score = 0
+max_score = 100

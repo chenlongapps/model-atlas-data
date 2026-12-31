@@ -105,7 +105,7 @@ source = "https://example.com/results"
 
 来源未说明则省略，不从模型名推断，也不设置默认档位。`variant` 保存工具使用、重复次数等其他条件；不自动解析或迁移旧 `variant`。
 
-`effort` 参与判重，缺失不等于任何显式档位（包括 `"default"`）。定义映射仍只按名称、版本和指标进行；JSON 与自动同步保留原值及缺失状态。
+`effort` 参与判重，缺失不等于任何显式档位（包括 `"default"`）。定义映射使用名称、版本和指标，按声明检查别名、数据集与显式单位，不用 effort 推断版本；JSON 与自动同步保留原值及缺失状态。
 
 ### Benchmark 成绩的成本
 
@@ -129,13 +129,31 @@ source = "https://example.com/results"
 
 ## Benchmark 定义与展示
 
-`benchmarks/` 是 ModelAtlas 专有定义，不是 Models.dev 模型 Schema。**仅用户明确要求或确认后新增定义**；未映射的已核实原始成绩仍可保留，不为消除警告创建定义。
+`benchmarks/` 是 ModelAtlas 专有定义，不是 Models.dev 模型 Schema。**已授权自动新增和更新有可靠证据的定义**；未映射的已核实原始成绩仍可保留，不为消除警告创建定义。
 
 定义须包含稳定唯一的 `id`、正式 `name`、`category`、`metric`、`unit`、`higher_is_better`。`version` 在定义和成绩中均为可选字段：仅用于官方明确命名的正式 Benchmark 版本；没有或无法验证时直接省略，不填空串、unknown、latest、default、unspecified 等占位值。内部策略、cycle、batch、snapshot、API schema、revision、数据日期等不是正式版本；比赛年度/场次应放入 dataset，除非官方将其定义为版本。保留原有版本的溯源证据，不猜版本、单位或评分方向，不将综合指数当作单一能力测试；不兼容版本分别定义。
 
 构建按名称、版本和指标匹配：除定义的 `version` 外，可匹配其显式声明的 `compatible_versions`；未声明版本的定义仅匹配同名同指标且同样省略版本的成绩（不与显式版本匹配）。匹配不代表口径等价；对于未版本化或同一公开版本的口径变化，应先停止自动写入，核实并保留旧口径。其余不推断版本或默认条件，缺少或存在多个匹配时报告。兼容版本只能依据已核实的方法声明，不能为消除警告随意添加；旧覆盖率统计不代表当前映射结果。
 
 排行榜是派生数据，须先确认版本、指标、数据集、工具及环境可比，再按正确方向排序；条件不足时只保留原始成绩，不强制排名。网页排序或数学前沿不是官方完整排名。
+
+### 可选维护字段
+
+沿用 description 作为独立可读的简介。详细阅读按 description、detail（可选的任务背景）、scoring（评分解读与可比条件）顺序拼接，三者均为非空字符串。对应本地化表为 `[benchmark.description]`、`[benchmark.detail]`、`[benchmark.scoring]`，按定义 ID 关联，不存重复的拼接文本。构建按原结构透传到 benchmarks.json 和各语言 JSON。旧消费者可只读 description，Android AtlasJson 已忽略未知字段，现有键、类型和汇总结构不变。
+
+| 可选字段 | 语义 |
+| --- | --- |
+| full_name、license | 英文全称、数据本身的许可说明，非空字符串 |
+| released_on、version_released_on、verified_on | 首发、本版发布时间、最近一次随实质变更记录的来源核验日，YYYY-MM-DD 字符串。勿用论文提交日替代发布日 |
+| sources | 额外的 HTTP(S) 证据地址，主入口仍为 url、methodology，核验记录见维护清单 |
+| aliases、metric_aliases | 分别是已证实的等价名称和指标原文。逐字匹配，所有别名与版本的组合必须都成立。别名碰撞使构建失败，原有普通选择器歧义仍保留未分类并报警。缺指标不能由别名补出 |
+| datasets | 可选的原始 dataset 精确白名单。在名称、版本、指标已匹配时，精确命中的专项定义优先，否则只考虑没有白名单的通用定义。多个同级命中保留歧义，单位冲突不降级。未声明子集不能视为 Full |
+| capabilities | 多个能力标签，保留 category 主分类。综合指数可按组成列能力 |
+| format | 评测形式，如 dataset、dynamic、interactive、pairwise、composite、model-judge、real-world。与发布平台、指标、能力分开 |
+| modalities、languages | 任务模态和语言列表，如 text、image、video、audio 及 zh、en |
+| min_score、max_score | 已知理论上下界。unit 为 percent 表示百分数，满分 100 的 points 仍是点数 |
+
+列表为非空且不重复的非空字符串数组。未确认的可选字段省略。能力标签沿用既有词汇，可按需扩展。推荐 general、knowledge、mathematics、reasoning、science、coding、software-engineering、agent、tool-use、computer-use、web、retrieval、research、long-context、instruction-following、writing、chinese、multilingual、vision、image-generation、video-understanding、video-generation、speech-recognition、speech-synthesis、audio、multimodal、factuality、safety、professional-work、human-preference、real-world、efficiency、cost、embedding、reranking。具体工具、裁判、试次与测试集保留在原始成绩，定义关联不产生可比组。
 
 ### 展示优先级
 

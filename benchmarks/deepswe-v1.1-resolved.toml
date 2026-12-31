@@ -1,0 +1,17 @@
+id = "deepswe-v1.1-resolved"
+name = "DeepSWE"
+category = "software-engineering"
+metric = "resolve rate"
+unit = "percent"
+higher_is_better = true
+url = "https://deepswe.datacurve.ai/blog/deepswe-v1-1"
+version = "1.1"
+organization = "Datacurve"
+scoring = "The percentage counts resolved tasks. Repeated attempts and the denominator can vary across reports, so compare only matching protocols."
+capabilities = ["software-engineering", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+metric_aliases = ["resolved"]
+description = "Agents work on long software changes. A clean environment checks whether the submitted patch solves the requested task."
+min_score = 0
+max_score = 100

@@ -1,0 +1,17 @@
+id = "terminal-bench-science-v0.1-pass1"
+name = "Terminal-Bench-Science"
+category = "science"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://www.tbench.ai/news/terminal-bench-science-0-1"
+version = "0.1.0"
+organization = "Terminal-Bench-Science / Stanford University"
+scoring = "Pass@1 estimates the share solved on a single attempt. Compare tool access and compute limits within the same release."
+capabilities = ["science", "coding", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+metric_aliases = ["share of tasks passed (pass@1)"]
+description = "Agents use a terminal to complete scientific workflows, including simulations and data analysis. Tests inspect the resulting artifacts."
+min_score = 0
+max_score = 100

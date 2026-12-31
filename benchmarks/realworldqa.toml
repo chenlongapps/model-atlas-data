@@ -1,0 +1,16 @@
+id = "realworldqa"
+name = "RealWorldQA"
+category = "vision"
+metric = "score"
+unit = "percent"
+higher_is_better = true
+url = "https://huggingface.co/datasets/xai-org/RealworldQA"
+organization = "xAI"
+scoring = "The percentage reflects correct answers. Cropping or resizing may remove visual evidence needed for a question."
+capabilities = ["vision", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+description = "Questions about everyday images probe spatial understanding, including how objects are positioned relative to each other."
+min_score = 0
+max_score = 100

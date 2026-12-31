@@ -9,33 +9,6 @@ score = 31.5
 source = "https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ"
 
 [[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "ProgramBench"
-score = 19
-cost = 46.822029
-cost_source = "https://www.vals.ai/_astro/benchmark_view_programbench.7VHjeIKB.json"
-cost_unit = "USD/test"
-dataset = "200 public tasks"
-effort = "High"
-harness = "mini-SWE-agent"
-metric = "fully resolved rate"
-source = "https://www.vals.ai/benchmarks/programbench"
-variant = "published score includes server-side Opus 4.8 / Opus 5 fallbacks; offline cleanroom; 1,000 steps; six-hour task limit"
-
-[[unranked]]
-model_id = "anthropic/claude-fable-5-2"
-[unranked.result]
-name = "ProgramBench"
-score = 18
-dataset = "200 public tasks"
-effort = "High"
-harness = "mini-SWE-agent"
-metric = "fully resolved rate"
-source = "https://www.vals.ai/_astro/refusal_fallback.3mxsml3M.js"
-variant = "fallback-assisted tasks scored as failures; post-hoc rescoring, not a rerun; offline cleanroom; 1,000 steps; six-hour task limit"
-
-[[unranked]]
 model_id = "deepseek/deepseek-v4.1-flash"
 [unranked.result]
 name = "ProgramBench"
@@ -51,28 +24,6 @@ model_id = "deepseek/deepseek-v4.1-flash-1017"
 name = "ProgramBench"
 score = 29.1
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-
-[[unranked]]
-model_id = "meta/muse-wonder-1.0"
-[unranked.result]
-name = "ProgramBench"
-score = 50.0
-date = "2026-10-12"
-harness = "mini-swe-agent"
-metric = "share of rollouts passing at least 95% of tests"
-source = "https://research.meta.ai/static/muse-wonder-model-card"
-variant = "max effort"
-
-[[unranked]]
-model_id = "meta/muse-wonder-full"
-[unranked.result]
-name = "ProgramBench"
-score = 59.0
-date = "2026-10-12"
-harness = "mini-swe-agent"
-metric = "share of rollouts passing at least 95% of tests"
-source = "https://research.meta.ai/static/muse-wonder-model-card"
-variant = "max effort"
 
 [[unranked]]
 model_id = "tencent/hy4"

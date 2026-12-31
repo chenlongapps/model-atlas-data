@@ -8,3 +8,12 @@ unit = "percent"
 higher_is_better = true
 url = "https://github.com/openai/prm800k"
 methodology = "https://arxiv.org/pdf/2501.12948v2#page=40"
+scoring = "Pass@1 measures the chance of a correct final answer in one attempt. Repeating and voting changes the question being measured."
+capabilities = ["mathematics", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+min_score = 0
+max_score = 100
+languages = ["en"]
+detail = "A problem may require algebraic manipulation or geometric reasoning before the final answer can be given. Equivalent answers can take different symbolic forms, making the answer checker an important part of the evaluation."

@@ -1,0 +1,17 @@
+id = "cluewsc"
+name = "CLUEWSC"
+category = "chinese"
+metric = "EM"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/CLUEbenchmark/CLUE"
+scoring = "Exact match counts the percentage of decisions agreeing with the label. Prompt format and the selected split can affect results."
+capabilities = ["chinese", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+languages = ["zh"]
+sources = ["https://arxiv.org/pdf/2501.12948v2#page=41"]
+description = "Chinese sentences contain a pronoun and a proposed referent. The model must decide whether the two refer to the same entity in context."
+min_score = 0
+max_score = 100
+modalities = ["text"]

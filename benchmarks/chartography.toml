@@ -1,0 +1,20 @@
+id = "chartography"
+name = "Chartography"
+category = "multimodal"
+popularity = 0.49
+description = "Evaluates visual reading, domain interpretation, and multi-step chart reasoning using charts from specialized fields and expert-written questions. Official materials describe 100 tasks but do not specify a semantic version; tool-use conditions and multiple-sampling metrics must be recorded separately."
+
+organization = "Surge AI"
+metric = "accuracy (mean; Pass@1)"
+unit = "percent"
+higher_is_better = true
+
+url = "https://surgehq.ai/benchmarks/chartography"
+methodology = "https://github.com/surge-ai/chartography"
+scoring = "Average single-attempt correctness across questions. A model may read a plotted value correctly yet fail to relate it to the scientific context."
+capabilities = ["vision", "reasoning", "science"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["image", "text"]
+min_score = 0
+max_score = 100

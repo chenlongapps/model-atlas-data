@@ -1,0 +1,16 @@
+id = "code-migration-v1.1"
+name = "Code Migration v1.1"
+category = "software-engineering"
+metric = "hidden-test pass rate"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/code-migration-v1-1"
+version = "1.1"
+organization = "Vals AI"
+scoring = "Hidden tests check the translated programs. Results are combined by source repository so a project with multiple target languages is not counted several times."
+capabilities = ["software-engineering", "coding"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Agents port existing programs to new languages while preserving behavior. The suite covers 30 command-line repositories and 10 COBOL repositories."
+min_score = 0
+max_score = 100

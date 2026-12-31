@@ -1,0 +1,17 @@
+id = "aa-omniscience-v1.1-hallucination"
+name = "AA-Omniscience"
+category = "factuality"
+metric = "hallucination rate"
+unit = "percent"
+higher_is_better = false
+url = "https://artificialanalysis.ai/evaluations/omniscience"
+version = "1.1"
+organization = "Artificial Analysis"
+scoring = "Divide incorrect answers by all incorrect, partial and unattempted responses combined. Lower is better. Read alongside accuracy because refusals affect this ratio."
+capabilities = ["factuality", "knowledge"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "When a model cannot supply a fully correct fact, does it give a wrong answer, offer a partial one or decline to answer?"
+min_score = 0
+max_score = 100
+modalities = ["text"]

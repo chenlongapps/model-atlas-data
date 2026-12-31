@@ -1,0 +1,15 @@
+id = "tax-agent-bench"
+name = "Tax Agent Bench"
+category = "professional-work"
+metric = "citation-adjusted all-pass accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/tax_agent_bench"
+organization = "Vals AI"
+scoring = "Failing any required check earns zero. Otherwise the score is 70% plus 30% times citation quality. The final result averages across questions."
+capabilities = ["professional-work", "research"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Models research tax questions and support conclusions with citations. Review checks cover both the answer and its evidence."
+min_score = 0
+max_score = 100

@@ -1,0 +1,22 @@
+id = "humanitys-last-exam"
+name = "Humanity's Last Exam"
+category = "reasoning"
+popularity = 0.98
+description = "A multimodal academic question-answering benchmark covering more than 100 disciplines. This definition refers to the original 2,500-question set officially finalized on 2025-04-03; the official materials do not assign it a semantic version, and it excludes HLE-Rolling and HLE-Diamond."
+
+organization = "Center for AI Safety / Scale AI"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+
+url = "https://lastexam.ai/"
+methodology = "https://arxiv.org/abs/2501.14249"
+scoring = "Accuracy counts correct answers among the questions attempted under the stated protocol. Separate the full set from text-only subsets and runs with tools from those without."
+capabilities = ["reasoning", "knowledge", "multimodal"]
+format = "dataset"
+verified_on = "2026-12-31"
+aliases = ["Humanity’s Last Exam", "HLE"]
+modalities = ["image", "text"]
+min_score = 0
+max_score = 100
+detail = "Some questions require interpreting images, while others call for a short technical answer. An answer judge compares the response to a reference."

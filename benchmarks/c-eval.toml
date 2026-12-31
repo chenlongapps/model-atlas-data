@@ -1,0 +1,17 @@
+id = "c-eval"
+name = "C-Eval"
+category = "chinese"
+metric = "EM"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2305.08322"
+scoring = "An exact match requires the selected option to agree with the key. Compare the same split and prompting strategy."
+capabilities = ["chinese", "knowledge"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+languages = ["zh"]
+sources = ["https://arxiv.org/abs/2501.12948"]
+description = "Chinese multiple-choice exams span several education levels and subject areas, including professional qualifications."
+min_score = 0
+max_score = 100

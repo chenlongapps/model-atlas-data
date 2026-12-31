@@ -26,6 +26,7 @@ class DefinitionIndex(dict):
     def __init__(self):
         super().__init__()
         self.units = {}
+        self.datasets = {}
 
 
 def definition_index(definitions):
@@ -34,12 +35,30 @@ def definition_index(definitions):
         if "version" in definition and not valid_version(definition["version"]):
             continue
         index.units[identifier] = definition.get("unit")
+        if "datasets" in definition:
+            index.datasets[identifier] = definition["datasets"]
         versions = (definition.get("version"),)
         if "version" in definition:
             versions += tuple(v for v in definition.get("compatible_versions", []) if valid_version(v))
         for version in dict.fromkeys(versions):
-            index.setdefault((definition.get("name"), version, definition.get("metric")), []).append(identifier)
+            for name in (definition.get("name"), *definition.get("aliases", [])):
+                for metric in (definition.get("metric"), *definition.get("metric_aliases", [])):
+                    index.setdefault((name, version, metric), []).append(identifier)
     return index
+
+
+def selector_conflicts(index):
+    """Report overlaps even if no current model exercises the selector."""
+    for key, identifiers in index.items():
+        if len(identifiers) < 2:
+            continue
+        by_dataset = defaultdict(list)
+        for identifier in identifiers:
+            for dataset in index.datasets.get(identifier, (None,)):
+                by_dataset[dataset].append(identifier)
+        for dataset, ids in by_dataset.items():
+            if len(ids) > 1:
+                yield (*key, dataset), ids
 
 
 def matching_definitions(result, index):
@@ -47,6 +66,9 @@ def matching_definitions(result, index):
         return ()
     key = (result.get("name"), result.get("version"), result.get("metric"))
     matches = index.get(key, ())
+    if any(i in index.datasets for i in matches):
+        specific = [i for i in matches if result.get("dataset") in index.datasets.get(i, ())]
+        matches = specific or [i for i in matches if i not in index.datasets]
     # A scale mismatch vetoes a match. Units never resolve ambiguous definitions.
     if len(matches) == 1 and "unit" in result and result["unit"] != index.units[matches[0]]:
         return ()

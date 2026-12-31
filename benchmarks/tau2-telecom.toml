@@ -1,0 +1,14 @@
+id = "tau2-telecom"
+name = "τ²-Bench Telecom"
+category = "tool-use"
+metric = "success rate"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2506.07982"
+scoring = "Task success depends on the resulting state. Compare the same user simulator and trial count, separately from retail and airline tasks."
+capabilities = ["tool-use", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "In a simulated telecom support conversation, both the agent and the user can operate tools that affect a shared environment."
+min_score = 0
+max_score = 100

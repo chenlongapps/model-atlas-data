@@ -1,0 +1,15 @@
+id = "biomysterybench"
+name = "BioMysteryBench"
+category = "science"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/biomysterybench"
+organization = "Anthropic"
+scoring = "The percentage counts correct answers. Compare the same question selection, resource limits, network policy and grading setup."
+capabilities = ["science", "research"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Models interpret research data and combine quantitative analysis with biological reasoning to answer scientific questions."
+min_score = 0
+max_score = 100

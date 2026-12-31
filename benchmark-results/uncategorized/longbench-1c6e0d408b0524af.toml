@@ -2,15 +2,6 @@
 groups = []
 
 [[unranked]]
-model_id = "alibaba/qwen3.8-max"
-[unranked.result]
-name = "LongBench"
-score = 66.3
-metric = "score"
-source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
-version = "2"
-
-[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "LongBench"

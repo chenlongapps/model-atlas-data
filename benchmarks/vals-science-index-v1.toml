@@ -1,0 +1,17 @@
+id = "vals-science-index-v1"
+name = "Vals Science Index"
+category = "science"
+metric = "performance score"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/science_index"
+version = "1.0"
+organization = "Vals AI"
+scoring = "The three components have equal weight. A strong average can conceal difficulty in an individual type of investigation."
+capabilities = ["science", "agent", "research"]
+format = "composite"
+verified_on = "2026-12-31"
+compatible_versions = ["1"]
+description = "The index brings together agents investigating biological data, discovering mechanisms and executing research workflows."
+min_score = 0
+max_score = 100

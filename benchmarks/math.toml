@@ -1,0 +1,16 @@
+id = "math"
+name = "MATH"
+category = "mathematics"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2103.03874"
+scoring = "Accuracy counts correct answers. Equivalent-expression handling and test split selection matter. MATH-500 uses a smaller selection."
+capabilities = ["mathematics", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+description = "Competition problems across several mathematical subjects ask the model to derive an answer rather than choose from options."
+min_score = 0
+max_score = 100
+languages = ["en"]

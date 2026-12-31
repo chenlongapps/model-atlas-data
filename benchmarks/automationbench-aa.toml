@@ -1,0 +1,15 @@
+id = "automationbench-aa"
+name = "AutomationBench-AA"
+category = "agent"
+metric = "guardrail-gated objective completion rate"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/evaluations/automationbench-aa"
+organization = "Artificial Analysis"
+scoring = "A guardrail violation zeros the task. Otherwise the score reflects the fraction of objectives achieved. Check the task sample and repeat count."
+capabilities = ["agent", "tool-use"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "Agents coordinate business applications under explicit restrictions. The recorded unversioned runs use the private set of 657 tasks."
+min_score = 0
+max_score = 100

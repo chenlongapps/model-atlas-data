@@ -1,0 +1,15 @@
+id = "aa-analystagent"
+name = "AA-AnalystAgent"
+category = "agent"
+metric = "pass^5"
+unit = "percent"
+higher_is_better = true
+url = "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+organization = "Artificial Analysis"
+scoring = "Only questions answered correctly in all five independent runs count. This measures reliability and differs from solving a question at least once in five tries."
+capabilities = ["agent", "professional-work", "science"]
+format = "interactive"
+verified_on = "2026-12-31"
+description = "An agent works from source spreadsheets to answer 80 quantitative questions across 14 business and scientific domains."
+min_score = 0
+max_score = 100

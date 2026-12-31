@@ -1,0 +1,15 @@
+id = "lvbench-pass1"
+name = "LVBench"
+category = "video-understanding"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2406.08035"
+scoring = "Pass@1 measures single-response success. Frame sampling, subtitles and the ability to revisit the video affect how much evidence is available."
+capabilities = ["video-understanding", "multimodal", "long-context"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "Questions about hour-long videos test whether a model can locate relevant moments and connect events across distant scenes."
+min_score = 0
+max_score = 100
+modalities = ["video", "text"]

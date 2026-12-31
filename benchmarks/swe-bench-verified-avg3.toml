@@ -1,0 +1,16 @@
+id = "swe-bench-verified-avg3"
+name = "SWE-bench Verified"
+category = "software-engineering"
+metric = "Avg@3"
+unit = "percent"
+higher_is_better = true
+url = "https://openai.com/index/introducing-swe-bench-verified/"
+scoring = "This score averages the resolution rate across three runs. A best-of-three result or a change in the agent setup would affect comparison."
+capabilities = ["software-engineering", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+sources = ["https://huggingface.co/openpangu/openPangu-2.0-Flash"]
+description = "Agents repair repository issues selected by developers for clear requirements and reliable tests. Repeated runs expose variation between attempts."
+min_score = 0
+max_score = 100
+modalities = ["text"]

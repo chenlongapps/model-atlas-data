@@ -1,0 +1,17 @@
+id = "emb-v1.1"
+name = "EMB v1.1"
+category = "professional-work"
+metric = "modeling score"
+unit = "percent"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/emb-v1-1"
+version = "1.1"
+organization = "Vals AI"
+scoring = "Template tasks compare cells with a reference. Workbooks built from scratch receive rubric credit. The two categories carry equal weight."
+capabilities = ["professional-work", "agent"]
+format = "interactive"
+verified_on = "2026-12-31"
+full_name = "Excel Modeling Benchmark"
+description = "An agent builds financial models in spreadsheets. Some tasks supply a template, while others require designing the workbook from scratch."
+min_score = 0
+max_score = 100

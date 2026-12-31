@@ -1,0 +1,15 @@
+id = "gdpval"
+name = "GDPval"
+category = "professional-work"
+metric = "wins or ties"
+unit = "percent"
+higher_is_better = true
+url = "https://openai.com/index/gdpval/"
+organization = "OpenAI"
+scoring = "This percentage includes both wins and ties. It differs from a win-only rate and from relative Elo ratings. Check the evaluator and task sample."
+capabilities = ["professional-work", "human-preference", "real-world"]
+format = "pairwise"
+verified_on = "2026-12-31"
+description = "Models create work products for occupational tasks. Evaluators compare the deliverables with work produced by professionals."
+min_score = 0
+max_score = 100

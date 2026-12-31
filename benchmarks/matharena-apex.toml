@@ -1,0 +1,15 @@
+id = "matharena-apex"
+name = "MathArena Apex"
+category = "mathematics"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://matharena.ai/apex/"
+organization = "MathArena"
+scoring = "Pass@1 estimates success on a single response. With few problems, a change on one question can noticeably affect the overall score."
+capabilities = ["mathematics", "reasoning"]
+format = "dataset"
+verified_on = "2026-12-31"
+description = "Apex challenges models with twelve difficult mathematical problems that require a final answer. A solution must turn several reasoning steps into a precise result."
+min_score = 0
+max_score = 100

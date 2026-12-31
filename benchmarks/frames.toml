@@ -1,0 +1,16 @@
+id = "frames"
+name = "FRAMES"
+category = "retrieval"
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://arxiv.org/abs/2409.12941"
+scoring = "Accuracy measures correct final answers. Providing the relevant documents changes the retrieval challenge compared with open search."
+capabilities = ["retrieval", "reasoning", "factuality"]
+format = "dataset"
+verified_on = "2026-12-31"
+modalities = ["text"]
+full_name = "Factuality, Retrieval, And reasoning MEasurement Set"
+description = "Questions link facts across several documents, testing whether a model can retrieve evidence and combine it into a factual answer."
+min_score = 0
+max_score = 100
