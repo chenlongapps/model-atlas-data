@@ -27,3 +27,13 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "StudyArena Image"
+score = 1158
+metric = "leaderboard rating"
+dataset = "Overall"
+source = "https://studyarena.com/leaderboard/image"
+source_type = "independent"
+evaluator = "StudyArena"
+variant = "637 votes; snapshot 2026-12-31"

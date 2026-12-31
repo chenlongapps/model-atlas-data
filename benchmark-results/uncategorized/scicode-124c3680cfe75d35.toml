@@ -10,6 +10,43 @@ date = "2026-05-19"
 source = "https://qwen.ai/blog?id=qwen3.7"
 
 [[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "SciCode"
+score = 53.8
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.1-flash-1019"
+[unranked.result]
+name = "SciCode"
+score = 57
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "liquid/lfm2.5-24b-a2b"
+[unranked.result]
+name = "SciCode"
+score = 32.71
+evaluator = "Liquid AI"
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "SciCode"
+score = 28.47
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+
+[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "SciCode"
@@ -35,6 +72,40 @@ name = "SciCode"
 score = 49.2
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SciCode"
+score = 48.3
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SciCode"
+score = 46.9
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "SciCode"
+score = 39.4
+effort = "maximum"
+evaluator = "Ricursive AI"
+harness = "Inspect AI"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
 variant = "BF16"
 
 [[unranked]]

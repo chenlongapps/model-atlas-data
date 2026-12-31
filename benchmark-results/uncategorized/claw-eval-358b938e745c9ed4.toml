@@ -2,6 +2,17 @@
 groups = []
 
 [[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "Claw-Eval"
+score = 78.3
+evaluator = "Meituan"
+metric = "Pass^3"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95"
+
+[[unranked]]
 model_id = "xiaomi/mimo-v2.5"
 [unranked.result]
 name = "Claw-Eval"

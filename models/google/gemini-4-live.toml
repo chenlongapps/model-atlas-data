@@ -31,3 +31,114 @@ top_k = true
 [limit]
 context = 131_072
 output = 65_536
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 62.199
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 34.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "de — German"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 47.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "en — English (US)"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 76.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "es — Spanish (Spain)"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 61.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "fr — French"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 79.195
+metric = "published leaderboard score (accuracy field)"
+dataset = "it — Italian"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 74
+metric = "published leaderboard score (accuracy field)"
+dataset = "pt — Portuguese (Brazil)"
+variant = "Vals AI model: google/gemini-4-live; provider=Google"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Tau Voice"
+score = 79.6
+metric = "accuracy"
+variant = "high thinking"
+version = "2"
+source = "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+source_type = "official"
+evaluator = "Google"
+published_date = "2026-12-02"
+unit = "percent"
+
+[[benchmarks]]
+name = "OmniInteract"
+score = 0.62
+metric = "Global IA-QTF1"
+dataset = "250 videos (1Q1A + 1QnA)"
+effort = "High"
+variant = "production API; official scoring pipeline"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "ProactiveVideoQA"
+score = 49.8
+metric = "PAUC@0.5"
+dataset = "WEB and EGO subsets (82.7% of turns)"
+effort = "High"
+variant = "audio synthesized from text prompts; production API"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"

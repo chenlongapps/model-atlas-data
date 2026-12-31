@@ -25,3 +25,432 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "ElevenLabs real-world diarization"
+score = 3.1
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+metric = "diarization error rate"
+unit = "percent"
+dataset = "English portion of 16-language real-world dataset"
+variant = "transcript aligned to reference before scoring; real-time"
+date = "2026-11-04"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.9
+metric = "normalized WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.8
+metric = "normalized WER"
+unit = "percent"
+dataset = "French"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.5
+metric = "normalized WER"
+unit = "percent"
+dataset = "German"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.6
+metric = "normalized WER"
+unit = "percent"
+dataset = "Italian"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.5
+metric = "normalized WER"
+unit = "percent"
+dataset = "Portuguese"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.1
+metric = "normalized WER"
+unit = "percent"
+dataset = "Dutch"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9
+metric = "normalized WER"
+unit = "percent"
+dataset = "Danish"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.7
+metric = "normalized WER"
+unit = "percent"
+dataset = "Swedish"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.8
+metric = "normalized WER"
+unit = "percent"
+dataset = "Finnish"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.3
+metric = "normalized WER"
+unit = "percent"
+dataset = "Russian"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.9
+metric = "normalized WER"
+unit = "percent"
+dataset = "Turkish"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.6
+metric = "normalized WER"
+unit = "percent"
+dataset = "Arabic"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 20.7
+metric = "normalized WER"
+unit = "percent"
+dataset = "Hebrew"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9.3
+metric = "normalized WER"
+unit = "percent"
+dataset = "Hindi"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.9
+metric = "normalized WER"
+unit = "percent"
+dataset = "Vietnamese"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.4
+metric = "normalized CER"
+unit = "percent"
+dataset = "Japanese"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.5
+metric = "normalized CER"
+unit = "percent"
+dataset = "Chinese"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.4
+metric = "normalized CER"
+unit = "percent"
+dataset = "Korean"
+variant = "AssemblyAI Table 15; 18-language common set"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "Common Voice"
+score = 7.1
+metric = "normalized WER"
+unit = "percent"
+dataset = "short-form English"
+variant = "AssemblyAI Table 12"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "LibriSpeech clean"
+score = 1.72
+metric = "normalized WER"
+unit = "percent"
+dataset = "short-form English"
+variant = "AssemblyAI Table 12"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "LibriSpeech other"
+score = 3.71
+metric = "normalized WER"
+unit = "percent"
+dataset = "short-form English"
+variant = "AssemblyAI Table 12"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "AssemblyAI accented English"
+score = 6.17
+metric = "normalized WER"
+unit = "percent"
+dataset = "British"
+variant = "AssemblyAI Table 13"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "AssemblyAI accented English"
+score = 11.08
+metric = "normalized WER"
+unit = "percent"
+dataset = "French-accented"
+variant = "AssemblyAI Table 13"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "AssemblyAI accented English"
+score = 12.3
+metric = "normalized WER"
+unit = "percent"
+dataset = "Spanish-accented"
+variant = "AssemblyAI Table 13"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "AssemblyAI accented English"
+score = 7.36
+metric = "normalized WER"
+unit = "percent"
+dataset = "Indian-accented"
+variant = "AssemblyAI Table 13"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "AssemblyAI voice agents"
+score = 16.9
+metric = "normalized entity error rate"
+unit = "percent"
+dataset = "overall"
+variant = "AssemblyAI Table 1; mean of 10 entity classes"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "AssemblyAI code-switching"
+score = 8.32
+metric = "normalized WER"
+unit = "percent"
+dataset = "mean of 5 pairs"
+variant = "AssemblyAI Table 19"
+source = "https://www.assemblyai.com/benchmarks"
+source_type = "independent"
+evaluator = "AssemblyAI"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.0
+metric = "semantic WER"
+unit = "percent"
+dataset = "Hindi"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "Japanese"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.4
+metric = "semantic WER"
+unit = "percent"
+dataset = "German"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.3
+metric = "semantic WER"
+unit = "percent"
+dataset = "Korean"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.7
+metric = "semantic WER"
+unit = "percent"
+dataset = "English"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.2
+metric = "semantic WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.3
+metric = "semantic WER"
+unit = "percent"
+dataset = "Greek"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.7
+metric = "semantic WER"
+unit = "percent"
+dataset = "Danish"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "Macedonian"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.8
+metric = "semantic WER"
+unit = "percent"
+dataset = "Croatian"
+variant = "internal FLEURS variant; real-time"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-11-03"

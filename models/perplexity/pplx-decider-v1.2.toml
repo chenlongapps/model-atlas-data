@@ -46,3 +46,804 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 67.98
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 67.74
+metric = "Public index, skill"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 75.59
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 67.03
+metric = "Public index, breadth"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9776
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1694 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6745
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 685 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.874
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 508 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.9103
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3080 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.944
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7977
+metric = "selected quality (quality objective)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.9091
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 88 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.3632
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2500 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.8399
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 123 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.7549
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3200 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.9512
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.6579
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2628 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.6155
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6824
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.8797
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 14033 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.551
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 196 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9937
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2376 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.971
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1172 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.94
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1267 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9659
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10042 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.837
+metric = "accuracy (4- and 10-choice)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2638 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.2464
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.7074
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 752 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.2315
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1650 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.5013
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 220 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.6242
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.4094
+metric = "per-review F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1565 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9432
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 979 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.7465
+metric = "Sarcasm F1 · track A, English"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4600 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.802
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3006 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.8574
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.8596
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 570 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.9082
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1597
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 501 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.5889
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1676 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.7465
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.7187
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 12032 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.8522
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5507 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.8441
+metric = "F1 on hallucinated class"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2700 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.8625
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4000 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.9033
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3652 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.7898
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 528 requests"
+variant = "Official board: Perplexity Decider v1.2 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Perplexity"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.694
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000104
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.0001
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000106
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000105
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000108
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.469
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.0001
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench"
+score = 67.06
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench.Bm-tAefv.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-02"
+harness = "rctbench"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 73.066
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/decider-v1.2; provider=Perplexity; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 56.3
+version = "0.3"
+dataset = "public; Knowledge"
+variant = "joint requests"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 72.8
+version = "0.3"
+dataset = "public; Language"
+variant = "joint requests"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 68.4
+version = "0.3"
+dataset = "public; Retrieval"
+variant = "joint requests"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 84.4
+version = "0.3"
+dataset = "public; Tools"
+variant = "joint requests"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 56.2
+version = "0.3"
+dataset = "public; Arts"
+variant = "joint requests"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 68.09
+version = "0.3"
+dataset = "public; overall"
+variant = "joint requests"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 55.3
+version = "0.3"
+dataset = "public; Knowledge"
+variant = "one question per request"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 71.9
+version = "0.3"
+dataset = "public; Language"
+variant = "one question per request"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 68.1
+version = "0.3"
+dataset = "public; Retrieval"
+variant = "one question per request"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 85.4
+version = "0.3"
+dataset = "public; Tools"
+variant = "one question per request"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 56.2
+version = "0.3"
+dataset = "public; Arts"
+variant = "one question per request"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 67.75
+version = "0.3"
+dataset = "public; overall"
+variant = "one question per request"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Vision Decision Index"
+score = 77.43
+version = "0.3"
+dataset = "public"
+variant = "images up to 1.6 MP"
+source = "https://huggingface.co/perplexity-ai/pplx-decider-v1.2"
+source_type = "official"
+evaluator = "Perplexity"

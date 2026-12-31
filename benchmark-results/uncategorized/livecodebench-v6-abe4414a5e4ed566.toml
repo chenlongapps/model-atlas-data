@@ -2,6 +2,37 @@
 groups = []
 
 [[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "LiveCodeBench v6"
+score = 73.46
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "LiveCodeBench v6"
+score = 88.22
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"
+
+[[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "LiveCodeBench v6"
+score = 83
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"
+
+[[unranked]]
 model_id = "sakana/sakana-namazu"
 [unranked.result]
 name = "LiveCodeBench v6"

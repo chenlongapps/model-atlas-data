@@ -9,3 +9,14 @@ score = 52.2
 metric = "score"
 source = "https://huggingface.co/tencent/Hy3"
 variant = "highest reasoning effort"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "ArxivMath"
+score = 27.7
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"
+variant = "10/2026"

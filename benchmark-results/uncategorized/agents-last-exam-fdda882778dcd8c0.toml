@@ -101,6 +101,39 @@ score = 35.4
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
 
 [[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Agents' Last Exam"
+score = 39.5
+evaluator = "Google DeepMind"
+metric = "Pass rate"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Agents' Last Exam"
+score = 77.4
+evaluator = "Google DeepMind"
+metric = "Score"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
+version = "1.1"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Agents' Last Exam"
+score = 74.3
+evaluator = "Google DeepMind"
+harness = "ALE Claw"
+source = "https://deepmind.google/models/model-cards/gemini-helium/"
+source_type = "official"
+unit = "percent"
+version = "1.1"
+
+[[unranked]]
 model_id = "meta/muse-ember-1.0"
 [unranked.result]
 name = "Agents' Last Exam"
@@ -112,6 +145,28 @@ metric = "mean task score"
 source = "https://research.meta.ai/blog/muse-ember"
 variant = "5 tasks excluded for storage limits or unscored evaluation scripts; native partial-credit scoring"
 version = "1.0"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Agents' Last Exam"
+score = 43.2
+dataset = "ALL"
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Agents' Last Exam"
+score = 44.2
+dataset = "CLI"
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
 
 [[unranked]]
 model_id = "openai/gpt-5.6-luna"

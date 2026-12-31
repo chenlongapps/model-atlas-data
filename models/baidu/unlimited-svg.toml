@@ -33,3 +33,89 @@ output = 32_768
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/baidu/Unlimited-SVG"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 68.6
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "overall"
+unit = "points / 100"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 70.9
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "Visual P"
+unit = "points / 100"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 18.2
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "LPIPS contribution"
+unit = "points / 25"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 14.9
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "PSNR contribution"
+unit = "points / 25"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 60.8
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "pass rate"
+dataset = "attributes"
+unit = "percent"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 74.3
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "pass rate"
+dataset = "actions"
+unit = "percent"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 87.0
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "pass rate"
+dataset = "layout"
+unit = "percent"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 66.4
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "pass rate"
+dataset = "scene"
+unit = "percent"
+
+[[benchmarks]]
+name = "Unlimited SVG Bench"
+score = 67.5
+source = "https://huggingface.co/baidu/Unlimited-SVG"
+source_type = "official"
+evaluator = "Baidu"
+metric = "pass rate"
+dataset = "relations"
+unit = "percent"

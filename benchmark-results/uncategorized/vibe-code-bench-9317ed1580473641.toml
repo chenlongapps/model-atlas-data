@@ -13,3 +13,12 @@ effort = "xhigh"
 metric = "accuracy"
 source = "https://www.vals.ai/models/alibaba_qwen4-max"
 version = "1.1"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Vibe Code Bench"
+score = 91.9
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"

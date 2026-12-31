@@ -42,3 +42,471 @@ url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
 [[weights]]
 label = "Hugging Face (NVFP4)"
 url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.388
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000226
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000218
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.00023
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.744
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000228
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000235
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 97.194
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000218
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 21.151
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/nemotron-3.5-decision-8b; provider=NVIDIA; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 56.53
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+version = "0.4.1"
+dataset = "Full score"
+variant = "NVFP4; throughput mode; one RTX PRO 6000"
+metric = "Full score"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 70.61
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+version = "0.4.1"
+dataset = "Public index"
+variant = "NVFP4; throughput mode; one RTX PRO 6000"
+
+[[benchmarks]]
+name = "MMLU-Pro"
+score = 66.8
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 46.43
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "GSM8K"
+score = 79.68
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy (4- and 10-choice)"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "MuSR"
+score = 90.29
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "SATA-Bench"
+score = 40.12
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "case exact accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "CRUXEval"
+score = 88.25
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "CLadder"
+score = 96.56
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "HLE"
+score = 13.17
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "BBH"
+score = 94.5
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "ChessBench"
+score = 29.78
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "WinoGrande"
+score = 91.87
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "ContractNLI"
+score = 82.44
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "ANLI"
+score = 75.59
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "ACOS"
+score = 57.65
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "per-review F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "FinEntity"
+score = 91.69
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "iSarcasmEval"
+score = 70.05
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "Sarcasm F1 · track A, English"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "VAST"
+score = 79.82
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "NLI4CT"
+score = 83.13
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "HellaSwag"
+score = 94.51
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "RAGTruth"
+score = 80.31
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "F1 on hallucinated class"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "BRIGHT"
+score = 41.56
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "nDCG@10"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "Amazon ESCI"
+score = 62.12
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "BANKING77"
+score = 91.53
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "CLINC150+OOS"
+score = 96.68
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "macro-F1"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "PhishNChips phishing decisions"
+score = 98.8
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "HoVer"
+score = 85.22
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "BFCL"
+score = 98.05
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "case exact accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "ToolRet"
+score = 69.75
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "nDCG@10"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "API-Bank"
+score = 92.32
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "Home appliance simulator"
+score = 100.0
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "case exact accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "When2Call"
+score = 91.48
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "BPoMP"
+score = 96.72
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "Humicroedit"
+score = 63.28
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "POP909-CL"
+score = 81.15
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "cfcolor"
+score = 67.3
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "Habermas Machine"
+score = 62.17
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "New Yorker"
+score = 74.81
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+source_type = "independent"
+evaluator = "Decision Index leaderboard maintainers"
+metric = "accuracy"
+variant = "NVFP4; throughput mode; one RTX PRO 6000; metric ×100; Decision Index 0.4.1"
+
+[[benchmarks]]
+name = "DecisionBench Authorship"
+score = 55.0
+source = "https://www.decisionbench.lol/authorship"
+source_type = "independent"
+evaluator = "DecisionBench"
+version = "1"
+metric = "balanced accuracy"
+unit = "percent"

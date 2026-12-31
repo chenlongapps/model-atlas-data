@@ -25,3 +25,126 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 55.309
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 31.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "de — German"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 52.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "en — English (US)"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 70.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "es — Spanish (Spain)"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 54.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "fr — French"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 78.523
+metric = "published leaderboard score (accuracy field)"
+dataset = "it — Italian"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 44
+metric = "published leaderboard score (accuracy field)"
+dataset = "pt — Portuguese (Brazil)"
+variant = "Vals AI model: alibaba/qwen-audio-3.1-tts-plus; provider=Alibaba"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Dasha phone test"
+score = 49
+source = "https://dasha.ai/blog/alibaba-qwen-audio-3-1-phone-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+metric = "details read correctly"
+variant = "OpenRouter; voice longanhuan_v3.1"
+dataset = "Evaluator-created: Dasha.AI / 56 details in 24 English scripts; 8 kHz G.711 μ-law"
+harness = "Deepgram Nova-3"
+published_date = "2026-12-27"
+unit = "count"
+
+[[benchmarks]]
+name = "Dasha phone test"
+score = 55
+source = "https://dasha.ai/blog/alibaba-qwen-audio-3-1-phone-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+metric = "details read correctly"
+variant = "OpenRouter; voice longanhuan_v3.1"
+dataset = "Evaluator-created: Dasha.AI / 56 details in 24 English scripts; 8 kHz G.711 μ-law"
+harness = "OpenAI GPT-4o mini Transcribe"
+published_date = "2026-12-27"
+unit = "count"
+
+[[benchmarks]]
+name = "Artificial Analysis Speech Arena"
+score = 1349
+metric = "Elo"
+variant = "Provider Voice Arena"
+source = "https://qwenaudio.github.io/en/blog/tts-plus-artificial-analysis/"
+evaluator = "Artificial Analysis"
+source_type = "independent"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "Artificial Analysis Speech Arena"
+score = 1210
+metric = "Elo"
+variant = "Controlled Voice Arena"
+source = "https://qwenaudio.github.io/en/blog/tts-plus-artificial-analysis/"
+evaluator = "Artificial Analysis"
+source_type = "independent"
+published_date = "2026-12-01"

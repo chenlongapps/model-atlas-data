@@ -49,3 +49,375 @@ type = "docs"
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/tencent/Hy-MT3-7B"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 92.3
+metric = "TransRubric"
+unit = "points"
+dataset = "33 languages; ZH⇔XX"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 89.61
+metric = "GEMBA"
+unit = "points"
+dataset = "33 languages; ZH⇔XX"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 93.64
+metric = "TransRubric"
+unit = "points"
+dataset = "33 languages; EN⇔XX"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 90.66
+metric = "GEMBA"
+unit = "points"
+dataset = "33 languages; EN⇔XX"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 90.26
+metric = "TransRubric"
+unit = "points"
+dataset = "33 languages; XX⇔XX"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 88.01
+metric = "GEMBA"
+unit = "points"
+dataset = "33 languages; XX⇔XX"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 88.38
+metric = "TransRubric"
+unit = "points"
+dataset = "low-resource ⇔ ZH"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 84.29
+metric = "GEMBA"
+unit = "points"
+dataset = "low-resource ⇔ ZH"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 90.35
+metric = "TransRubric"
+unit = "points"
+dataset = "low-resource ⇔ EN"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 85.36
+metric = "GEMBA"
+unit = "points"
+dataset = "low-resource ⇔ EN"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WMT"
+score = 81.74
+metric = "TransRubric"
+unit = "points"
+dataset = "2026"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WMT"
+score = 79.82
+metric = "GEMBA"
+unit = "points"
+dataset = "2026"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "Mandarin⇔Minority translation"
+score = 82.79
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / Mandarin⇔Minority translation"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "Mandarin⇔Minority translation"
+score = 68.66
+metric = "GEMBA"
+unit = "points"
+dataset = "Vendor-created: Tencent / Mandarin⇔Minority translation"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "General Translation"
+score = 86.12
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / four-benchmark mean"
+variant = "Non-thinking; reference-based; DeepSeek-V4.1-Flash and Qwen3.5-397B-A17B judges"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "General Translation"
+score = 80.39
+metric = "GEMBA"
+unit = "points"
+dataset = "Vendor-created: Tencent / four-benchmark mean"
+variant = "Non-thinking; reference-based; GPT-OSS-120B judge, medium reasoning"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 89.09
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611"
+variant = "Non-thinking; reference-free; 5000 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "HardMTBench"
+score = 83.91
+metric = "TransRubric"
+unit = "points"
+variant = "Non-thinking; Chinese-English bidirectional"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "HardMTBench"
+score = 86.5
+metric = "GEMBA"
+unit = "points"
+variant = "Non-thinking; Chinese-English bidirectional"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "IFMTBench"
+score = 88.36
+metric = "Score"
+unit = "points"
+dataset = "Simple"
+variant = "Non-thinking; GPT-OSS-120B judge"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "IFMTBench"
+score = 76.19
+metric = "Score"
+unit = "points"
+dataset = "Complex"
+variant = "Non-thinking; GPT-OSS-120B judge"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "IFMTBench"
+score = 83.66
+metric = "Score"
+unit = "points"
+dataset = "Total"
+variant = "Non-thinking; GPT-OSS-120B judge"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 89.87
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Politics"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 89.3
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Finance"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 90.21
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Tech."
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 90.02
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Medical"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 91.69
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Legal"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 87.81
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Education"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 88.74
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Culture & Ent."
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 86.73
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Sports"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 87.91
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Life & Social"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "WildMTBench-202611"
+score = 88.61
+metric = "TransRubric"
+unit = "points"
+dataset = "Vendor-created: Tencent / WildMTBench-202611 / Others"
+variant = "Non-thinking; reference-free; 500 samples"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 90.58
+metric = "TransRubric"
+unit = "points"
+dataset = "All-33"
+variant = "BF16; Non-thinking"
+
+[[benchmarks]]
+source = "https://arxiv.org/pdf/2611.27673"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "FLORES-200"
+score = 89.36
+metric = "TransRubric"
+unit = "points"
+dataset = "Low-Res."
+variant = "BF16; Non-thinking"

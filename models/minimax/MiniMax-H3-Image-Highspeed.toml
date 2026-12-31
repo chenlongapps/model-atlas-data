@@ -58,3 +58,101 @@ label = "Hugging Face: MiniMax-H3-Image"
 url = "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
 format = "safetensors"
 
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 7.7
+metric = "P50 median latency"
+dataset = "Text-to-Image"
+variant = "1K (1024×1024); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 7.6
+metric = "P50 median latency"
+dataset = "Text-to-Image"
+variant = "2K (2048×2048); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 10.3
+metric = "P50 median latency"
+dataset = "Text-to-Image"
+variant = "4K (4096×4096); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 10
+metric = "P50 median latency"
+dataset = "Image Editing · 1 Input Image"
+variant = "1K (1024×1024); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 10
+metric = "P50 median latency"
+dataset = "Image Editing · 1 Input Image"
+variant = "2K (2048×2048); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 12.5
+metric = "P50 median latency"
+dataset = "Image Editing · 1 Input Image"
+variant = "4K (4096×4096); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 12
+metric = "P50 median latency"
+dataset = "Image Editing · 3 Input Images"
+variant = "1K (1024×1024); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 11.2
+metric = "P50 median latency"
+dataset = "Image Editing · 3 Input Images"
+variant = "2K (2048×2048); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 14.4
+metric = "P50 median latency"
+dataset = "Image Editing · 3 Input Images"
+variant = "4K (4096×4096); Highspeed"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"

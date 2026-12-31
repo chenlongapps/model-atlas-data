@@ -13,3 +13,31 @@ source = "https://openai.com/index/introducing-gpt-6-3-astra/"
 source_type = "independent"
 variant = "score and cost per task as published by OpenAI; this is the 5.0.2 snapshot, distinct from the 5.1.1 leaderboard rows above"
 version = "5.0.2"
+
+[[results]]
+model_id = "mistral/mistral-5-flash"
+[results.result]
+name = "Artificial Analysis Intelligence Index"
+score = 40.4
+effort = "Max"
+evaluator = "Artificial Analysis"
+metric = "index score"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+unit = "points"
+variant = "Quoted in developer model card"
+version = "5.0.2"
+
+[[results]]
+model_id = "mistral/mistral-5-nano"
+[results.result]
+name = "Artificial Analysis Intelligence Index"
+score = 35.6
+effort = "Max"
+evaluator = "Artificial Analysis"
+metric = "index score"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+unit = "points"
+variant = "Quoted in developer model card"
+version = "5.0.2"

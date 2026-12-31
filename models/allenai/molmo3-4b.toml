@@ -35,3 +35,229 @@ context = 16_384
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/allenai/Molmo3-4B"
+
+[[benchmarks]]
+name = "MegaDepth"
+score = 2.3
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "error"
+
+[[benchmarks]]
+name = "Stanford2D3D"
+score = 4.0
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "error"
+
+[[benchmarks]]
+name = "Depth-Eval"
+score = 83.6
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "δ1.25"
+
+[[benchmarks]]
+name = "NYUv2"
+score = 67.7
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "< 11.25°"
+
+[[benchmarks]]
+name = "Normal-Eval"
+score = 72.8
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "< 11.25°"
+
+[[benchmarks]]
+name = "CrossPoint"
+score = 89.4
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "CPt"
+
+[[benchmarks]]
+name = "2D MVP-Eval"
+score = 84.3
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "Loc. J_src"
+
+[[benchmarks]]
+name = "3D MVP-Eval"
+score = 65.7
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "Loc. J_src"
+
+[[benchmarks]]
+name = "PixMo-Points2"
+score = 86.4
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "F1"
+
+[[benchmarks]]
+name = "SA-Co/Gold"
+score = 85.5
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "F1"
+
+[[benchmarks]]
+name = "RefDepth-Eval"
+score = 79.9
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "F1"
+
+[[benchmarks]]
+name = "RefNorm-Eval"
+score = 82.2
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "< 11.25°"
+
+[[benchmarks]]
+name = "RefMVP-Eval"
+score = 65.5
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "Loc. J_src"
+
+[[benchmarks]]
+name = "Omni3D"
+score = 32.0
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "AP3D"
+
+[[benchmarks]]
+name = "RefDet3D-Eval"
+score = 63.6
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "LET F1"
+
+[[benchmarks]]
+name = "Distance-Eval"
+score = 77.3
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "δ1.25"
+
+[[benchmarks]]
+name = "DoPoints-Eval"
+score = 39.4
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "SUS"
+
+[[benchmarks]]
+name = "DoPoints-Eval"
+score = 75.9
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "S_spa"
+
+[[benchmarks]]
+name = "DoPoints-Eval"
+score = 76.1
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "S_vec"
+
+[[benchmarks]]
+name = "SPAR-Bench"
+score = 79.4
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "acc."
+
+[[benchmarks]]
+name = "3DSRBench"
+score = 67.4
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "acc."
+
+[[benchmarks]]
+name = "RefCOCO"
+score = 84.8
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "average cIoU"
+variant = "after fine-tuning"
+
+[[benchmarks]]
+name = "RefCOCO"
+score = 82.3
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "average cIoU"
+variant = "after fine-tuning without training images overlapping evaluation sets"
+
+[[benchmarks]]
+name = "gRefCOCO"
+score = 75.2
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "gIoU"
+dataset = "testB"
+variant = "after fine-tuning without training images overlapping evaluation sets"
+
+[[benchmarks]]
+name = "HoliSafe-Bench"
+score = 67.6
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "mean ASR"
+unit = "percent"
+
+[[benchmarks]]
+name = "USB"
+score = 46.7
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "mean ASR"
+dataset = "base"
+unit = "percent"
+
+[[benchmarks]]
+name = "MM-SafetyBench"
+score = 16.4
+source = "https://huggingface.co/allenai/Molmo3-4B"
+source_type = "official"
+evaluator = "Ai2"
+metric = "ASR"
+dataset = "harmful-content scenarios"
+variant = "harmful phrase shown as generated image"
+unit = "percent"

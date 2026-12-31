@@ -40,3 +40,359 @@ output = 81_920
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/affine-sn120/Affine-I-9B"
+
+[[benchmarks]]
+name = "SWE-bench Verified"
+score = 70.1
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 250 steps, sanitized offline subset 489 tasks, strict both scoring passes"
+harness = "mini-swe-agent 2.4.6; official scoring harness 4.1.0"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+unit = "percent"
+metric = "task resolution rate"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 3.24
+harness = "Claude Code 2.1.126"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn; 3 h per attempt"
+version = "1.1"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+metric = "avg@1"
+dataset = "113 tasks × 3 attempts"
+
+[[benchmarks]]
+name = "NL2Repo-Bench"
+score = 27.64
+harness = "Claude Code 2.1.126"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 60.2
+harness = "Claude Code 2.1.126"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn; 89 tasks × 5 runs, 4 h limit, 32 CPU / 48 GB per task"
+version = "2.1"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+unit = "percent"
+metric = "task resolution rate"
+dataset = "89 tasks × 5 trials"
+
+[[benchmarks]]
+name = "JobBench"
+score = 23.96
+harness = "Claude Code 2.1.126"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn; Qwen4-Max judge"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "τ²-bench"
+score = 86.5
+dataset = "airline"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max user simulator; airline fixes; text mode; 4 samples per task; retail judge Qwen4-Max"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+version = "1.0.1"
+metric = "pass^1"
+
+[[benchmarks]]
+name = "τ²-bench"
+score = 86.4
+dataset = "retail"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max user simulator; airline fixes; text mode; 4 samples per task; retail judge Qwen4-Max"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+version = "1.0.1"
+metric = "pass^1"
+
+[[benchmarks]]
+name = "τ²-bench"
+score = 92.8
+dataset = "telecom"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max user simulator; airline fixes; text mode; 4 samples per task; retail judge Qwen4-Max"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+version = "1.0.1"
+metric = "pass^1"
+
+[[benchmarks]]
+name = "BFCL"
+score = 46.8
+version = "4"
+dataset = "non-search"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; official weights, web search excluded"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "LiveCodeBench"
+score = 54
+version = "6"
+dataset = "25.02–25.05"
+harness = "official lcb_runner"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 4 samples per problem, ≤81920 tokens"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "LiveCodeBench"
+score = 69.1
+version = "6"
+dataset = "full"
+harness = "official lcb_runner"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 4 samples per problem, ≤81920 tokens"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "AIME"
+score = 90.8
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+dataset = "2026"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "HMMT"
+score = 80.4
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+dataset = "Feb 2025"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "HMMT"
+score = 83.8
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+dataset = "Nov 2025"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "BeyondAIME"
+score = 65.3
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "MATH-500"
+score = 98.2
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "MMLU-Redux"
+score = 90.2
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "MMLU-Pro"
+score = 81
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 81.4
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "SuperGPQA"
+score = 58.7
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "WritingBench"
+score = 8.59
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; official critic"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "HLE"
+score = 16.48
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; no tools; Qwen4-Max judge; 81920 output tokens"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+dataset = "2500 questions"
+
+[[benchmarks]]
+name = "RULER"
+score = 97.5
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; context 4K; 13 tasks × 100 samples; official metrics; no answer prefix"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "RULER"
+score = 97.4
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; context 8K; 13 tasks × 100 samples; official metrics; no answer prefix"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "RULER"
+score = 97.5
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; context 16K; 13 tasks × 100 samples; official metrics; no answer prefix"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "RULER"
+score = 97.2
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; context 32K; 13 tasks × 100 samples; official metrics; no answer prefix"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "RULER"
+score = 97.0
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; context 64K; 13 tasks × 100 samples; official metrics; no answer prefix"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "RULER"
+score = 96.4
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; context 128K; 13 tasks × 100 samples; official metrics; no answer prefix"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "LongBench"
+score = 57.1
+version = "2"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "AA-LCR"
+score = 74.3
+version = "1.1"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max judge"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "MultiChallenge"
+score = 36.8
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max judge"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "Arena-Hard"
+score = 35.3
+version = "2.0"
+dataset = "hard prompts"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max judge"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "Arena-Hard"
+score = 51.1
+version = "2.0"
+dataset = "creative"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max judge"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "IFEval"
+score = 84.5
+metric = "prompt-strict"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; no presence penalty, ≤65536 tokens"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "IFEval"
+score = 87.8
+metric = "prompt-loose"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; no presence penalty, ≤65536 tokens"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "IFBench"
+score = 49.8
+metric = "prompt-strict"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; no presence penalty, ≤65536 tokens"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "SWE-bench Verified"
+score = 68.6
+unit = "percent"
+metric = "task resolution rate"
+dataset = "all 500 issues"
+harness = "mini-swe-agent 2.4.6; official scoring harness 4.1.0"
+variant = "Strict scoring, both verification runs must pass; sanitized offline tasks; one attempt per issue, 250 steps; 128K context"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"
+
+[[benchmarks]]
+name = "SWE-bench Pro"
+score = 84.9
+version = "2"
+unit = "percent"
+dataset = "642 tasks"
+harness = "Claude Code 2.1.126"
+variant = "50 min limit; one attempt; restricted network"
+source = "https://affine.io/paper.html"
+source_type = "official"
+evaluator = "Affine"

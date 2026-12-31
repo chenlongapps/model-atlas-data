@@ -14,3 +14,129 @@ metric = "proof success rate"
 source = "https://www.vals.ai/benchmarks/proof_bench"
 variant = "Lean 4 checker; Mathlib search and Lean execution; no internet"
 version = "1.1"
+
+[[results]]
+model_id = "google/gemini-4-argon"
+[results.result]
+name = "ProofBench v1.1"
+score = 99
+dataset = "overall"
+effort = "high"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+version = "1.1"
+
+[[results]]
+model_id = "meta/muse-wonder-full"
+[results.result]
+name = "ProofBench v1.1"
+score = 94
+dataset = "overall"
+effort = "max"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+version = "1.1"
+
+[[results]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[results.result]
+name = "ProofBench v1.1"
+score = 91
+dataset = "overall"
+effort = "max"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+version = "1.1"
+
+[[results]]
+model_id = "anthropic/claude-haiku-5-5"
+[results.result]
+name = "ProofBench v1.1"
+score = 89
+dataset = "overall"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+version = "1.1"
+
+[[results]]
+model_id = "minimax/MiniMax-M4"
+[results.result]
+name = "ProofBench v1.1"
+score = 89
+dataset = "overall"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+version = "1.1"
+
+[[results]]
+model_id = "meta/muse-wonder-1.0"
+[results.result]
+name = "ProofBench v1.1"
+score = 84
+dataset = "overall"
+effort = "max"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+version = "1.1"
+
+[[results]]
+model_id = "thinkingmachines/inkling-2-mini"
+[results.result]
+name = "ProofBench v1.1"
+score = 18
+dataset = "overall"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+version = "1.1"
+
+[[results]]
+model_id = "mistral/mistral-large-4"
+[results.result]
+name = "ProofBench v1.1"
+score = 10
+dataset = "overall"
+effort = "high"
+evaluator = "Vals AI"
+metric = "proof success rate"
+published_date = "2026-12-03"
+source = "https://www.vals.ai/_astro/benchmark_view_proof_bench.eMxicOgw.json"
+source_type = "independent"
+unit = "percent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+version = "1.1"

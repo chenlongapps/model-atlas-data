@@ -69,3 +69,2064 @@ metric = "performance score"
 version = "2.3"
 effort = "high"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 39.264
+metric = "hidden-test pass rate"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 27.963
+metric = "hidden-test pass rate"
+dataset = "cli — CLI"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 73.167
+metric = "hidden-test pass rate"
+dataset = "cobol — COBOL"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 3.182
+metric = "hidden-test pass rate"
+dataset = "code_quality — Code Quality"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 57.88
+metric = "modeling score"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 52.971
+metric = "modeling score"
+dataset = "template — Template"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 62.584
+metric = "modeling score"
+dataset = "scratch — Scratch"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 47.605
+metric = "modeling score"
+dataset = "lbo — LBO"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 41.398
+metric = "modeling score"
+dataset = "dcf — DCF"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 57.806
+metric = "modeling score"
+dataset = "ma — M&A"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 61.693
+metric = "modeling score"
+dataset = "operating — Operating"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 59.283
+metric = "modeling score"
+dataset = "comps — Comps"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 79.339
+metric = "modeling score"
+dataset = "dataroom — Dataroom"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 58.035
+metric = "modeling score"
+dataset = "misc — Misc"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 54.708
+metric = "partial credit"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 38.518
+metric = "all-pass rate"
+dataset = "all_pass — All-Pass"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+version = "2.1"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 66.888
+metric = "partial credit"
+dataset = "general_qualitative_analysis — General Qualitative Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 77.626
+metric = "partial credit"
+dataset = "general_quantitative_analysis — General Quantitative Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 60.677
+metric = "partial credit"
+dataset = "market_analysis — Market Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 44.933
+metric = "partial credit"
+dataset = "comparables — Comparables"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 25.03
+metric = "partial credit"
+dataset = "precedents — Precedents"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 54.128
+metric = "partial credit"
+dataset = "adjustments — Adjustments"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 81.996
+metric = "partial credit"
+dataset = "earnings_analysis — Earnings Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 63.325
+metric = "partial credit"
+dataset = "disclosure_analysis — Disclosure Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 17.77
+metric = "partial credit"
+dataset = "financial_modeling — Financial Modeling"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 47.217
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 54.708
+metric = "component leaderboard score (accuracy field)"
+dataset = "finance_agent — Finance Agent v2.1"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 57.88
+metric = "component leaderboard score (accuracy field)"
+dataset = "emb — EMB v1.1"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 18.169
+metric = "component leaderboard score (accuracy field)"
+dataset = "tax_agent_bench — Tax Agent Bench"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 5
+metric = "all-pass rate"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "antitrust_competition — Antitrust Competition"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "arbitration_international_dispute_resolution — Arbitration International Dispute Resolution"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "banking_finance — Banking Finance"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "bankruptcy_restructuring — Bankruptcy Restructuring"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "capital_markets — Capital Markets"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "corporate_governance — Corporate Governance"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "corporate_ma — Corporate Ma"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "data_privacy_cybersecurity — Data Privacy Cybersecurity"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "emerging_companies_venture_capital — Emerging Companies Venture Capital"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "employment_labor — Employment Labor"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "energy_natural_resources — Energy Natural Resources"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "environmental_esg — Environmental Esg"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "funds_asset_management — Funds Asset Management"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "healthcare_life_sciences — Healthcare Life Sciences"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "insurance — Insurance"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "intellectual_property — Intellectual Property"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "international_trade_sanctions — International Trade Sanctions"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "litigation_dispute_resolution — Litigation Dispute Resolution"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "real_estate — Real Estate"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "structured_finance_securitization — Structured Finance Securitization"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "tax — Tax"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "trusts_estates_private_client — Trusts Estates Private Client"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "white_collar_defense_investigations — White Collar Defense Investigations"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 89.611
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate — Criteria Pass Rate"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.123
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__antitrust_competition — Antitrust Competition"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.115
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__arbitration_international_dispute_resolution — Arbitration International Dispute Resolution"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.112
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__banking_finance — Banking Finance"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 86.678
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__bankruptcy_restructuring — Bankruptcy Restructuring"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.137
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__capital_markets — Capital Markets"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.582
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__corporate_governance — Corporate Governance"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.248
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__corporate_ma — Corporate Ma"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.82
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__data_privacy_cybersecurity — Data Privacy Cybersecurity"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 87.884
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__emerging_companies_venture_capital — Emerging Companies Venture Capital"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 84.27
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__employment_labor — Employment Labor"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.224
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__energy_natural_resources — Energy Natural Resources"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 85.305
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__environmental_esg — Environmental Esg"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 84.985
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__funds_asset_management — Funds Asset Management"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.289
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__healthcare_life_sciences — Healthcare Life Sciences"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 87.273
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__immigration — Immigration"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 88.971
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__insurance — Insurance"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 95.374
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__intellectual_property — Intellectual Property"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 89.243
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__international_trade_sanctions — International Trade Sanctions"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.038
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__litigation_dispute_resolution — Litigation Dispute Resolution"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.233
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__real_estate — Real Estate"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 83.71
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__structured_finance_securitization — Structured Finance Securitization"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 82.609
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__tax — Tax"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.221
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__trusts_estates_private_client — Trusts Estates Private Client"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 89.394
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__white_collar_defense_investigations — White Collar Defense Investigations"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 65.311
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 62.258
+metric = "component leaderboard score (accuracy field)"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 60.353
+metric = "component leaderboard score (accuracy field)"
+dataset = "civil_negligence — Civil Negligence"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 64.589
+metric = "component leaderboard score (accuracy field)"
+dataset = "other_civil — Other Civil"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 90.233
+metric = "component leaderboard score (accuracy field)"
+dataset = "real_estate — Real Estate"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 84.27
+metric = "component leaderboard score (accuracy field)"
+dataset = "labor_employment — Labor & Employment"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 91.221
+metric = "component leaderboard score (accuracy field)"
+dataset = "wills_estates_trusts — Wills, Estates & Trusts"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 13.636
+metric = "component leaderboard score (accuracy field)"
+dataset = "family — Family"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 61.364
+metric = "component leaderboard score (accuracy field)"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 48.57
+metric = "component leaderboard score (accuracy field)"
+dataset = "tax_agent_bench — Tax Agent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 33.654
+metric = "component leaderboard score (accuracy field)"
+dataset = "legal_research — Legal Research v2"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 89.611
+metric = "component leaderboard score (accuracy field)"
+dataset = "legal_agent_benchmark — HLAB Criteria Pass"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 33.654
+metric = "all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 37.879
+metric = "all-pass accuracy"
+dataset = "administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 34.884
+metric = "all-pass accuracy"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 29.63
+metric = "all-pass accuracy"
+dataset = "civil_litigation — Civil Litigation"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 39.474
+metric = "all-pass accuracy"
+dataset = "constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 33.333
+metric = "all-pass accuracy"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 13.636
+metric = "all-pass accuracy"
+dataset = "family — Family"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 46.667
+metric = "all-pass accuracy"
+dataset = "health — Health"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 27.273
+metric = "all-pass accuracy"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 81.98
+metric = "weighted accuracy"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 83.966
+metric = "weighted accuracy"
+dataset = "weighted_pass__administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 85.134
+metric = "weighted accuracy"
+dataset = "weighted_pass__business_commercial — Business & Commercial"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 84.738
+metric = "weighted accuracy"
+dataset = "weighted_pass__civil_litigation — Civil Litigation"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 84.807
+metric = "weighted accuracy"
+dataset = "weighted_pass__constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 83.156
+metric = "weighted accuracy"
+dataset = "weighted_pass__criminal — Criminal"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 66.013
+metric = "weighted accuracy"
+dataset = "weighted_pass__family — Family"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 88.824
+metric = "weighted accuracy"
+dataset = "weighted_pass__health — Health"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 80.741
+metric = "weighted accuracy"
+dataset = "weighted_pass__immigration — Immigration"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 28.846
+metric = "all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 34.848
+metric = "all-pass accuracy"
+dataset = "administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 25.581
+metric = "all-pass accuracy"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 29.63
+metric = "all-pass accuracy"
+dataset = "civil_litigation — Civil Litigation"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 34.211
+metric = "all-pass accuracy"
+dataset = "constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 29.825
+metric = "all-pass accuracy"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 9.091
+metric = "all-pass accuracy"
+dataset = "family — Family"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 46.667
+metric = "all-pass accuracy"
+dataset = "health — Health"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 18.182
+metric = "all-pass accuracy"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 80.072
+metric = "weighted accuracy"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 81.478
+metric = "weighted accuracy"
+dataset = "weighted_pass__administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 82.557
+metric = "weighted accuracy"
+dataset = "weighted_pass__business_commercial — Business & Commercial"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 84.638
+metric = "weighted accuracy"
+dataset = "weighted_pass__civil_litigation — Civil Litigation"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 81.271
+metric = "weighted accuracy"
+dataset = "weighted_pass__constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 81.641
+metric = "weighted accuracy"
+dataset = "weighted_pass__criminal — Criminal"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 67.53
+metric = "weighted accuracy"
+dataset = "weighted_pass__family — Family"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 88.551
+metric = "weighted accuracy"
+dataset = "weighted_pass__health — Health"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 75.725
+metric = "weighted accuracy"
+dataset = "weighted_pass__immigration — Immigration"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 18.169
+metric = "citation-adjusted all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 19.69
+metric = "citation-adjusted all-pass accuracy"
+dataset = "fact_pattern_analysis — Fact-Pattern Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 24
+metric = "citation-adjusted all-pass accuracy"
+dataset = "rule_source_lookup — Rule & Source Lookup"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 19.333
+metric = "citation-adjusted all-pass accuracy"
+dataset = "current_temporal_analysis — Current & Temporal Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 27.333
+metric = "citation-adjusted all-pass accuracy"
+dataset = "numbers_calculations — Numbers & Calculations"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 12.333
+metric = "citation-adjusted all-pass accuracy"
+dataset = "forms_filings — Forms & Filings"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 5.667
+metric = "citation-adjusted all-pass accuracy"
+dataset = "controversy_precedence_analysis — Controversy & Precedence Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 48.57
+metric = "weighted pass"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 51.474
+metric = "weighted pass"
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 38.505
+metric = "weighted pass"
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 50.442
+metric = "weighted pass"
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 61.478
+metric = "weighted pass"
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 44.802
+metric = "weighted pass"
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 43.463
+metric = "weighted pass"
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 3.03
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 5.556
+metric = "published leaderboard score (accuracy field)"
+dataset = "software — Software"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "science — Science"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 6.061
+metric = "published leaderboard score (accuracy field)"
+dataset = "ml — ML"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "operations — Operations"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "hardware — Hardware"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 6.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "security — Security"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "media — Media"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "high"
+
+[[benchmarks]]
+name = "Vals AI / Vibe Code Bench v1.1.1"
+score = 42.281
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench_v1_1_1.BJxFl4Wm.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+version = "1.1.1"
+effort = "high"
+harness = "OpenHands"
+
+[[benchmarks]]
+name = "Vals AI / Vibe Code Bench v1.1"
+score = 60.927
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+source = "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench.BZRg1aj0.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-11-19"
+version = "1.1"
+effort = "high"
+harness = "OpenHands"
+
+[[benchmarks]]
+name = "Mind2Web"
+score = 50
+metric = "task completion"
+unit = "percent"
+dataset = "50 live navigation tasks"
+harness = "TinyFish AI production web-agent harness"
+source = "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
+source_type = "independent"
+evaluator = "TinyFish AI"
+published_date = "2026-10-19"

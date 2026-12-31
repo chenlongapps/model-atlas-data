@@ -1,0 +1,12 @@
+id = "flores-200-gemba"
+name = "FLORES-200"
+category = "translation"
+metric = "GEMBA"
+unit = "points"
+higher_is_better = true
+url = "https://github.com/facebookresearch/flores/blob/main/flores200/README.md"
+organization = "Meta AI"
+description = "A many-to-many translation benchmark using the GEMBA quality assessment method. Scores depend on language coverage and the judge model."
+methodology = "https://arxiv.org/pdf/2611.27673"
+verified_on = "2026-12-31"
+capabilities = ["translation"]

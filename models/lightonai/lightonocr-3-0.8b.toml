@@ -46,3 +46,233 @@ name = "ParseBench"
 score = 74.6
 metric = "mean"
 source = "https://huggingface.co/lightonai/LightOnOCR-3-0.8B"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 89.6
+metric = "Score"
+dataset = "ArXiv"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 87.6
+metric = "Score"
+dataset = "Old scans math"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 90.8
+metric = "Score"
+dataset = "Tables"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 48.7
+metric = "Score"
+dataset = "Old scans"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 88.2
+metric = "Score"
+dataset = "Headers/footers"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 85.2
+metric = "Score"
+dataset = "Multi-column"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 94.1
+metric = "Score"
+dataset = "Long tiny text"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "olmOCR-bench"
+score = 99.7
+metric = "Score"
+dataset = "Base"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "ParseBench"
+score = 84.5
+metric = "Score"
+dataset = "Tables"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "ParseBench"
+score = 64.7
+metric = "Score"
+dataset = "Charts"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "ParseBench"
+score = 88.9
+metric = "Score"
+dataset = "Content faithfulness"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "ParseBench"
+score = 66.7
+metric = "Score"
+dataset = "Semantic formatting"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "ParseBench"
+score = 68.2
+metric = "Score"
+dataset = "Visual grounding"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "ParseBench"
+score = 80.1
+metric = "Score"
+dataset = "Overall (3 cats)"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 98.4
+metric = "Score"
+dataset = "Baseline"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 47.8
+metric = "Score"
+dataset = "Forms"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 71.4
+metric = "Score"
+dataset = "Graphics"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 33.3
+metric = "Score"
+dataset = "Handwritten"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 70.9
+metric = "Score"
+dataset = "Long table"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 68.0
+metric = "Score"
+dataset = "Long table 2"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 80.6
+metric = "Score"
+dataset = "Multi-column"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 85.4
+metric = "Score"
+dataset = "Tiny text"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[benchmarks]]
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+evaluator = "LightOn AI"
+name = "fr-bench-pdf2md"
+score = 70.5
+metric = "Score"
+dataset = "Overall"
+variant = "Official LightOnOCR-3 benchmark postprocessing"

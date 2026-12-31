@@ -24,3 +24,517 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.1
+metric = "WER"
+unit = "percent"
+dataset = "German"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 0.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "German"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.6
+metric = "WER"
+unit = "percent"
+dataset = "French"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.2
+metric = "semantic WER"
+unit = "percent"
+dataset = "French"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.7
+metric = "WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 0.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.8
+metric = "WER"
+unit = "percent"
+dataset = "Dutch"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 0.9
+metric = "semantic WER"
+unit = "percent"
+dataset = "Dutch"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.1
+metric = "WER"
+unit = "percent"
+dataset = "English"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.1
+metric = "semantic WER"
+unit = "percent"
+dataset = "English"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.5
+metric = "WER"
+unit = "percent"
+dataset = "Portuguese"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.1
+metric = "semantic WER"
+unit = "percent"
+dataset = "Portuguese"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.7
+metric = "WER"
+unit = "percent"
+dataset = "Mandarin"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "Mandarin"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.8
+metric = "WER"
+unit = "percent"
+dataset = "Japanese"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.9
+metric = "semantic WER"
+unit = "percent"
+dataset = "Japanese"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.5
+metric = "WER"
+unit = "percent"
+dataset = "Swahili"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.4
+metric = "semantic WER"
+unit = "percent"
+dataset = "Swahili"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.2
+metric = "WER"
+unit = "percent"
+dataset = "Filipino"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "Filipino"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 16.9
+metric = "WER"
+unit = "percent"
+dataset = "Telugu"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.6
+metric = "semantic WER"
+unit = "percent"
+dataset = "Telugu"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 15.9
+metric = "WER"
+unit = "percent"
+dataset = "Malayalam"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 0.8
+metric = "semantic WER"
+unit = "percent"
+dataset = "Malayalam"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 18.4
+metric = "WER"
+unit = "percent"
+dataset = "Tamil"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.2
+metric = "semantic WER"
+unit = "percent"
+dataset = "Tamil"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 11.1
+metric = "WER"
+unit = "percent"
+dataset = "Thai"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.4
+metric = "semantic WER"
+unit = "percent"
+dataset = "Thai"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 13.8
+metric = "WER"
+unit = "percent"
+dataset = "Urdu"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.8
+metric = "semantic WER"
+unit = "percent"
+dataset = "Urdu"
+variant = "internal FLEURS variant; non-streaming"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+date = "2026-10-23"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 12.4
+metric = "WER"
+unit = "percent"
+dataset = "all 102 languages"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.4
+metric = "semantic WER"
+unit = "percent"
+dataset = "all 102 languages"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.5
+metric = "WER"
+unit = "percent"
+dataset = "60 languages shared with MAI-Transcribe-2"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.8
+metric = "semantic WER"
+unit = "percent"
+dataset = "60 languages shared with MAI-Transcribe-2"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.5
+metric = "WER"
+unit = "percent"
+dataset = "58 languages shared with GPT-Transcribe"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.1
+metric = "semantic WER"
+unit = "percent"
+dataset = "58 languages shared with GPT-Transcribe"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.8
+metric = "WER"
+unit = "percent"
+dataset = "54 languages shared with Deepgram Nova-3"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.7
+metric = "semantic WER"
+unit = "percent"
+dataset = "54 languages shared with Deepgram Nova-3"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.6
+metric = "WER"
+unit = "percent"
+dataset = "25 languages shared with Muse Voice Transcribe"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.7
+metric = "semantic WER"
+unit = "percent"
+dataset = "25 languages shared with Muse Voice Transcribe"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.0
+metric = "WER"
+unit = "percent"
+dataset = "18 languages shared with AssemblyAI Universal-3.5 Pro"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.5
+metric = "semantic WER"
+unit = "percent"
+dataset = "18 languages shared with AssemblyAI Universal-3.5 Pro"
+variant = "internal FLEURS variant; non-streaming; run October 23–29, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "ElevenLabs real-world diarization"
+score = 5.6
+metric = "diarization error rate"
+unit = "percent"
+dataset = "all recordings"
+variant = "ElevenLabs own meetings, agent calls and voice notes in 16 languages; non-streaming; run October 26 and November 3, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"
+
+[[benchmarks]]
+name = "ElevenLabs real-world diarization"
+score = 8.0
+metric = "diarization error rate"
+unit = "percent"
+dataset = "3+ speakers"
+variant = "ElevenLabs own meetings, agent calls and voice notes in 16 languages; non-streaming; run October 26 and November 3, 2026"
+source = "https://elevenlabs.io/blog/scribe-v3"
+source_type = "official"
+evaluator = "ElevenLabs"

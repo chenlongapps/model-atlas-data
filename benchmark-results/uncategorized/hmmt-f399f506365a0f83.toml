@@ -2,6 +2,28 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "HMMT"
+score = 80.4
+dataset = "Feb 2025"
+evaluator = "Affine"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+
+[[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "HMMT"
+score = 83.8
+dataset = "Nov 2025"
+evaluator = "Affine"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash"
 [unranked.result]
 name = "HMMT"

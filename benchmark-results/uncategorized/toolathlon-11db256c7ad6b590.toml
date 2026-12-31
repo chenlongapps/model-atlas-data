@@ -2,6 +2,16 @@
 groups = []
 
 [[unranked]]
+model_id = "inclusionai/ling-3.3-flash"
+[unranked.result]
+name = "Toolathlon"
+score = 72.2
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+variant = "28 of 108 tasks modified; anti-hacking safeguards"
+
+[[unranked]]
 model_id = "openai/gpt-5.4-mini"
 [unranked.result]
 name = "Toolathlon"

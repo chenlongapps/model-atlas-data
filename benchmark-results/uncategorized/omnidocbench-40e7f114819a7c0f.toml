@@ -11,9 +11,239 @@ source = "https://huggingface.co/Qwen/Qwen3.8-27B"
 version = "1.5"
 
 [[unranked]]
+model_id = "ath-maas/ovisocr3"
+[unranked.result]
+name = "OmniDocBench"
+score = 96.74
+evaluator = "ATH-MaaS"
+metric = "overall"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+version = "1.6"
+
+[[unranked]]
+model_id = "ath-maas/ovisocr3"
+[unranked.result]
+name = "OmniDocBench"
+score = 0.0261
+evaluator = "ATH-MaaS"
+metric = "Text Edit"
+published_date = "2026-10-20"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+version = "1.6"
+
+[[unranked]]
+model_id = "ath-maas/ovisocr3"
+[unranked.result]
+name = "OmniDocBench"
+score = 97.66
+evaluator = "ATH-MaaS"
+metric = "Formula CDM"
+published_date = "2026-10-20"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+version = "1.6"
+
+[[unranked]]
+model_id = "ath-maas/ovisocr3"
+[unranked.result]
+name = "OmniDocBench"
+score = 95.16
+evaluator = "ATH-MaaS"
+metric = "Table TEDS"
+published_date = "2026-10-20"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+version = "1.6"
+
+[[unranked]]
+model_id = "ath-maas/ovisocr3"
+[unranked.result]
+name = "OmniDocBench"
+score = 97.46
+evaluator = "ATH-MaaS"
+metric = "Table TEDS-S"
+published_date = "2026-10-20"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+version = "1.6"
+
+[[unranked]]
+model_id = "ath-maas/ovisocr3"
+[unranked.result]
+name = "OmniDocBench"
+score = 0.1137
+evaluator = "ATH-MaaS"
+metric = "Reading Order Edit"
+published_date = "2026-10-20"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+version = "1.6"
+
+[[unranked]]
+model_id = "inclusionai/lingsante-3.1-air-vl"
+[unranked.result]
+name = "OmniDocBench"
+score = 91.2
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+version = "1.5"
+
+[[unranked]]
+model_id = "literal-labs/whittle-9b"
+[unranked.result]
+name = "OmniDocBench"
+score = 84.5
+dataset = "full test set"
+evaluator = "Literal Labs"
+published_date = "2026-12-01"
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+version = "1.6"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-1b"
+[unranked.result]
+name = "OmniDocBench"
+score = 85.39
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+version = "1.6"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-1b"
+[unranked.result]
+name = "OmniDocBench"
+score = 82.52
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"
+version = "1.6"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "OmniDocBench"
+score = 94.24
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+version = "1.6"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "OmniDocBench"
+score = 93.25
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"
+version = "1.6"
+
+[[unranked]]
+model_id = "tether/visionpsy2-850m"
+[unranked.result]
+name = "OmniDocBench"
+score = 70.8
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+metric = "100 × (1 - edit distance)"
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+unit = "percent"
+variant = "non-thinking"
+
+[[unranked]]
 model_id = "xiaomi/mimo-v2.5"
 [unranked.result]
 name = "OmniDocBench"
 score = 87.2
 metric = "score"
 source = "https://huggingface.co/XiaomiMiMo/MiMo-V2.5"
+
+[[unranked]]
+model_id = "xiaomi/xiaomi-ocr-0"
+[unranked.result]
+name = "OmniDocBench"
+score = 96.83
+evaluator = "Xiaomi Research"
+metric = "overall score"
+published_date = "2026-09-30"
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[unranked]]
+model_id = "xiaomi/xiaomi-ocr-0"
+[unranked.result]
+name = "OmniDocBench"
+score = 0.031
+evaluator = "Xiaomi Research / SeerRay Team"
+metric = "Text Edit"
+published_date = "2026-09-28"
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[unranked]]
+model_id = "xiaomi/xiaomi-ocr-0"
+[unranked.result]
+name = "OmniDocBench"
+score = 98.5
+evaluator = "Xiaomi Research / SeerRay Team"
+metric = "Formula CDM"
+published_date = "2026-09-28"
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[unranked]]
+model_id = "xiaomi/xiaomi-ocr-0"
+[unranked.result]
+name = "OmniDocBench"
+score = 95.11
+evaluator = "Xiaomi Research / SeerRay Team"
+metric = "Table TEDS"
+published_date = "2026-09-28"
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[unranked]]
+model_id = "xiaomi/xiaomi-ocr-0"
+[unranked.result]
+name = "OmniDocBench"
+score = 97.19
+evaluator = "Xiaomi Research / SeerRay Team"
+metric = "Table TEDS-S"
+published_date = "2026-09-28"
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[unranked]]
+model_id = "xiaomi/xiaomi-ocr-0"
+[unranked.result]
+name = "OmniDocBench"
+score = 0.122
+evaluator = "Xiaomi Research / SeerRay Team"
+metric = "Reading Order Edit"
+published_date = "2026-09-28"
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"

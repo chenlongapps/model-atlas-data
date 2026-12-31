@@ -33,3 +33,503 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+
+[[benchmarks]]
+name = "MMBench"
+score = 91.72
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMBench"
+score = 90.87
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMStar"
+score = 80.67
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMStar"
+score = 80.13
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMT-Bench"
+score = 75.47
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMT-Bench"
+score = 75.12
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "SimpleVQA"
+score = 54.14
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "SimpleVQA"
+score = 51.41
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMMU"
+score = 80.22
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMMU"
+score = 80
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MathVista"
+score = 88
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MathVista"
+score = 87.3
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 69.71
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 67.66
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MathVerse"
+score = 86.45
+dataset = "MINI"
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MathVerse"
+score = 84.8
+dataset = "MINI"
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MathVision"
+score = 74.24
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MathVision"
+score = 72.93
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 91.2
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 90.4
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 68.47
+variant = "Instruct; 4x visual token compression"
+version = "2"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 65.67
+variant = "Instruct; 16x visual token compression"
+version = "2"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 94.24
+variant = "Instruct; 4x visual token compression"
+version = "1.6"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 93.25
+variant = "Instruct; 16x visual token compression"
+version = "1.6"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "CharXiv"
+score = 75.6
+dataset = "Reasoning"
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "CharXiv"
+score = 69.2
+dataset = "Reasoning"
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "CCOCR"
+score = 81.14
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "CCOCR"
+score = 78.29
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "TextVQA"
+score = 84.99
+dataset = "VAL"
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "TextVQA"
+score = 81.72
+dataset = "VAL"
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "BLINK"
+score = 70.33
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "BLINK"
+score = 68.12
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMSI-Bench"
+score = 16
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMSI-Bench"
+score = 15.2
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "Hallusion-Bench"
+score = 63.83
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "Hallusion-Bench"
+score = 64.42
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMHal-Bench"
+score = 4.72
+metric = "Score"
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMHal-Bench"
+score = 4.67
+metric = "Score"
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMHal-Bench"
+score = 21.88
+metric = "Hallrate"
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMHal-Bench"
+score = 22.92
+metric = "Hallrate"
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "RefCOCO"
+score = 90.93
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "RefCOCO"
+score = 89.61
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "ScreenSpot"
+score = 86.99
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "ScreenSpot"
+score = 85.01
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MM-IFEval"
+score = 65.41
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MM-IFEval"
+score = 64.62
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "Video-MME"
+score = 76.4
+dataset = "w/o subs"
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "Video-MME"
+score = 74.7
+dataset = "w/o subs"
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "LongVideoBench"
+score = 68.9
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "LongVideoBench"
+score = 67.6
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MotionBench"
+score = 68.12
+variant = "Instruct; 4x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MotionBench"
+score = 68.02
+variant = "Instruct; 16x visual token compression"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "CMMLU"
+score = 90.21
+variant = "Instruct"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "MMLU-Pro"
+score = 83.45
+variant = "Instruct"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "SuperGPQA"
+score = 61.23
+variant = "Instruct"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "IFBench"
+score = 47.67
+variant = "Instruct"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "AIME 2026"
+score = 76.46
+metric = "avg@16"
+variant = "Instruct"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "LiveCodeBench"
+score = 56.57
+variant = "Instruct"
+version = "6"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "BFCL"
+score = 60.06
+variant = "Instruct"
+version = "4"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"
+
+[[benchmarks]]
+name = "Tau-Bench"
+score = 84.65
+variant = "Instruct"
+version = "2"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+evaluator = "OpenBMB"

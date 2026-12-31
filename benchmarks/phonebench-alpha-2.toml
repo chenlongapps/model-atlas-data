@@ -1,0 +1,12 @@
+id = "phonebench-alpha-2"
+name = "PhoneBench Alpha 2"
+category = "tool-use"
+metric = "aggregate grade"
+unit = "percent"
+higher_is_better = true
+url = "https://www.pipecat.ai/benchmarks/phonebench-alpha-2"
+organization = "Pipecat"
+description = "Evaluates realistic multi-turn telephone customer-service dialogue and tool calling using LLM judges calibrated against human labels. Alpha 2 adds self-correction, multi-step instructions and Pipecat Flows."
+verified_on = "2026-12-31"
+capabilities = ["tool-use"]
+format = "simulation"

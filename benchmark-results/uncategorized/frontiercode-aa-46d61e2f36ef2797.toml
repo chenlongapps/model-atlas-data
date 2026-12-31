@@ -2,6 +2,16 @@
 groups = []
 
 [[unranked]]
+model_id = "alibaba/qwen4-35b-a3b"
+[unranked.result]
+name = "FrontierCode-AA"
+score = 16.1
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+source_type = "independent"
+version = "2.0"
+
+[[unranked]]
 model_id = "alibaba/qwen4-max"
 [unranked.result]
 name = "FrontierCode-AA"

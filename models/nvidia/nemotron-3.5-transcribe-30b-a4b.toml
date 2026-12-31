@@ -39,3 +39,867 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[[benchmarks]]
+name = "AMI"
+score = 7.81
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "Earnings22"
+score = 5.29
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR; Open ASR subset"
+
+[[benchmarks]]
+name = "GigaSpeech"
+score = 7.18
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "LibriSpeech test-clean"
+score = 1.09
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "LibriSpeech test-other"
+score = 2.6
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "Monsoon — English (India)"
+score = 3.65
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "SPGISpeech"
+score = 1.91
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "URGENT24"
+score = 11
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "VoxPopuli"
+score = 1.84
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR; Open ASR subset"
+
+[[benchmarks]]
+name = "Numb3rs"
+score = 3.55
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "VoiceCodeBench"
+score = 8.38
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "English single-speaker ASR"
+
+[[benchmarks]]
+name = "Open ASR Leaderboard"
+score = 10.98
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "long-form mean"
+
+[[benchmarks]]
+name = "Multilingual Open ASR Leaderboard"
+score = 4.62
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "overall"
+
+[[benchmarks]]
+name = "CORAAL"
+score = 13.39
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "mean across locations; long-form"
+
+[[benchmarks]]
+name = "Earnings21"
+score = 7.57
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "long-form"
+
+[[benchmarks]]
+name = "Earnings22"
+score = 11.99
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+variant = "long-form"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.35
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Arabic"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 11.67
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Arabic"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 8.01
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Bulgarian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 8.62
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Chinese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 9.74
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Chinese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 8.31
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Croatian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.14
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Czech"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9.11
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Danish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.75
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Dutch"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 5.1
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Dutch"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.35
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "English"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 6.72
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "English"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9.01
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Estonian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 15.26
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Estonian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 18.28
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Filipino"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.27
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Finnish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.16
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "French"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 4.83
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "French"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.73
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "German"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 2.98
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "German"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 26.93
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Greek"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 20.97
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Hebrew"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.47
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Hindi"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.66
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Hungarian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 14.51
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Indonesian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 42.26
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Indonesian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.41
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Italian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 3.09
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Italian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.42
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Japanese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 10.61
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Japanese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.78
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Korean"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 8.37
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Latvian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 18.5
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Latvian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 12.47
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Lithuanian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 16.41
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Maltese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 63.76
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Norwegian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.81
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Polish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.01
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Portuguese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 3.01
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Portuguese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.02
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Romanian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.8
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Russian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 2.47
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Russian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.28
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Slovak"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 10.9
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Slovenian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 33.53
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Slovenian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.2
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 2.89
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.27
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Swedish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 13.63
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Swedish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.34
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Thai"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.75
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Turkish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "CoVoST2"
+score = 19.27
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Turkish"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.88
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "WER"
+unit = "percent"
+dataset = "Ukrainian"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.9
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "CER"
+unit = "percent"
+dataset = "Vietnamese"
+variant = "multilingual ASR"
+
+[[benchmarks]]
+name = "MMAR"
+score = 66.67
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "audio reasoning"
+
+[[benchmarks]]
+name = "MMAU"
+score = 73.4
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "official full test"
+
+[[benchmarks]]
+name = "MMAU-Pro"
+score = 52.69
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "non-music closed-form questions"
+
+[[benchmarks]]
+name = "MMAU-Pro"
+score = 86.21
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "non-music instruction following"
+
+[[benchmarks]]
+name = "AIR-Bench"
+score = 67.27
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "foundation speech tasks"
+
+[[benchmarks]]
+name = "GPQA"
+score = 62.12
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "text reasoning"
+
+[[benchmarks]]
+name = "MMLU"
+score = 83.99
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "text reasoning"
+
+[[benchmarks]]
+name = "MMLU-Pro"
+score = 74.14
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "text reasoning"
+
+[[benchmarks]]
+name = "VoiceBench"
+score = 84.4
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "BIG-Bench Hard (BBH)"
+
+[[benchmarks]]
+name = "VoiceBench"
+score = 79.28
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "MMSU"
+
+[[benchmarks]]
+name = "VoiceBench"
+score = 91.21
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "accuracy"
+unit = "percent"
+dataset = "OpenBookQA"

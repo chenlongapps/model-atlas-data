@@ -61,3 +61,212 @@ metric = "overall score"
 effort = "default"
 variant = "model_id=baidu/ernie-5.5-flash-preview:free; configuration_id=sha256:04fbfd29fb12b764d40100edf22fe303088eea7d52bd83fcc16e203d9b2fef72; local_sol_max_review; Local Sol Max review"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1618.0161729181716
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1618.0161729181716
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1545.211890107731
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-html"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1633.3925299991859
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-react"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Terminal-Bench 4.0"
+score = 46.5
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "DeepSWE v1.1"
+score = 71.2
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "ProgramBench (Almost Solved)"
+score = 29.5
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "NL2Repo-Bench"
+score = 64.8
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "Terminal-Bench-Science 0.1"
+score = 21.0
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "CookieBench"
+score = 88.2
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "BlenderWorld (text-only)"
+score = 79.0
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "AutomationBench"
+score = 61.9
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "APEX-Agents 1.1"
+score = 64.2
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "DRACO"
+score = 84.9
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "SpreadsheetBench V2"
+score = 36.4
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "OfficeQA Pro V2"
+score = 67.9
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "Agents' Last Exam (CLI)"
+score = 29.0
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "SkillsBench 1.1 (text-only)"
+score = 73.5
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "Toolathlon-Verified"
+score = 75.0
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "MCP-Atlas"
+score = 84.6
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 87.4
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "HLE (w/o tools)"
+score = 46.4
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+dataset = "text-only"
+
+[[benchmarks]]
+name = "AA-Omniscience-Public"
+score = 25.2
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[benchmarks]]
+name = "AA-LCR v1.1"
+score = 79.0
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+evaluator = "Baidu"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"

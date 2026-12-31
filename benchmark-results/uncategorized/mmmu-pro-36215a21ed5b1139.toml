@@ -30,6 +30,116 @@ unit = "percent"
 variant = "adaptive thinking; image cropping tool; mean over both formats, 5 runs each"
 
 [[unranked]]
+model_id = "literal-labs/whittle-9b"
+[unranked.result]
+name = "MMMU-Pro"
+score = 64.3
+dataset = "full test set"
+evaluator = "Literal Labs"
+published_date = "2026-12-01"
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "MMMU-Pro"
+score = 90
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "with Python; 4 runs"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "MMMU-Pro"
+score = 84.1
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "4 runs"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[unranked.result]
+name = "MMMU-Pro"
+score = 83.1
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+source_type = "official"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-1b"
+[unranked.result]
+name = "MMMU-Pro"
+score = 38.03
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-1b"
+[unranked.result]
+name = "MMMU-Pro"
+score = 36.71
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "MMMU-Pro"
+score = 69.71
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "MMMU-Pro"
+score = 67.66
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"
+
+[[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "MMMU-Pro"
+score = 77.6
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "MMMU-Pro"
+score = 89
+cost = 0.03
+cost_unit = "USD/task"
+dataset = "Vision"
+effort = "high"
+evaluator = "Sakana AI"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+
+[[unranked]]
 model_id = "tencent/hy4"
 [unranked.result]
 name = "MMMU-Pro"
@@ -48,6 +158,39 @@ cost_unit = "CNY/task"
 metric = "score"
 source = "https://hy.tencent.ai/research/hy4-flash"
 variant = "highest available reasoning setting"
+
+[[unranked]]
+model_id = "vllm-sr/d3"
+[unranked.result]
+name = "MMMU-Pro"
+score = 47
+dataset = "vision"
+evaluator = "vLLM Semantic Router Team"
+source = "https://huggingface.co/vllm-sr/d3"
+source_type = "official"
+variant = "Jev Decision Index public vision; internal evaluation"
+
+[[unranked]]
+model_id = "vllm-sr/d3-flash"
+[unranked.result]
+name = "MMMU-Pro"
+score = 38.7
+dataset = "vision"
+evaluator = "vLLM Semantic Router Team"
+source = "https://huggingface.co/vllm-sr/d3-flash"
+source_type = "official"
+variant = "Jev Decision Index public vision; internal evaluation"
+
+[[unranked]]
+model_id = "vllm-sr/d3-mini"
+[unranked.result]
+name = "MMMU-Pro"
+score = 33.5
+dataset = "vision"
+evaluator = "vLLM Semantic Router Team"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+variant = "Jev Decision Index public vision; internal evaluation"
 
 [[unranked]]
 model_id = "xiaomi/mimo-v2.5"

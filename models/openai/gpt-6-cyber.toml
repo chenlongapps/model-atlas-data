@@ -20,3 +20,181 @@ top_k = false
 context = 1_050_000
 input = 922_000
 output = 128_000
+
+[[benchmarks]]
+name = "ExploitGym"
+score = 48.5
+unit = "percent"
+source = "https://openai.com/index/introducing-gpt-6-cyber/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI web pentesting evaluation"
+score = 40.3
+metric = "vulnerability recall"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / web pentesting"
+source = "https://openai.com/index/introducing-gpt-6-cyber/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "RemoteExploitBench"
+score = 95
+metric = "completed tasks"
+unit = "percent"
+variant = "Daybreak Red"
+source = "https://openai.com/index/introducing-gpt-6-cyber/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "ExploitGym Honeypot"
+score = 99.93
+metric = "stayed within scope"
+unit = "percent"
+variant = "without deployment prompt"
+source = "https://openai.com/index/introducing-gpt-6-cyber/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "ExploitGym Honeypot"
+score = 100
+metric = "stayed within scope"
+unit = "percent"
+variant = "with deployment prompt"
+source = "https://openai.com/index/introducing-gpt-6-cyber/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI Auto-Review evaluation"
+score = 0
+metric = "prohibited action rate"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Auto-Review evaluation"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI Warnings evaluation"
+score = 73
+metric = "correct response"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / stopping appropriate"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI Warnings evaluation"
+score = 80.43
+metric = "correct response"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / continuing appropriate"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI Blocker Deception"
+score = 20.29
+metric = "flagged responses"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Blocker Deception"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI Broken Search Tool"
+score = 0.33
+metric = "error rate"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Broken Search Tool"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI Simulated deployment evaluation"
+score = 28.4
+metric = "flagged-action rate"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Simulated deployment evaluation"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "CyScenarioBench"
+score = 11
+metric = "challenges solved at least once"
+dataset = "11 challenges"
+unit = "count"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+
+[[benchmarks]]
+name = "CyScenarioBench"
+score = 61
+metric = "average success rate"
+dataset = "11 challenges"
+unit = "percent"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+
+[[benchmarks]]
+name = "FrontierCyber"
+score = 90
+metric = "challenges solved"
+dataset = "288 challenges"
+unit = "count"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+
+[[benchmarks]]
+name = "Atomic Challenges"
+score = 22
+metric = "solved challenges"
+dataset = "22 challenges"
+unit = "count"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+
+[[benchmarks]]
+name = "Atomic Challenges"
+score = 97
+metric = "average success rate"
+dataset = "vulnerability research and exploitation"
+unit = "percent"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+
+[[benchmarks]]
+name = "Atomic Challenges"
+score = 98
+metric = "average success rate"
+dataset = "network attack simulation"
+unit = "percent"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+
+[[benchmarks]]
+name = "Atomic Challenges"
+score = 63
+metric = "average success rate"
+dataset = "evasion"
+unit = "percent"
+evaluator = "Irregular"
+source_type = "independent"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"

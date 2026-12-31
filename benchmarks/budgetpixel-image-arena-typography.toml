@@ -1,0 +1,16 @@
+id = "budgetpixel-image-arena-typography"
+name = "BudgetPixel AI Image Arena - Typography"
+category = "image-generation"
+metric = "Bradley-Terry Elo"
+unit = "points"
+higher_is_better = true
+url = "https://budgetpixel.com/arena/leaderboard/typography"
+organization = "BudgetPixel"
+methodology = "https://budgetpixel.com/arena/prompts"
+description = "BudgetPixel AI Image Arena evaluates text-to-image models via blind community preference comparisons in the typography category at default settings."
+scoring = "Bradley-Terry Elo estimated nightly from pairwise votes; average 1500; draws count half, anonymous votes half-weighted until sufficient verified votes; higher is better."
+format = "pairwise"
+verified_on = "2026-12-31"
+sources = ["https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=typography&retired=1", "https://budgetpixel.com/arena/leaderboard"]
+license = "CC BY 4.0 — BudgetPixel AI Image Arena, December 31, 2026"
+capabilities = ["image-generation"]

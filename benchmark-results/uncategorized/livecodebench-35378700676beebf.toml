@@ -2,6 +2,44 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "LiveCodeBench"
+score = 54
+dataset = "25.02–25.05"
+evaluator = "Affine"
+harness = "official lcb_runner"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 4 samples per problem, ≤81920 tokens"
+version = "6"
+
+[[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "LiveCodeBench"
+score = 69.1
+dataset = "full"
+evaluator = "Affine"
+harness = "official lcb_runner"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 4 samples per problem, ≤81920 tokens"
+version = "6"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "LiveCodeBench"
+score = 85.9
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+version = "6"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-27b"
 [unranked.result]
 name = "LiveCodeBench"
@@ -20,6 +58,41 @@ source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
 version = "6"
 
 [[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "LiveCodeBench"
+score = 56.57
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct"
+version = "6"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "LiveCodeBench"
+score = 80.3
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "BF16"
+version = "6"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "LiveCodeBench"
+score = 80.8
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4"
+version = "6"
+
+[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "LiveCodeBench"
@@ -27,6 +100,28 @@ score = 88.3
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "LiveCodeBench"
+score = 88.1
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "LiveCodeBench"
+score = 88.3
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
 
 [[unranked]]
 model_id = "sakana/fugu"

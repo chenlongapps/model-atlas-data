@@ -35,3 +35,3357 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/google/embeddinggemma-2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 61.36
+metric = "Mean(Task), Multiple"
+variant = "768d; full precision"
+dataset = "multilingual"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 78.68
+metric = "Mean(Task), NDCG@10"
+variant = "768d; full precision"
+dataset = "code"
+version = "1"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MIEB"
+score = 65.67
+metric = "Mean(TaskType), Multiple"
+variant = "768d; full precision"
+dataset = "lite"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 57.28
+metric = "Mean(Task), Hit@1"
+variant = "768d; full precision"
+dataset = "Image"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 67.84
+metric = "Mean(Task), NDCG@5"
+variant = "768d; full precision"
+dataset = "VisDoc"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 50.67
+metric = "Mean(Task), Hit@1"
+variant = "768d; full precision"
+dataset = "Video"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MSEB"
+score = 69.54
+metric = "Mean(Task), MRR@10"
+variant = "768d; full precision"
+dataset = "Retrieval"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MAEB"
+score = 49.87
+metric = "Mean(Task), Multiple"
+variant = "768d; full precision"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 68.46
+metric = "Mean(Task)"
+variant = "768d; full precision"
+dataset = "eng"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 59.01
+metric = "Overall"
+variant = "768d; full precision"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 61.17
+metric = "Mean(Task)"
+variant = "512d; full precision"
+dataset = "multilingual"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 68.41
+metric = "Mean(Task)"
+variant = "512d; full precision"
+dataset = "eng"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 77.24
+metric = "Mean(Task)"
+variant = "512d; full precision"
+dataset = "code"
+version = "1"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MIEB"
+score = 65.34
+metric = "Mean(TaskType)"
+variant = "512d; full precision"
+dataset = "lite"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 58.38
+metric = "Overall"
+variant = "512d; full precision"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MSEB"
+score = 69.18
+metric = "Mean(Task)"
+variant = "512d; full precision"
+dataset = "Retrieval"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MAEB"
+score = 49.76
+metric = "Mean(Task)"
+variant = "512d; full precision"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 60.41
+metric = "Mean(Task)"
+variant = "256d; full precision"
+dataset = "multilingual"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 67.78
+metric = "Mean(Task)"
+variant = "256d; full precision"
+dataset = "eng"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 76.18
+metric = "Mean(Task)"
+variant = "256d; full precision"
+dataset = "code"
+version = "1"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MIEB"
+score = 64.16
+metric = "Mean(TaskType)"
+variant = "256d; full precision"
+dataset = "lite"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 56.24
+metric = "Overall"
+variant = "256d; full precision"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MSEB"
+score = 66.76
+metric = "Mean(Task)"
+variant = "256d; full precision"
+dataset = "Retrieval"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MAEB"
+score = 49.13
+metric = "Mean(Task)"
+variant = "256d; full precision"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 57.89
+metric = "Mean(Task)"
+variant = "128d; full precision"
+dataset = "multilingual"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 65.68
+metric = "Mean(Task)"
+variant = "128d; full precision"
+dataset = "eng"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 71.41
+metric = "Mean(Task)"
+variant = "128d; full precision"
+dataset = "code"
+version = "1"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MIEB"
+score = 59.97
+metric = "Mean(TaskType)"
+variant = "128d; full precision"
+dataset = "lite"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MMEB"
+score = 45.65
+metric = "Overall"
+variant = "128d; full precision"
+version = "2"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MSEB"
+score = 56.71
+metric = "Mean(Task)"
+variant = "128d; full precision"
+dataset = "Retrieval"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MAEB"
+score = 47.28
+metric = "Mean(Task)"
+variant = "128d; full precision"
+source = "https://gemma.ai/models/embeddinggemma/model-card-v2/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "MTEB"
+score = 63.9
+metric = "Mean(Type)"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 88.8
+metric = "Classification"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 55.4
+metric = "Clustering"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 86.4
+metric = "Pair Classification"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 46.3
+metric = "Reranking"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 51.7
+metric = "Retrieval"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 83.2
+metric = "STS"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 35.1
+metric = "Summarization"
+dataset = "eng"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 63.9
+metric = "Mean(Type)"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 88.7
+metric = "Classification"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 55.3
+metric = "Clustering"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 86.4
+metric = "Pair Classification"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 46.3
+metric = "Reranking"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 51.6
+metric = "Retrieval"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 83.3
+metric = "STS"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 35.6
+metric = "Summarization"
+dataset = "eng"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 63.3
+metric = "Mean(Type)"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 88.5
+metric = "Classification"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 55.5
+metric = "Clustering"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 86.1
+metric = "Pair Classification"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 45.9
+metric = "Reranking"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 49.4
+metric = "Retrieval"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 83.1
+metric = "STS"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 34.8
+metric = "Summarization"
+dataset = "eng"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 61.5
+metric = "Mean(Type)"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 87.6
+metric = "Classification"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 54.3
+metric = "Clustering"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 85.3
+metric = "Pair Classification"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 45.7
+metric = "Reranking"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 43.7
+metric = "Retrieval"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 82.5
+metric = "STS"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 31.4
+metric = "Summarization"
+dataset = "eng"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MAEB"
+score = 48.7
+metric = "Mean(Type)"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 53.6
+metric = "A2A Retrieval"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 52.9
+metric = "Audio Classification"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 4.1
+metric = "Audio Clustering"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 38.7
+metric = "Multi-label Classification"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 67.4
+metric = "Pair Classification"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 68.5
+metric = "Audio Reranking"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 55.4
+metric = "Zero-shot Classification"
+dataset = "audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 48.6
+metric = "Mean(Type)"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 53.4
+metric = "A2A Retrieval"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 52.7
+metric = "Audio Classification"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 4.3
+metric = "Audio Clustering"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 38.8
+metric = "Multi-label Classification"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 67.4
+metric = "Pair Classification"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 68.8
+metric = "Audio Reranking"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 55
+metric = "Zero-shot Classification"
+dataset = "audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 48.2
+metric = "Mean(Type)"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 52.1
+metric = "A2A Retrieval"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 52.2
+metric = "Audio Classification"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 4.2
+metric = "Audio Clustering"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 38.4
+metric = "Multi-label Classification"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 67.2
+metric = "Pair Classification"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 68.7
+metric = "Audio Reranking"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 54.8
+metric = "Zero-shot Classification"
+dataset = "audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 46.3
+metric = "Mean(Type)"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 49
+metric = "A2A Retrieval"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 50.4
+metric = "Audio Classification"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 4.5
+metric = "Audio Clustering"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 30.8
+metric = "Multi-label Classification"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 66.9
+metric = "Pair Classification"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 67.1
+metric = "Audio Reranking"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MAEB"
+score = 55.1
+metric = "Zero-shot Classification"
+dataset = "audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 71.63
+metric = "In-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 67.68
+metric = "Cross-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 71.2
+metric = "In-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 67.38
+metric = "Cross-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 68.86
+metric = "In-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 64.89
+metric = "Cross-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 60.3
+metric = "In-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 53.49
+metric = "Cross-Lang MRR@10"
+dataset = "Retrieval; native audio"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 57.59
+metric = "Overall MRR@10"
+dataset = "Retrieval; ASR text pipeline"
+variant = "768d; full precision; ASR, 271M backbone"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 62.14
+metric = "In-Lang MRR@10"
+dataset = "Retrieval; ASR text pipeline"
+variant = "768d; full precision; ASR, 271M backbone"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MSEB"
+score = 53.52
+metric = "Cross-Lang MRR@10"
+dataset = "Retrieval; ASR text pipeline"
+variant = "768d; full precision; ASR, 271M backbone"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 53.8
+metric = "Mean(Type)"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 65.7
+metric = "Bitext Mining"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 63.0
+metric = "Classification"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 50.4
+metric = "Clustering"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 2.9
+metric = "Instruction Retrieval"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 25.2
+metric = "Multi-label Classification"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 78.8
+metric = "Pair Classification"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 62.9
+metric = "Reranking"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 60.8
+metric = "Retrieval"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 74.7
+metric = "STS"
+dataset = "multilingual"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 53.7
+metric = "Mean(Type)"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 65.4
+metric = "Bitext Mining"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 62.7
+metric = "Classification"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 51.0
+metric = "Clustering"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 2.5
+metric = "Instruction Retrieval"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 25.1
+metric = "Multi-label Classification"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 78.8
+metric = "Pair Classification"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 62.8
+metric = "Reranking"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 60.2
+metric = "Retrieval"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 74.4
+metric = "STS"
+dataset = "multilingual"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 53.0
+metric = "Mean(Type)"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 63.6
+metric = "Bitext Mining"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 61.9
+metric = "Classification"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 51.1
+metric = "Clustering"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 2.0
+metric = "Instruction Retrieval"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 24.7
+metric = "Multi-label Classification"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 78.7
+metric = "Pair Classification"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 62.0
+metric = "Reranking"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 58.7
+metric = "Retrieval"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 74.1
+metric = "STS"
+dataset = "multilingual"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 50.7
+metric = "Mean(Type)"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 59.4
+metric = "Bitext Mining"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 59.7
+metric = "Classification"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 49.0
+metric = "Clustering"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 0.8
+metric = "Instruction Retrieval"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 23.3
+metric = "Multi-label Classification"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 78.5
+metric = "Pair Classification"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 59.9
+metric = "Reranking"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 52.3
+metric = "Retrieval"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 73.6
+metric = "STS"
+dataset = "multilingual"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+version = "2"
+
+[[benchmarks]]
+name = "MTEB"
+score = 89.2
+metric = "AppsR."
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 86.9
+metric = "COIR"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 80.5
+metric = "CESR"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 85.6
+metric = "CFMT"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 82.2
+metric = "CSMT"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 93.8
+metric = "CSNCCR"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 90.9
+metric = "CSNR"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 84.6
+metric = "CTOC"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 35.6
+metric = "CTODL"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 53.3
+metric = "CQA"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 89.1
+metric = "SOQA"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 72.5
+metric = "ST2SQL"
+dataset = "code"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 89.2
+metric = "AppsR."
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 86.6
+metric = "COIR"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 79.9
+metric = "CESR"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 85.3
+metric = "CFMT"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 82.0
+metric = "CSMT"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 93.7
+metric = "CSNCCR"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 90.7
+metric = "CSNR"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 82.9
+metric = "CTOC"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 35.7
+metric = "CTODL"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 52.7
+metric = "CQA"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 87.0
+metric = "SOQA"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 61.1
+metric = "ST2SQL"
+dataset = "code"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 88.3
+metric = "AppsR."
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 85.5
+metric = "COIR"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 77.9
+metric = "CESR"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 84.1
+metric = "CFMT"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 80.5
+metric = "CSMT"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 92.9
+metric = "CSNCCR"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 90.2
+metric = "CSNR"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 82.8
+metric = "CTOC"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 35.8
+metric = "CTODL"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 50.5
+metric = "CQA"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 84.9
+metric = "SOQA"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 60.9
+metric = "ST2SQL"
+dataset = "code"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 82.5
+metric = "AppsR."
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 80.8
+metric = "COIR"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 70.0
+metric = "CESR"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 78.5
+metric = "CFMT"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 74.8
+metric = "CSMT"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 89.5
+metric = "CSNCCR"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 88.1
+metric = "CSNR"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 77.4
+metric = "CTOC"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 34.6
+metric = "CTODL"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 44.1
+metric = "CQA"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 77.0
+metric = "SOQA"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MTEB"
+score = 59.7
+metric = "ST2SQL"
+dataset = "code"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 60.2
+metric = "Mean(Task)"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 65.4
+metric = "Multi. Retr. (table label)"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 38.3
+metric = "A2A Retrieval"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 45.7
+metric = "Comp. (table label)"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 67.3
+metric = "Document Understanding"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 74.3
+metric = "Image Classification"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 81.3
+metric = "Image Clustering"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 59.1
+metric = "Vision QA"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 81.5
+metric = "VSTS (eng)"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 76.8
+metric = "VSTS (multi)"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 67.0
+metric = "Zero-shot Classification"
+dataset = "lite"
+variant = "768d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 59.9
+metric = "Mean(Task)"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 64.8
+metric = "Multi. Retr. (table label)"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 38.1
+metric = "A2A Retrieval"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 45.7
+metric = "Comp. (table label)"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 66.5
+metric = "Document Understanding"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 74.2
+metric = "Image Classification"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 80.0
+metric = "Image Clustering"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 58.8
+metric = "Vision QA"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 81.6
+metric = "VSTS (eng)"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 76.8
+metric = "VSTS (multi)"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 66.9
+metric = "Zero-shot Classification"
+dataset = "lite"
+variant = "512d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 58.6
+metric = "Mean(Task)"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 62.9
+metric = "Multi. Retr. (table label)"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 37.1
+metric = "A2A Retrieval"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 44.5
+metric = "Comp. (table label)"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 64.0
+metric = "Document Understanding"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 73.7
+metric = "Image Classification"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 78.9
+metric = "Image Clustering"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 56.4
+metric = "Vision QA"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 81.8
+metric = "VSTS (eng)"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 76.8
+metric = "VSTS (multi)"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 65.5
+metric = "Zero-shot Classification"
+dataset = "lite"
+variant = "256d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 54.2
+metric = "Mean(Task)"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 50.7
+metric = "Multi. Retr. (table label)"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 33.0
+metric = "A2A Retrieval"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 40.1
+metric = "Comp. (table label)"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 56.6
+metric = "Document Understanding"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 71.5
+metric = "Image Classification"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 79.3
+metric = "Image Clustering"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 56.7
+metric = "Vision QA"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 80.8
+metric = "VSTS (eng)"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 74.8
+metric = "VSTS (multi)"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MIEB"
+score = 56.4
+metric = "Zero-shot Classification"
+dataset = "lite"
+variant = "128d; full precision"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 54.4
+metric = "Image CLS"
+dataset = "Image"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 41.9
+metric = "Image QA"
+dataset = "Image"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 65.8
+metric = "Image RET"
+dataset = "Image"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 77.4
+metric = "Image GD"
+dataset = "Image"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 56.2
+metric = "Video CLS"
+dataset = "Video"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 48.6
+metric = "Video QA"
+dataset = "Video"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 47.2
+metric = "Video RET"
+dataset = "Video"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 50.6
+metric = "Video MRET"
+dataset = "Video"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 70.6
+metric = "VisDoc VDRv1"
+dataset = "VisDoc"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 58.3
+metric = "VisDoc VDRv2"
+dataset = "VisDoc"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 72.7
+metric = "VisDoc VR"
+dataset = "VisDoc"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 63.3
+metric = "VisDoc OOD"
+dataset = "VisDoc"
+variant = "768d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 54.2
+metric = "Image CLS"
+dataset = "Image"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 41.4
+metric = "Image QA"
+dataset = "Image"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 65.4
+metric = "Image RET"
+dataset = "Image"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 77.1
+metric = "Image GD"
+dataset = "Image"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 56.9
+metric = "Image All"
+dataset = "Image"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 56.0
+metric = "Video CLS"
+dataset = "Video"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 48.5
+metric = "Video QA"
+dataset = "Video"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 46.5
+metric = "Video RET"
+dataset = "Video"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 50.3
+metric = "Video MRET"
+dataset = "Video"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 50.3
+metric = "Video All"
+dataset = "Video"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 69.2
+metric = "VisDoc VDRv1"
+dataset = "VisDoc"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 56.3
+metric = "VisDoc VDRv2"
+dataset = "VisDoc"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 72.0
+metric = "VisDoc VR"
+dataset = "VisDoc"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 62.2
+metric = "VisDoc OOD"
+dataset = "VisDoc"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 66.6
+metric = "VisDoc All"
+dataset = "VisDoc"
+variant = "512d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 53.2
+metric = "Image CLS"
+dataset = "Image"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 39.5
+metric = "Image QA"
+dataset = "Image"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 63.6
+metric = "Image RET"
+dataset = "Image"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 76.5
+metric = "Image GD"
+dataset = "Image"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 55.5
+metric = "Image All"
+dataset = "Image"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 54.6
+metric = "Video CLS"
+dataset = "Video"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 48.4
+metric = "Video QA"
+dataset = "Video"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 44.9
+metric = "Video RET"
+dataset = "Video"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 49.2
+metric = "Video MRET"
+dataset = "Video"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 49.3
+metric = "Video All"
+dataset = "Video"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 64.9
+metric = "VisDoc VDRv1"
+dataset = "VisDoc"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 53.2
+metric = "VisDoc VDRv2"
+dataset = "VisDoc"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 67.2
+metric = "VisDoc VR"
+dataset = "VisDoc"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 59.5
+metric = "VisDoc OOD"
+dataset = "VisDoc"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 62.6
+metric = "VisDoc All"
+dataset = "VisDoc"
+variant = "256d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 39.9
+metric = "Image CLS"
+dataset = "Image"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 29.6
+metric = "Image QA"
+dataset = "Image"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 54.7
+metric = "Image RET"
+dataset = "Image"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 72.8
+metric = "Image GD"
+dataset = "Image"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 45.6
+metric = "Image All"
+dataset = "Image"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 40.8
+metric = "Video CLS"
+dataset = "Video"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 44.4
+metric = "Video QA"
+dataset = "Video"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 34.9
+metric = "Video RET"
+dataset = "Video"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 43.6
+metric = "Video MRET"
+dataset = "Video"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 40.6
+metric = "Video All"
+dataset = "Video"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 51.9
+metric = "VisDoc VDRv1"
+dataset = "VisDoc"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 39.2
+metric = "VisDoc VDRv2"
+dataset = "VisDoc"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 52.6
+metric = "VisDoc VR"
+dataset = "VisDoc"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 48.8
+metric = "VisDoc OOD"
+dataset = "VisDoc"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"
+
+[[benchmarks]]
+name = "MMEB"
+score = 49.5
+metric = "VisDoc All"
+dataset = "VisDoc"
+variant = "128d; full precision"
+version = "2"
+source = "https://arxiv.org/pdf/2610.37364"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-09"

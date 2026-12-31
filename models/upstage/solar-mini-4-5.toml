@@ -36,3 +36,153 @@ score = 22.7560738813961
 source = "https://artificialanalysis.ai/models/solar-mini-4-5"
 cost = 1.0947637891702389
 cost_unit = "USD/weighted task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 82.4
+version = "2.1"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "SWE Bench V2 Pro"
+score = 80.4
+dataset = "hard"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 59.7
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "NL2Repo"
+score = 51.9
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "Bench CAD"
+score = 86.0
+dataset = "Edit"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "3D Code Bench"
+score = 43.6
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "GDPval"
+score = 1561.0
+metric = "Elo"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "Spreadsheet Bench"
+score = 22.1
+version = "2"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "JobBench"
+score = 54.4
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "OfficeQA Pro"
+score = 69.9
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "HLE"
+score = 51.8
+dataset = "with tools"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "Agents’ Last Exam"
+score = 50.5
+version = "1.1"
+dataset = "text-only"
+harness = "OpenCode 1.18.33"
+variant = "107 text-only tasks; E2B and Modal QEMU VMs; 5-hour per task"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "HLE-Diamond"
+score = 16.4
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "GPQA-Diamond"
+score = 88.1
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "FrontierScience-Olympiad"
+score = 75.0
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "KMMLU-Pro"
+score = 75.8
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "KBank-MMLU"
+score = 78.5
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "KorMedMCQA"
+score = 92.3
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "KBL"
+score = 78.5
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"
+
+[[benchmarks]]
+name = "Ko-GDPval"
+score = 94.0
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+evaluator = "Upstage"

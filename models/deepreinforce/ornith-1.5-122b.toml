@@ -31,3 +31,117 @@ output = 32_768
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 81.2
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+version = "2.1"
+harness = "Claude Code 2.1.126"
+variant = "5-run mean; parser=json; temperature=1.0; top_p=1.0; max_new_tokens=131072; modified Qwen chat template"
+
+[[benchmarks]]
+name = "CyberGym"
+score = 80.0
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+
+[[benchmarks]]
+name = "NL2Repo"
+score = 51.2
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+variant = "temperature=1.0; top_p=1.0; 400K context; 48K output; blocked specified GitHub repositories and pip packages"
+
+[[benchmarks]]
+name = "SWE-bench Pro"
+score = 76.9
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+harness = "OpenHands"
+variant = "no-hack; temperature=1.0; top_p=0.95; 256K context; reward-hacking solutions marked incorrect"
+
+[[benchmarks]]
+name = "SWE-bench Verified"
+score = 84.5
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+harness = "OpenHands"
+variant = "no-hack; temperature=1.0; top_p=0.95; 256K context; reward-hacking solutions marked incorrect"
+
+[[benchmarks]]
+name = "SWE-bench Multilingual"
+score = 76.4
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+harness = "OpenHands"
+variant = "no-hack; temperature=1.0; top_p=0.95; 256K context; reward-hacking solutions marked incorrect"
+
+[[benchmarks]]
+name = "Humanity's Last Exam"
+score = 48.0
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+variant = "with tools; Claude 4.6 Opus judge"
+
+[[benchmarks]]
+name = "Humanity's Last Exam"
+score = 37.68
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+variant = "without tools; Claude 4.6 Opus judge"
+
+[[benchmarks]]
+name = "SciCode"
+score = 53.8
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+
+[[benchmarks]]
+name = "WideSearch"
+score = 75.2
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 78.5
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+
+[[benchmarks]]
+name = "MCP-Atlas"
+score = 74.6
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+dataset = "500-task public subset"
+variant = "thinking mode; 10-minute timeout; Claude 4.8 Opus judge"
+
+[[benchmarks]]
+name = "Toolathlon-Verified"
+score = 70.8
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+variant = "official evaluation service; maximum tokens 128K"
+
+[[benchmarks]]
+name = "ClawEval"
+score = 79.4
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+evaluator = "Ornith"
+variant = "temperature=0.6; 256K context"

@@ -27,3 +27,67 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA Speech-to-Speech Index"
+score = 86.9
+metric = "Score"
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Big Bench Audio"
+score = 98.5
+metric = "Accuracy"
+unit = "percent"
+cost = 0.025
+cost_unit = "USD per completed task"
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Speech Agent Arena"
+score = 1070
+metric = "Elo"
+unit = "rating"
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Speech Agent Arena"
+score = 94.8
+metric = "Task success rate"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Full Duplex Bench"
+score = 97
+metric = "Score"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "τ-Voice"
+score = 71.6
+metric = "Score"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://grok.com/news/grok-voice-3"
+source_type = "independent"
+evaluator = "ServiceNow"
+name = "EVA-Bench"
+score = 74
+metric = "Accuracy"
+unit = "percent"

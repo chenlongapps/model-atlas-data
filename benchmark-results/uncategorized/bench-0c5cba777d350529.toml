@@ -2,6 +2,45 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "τ²-bench"
+score = 86.5
+dataset = "airline"
+evaluator = "Affine"
+metric = "pass^1"
+source = "https://affine.io/paper.html"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max user simulator; airline fixes; text mode; 4 samples per task; retail judge Qwen4-Max"
+version = "1.0.1"
+
+[[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "τ²-bench"
+score = 86.4
+dataset = "retail"
+evaluator = "Affine"
+metric = "pass^1"
+source = "https://affine.io/paper.html"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max user simulator; airline fixes; text mode; 4 samples per task; retail judge Qwen4-Max"
+version = "1.0.1"
+
+[[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "τ²-bench"
+score = 92.8
+dataset = "telecom"
+evaluator = "Affine"
+metric = "pass^1"
+source = "https://affine.io/paper.html"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; Qwen4-Max user simulator; airline fixes; text mode; 4 samples per task; retail judge Qwen4-Max"
+version = "1.0.1"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "τ²-bench"
@@ -28,3 +67,15 @@ source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
 source_type = "official"
 unit = "percent"
 variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+
+[[unranked]]
+model_id = "literal-labs/whittle-9b"
+[unranked.result]
+name = "τ²-bench"
+score = 82.2
+dataset = "full test set"
+evaluator = "Literal Labs"
+published_date = "2026-12-01"
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"

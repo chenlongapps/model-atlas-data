@@ -39,3 +39,195 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/perplexity-ai/pplx-decider-v1.3"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 67.67
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: Perplexity Decider v1.3 (27B)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.796
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000104
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.0001
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000106
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000105
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000108
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.98
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.0001
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench"
+score = 70.963
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench.Bm-tAefv.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-02"
+harness = "rctbench"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 78.866
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/decider-v1.3; provider=Perplexity; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+name = "Perplexity internal classification suite"
+score = 91.6
+metric = "mean accuracy"
+unit = "percent"
+dataset = "Vendor-created: Perplexity / 63 classification tasks"
+variant = "Zero-shot; frontier LLM relabelled references"
+source = "https://www.perplexity.ai/en-GB/hub/blog/perplexity-decider"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Perplexity internal retrieval suite"
+score = 83.99
+metric = "mean nDCG@10"
+dataset = "Vendor-created: Perplexity / 72 retrieval tasks"
+variant = "Zero-shot pointwise; pooled embeddings top 50 candidates"
+source = "https://www.perplexity.ai/en-GB/hub/blog/perplexity-decider"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Perplexity multilingual classification suite"
+score = 88.16
+metric = "mean accuracy"
+unit = "percent"
+dataset = "Vendor-created: Perplexity / 19 tasks from 8 public datasets, 46484 examples, 8 languages"
+variant = "Equal task weighting; zero-shot"
+source = "https://www.perplexity.ai/en-GB/hub/blog/perplexity-decider"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Perplexity locate extraction suite"
+score = 69.0
+metric = "average of task-primary metrics"
+dataset = "Vendor-created: Perplexity / 17 out-of-domain extraction tasks"
+variant = "Zero-shot; exact-span F1 for NER/PII, character F1 for extractive QA, field accuracy for structured extraction"
+source = "https://www.perplexity.ai/en-GB/hub/blog/perplexity-decider"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Perplexity visual benchmark suite"
+score = 76.99
+metric = "mean accuracy"
+unit = "percent"
+dataset = "Vendor-created: Perplexity / five visual tasks"
+variant = "Zero-shot"
+source = "https://www.perplexity.ai/en-GB/hub/blog/perplexity-decider"
+source_type = "official"
+evaluator = "Perplexity"
+
+[[benchmarks]]
+name = "Perplexity production request agreement"
+score = 93.98
+metric = "agreement with frontier LLM judges"
+unit = "percent"
+dataset = "Vendor-created: Perplexity / 1M anonymized production requests; 2318887 questions"
+variant = "No ground truth; frontier LLM references"
+source = "https://www.perplexity.ai/en-GB/hub/blog/perplexity-decider"
+source_type = "official"
+evaluator = "Perplexity"

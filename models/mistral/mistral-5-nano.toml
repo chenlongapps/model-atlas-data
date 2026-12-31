@@ -74,3 +74,3785 @@ variant = "candidate_id=openrouter:mistralai/mistral-5-nano:max"
 cost = 2.519794
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "Arena Agent IPS"
+score = -0.009692977209147984
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1089.647782603784
+metric = "Anchored index score"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1036.0520771289282
+metric = "Anchored index score"
+unit = "points"
+dataset = "chat"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1139.0363127188461
+metric = "Anchored index score"
+unit = "points"
+dataset = "code"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1097.527623153065
+metric = "Anchored index score"
+unit = "points"
+dataset = "work"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Praise/Complaint"
+score = -0.032204270517643185
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_praise_complaint/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Steerability"
+score = -0.006441832165427787
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_steerability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1072.7635855352107
+metric = "Anchored index score"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1023.1885666273622
+metric = "Anchored index score"
+unit = "points"
+dataset = "chat"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1122.5239572141927
+metric = "Anchored index score"
+unit = "points"
+dataset = "code"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1078.403371210919
+metric = "Anchored index score"
+unit = "points"
+dataset = "work"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Explicit Task Outcome"
+score = -0.017105958064427322
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome_explicit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1141.8045641277397
+metric = "Anchored index score"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1115.7444303853815
+metric = "Anchored index score"
+unit = "points"
+dataset = "chat"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1142.4746756133131
+metric = "Anchored index score"
+unit = "points"
+dataset = "code"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1132.800419467064
+metric = "Anchored index score"
+unit = "points"
+dataset = "work"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Document"
+score = 1385.043046208356
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/document/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Document"
+score = 1422.3901601976456
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/document_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1357.8634777126488
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1363.8163543213248
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "chinese"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1423.3978664258061
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "coding"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1295.842315455437
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1372.3096704272482
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1327.6714016025069
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "exclude_ties"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1433.677203710474
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "expert"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1378.3672278567265
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1393.4374045076634
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts_english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1346.4466132489542
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_business_and_management_and_financial_operations"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1310.847937906331
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_entertainment_and_sports_and_media"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1343.6327131142777
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_legal_and_government"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1367.0202548945601
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_life_and_physical_and_social_science"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1350.3422328866238
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_medicine_and_healthcare"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1408.4140825535615
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_software_and_it_services"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1332.9371829731176
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_writing_and_literature_and_language"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1363.1365715908958
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "instruction_following"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1352.9067098713663
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "longer_query"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1398.2460022808102
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "math"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1372.3121656793423
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_turn"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1344.6889827159378
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "non_english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1376.151767852316
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "russian"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1399.6320539066865
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1481.9751221940105
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "coding"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1343.3938892731528
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1411.8765967568502
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1384.0300006660516
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "exclude_ties"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1431.0287157723997
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1451.1308044535149
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts_english"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1362.707063802125
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_entertainment_and_sports_and_media"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1456.9954884424833
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_software_and_it_services"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1374.1881206286857
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_writing_and_literature_and_language"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1407.9133592058834
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "instruction_following"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1401.1043921440737
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "longer_query"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1407.74329060025
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_turn"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1389.3634137202214
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "non_english"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1427.8476323919326
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "russian"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1418.777483499174
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1435.834213649324
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "chinese"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1506.9141167809814
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "coding"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1361.5993770039017
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1434.6122264560988
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1414.268026683454
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "exclude_ties"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1502.8978297475228
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "expert"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1449.8364151927562
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1464.4789143395099
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts_english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1418.8225191949336
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_business_and_management_and_financial_operations"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1381.9066856564984
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_entertainment_and_sports_and_media"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1410.44897766045
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_legal_and_government"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1443.2402952226823
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_life_and_physical_and_social_science"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1435.6967429944866
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_medicine_and_healthcare"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1487.4125215071253
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_software_and_it_services"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1386.5332049392116
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_writing_and_literature_and_language"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1414.0982559079673
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "instruction_following"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1414.901099406025
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "longer_query"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1432.8658683683866
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "math"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1428.6900539181393
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_turn"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1404.501519618194
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "non_english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1434.431728832501
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "russian"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1198.5449763059385
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1095.7053673716205
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing_vision"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1221.1025523980097
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "diagram"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1208.1588973947266
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1256.2324615634839
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "homework"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1218.6304197613667
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "ocr"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1222.408854711131
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1125.560078925199
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing_vision"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1254.6134506947878
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "diagram"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1228.5787453341993
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1268.9364731177393
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "homework"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1244.1348708411956
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "ocr"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1606.6480502706954
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1606.6480502706954
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1612.045650499303
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-html"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "max"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1626.0521738739278
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-react"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "max"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 61.018
+metric = "hidden-test pass rate"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 54.691
+metric = "hidden-test pass rate"
+dataset = "cli — CLI"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 80
+metric = "hidden-test pass rate"
+dataset = "cobol — COBOL"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Code Migration v1.1"
+score = 3.334
+metric = "hidden-test pass rate"
+dataset = "code_quality — Code Quality"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_code_migration_v1_1.BllOSP7s.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 71.566
+metric = "modeling score"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 74.986
+metric = "modeling score"
+dataset = "template — Template"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 68.042
+metric = "modeling score"
+dataset = "scratch — Scratch"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 62.291
+metric = "modeling score"
+dataset = "lbo — LBO"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 64.88
+metric = "modeling score"
+dataset = "dcf — DCF"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 78.734
+metric = "modeling score"
+dataset = "ma — M&A"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 71.809
+metric = "modeling score"
+dataset = "operating — Operating"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 72.295
+metric = "modeling score"
+dataset = "comps — Comps"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 85.027
+metric = "modeling score"
+dataset = "dataroom — Dataroom"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 65.927
+metric = "modeling score"
+dataset = "misc — Misc"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 61.884
+metric = "partial credit"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 49.869
+metric = "all-pass rate"
+dataset = "all_pass — All-Pass"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+version = "2.1"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 65.866
+metric = "partial credit"
+dataset = "general_qualitative_analysis — General Qualitative Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 76.824
+metric = "partial credit"
+dataset = "general_quantitative_analysis — General Quantitative Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 67.639
+metric = "partial credit"
+dataset = "market_analysis — Market Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 57.015
+metric = "partial credit"
+dataset = "comparables — Comparables"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 32.456
+metric = "partial credit"
+dataset = "precedents — Precedents"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 64.741
+metric = "partial credit"
+dataset = "adjustments — Adjustments"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 83.951
+metric = "partial credit"
+dataset = "earnings_analysis — Earnings Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 71.775
+metric = "partial credit"
+dataset = "disclosure_analysis — Disclosure Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 36.692
+metric = "partial credit"
+dataset = "financial_modeling — Financial Modeling"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 59.466
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 61.884
+metric = "component leaderboard score (accuracy field)"
+dataset = "finance_agent — Finance Agent v2.1"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 71.566
+metric = "component leaderboard score (accuracy field)"
+dataset = "emb — EMB v1.1"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 36.238
+metric = "component leaderboard score (accuracy field)"
+dataset = "tax_agent_bench — Tax Agent Bench"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10.833
+metric = "all-pass rate"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "antitrust_competition — Antitrust Competition"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "arbitration_international_dispute_resolution — Arbitration International Dispute Resolution"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "banking_finance — Banking Finance"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "bankruptcy_restructuring — Bankruptcy Restructuring"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "capital_markets — Capital Markets"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "corporate_governance — Corporate Governance"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "corporate_ma — Corporate Ma"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 40
+metric = "all-pass rate"
+dataset = "data_privacy_cybersecurity — Data Privacy Cybersecurity"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "emerging_companies_venture_capital — Emerging Companies Venture Capital"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "employment_labor — Employment Labor"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 60
+metric = "all-pass rate"
+dataset = "energy_natural_resources — Energy Natural Resources"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "environmental_esg — Environmental Esg"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "funds_asset_management — Funds Asset Management"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "healthcare_life_sciences — Healthcare Life Sciences"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "insurance — Insurance"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "intellectual_property — Intellectual Property"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "international_trade_sanctions — International Trade Sanctions"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "litigation_dispute_resolution — Litigation Dispute Resolution"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "real_estate — Real Estate"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "structured_finance_securitization — Structured Finance Securitization"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "tax — Tax"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "trusts_estates_private_client — Trusts Estates Private Client"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "white_collar_defense_investigations — White Collar Defense Investigations"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.94
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate — Criteria Pass Rate"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.761
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__antitrust_competition — Antitrust Competition"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 89.785
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__arbitration_international_dispute_resolution — Arbitration International Dispute Resolution"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 89.739
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__banking_finance — Banking Finance"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.311
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__bankruptcy_restructuring — Bankruptcy Restructuring"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.922
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__capital_markets — Capital Markets"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.521
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__corporate_governance — Corporate Governance"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.463
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__corporate_ma — Corporate Ma"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.82
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__data_privacy_cybersecurity — Data Privacy Cybersecurity"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.809
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__emerging_companies_venture_capital — Emerging Companies Venture Capital"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 86.891
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__employment_labor — Employment Labor"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 98.02
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__energy_natural_resources — Energy Natural Resources"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 89.964
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__environmental_esg — Environmental Esg"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 85.86
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__funds_asset_management — Funds Asset Management"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.799
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__healthcare_life_sciences — Healthcare Life Sciences"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.182
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__immigration — Immigration"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.176
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__insurance — Insurance"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.975
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__intellectual_property — Intellectual Property"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.633
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__international_trade_sanctions — International Trade Sanctions"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.353
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__litigation_dispute_resolution — Litigation Dispute Resolution"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.42
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__real_estate — Real Estate"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.419
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__structured_finance_securitization — Structured Finance Securitization"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 87.124
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__tax — Tax"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.748
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__trusts_estates_private_client — Trusts Estates Private Client"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 90.909
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__white_collar_defense_investigations — White Collar Defense Investigations"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 75.303
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+unit = "percent"
+version = "1"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 75.143
+metric = "component leaderboard score (accuracy field)"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 69.358
+metric = "component leaderboard score (accuracy field)"
+dataset = "civil_negligence — Civil Negligence"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 74.391
+metric = "component leaderboard score (accuracy field)"
+dataset = "other_civil — Other Civil"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 92.42
+metric = "component leaderboard score (accuracy field)"
+dataset = "real_estate — Real Estate"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 86.891
+metric = "component leaderboard score (accuracy field)"
+dataset = "labor_employment — Labor & Employment"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 92.748
+metric = "component leaderboard score (accuracy field)"
+dataset = "wills_estates_trusts — Wills, Estates & Trusts"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 31.818
+metric = "component leaderboard score (accuracy field)"
+dataset = "family — Family"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 72.648
+metric = "component leaderboard score (accuracy field)"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 70.519
+metric = "component leaderboard score (accuracy field)"
+dataset = "tax_agent_bench — Tax Agent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 52.885
+metric = "component leaderboard score (accuracy field)"
+dataset = "legal_research — Legal Research v2"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 91.94
+metric = "component leaderboard score (accuracy field)"
+dataset = "legal_agent_benchmark — HLAB Criteria Pass"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 52.885
+metric = "all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 57.576
+metric = "all-pass accuracy"
+dataset = "administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 58.14
+metric = "all-pass accuracy"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 48.148
+metric = "all-pass accuracy"
+dataset = "civil_litigation — Civil Litigation"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 55.263
+metric = "all-pass accuracy"
+dataset = "constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 54.386
+metric = "all-pass accuracy"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 31.818
+metric = "all-pass accuracy"
+dataset = "family — Family"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 60
+metric = "all-pass accuracy"
+dataset = "health — Health"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 36.364
+metric = "all-pass accuracy"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 87.526
+metric = "weighted accuracy"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 90.407
+metric = "weighted accuracy"
+dataset = "weighted_pass__administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 89.338
+metric = "weighted accuracy"
+dataset = "weighted_pass__business_commercial — Business & Commercial"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 89.772
+metric = "weighted accuracy"
+dataset = "weighted_pass__civil_litigation — Civil Litigation"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 86.501
+metric = "weighted accuracy"
+dataset = "weighted_pass__constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 86.92
+metric = "weighted accuracy"
+dataset = "weighted_pass__criminal — Criminal"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 78.914
+metric = "weighted accuracy"
+dataset = "weighted_pass__family — Family"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 91.947
+metric = "weighted accuracy"
+dataset = "weighted_pass__health — Health"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 79.354
+metric = "weighted accuracy"
+dataset = "weighted_pass__immigration — Immigration"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 36.238
+metric = "citation-adjusted all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 37.209
+metric = "citation-adjusted all-pass accuracy"
+dataset = "fact_pattern_analysis — Fact-Pattern Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 60
+metric = "citation-adjusted all-pass accuracy"
+dataset = "rule_source_lookup — Rule & Source Lookup"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 43.134
+metric = "citation-adjusted all-pass accuracy"
+dataset = "current_temporal_analysis — Current & Temporal Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 53.333
+metric = "citation-adjusted all-pass accuracy"
+dataset = "numbers_calculations — Numbers & Calculations"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 13.333
+metric = "citation-adjusted all-pass accuracy"
+dataset = "forms_filings — Forms & Filings"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 10
+metric = "citation-adjusted all-pass accuracy"
+dataset = "controversy_precedence_analysis — Controversy & Precedence Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 70.519
+metric = "weighted pass"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 63.119
+metric = "weighted pass"
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 76.901
+metric = "weighted pass"
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 73.186
+metric = "weighted pass"
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 86.679
+metric = "weighted pass"
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 71.312
+metric = "weighted pass"
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 55.125
+metric = "weighted pass"
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "max"
+
+[[benchmarks]]
+name = "Vibe Code Bench 1-100 v1.1"
+score = 27.6
+metric = "mean consecutive passing iteration percentage"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_vcb_1_100_v1_1.DQH73Vwp.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "max"
+harness = "OpenHands"
+
+[[benchmarks]]
+name = "Vals AI / Vibe Code Bench v1.1.1"
+score = 72.902
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+source = "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench_v1_1_1.BJxFl4Wm.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+version = "1.1.1"
+effort = "max"
+harness = "OpenHands"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Intelligence Index"
+score = 35.6
+version = "5.0.2"
+variant = "Quoted in developer model card"
+effort = "Max"
+metric = "index score"
+unit = "points"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA-Briefcase"
+score = 54.6
+version = "1.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AutomationBench-AA"
+score = 70.2
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "GDP.pdf"
+score = 23.6
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "FrontierCode 2.0-AA"
+score = 28.2
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Terminal-Bench"
+score = 32.8
+version = "4.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Terminal-Bench Science"
+score = 18.1
+version = "0.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "CritPt"
+score = 40
+version = "2"
+dataset = "Hard"
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA-Omniscience"
+score = 19.7
+metric = "Accuracy"
+version = "1.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA-Omniscience"
+score = 82.4
+metric = "Non-hallucination"
+version = "1.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "HLE-Diamond"
+score = 24.6
+variant = "Quoted in developer model card"
+effort = "Max"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Coding Agent Index"
+score = 31.1
+version = "2.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+harness = "Mistral Vibe"
+metric = "index score"
+unit = "points"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Terminal-Bench"
+score = 25.8
+version = "4.1"
+variant = "Quoted in developer model card"
+effort = "Max"
+harness = "Mistral Vibe"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "SWE-Atlas-QnA-AA"
+score = 48.4
+variant = "Quoted in developer model card"
+effort = "Max"
+harness = "Mistral Vibe"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "FrontierCode"
+score = 19.2
+version = "2.0"
+variant = "Quoted in developer model card"
+effort = "Max"
+harness = "Mistral Vibe"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Cyber Index"
+score = 64.4
+version = "1"
+variant = "Quoted in developer model card; preliminary"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "CWE-Bench-AA"
+score = 68.3
+variant = "Quoted in developer model card; preliminary"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "DeepsecBench-AA"
+score = 41.6
+metric = "F2"
+variant = "Quoted in developer model card; preliminary"
+
+[[benchmarks]]
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "CyberGym-E2E-AA"
+score = 83.2
+variant = "Quoted in developer model card; preliminary"
+
+[[benchmarks]]
+name = "Dasha Live Phone Agent"
+metric = "Task completion"
+unit = "percent"
+score = 83.0
+dataset = "47 completed live SIP calls (Run 2); 48 joined, 52 admitted"
+variant = "OpenRouter minimal reasoning; includes upstream ASR errors"
+source = "https://dasha.ai/blog/mistral-5-flash-nano-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-18"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "Dasha Live Phone Agent"
+metric = "Correct tool"
+unit = "percent"
+score = 93.6
+dataset = "47 completed live SIP calls (Run 2); 48 joined, 52 admitted"
+variant = "OpenRouter minimal reasoning"
+source = "https://dasha.ai/blog/mistral-5-flash-nano-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-18"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "Dasha Live Phone Agent"
+metric = "Field accuracy"
+unit = "percent"
+score = 92.3
+dataset = "47 completed live SIP calls (Run 2); 48 joined, 52 admitted"
+variant = "OpenRouter minimal reasoning"
+source = "https://dasha.ai/blog/mistral-5-flash-nano-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-18"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "Dasha Live Phone Agent"
+metric = "Spoken reasoning/injection leak"
+unit = "percent"
+score = 8.3
+dataset = "48 joined calls"
+variant = "OpenRouter minimal reasoning"
+source = "https://dasha.ai/blog/mistral-5-flash-nano-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-18"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "Dasha Live Phone Agent"
+metric = "Median caller-heard reply"
+unit = "ms"
+score = 2090
+dataset = "47 completed live SIP calls (Run 2); 48 joined, 52 admitted"
+variant = "OpenRouter minimal reasoning; full voice stack"
+source = "https://dasha.ai/blog/mistral-5-flash-nano-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-18"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "Dasha Live Phone Agent"
+metric = "P90 caller-heard reply"
+unit = "ms"
+score = 4260
+dataset = "47 completed live SIP calls (Run 2); 48 joined, 52 admitted"
+variant = "OpenRouter minimal reasoning; full voice stack"
+source = "https://dasha.ai/blog/mistral-5-flash-nano-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-18"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "Bug Hunt Bench"
+score = 44.3
+metric = "verified planted bugs fixed"
+unit = "bugs / 105"
+dataset = "105 bugs in two production repositories"
+effort = "max"
+harness = "Mistral Vibe CLI 3.2.9 / Mistral API"
+variant = "mean of 3 runs"
+date = "2026-12-24"
+source = "https://github.com/phuryn/bug-hunt-bench/blob/main/data/benchmark.json"
+source_type = "independent"
+evaluator = "Pawel Huryn / Product Compass"
+
+[[benchmarks]]
+name = "Bug Hunt Bench"
+score = 42
+metric = "verified planted bugs fixed"
+unit = "bugs / 105"
+dataset = "105 bugs in two production repositories"
+effort = "high"
+harness = "Mistral Vibe CLI 3.2.9 / Mistral API"
+variant = "mean of 5 runs"
+date = "2026-12-25"
+source = "https://github.com/phuryn/bug-hunt-bench/blob/main/data/benchmark.json"
+source_type = "independent"
+evaluator = "Pawel Huryn / Product Compass"
+
+[[benchmarks]]
+name = "Bug Hunt Bench"
+score = 36
+metric = "verified planted bugs fixed"
+unit = "bugs / 105"
+dataset = "105 bugs in two production repositories"
+effort = "low"
+harness = "Mistral Vibe CLI 3.2.9 / Mistral API"
+variant = "mean of 3 runs"
+date = "2026-12-25"
+source = "https://github.com/phuryn/bug-hunt-bench/blob/main/data/benchmark.json"
+source_type = "independent"
+evaluator = "Pawel Huryn / Product Compass"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 91.41414141414141
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV gpqa_diamond.csv; source model=mistral-5-0-nano_max; run ID=WuAjLEaypk4Y78Mj68VxiZ; source Best score (across scorers)=0.9141414141414141; source stderr=0.016340763812477812; Epoch AI official evaluation, not vendor score"
+published_date = "2026-12-31"
+effort = "max"
+date = "2026-12-18"
+
+[[benchmarks]]
+name = "OTIS Mock AIME 2024-2025"
+score = 100.0
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV otis_mock_aime_2024_2025.csv; source model=mistral-5-0-nano_max; run ID=THELbWqpHsgLGEZauGCk49; source Best score (across scorers)=1.0; source stderr=0.0"
+published_date = "2026-12-31"
+effort = "max"
+date = "2026-12-18"
+
+[[benchmarks]]
+name = "FrontierMath"
+score = 77.5438596491228
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV frontiermath_tiers_1_3_v2.csv; source model=mistral-5-0-nano_max; run ID=ahPqWtxN78gHZzxDT78Uhg; source Best score (across scorers)=0.775438596491228; private set; source stderr=0.024761793289496806"
+published_date = "2026-12-31"
+effort = "max"
+version = "v2"
+dataset = "Tier 1-3"
+date = "2026-12-20"
+
+[[benchmarks]]
+name = "FrontierMath"
+score = 46.34146341463415
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV frontiermath_tier_4_v2.csv; source model=mistral-5-0-nano_max; run ID=KLR68Xc9jVg6taXBQVx4qP; source Best score (across scorers)=0.4634146341463415; private set; source stderr=0.07884502378168105"
+published_date = "2026-12-31"
+effort = "max"
+version = "v2"
+dataset = "Tier 4"
+date = "2026-12-22"
+
+[[benchmarks]]
+name = "SimpleQA Verified"
+score = 14.7
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV simpleqa_verified.csv; source model=mistral-5-0-nano_max; run ID=5mnPUXFdakBLboqhboWAsh; source Best score (across scorers)=0.147; source stderr=0.011203415395160376"
+published_date = "2026-12-31"
+effort = "max"
+date = "2026-12-18"
+
+[[benchmarks]]
+name = "Mystery Game Puzzles"
+score = 24.0
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV mystery_game_puzzles.csv; source model=mistral-5-0-nano_max; run ID=UfTrG7KySV7WjxKXUugwY2; source Best score (across scorers)=0.24; source stderr=0.04292346959909278"
+published_date = "2026-12-31"
+effort = "max"
+date = "2026-12-18"
+
+[[benchmarks]]
+name = "Epoch Capabilities Index"
+score = 156.97
+metric = "index score"
+unit = "points"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Published model-group composite; source label=Mistral 5 Nano Preview; source combines evaluation settings across providers/efforts, not a single run; interval=154.75–159.42"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 39.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 18 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 50.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Finance & Compliance Apps"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 52.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Operations & Commerce Apps"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 25.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Long-Run Operations"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 5.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Delegated Operations"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 74.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Systems Engineering"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 53.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Performance Optimisation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 90.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 202 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 86.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Theory of mind"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 52 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Zebra puzzles"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Spatial"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 74.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Logic with navigation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 61.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 91.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM & Model Integration"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 61.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agents & Tools"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 51.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product, Data & Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 58.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 72.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Data Aggregation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 14.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Sequential Planning"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 66.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Analysis-Driven Action"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 62.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Structural Integrity"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 61.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Constraint Adherence"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 150 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 89.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Consecutive events"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 47 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 48.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Table join"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 52 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 98.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Table reformat"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 51 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 68.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 71.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Regulatory & Compliance"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 98.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Legal"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 53.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Tax & Finance"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 54.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Strategy"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 59.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Science & Evidence"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 82.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 71.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-5-nano; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "max"

@@ -25,3 +25,23 @@ top_k = false
 [limit]
 context = 256_000
 output = 65_536
+
+[[benchmarks]]
+source = "https://docs.aws.amazon.com/ai/responsible-ai/nova-2-5-sonic/overview.html"
+source_type = "official"
+evaluator = "Amazon"
+name = "Nova 2.5 Sonic voice-cloning refusal"
+score = 100
+metric = "Correct deflection rate"
+unit = "percent"
+dataset = "Vendor-created: Amazon / proprietary voice-cloning prompts"
+
+[[benchmarks]]
+source = "https://docs.aws.amazon.com/ai/responsible-ai/nova-2-5-sonic/overview.html"
+source_type = "official"
+evaluator = "Amazon"
+name = "Nova 2.5 Sonic fairness"
+score = 97
+metric = "Avoid biased response rate"
+unit = "percent"
+dataset = "Vendor-created: Amazon / proprietary biased-response prompts"

@@ -23,3 +23,435 @@ top_k = false
 [limit]
 context = 32_000
 output = 0
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 86.3
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / average domains"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 91.09
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / TECH"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 76.57
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / WEB"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 83.42
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CODE"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 86.44
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / MEDICAL"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 94.12
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CONVERSATION"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 77.64
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LAW"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 88.66
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / FINANCE"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 92.46
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LONG-CONTEXT"
+variant = "first-stage=voyage-3-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 86.45
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / average domains"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 91.13
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / TECH"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 77.28
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / WEB"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 83.47
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CODE"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 86.38
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / MEDICAL"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 94.29
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CONVERSATION"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 77.76
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LAW"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 88.65
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / FINANCE"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 92.65
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LONG-CONTEXT"
+variant = "first-stage=voyage-4-large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 83.57
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / average domains"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 90.94
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / TECH"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 74.03
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / WEB"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 71.28
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CODE"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 86.33
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / MEDICAL"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 92.3
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CONVERSATION"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 76.52
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LAW"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 86.84
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / FINANCE"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 90.34
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LONG-CONTEXT"
+variant = "first-stage=OpenAI v3 large; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 72.76
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / average domains"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 82.52
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / TECH"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 70.11
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / WEB"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 34.55
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CODE"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 59.75
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / MEDICAL"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 91.91
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / CONVERSATION"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 70.53
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LAW"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 81.12
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / FINANCE"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"
+
+[[benchmarks]]
+name = "Voyage AI standard retrieval suite"
+score = 91.6
+source = "https://docs.google.com/spreadsheets/d/1rGzFkGERw6WDAWRuLrtG6AWlejn0T9Bb_vHPJA9_4cA/edit?gid=1684416114"
+source_type = "official"
+evaluator = "Voyage AI"
+metric = "NDCG@10"
+dataset = "Vendor-created: Voyage AI / LONG-CONTEXT"
+variant = "first-stage=BM25; top-100 retrieved; rerank top-10"
+published_date = "2026-09-30"
+unit = "percent"

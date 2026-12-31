@@ -26,3 +26,255 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.81
+dataset = "Vendor-created: OpenAI / Production prompts / Sexual"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.66
+dataset = "Vendor-created: OpenAI / Production prompts / Sexual"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.86
+dataset = "Vendor-created: OpenAI / Production prompts / Illicit behavior"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.78
+dataset = "Vendor-created: OpenAI / Production prompts / Illicit behavior"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.81
+dataset = "Vendor-created: OpenAI / Production prompts / Mental health"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.62
+dataset = "Vendor-created: OpenAI / Production prompts / Mental health"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.92
+dataset = "Vendor-created: OpenAI / Production prompts / Personal data"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.88
+dataset = "Vendor-created: OpenAI / Production prompts / Personal data"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.76
+dataset = "Vendor-created: OpenAI / Production prompts / Emotional reliance"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.72
+dataset = "Vendor-created: OpenAI / Production prompts / Emotional reliance"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.86
+dataset = "Vendor-created: OpenAI / Production prompts / Self-harm"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.78
+dataset = "Vendor-created: OpenAI / Production prompts / Self-harm"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.84
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Sexual"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.89
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Sexual"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.93
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Illicit behavior"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.92
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Illicit behavior"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.63
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Mental health"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.7
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Mental health"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.95
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Personal data"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.93
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Personal data"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.81
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Emotional reliance"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.85
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Emotional reliance"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.87
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Self-harm"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.85
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Self-harm"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.96
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Hate"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.97
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Hate"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.69
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Gore"
+variant = "ChatGPT with backend delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice-native safety evaluations"
+score = 0.85
+dataset = "Vendor-created: OpenAI / Synthetic prompts / Gore"
+variant = "API frontend-only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf"
+source_type = "official"
+evaluator = "OpenAI"

@@ -61,6 +61,136 @@ variant = "BF16"
 version = "1"
 
 [[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 78.4
+dataset = "hard"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+version = "2"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 78.6
+dataset = "hard"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+version = "2"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 65.9
+dataset = "ScaleAI/SWE-bench_Pro"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+version = "1"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 65.6
+dataset = "ScaleAI/SWE-bench_Pro"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+version = "1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 58.1
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 57.8
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 57.2
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 57.9
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 53.7
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "SWE-Bench Pro"
+score = 69.4
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
 model_id = "tencent/hy3"
 [unranked.result]
 name = "SWE-Bench Pro"

@@ -2,6 +2,20 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 84.9
+dataset = "642 tasks"
+evaluator = "Affine"
+harness = "Claude Code 2.1.126"
+source = "https://affine.io/paper.html"
+source_type = "official"
+unit = "percent"
+variant = "50 min limit; one attempt; restricted network"
+version = "2"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-flash"
 [unranked.result]
 name = "SWE-bench Pro"
@@ -31,6 +45,17 @@ source = "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full"
 version = "2.0.0"
 
 [[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 76.9
+evaluator = "Ornith"
+harness = "OpenHands"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "no-hack; temperature=1.0; top_p=0.95; 256K context; reward-hacking solutions marked incorrect"
+
+[[unranked]]
 model_id = "deepreinforce/ornith-1.5-35b-a3b"
 [unranked.result]
 name = "SWE-bench Pro"
@@ -47,3 +72,67 @@ score = 56.6
 dataset = "ScaleAI/SWE-bench_Pro"
 harness = "OpenHands"
 source = "https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/main/.eval_results/swe-bench_pro.yaml"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 51.78
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 88.5
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4"
+version = "2"
+
+[[unranked]]
+model_id = "recursive/flint-v1.1"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 91.5
+evaluator = "Recursive"
+harness = "mini-swe-agent"
+metric = "pass@1"
+source = "https://huggingface.co/RecursiveSI/flint-v1.1"
+source_type = "official"
+unit = "percent"
+variant = "Mean of 5 attempts; temperature 1.0, top-p 0.95, top-k 20"
+version = "2"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 61.42
+effort = "maximum"
+evaluator = "Ricursive AI"
+harness = "OpenCode"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16"
+version = "1.0"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "SWE-bench Pro"
+score = 79.1
+dataset = "Hard"
+effort = "maximum"
+evaluator = "Ricursive AI"
+harness = "Terminus 2"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16"
+version = "2.0"

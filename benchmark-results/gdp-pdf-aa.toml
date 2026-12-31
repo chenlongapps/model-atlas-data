@@ -146,6 +146,17 @@ source = "https://artificialanalysis.ai/models/claude-fable-5-2-low"
 variant = "Default Fallback; extracted text and adapted page images; no tools; five attempts per task; GPT-5.6 Luna (medium) criterion judge"
 
 [[results]]
+model_id = "inclusionai/ling-3.2-flash"
+[results.result]
+name = "GDP.pdf"
+score = 24.8
+evaluator = "inclusionAI"
+metric = "all-pass rate"
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+unit = "percent"
+
+[[results]]
 model_id = "anthropic/claude-fable-5-2"
 [results.result]
 name = "GDP.pdf"
@@ -232,3 +243,14 @@ effort = "Xhigh"
 metric = "all-pass rate"
 source = "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh"
 variant = "Default Fallback; extracted text and adapted page images; no tools; five attempts per task; GPT-5.6 Luna (medium) criterion judge"
+
+[[results]]
+model_id = "inclusionai/ling-3.2-air"
+[results.result]
+name = "GDP.pdf"
+score = 16
+evaluator = "inclusionAI"
+metric = "all-pass rate"
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+unit = "percent"

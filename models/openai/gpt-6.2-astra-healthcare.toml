@@ -29,3 +29,78 @@ top_k = false
 context = 1_050_000
 input = 922_000
 output = 128_000
+
+[[benchmarks]]
+name = "HealthBench Professional"
+score = 71.44680883074518
+metric = "length-normalized weighted rubric score"
+unit = "percent"
+dataset = "525 tasks"
+effort = "low"
+variant = "Healthcare search configuration; web search enabled"
+cost = 0.234361472380952
+cost_unit = "USD/scored response"
+published_date = "2026-11-16"
+source = "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "HealthBench Professional"
+score = 72.0942859485964
+metric = "length-normalized weighted rubric score"
+unit = "percent"
+dataset = "525 tasks"
+effort = "medium"
+variant = "Healthcare search configuration; web search enabled"
+cost = 0.290284451428571
+cost_unit = "USD/scored response"
+published_date = "2026-11-16"
+source = "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "HealthBench Professional"
+score = 71.84328005671118
+metric = "length-normalized weighted rubric score"
+unit = "percent"
+dataset = "525 tasks"
+effort = "high"
+variant = "Healthcare search configuration; web search enabled"
+cost = 0.562387147301587
+cost_unit = "USD/scored response"
+published_date = "2026-11-16"
+source = "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "HealthBench Professional"
+score = 73.4586335010118
+metric = "length-normalized weighted rubric score"
+unit = "percent"
+dataset = "525 tasks"
+effort = "xhigh"
+variant = "Healthcare search configuration; web search enabled"
+cost = 0.793800474285714
+cost_unit = "USD/scored response"
+published_date = "2026-11-16"
+source = "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "HealthBench Professional"
+score = 74.36030330313922
+metric = "length-normalized weighted rubric score"
+unit = "percent"
+dataset = "525 tasks"
+effort = "max"
+variant = "Healthcare search configuration; web search enabled"
+cost = 1.36851489079365
+cost_unit = "USD/scored response"
+published_date = "2026-11-16"
+source = "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/"
+source_type = "official"
+evaluator = "OpenAI"

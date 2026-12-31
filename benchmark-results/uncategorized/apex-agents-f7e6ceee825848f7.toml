@@ -2,6 +2,16 @@
 groups = []
 
 [[unranked]]
+model_id = "alibaba/qwen4-35b-a3b"
+[unranked.result]
+name = "APEX-Agents"
+score = 59.0
+evaluator = "Mercor"
+source = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+source_type = "independent"
+version = "1.1"
+
+[[unranked]]
 model_id = "alibaba/qwen4-max"
 [unranked.result]
 name = "APEX-Agents"
@@ -17,6 +27,41 @@ score = 29.17
 metric = "score"
 source = "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin"
 variant = "highest reasoning effort"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "APEX-Agents"
+score = 69.4
+effort = "max"
+evaluator = "Mercor"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "independent"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[unranked.result]
+name = "APEX-Agents"
+score = 76.2
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+source_type = "official"
+
+[[unranked]]
+model_id = "paperinstruments/ultramarine-1-flash"
+[unranked.result]
+name = "APEX-Agents"
+score = 57.0
+effort = "max"
+evaluator = "Paper Instruments"
+harness = "Mercor Loop agent"
+metric = "Pass@1"
+published_date = "2026-10-14"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+source_type = "official"
+variant = "mean of 3 runs"
+version = "1.1"
 
 [[unranked]]
 model_id = "tencent/hy3"

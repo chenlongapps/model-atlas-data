@@ -2,6 +2,15 @@
 groups = []
 
 [[unranked]]
+model_id = "liquid/lfm2.5-24b-a2b"
+[unranked.result]
+name = "PinchBench"
+score = 83.18
+evaluator = "Liquid AI"
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+
+[[unranked]]
 model_id = "nvidia/nemotron-3.5-lightning"
 [unranked.result]
 name = "PinchBench"

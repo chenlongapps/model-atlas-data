@@ -23,3 +23,73 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 95.9
+source = "https://fish.audio/blog/fish-audio-drama-3/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+metric = "accuracy"
+dataset = "Names of brands, places and technical terms"
+variant = "Drama 3 Preview as chart label"
+published_date = "2026-10-13"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 95.3
+source = "https://fish.audio/blog/fish-audio-drama-3/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+metric = "accuracy"
+dataset = "Words whose reading depends on context"
+variant = "Drama 3 Preview as chart label"
+published_date = "2026-10-13"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 93.6
+source = "https://fish.audio/blog/fish-audio-drama-3/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+metric = "accuracy"
+dataset = "Shorthand"
+variant = "Drama 3 Preview as chart label"
+published_date = "2026-10-13"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 86.3
+source = "https://fish.audio/blog/fish-audio-drama-3/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+metric = "accuracy"
+dataset = "Exact sequences"
+variant = "Drama 3 Preview as chart label"
+published_date = "2026-10-13"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 93.2
+source = "https://fish.audio/blog/fish-audio-drama-3/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+metric = "accuracy"
+dataset = "Overall"
+variant = "Drama 3 Preview as chart label"
+published_date = "2026-10-13"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Speech Arena"
+score = 1280
+metric = "Elo"
+variant = "Provider Voice Arena"
+source = "https://qwenaudio.github.io/en/blog/tts-plus-artificial-analysis/"
+evaluator = "Artificial Analysis"
+source_type = "independent"
+published_date = "2026-12-01"

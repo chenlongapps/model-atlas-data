@@ -1,0 +1,15 @@
+id = "unlimited-svg-bench"
+name = "Unlimited SVG Bench"
+metric = "overall"
+unit = "points / 100"
+category = "vision"
+organization = "Baidu"
+url = "https://github.com/ernie-research/Unlimited-SVG-Bench"
+description = "Measures raster-to-editable-SVG reconstruction fidelity over 500 reference images, 15 categories and 22,796 visual checks."
+scoring = "Overall = 0.50 × visual pass score + LPIPS point contribution + PSNR point contribution; each image scored by roundtable judges excluding the model under test."
+higher_is_better = true
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 100
+capabilities = ["vision"]
+format = "dataset"

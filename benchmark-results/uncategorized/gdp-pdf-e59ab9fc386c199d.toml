@@ -31,6 +31,17 @@ metric = "score"
 source = "https://surgehq.ai/benchmarks/gdp-pdf"
 
 [[unranked]]
+model_id = "inclusionai/ling-3.3-flash"
+[unranked.result]
+name = "GDP.pdf"
+score = 38
+evaluator = "inclusionAI"
+metric = "all requirements met"
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
 model_id = "meta/muse-wonder-1.0"
 [unranked.result]
 name = "GDP.pdf"
@@ -49,3 +60,69 @@ date = "2026-10-12"
 metric = "score"
 source = "https://research.meta.ai/static/muse-wonder-model-card"
 variant = "max effort"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "GDP.pdf"
+score = 27
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "GDP.pdf"
+score = 23.6
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "GDP.pdf"
+score = 85.7
+effort = "max"
+evaluator = "Moonshot AI"
+metric = "task-macro mean rubric pass rate"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "with Python; 5 runs"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "GDP.pdf"
+score = 34.6
+effort = "max"
+evaluator = "Moonshot AI"
+metric = "strict pass rate among fully scored responses"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "5 runs"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "GDP.pdf"
+score = 16.8
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "GDP.pdf"
+score = 25.2
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"

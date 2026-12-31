@@ -2,6 +2,40 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 81.4
+evaluator = "Affine"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "GPQA Diamond"
+score = 84.3
+dataset = "English"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "GPQA Diamond"
+score = 81.3
+dataset = "German"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-27b"
 [unranked.result]
 name = "GPQA Diamond"
@@ -39,6 +73,46 @@ unit = "percent"
 variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
 
 [[unranked]]
+model_id = "gnani/evon-v3.5"
+[unranked.result]
+name = "GPQA Diamond"
+score = 68.2
+evaluator = "Gnani AI"
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+variant = "thinking on"
+
+[[unranked]]
+model_id = "liquid/lfm2.5-24b-a2b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 74.42
+evaluator = "Liquid AI"
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 63.37
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+
+[[unranked]]
+model_id = "literal-labs/whittle-9b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 71.7
+dataset = "full test set"
+evaluator = "Literal Labs"
+published_date = "2026-12-01"
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+
+[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "GPQA Diamond"
@@ -48,12 +122,90 @@ source = "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
 variant = "xhigh effort"
 
 [[unranked]]
+model_id = "openai/gpt-live-1.2"
+[unranked.result]
+name = "GPQA Diamond"
+score = 82.8
+evaluator = "OpenAI"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+unit = "percent"
+variant = "without tools or delegation"
+
+[[unranked]]
+model_id = "ovh/olala-mini-7a1b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 50.5
+evaluator = "OVHcloud"
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 87.7
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"
+
+[[unranked]]
+model_id = "radixark/daisyrose-27b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 90.7
+effort = "xhigh"
+evaluator = "RadixArk"
+harness = "simple-evals"
+published_date = "2026-11-18"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+variant = "8 repetitions per question (198); answer order reshuffled; higher of BF16/FP8 runs"
+
+[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "GPQA Diamond"
 score = 90.6
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 90.3
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 89.3
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "GPQA Diamond"
+score = 85.2
+effort = "maximum"
+evaluator = "Ricursive AI"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
 variant = "BF16"
 
 [[unranked]]
@@ -69,6 +221,15 @@ model_id = "sakana/fugu-ultra"
 name = "GPQA Diamond"
 score = 95.5
 source = "https://console.sakana.ai/models"
+
+[[unranked]]
+model_id = "subquadratic/subq-savant-1.4"
+[unranked.result]
+name = "GPQA Diamond"
+score = 92.4
+evaluator = "Subquadratic"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
 
 [[unranked]]
 model_id = "tencent/hy3"

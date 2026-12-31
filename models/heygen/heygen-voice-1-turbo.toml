@@ -24,3 +24,81 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+score = 50
+dataset = "24 scripts; 56 spoken details"
+variant = "8 kHz; Deepgram Nova-3 recognizer"
+source = "https://dasha.ai/blog/speechify-simba-3-5-vs-heygen-voice-1-turbo"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-27"
+published_date = "2026-12-27"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+score = 51
+dataset = "24 scripts; 56 spoken details"
+variant = "8 kHz; GPT-4o mini Transcribe recognizer"
+source = "https://dasha.ai/blog/speechify-simba-3-5-vs-heygen-voice-1-turbo"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-27"
+published_date = "2026-12-27"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Median audible onset"
+unit = "ms"
+score = 713.2
+dataset = "Streaming synthesis"
+variant = "Warm; 30 calls"
+source = "https://dasha.ai/blog/speechify-simba-3-5-vs-heygen-voice-1-turbo"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-27"
+published_date = "2026-12-27"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "P90 audible onset"
+unit = "ms"
+score = 855.3
+dataset = "Streaming synthesis"
+variant = "Warm; 30 calls"
+source = "https://dasha.ai/blog/speechify-simba-3-5-vs-heygen-voice-1-turbo"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-27"
+published_date = "2026-12-27"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Median audible onset"
+unit = "ms"
+score = 825
+dataset = "Streaming synthesis"
+variant = "Cold; 10 calls"
+source = "https://dasha.ai/blog/speechify-simba-3-5-vs-heygen-voice-1-turbo"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-27"
+published_date = "2026-12-27"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "P90 audible onset"
+unit = "ms"
+score = 904.5
+dataset = "Streaming synthesis"
+variant = "Cold; 10 calls"
+source = "https://dasha.ai/blog/speechify-simba-3-5-vs-heygen-voice-1-turbo"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-27"
+published_date = "2026-12-27"

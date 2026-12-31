@@ -46,3 +46,107 @@ url = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
 [[links]]
 url = "https://corporate.ovhcloud.com/en-ie/newsroom/news/ovh-olala-mini/"
 type = "announcement"
+
+[[benchmarks]]
+name = "IFBench"
+score = 57.7
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "Multi-IF"
+score = 71.2
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "LIFEBench"
+score = 79.3
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 50.5
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "TruthfulQA"
+score = 66.6
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "DROP"
+score = 83.8
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "HumanEval+"
+score = 88.3
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "MBPP+"
+score = 75.1
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "AIME 2024"
+score = 60.7
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "AIME 2025"
+score = 61.3
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "AIME 2026"
+score = 52.7
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "MGSM"
+score = 68.7
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"
+
+[[benchmarks]]
+name = "BFCL V3"
+score = 59.6
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+evaluator = "OVHcloud"
+unit = "percent"

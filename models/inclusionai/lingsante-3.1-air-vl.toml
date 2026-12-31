@@ -38,3 +38,227 @@ output = 32_768
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL"
+
+[[benchmarks]]
+name = "AFUMED-Derm"
+score = 70.01
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+dataset = "Vendor-created: inclusionAI / skin conditions"
+
+[[benchmarks]]
+name = "AFUMED-Food"
+score = 72.8
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+dataset = "Vendor-created: inclusionAI / food"
+
+[[benchmarks]]
+name = "AFUMED-Report"
+score = 90.7
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+dataset = "Vendor-created: inclusionAI / medical reports"
+
+[[benchmarks]]
+name = "CheXpert Plus"
+score = 46.21
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+metric = "mean of CRIMSON, RaTEScore and RadGraph"
+dataset = "test"
+
+[[benchmarks]]
+name = "IU X-RAY"
+score = 64.34
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+metric = "mean of CRIMSON, RaTEScore and RadGraph"
+dataset = "test"
+
+[[benchmarks]]
+name = "MIMIC-CXR"
+score = 47.2
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+metric = "mean of CRIMSON, RaTEScore and RadGraph"
+dataset = "test"
+
+[[benchmarks]]
+name = "MedXpertQA-MM"
+score = 72.1
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "MMMU-Pro-Med"
+score = 73.95
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "OmniMedVQA"
+score = 93.64
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+dataset = "verified subset of original dataset"
+
+[[benchmarks]]
+name = "PathVQA"
+score = 71.57
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "PMC-VQA"
+score = 65.82
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+dataset = "verified subset of official V2 test"
+
+[[benchmarks]]
+name = "SLAKE"
+score = 86.24
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "VQA-RAD"
+score = 81.15
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "GMAI-MMBench"
+score = 66.33
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "MedQ-Bench"
+score = 62
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+metric = "overall accuracy"
+dataset = "MedQ-Perception (MCQ) test"
+
+[[benchmarks]]
+name = "MedQA_USMLE"
+score = 94.34
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "MedMCQA"
+score = 81.54
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "MedXpertQA-Text"
+score = 50.65
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "DiagnosisArena-MCQ"
+score = 81.7
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "ReDisQA"
+score = 90.81
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "HealthBench Professional"
+score = 49.59
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "CharXiv-RQ"
+score = 84.3
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 91.2
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+version = "1.5"
+
+[[benchmarks]]
+name = "BrowseComp-VL"
+score = 62.8
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+harness = "Internal multimodal search harness"
+
+[[benchmarks]]
+name = "MMSearch"
+score = 83.0
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+harness = "Internal multimodal search harness"
+
+[[benchmarks]]
+name = "AndroidWorld"
+score = 86.84
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"

@@ -82,6 +82,39 @@ metric = "index score"
 source = "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
 
 [[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Artificial Analysis Coding Agent Index"
+score = 49.8
+evaluator = "Artificial Analysis"
+source = "https://mistral.ai/news/mistral-large-4/"
+source_type = "independent"
+unit = "percent"
+variant = "Vendor-reported preview results"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4-1t-a52b"
+[unranked.result]
+name = "Artificial Analysis Coding Agent Index"
+score = 48
+effort = "High"
+evaluator = "Artificial Analysis"
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+unit = "percent"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4-1t-a52b"
+[unranked.result]
+name = "Artificial Analysis Coding Agent Index"
+score = 35
+effort = "Medium"
+evaluator = "Artificial Analysis"
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+unit = "percent"
+
+[[unranked]]
 model_id = "moonshotai/kimi-k2.6"
 [unranked.result]
 name = "Artificial Analysis Coding Agent Index"
@@ -139,6 +172,16 @@ harness = "Cursor CLI"
 metric = "average pass@1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
 variant = "medium"
+
+[[unranked]]
+model_id = "subquadratic/subq-savant-1.5"
+[unranked.result]
+name = "Artificial Analysis Coding Agent Index"
+score = 51.3
+evaluator = "Artificial Analysis"
+source = "https://subq.ai/subq-savant-1-5"
+source_type = "independent"
+variant = "top published configuration in developer coding agent"
 
 [[unranked]]
 model_id = "zhipuai/glm-5.1"

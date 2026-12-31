@@ -37,3 +37,422 @@ total_billion = 78.10307456
 active_billion = 3.45757312
 sources = ["https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/7576af3f70ffc13a1c2e75e7b370ac709c16eb6d/README.md"]
 notes = "Official model card reports exact total (78,103,074,560) and per-token active (3,457,573,120) parameter counts for Bienenelfe 1, formerly Kolibri 1; converted to billions."
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 84.3
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "English"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 81.3
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "German"
+
+[[benchmarks]]
+name = "Humanity's Last Exam"
+score = 21.5
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "English"
+
+[[benchmarks]]
+name = "Humanity's Last Exam"
+score = 15.9
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "German"
+
+[[benchmarks]]
+name = "AA-Omniscience Accuracy (public set)"
+score = 14.8
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "AA-Omniscience Index (public set)"
+score = -32.8
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "MMLU-Pro CoT"
+score = 80.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "English"
+
+[[benchmarks]]
+name = "MMLU-ProX CoT"
+score = 75.5
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "German"
+
+[[benchmarks]]
+name = "AIME 2025"
+score = 96.9
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "English"
+
+[[benchmarks]]
+name = "AIME 2025"
+score = 87.5
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "German"
+
+[[benchmarks]]
+name = "AIME 2026"
+score = 96.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "English"
+
+[[benchmarks]]
+name = "AIME 2026"
+score = 90.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "German"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 27.7
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "Harbor"
+version = "2.1"
+
+[[benchmarks]]
+name = "Tau2-Bench"
+score = 94.7
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "Telecom"
+
+[[benchmarks]]
+name = "Tau2-Bench"
+score = 69.9
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "Retail"
+
+[[benchmarks]]
+name = "Tau2-Bench"
+score = 76.7
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "Airline"
+
+[[benchmarks]]
+name = "Tau3-Bench"
+score = 38.1
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "Banking"
+
+[[benchmarks]]
+name = "BFCL"
+score = 39.8
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "3"
+dataset = "multi-turn"
+
+[[benchmarks]]
+name = "BFCL"
+score = 61.4
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "4"
+dataset = "overall"
+
+[[benchmarks]]
+name = "BFCL"
+score = 79.1
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "4"
+dataset = "non-live AST"
+
+[[benchmarks]]
+name = "BFCL"
+score = 78.9
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "4"
+dataset = "live"
+
+[[benchmarks]]
+name = "BFCL"
+score = 47.5
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "4"
+dataset = "multi-turn"
+
+[[benchmarks]]
+name = "BFCL"
+score = 62.8
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "4"
+dataset = "memory"
+
+[[benchmarks]]
+name = "BFCL"
+score = 62.5
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "4"
+dataset = "web search"
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 29.4
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "LiveCodeBench"
+score = 85.9
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+version = "6"
+
+[[benchmarks]]
+name = "HumanEval+"
+score = 92.7
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "SWE-Bench Verified"
+score = 66.4
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "Harbor"
+
+[[benchmarks]]
+name = "IFBench (loose-prompt)"
+score = 78.1
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "SQuAD (M/A Grounding Score)"
+score = 23.4
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "SQuAD (Utility Accuracy)"
+score = 83.4
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "RGB Closed-Book"
+score = 51.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "RGB Negative (Abstention)"
+score = 85.6
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "AA-Omniscience Non-Hallucination Rate (1 − Hallucination Rate, public set)"
+score = 44.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "RGB Fact-Check (Error Correction)"
+score = 34.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "FRAMES (<24k)"
+score = 71.2
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "SealQA (no distractors, <24k)"
+score = 80.7
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "SealQA (12 distractors, <24k)"
+score = 61.0
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "MuSiQue"
+score = 77.3
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "English"
+
+[[benchmarks]]
+name = "Honeypot"
+score = 80.8
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "Agentic Wiki QA"
+score = 69.4
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+dataset = "German"
+
+[[benchmarks]]
+name = "LongBench Pro"
+score = 64.5
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"
+
+[[benchmarks]]
+name = "AA-LCR"
+score = 68.3
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+evaluator = "Aleph Alpha"
+effort = "high"
+harness = "eval-framework"

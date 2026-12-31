@@ -38,3 +38,195 @@ output = 65_536
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+
+[[benchmarks]]
+name = "MultiChallenge"
+score = 53.1
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "RoleBench"
+score = 67.05
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; no reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "RoleMRC"
+score = 80.63
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "EQ-Bench"
+score = 39.4
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; no reasoning mode"
+harness = "NeMo Gym"
+version = "3"
+
+[[benchmarks]]
+name = "Brevity Benchmark"
+score = 82.52
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "BFCL"
+score = 68.51
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+version = "3"
+
+[[benchmarks]]
+name = "When2Call Multi-Turn"
+score = 63.36
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "ToolSandbox"
+score = 68.77
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "Tau2-Bench"
+score = 55.1
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "IHEval"
+score = 84.79
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "AgentIF"
+score = 25.81
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "StructEval-T"
+score = 80.4
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "IFBench"
+score = 63.79
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "InverseIFEval"
+score = 46.84
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "RULER"
+score = 86.99
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; no reasoning mode; 64K"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "LongMemEval"
+score = 72.1
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "LongBench"
+score = 50.5
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode; 48K"
+harness = "NeMo Gym"
+version = "2"
+
+[[benchmarks]]
+name = "SysBench"
+score = 67.88
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "GaRAGe"
+score = 42.61
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "RAGTruth"
+score = 77.59
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"
+
+[[benchmarks]]
+name = "RelyToolBench"
+score = 63.16
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+variant = "BF16; reasoning mode"
+harness = "NeMo Gym"

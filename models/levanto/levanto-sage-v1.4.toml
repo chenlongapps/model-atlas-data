@@ -36,3 +36,192 @@ output = 0
 label = "Documentation"
 url = "https://docs.levanto.ai/"
 type = "docs"
+
+[[benchmarks]]
+name = "JevBench"
+score = 65.882
+metric = "intelligence"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 83.665
+metric = "calibration"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 74.773
+metric = "capability"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 68.8
+metric = "speed"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 59.61
+metric = "cost axis"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 68.444
+metric = "composite A"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 67.916
+metric = "composite B"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "JevBench"
+score = 68.444
+metric = "composite C"
+source = "https://benchmarkheaven.com/jev-models/v1.6.23"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+dataset = "draw v1.6-regular-20261012; 1500 items"
+variant = "v1.6.23 price-only update; 17 nonresponses scored wrong"
+date = "2026-10-13"
+published_date = "2026-10-16"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 47.907
+metric = "composite"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "A300+P300"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 68.1
+metric = "intelligence"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "A300+P300"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 83.5
+metric = "calibration"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "A300+P300"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 81.0
+metric = "speed"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "A300+P300"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 43.2
+metric = "cost axis"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "A300+P300"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 72.8
+metric = "accuracy"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "public"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+unit = "percent"
+
+[[benchmarks]]
+name = "Image JevBench"
+score = 83.3
+metric = "accuracy"
+source = "https://benchmarkheaven.com/image-jev-bench/sage_1_4_images"
+source_type = "independent"
+evaluator = "Benchmark Heaven"
+version = "0.3.0"
+dataset = "sealed"
+variant = "images beta; reasoning off; fast latency; 80 abstentions scored argmax"
+date = "2026-10-16"
+published_date = "2026-12-10"
+unit = "percent"

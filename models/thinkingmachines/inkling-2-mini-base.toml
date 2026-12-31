@@ -49,3 +49,355 @@ url = "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
 [[links]]
 url = "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
 type = "model_card"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 3.628293880635914
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_other-2026-12-18_17-26-47.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_other"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 4.651448278236839
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_other-2026-12-18_17-26-47.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_other"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.2902635104508731
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_other-2026-12-18_17-26-47.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_other"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.37211586225894716
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_other-2026-12-18_17-26-47.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_other"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 6.181092377867638
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_math-2026-12-18_16-52-36.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / arxiv_math"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 7.263494066026609
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_math-2026-12-18_16-52-36.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / arxiv_math"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.4944873902294111
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_math-2026-12-18_16-52-36.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / arxiv_math"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.5810795252821287
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_math-2026-12-18_16-52-36.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / arxiv_math"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 3.257726924005359
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_javascript-2026-12-18_17-19-20.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_javascript"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 4.188695450835906
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_javascript-2026-12-18_17-19-20.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_javascript"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.2606181539204287
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_javascript-2026-12-18_17-19-20.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_javascript"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.33509563606687254
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_javascript-2026-12-18_17-19-20.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_javascript"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 2.8242267196422874
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_cpp-2026-12-18_17-15-00.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_cpp"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 3.7600327357718735
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_cpp-2026-12-18_17-15-00.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_cpp"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.22593813757138298
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_cpp-2026-12-18_17-15-00.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_cpp"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.30080261886174986
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_cpp-2026-12-18_17-15-00.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_cpp"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 6.340430986234861
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_cs-2026-12-18_16-47-35.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / arxiv_cs"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 7.402400731608622
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_cs-2026-12-18_16-47-35.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / arxiv_cs"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.5072344788987889
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_cs-2026-12-18_16-47-35.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / arxiv_cs"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.5921920585286897
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-arxiv_cs-2026-12-18_16-47-35.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / arxiv_cs"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 7.491889106107272
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_markdown-2026-12-18_17-22-54.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_markdown"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 8.982825600005647
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_markdown-2026-12-18_17-22-54.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / github_markdown"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.5993511284885817
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_markdown-2026-12-18_17-22-54.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_markdown"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.7186260480004518
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-github_markdown-2026-12-18_17-22-54.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / github_markdown"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 10.2312916983032
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_english-2026-12-18_16-39-01.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / ao3_english"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 11.602100474045331
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_english-2026-12-18_16-39-01.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / ao3_english"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.818503335864256
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_english-2026-12-18_16-39-01.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / ao3_english"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.9281680379236265
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_english-2026-12-18_16-39-01.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / ao3_english"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 12.227967500242595
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_nonenglish-2026-12-18_16-42-04.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / ao3_nonenglish"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 14.021746804320523
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_nonenglish-2026-12-18_16-42-04.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "compression ratio"
+unit = "percent"
+dataset = "2026-10 / ao3_nonenglish"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 0.9782374000194076
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_nonenglish-2026-12-18_16-42-04.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / ao3_nonenglish"
+variant = "raw; 500 samples; no chunking; BOS=add_newline_token"
+
+[[benchmarks]]
+name = "Uncheatable Eval"
+score = 1.1217397443456418
+source = "https://huggingface.co/spaces/Jellyfish042/UncheatableEval/blob/main/data/2026-10/Inkling-2-Mini-Base-UncheatableEval-2026-10-ao3_nonenglish-2026-12-18_16-42-04.json"
+source_type = "independent"
+evaluator = "Jellyfish042"
+metric = "bits per byte"
+unit = "bits/byte"
+dataset = "2026-10 / ao3_nonenglish"
+variant = "style controlled; mask_2026-10_E82_by_cat.npz; 500 samples; no chunking; BOS=add_newline_token"

@@ -1,0 +1,16 @@
+id = "epoch-precision-chess"
+name = "Precision Chess"
+metric = "mean centipawn loss"
+unit = "centipawns"
+category = "games"
+higher_is_better = false
+url = "https://epoch.ai/benchmarks/precision-chess"
+organization = "Epoch AI"
+description = "Measures decision quality during ten moves from complex chess starting positions against Stockfish."
+scoring = "Mean loss in centipawns relative to the engine-recommended move; smaller is better."
+capabilities = ["games"]
+format = "interactive"
+verified_on = "2026-12-31"
+license = "CC BY 4.0 (Epoch AI published evaluation results)"
+sources = ["https://epoch.ai/benchmarks/use-this-data", "https://epoch.ai/benchmarks/precision-chess"]
+min_score = 0

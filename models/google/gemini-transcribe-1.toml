@@ -27,3 +27,429 @@ top_k = true
 [limit]
 context = 1_048_576
 output = 262_144
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 6
+metric = "WER"
+dataset = "All seven accents"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 72.7
+metric = "Entity Accuracy"
+dataset = "All seven accents"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 5.5
+metric = "WER"
+dataset = "US English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 75.5
+metric = "Entity Accuracy"
+dataset = "US English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 5.4
+metric = "WER"
+dataset = "Indian English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 72.9
+metric = "Entity Accuracy"
+dataset = "Indian English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 6.5
+metric = "WER"
+dataset = "Nigerian English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 70.6
+metric = "Entity Accuracy"
+dataset = "Nigerian English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 5.9
+metric = "WER"
+dataset = "East African English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 72.4
+metric = "Entity Accuracy"
+dataset = "East African English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 5.7
+metric = "WER"
+dataset = "Filipino English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 73.8
+metric = "Entity Accuracy"
+dataset = "Filipino English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 6.4
+metric = "WER"
+dataset = "Mexican English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 71.8
+metric = "Entity Accuracy"
+dataset = "Mexican English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 6.5
+metric = "WER"
+dataset = "Portuguese English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Voice Arena"
+score = 72
+metric = "Entity Accuracy"
+dataset = "Portuguese English"
+variant = "batch"
+unit = "percent"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.46
+metric = "WER"
+dataset = "ar-EG"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 12.71
+metric = "WER"
+dataset = "bn-IN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.8
+metric = "CER"
+dataset = "zh-CN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.99
+metric = "WER"
+dataset = "de-DE"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.71
+metric = "WER"
+dataset = "en-US"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.97
+metric = "WER"
+dataset = "es-ES"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.97
+metric = "WER"
+dataset = "es-US"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.79
+metric = "WER"
+dataset = "fr-FR"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.09
+metric = "WER"
+dataset = "hi-IN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.43
+metric = "WER"
+dataset = "id-ID"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.35
+metric = "WER"
+dataset = "it-IT"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.02
+metric = "CER"
+dataset = "ja-JP"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.33
+metric = "CER"
+dataset = "ko-KR"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 11.98
+metric = "WER"
+dataset = "mr-IN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.16
+metric = "WER"
+dataset = "nl-NL"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.11
+metric = "WER"
+dataset = "pl-PL"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.66
+metric = "WER"
+dataset = "pt-BR"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.64
+metric = "WER"
+dataset = "ro-RO"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.64
+metric = "WER"
+dataset = "ru-RU"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 17.79
+metric = "WER"
+dataset = "ta-IN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 14.9
+metric = "WER"
+dataset = "te-IN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.49
+metric = "CER"
+dataset = "th-TH"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.56
+metric = "WER"
+dataset = "tr-TR"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.41
+metric = "WER"
+dataset = "uk-UA"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.79
+metric = "WER"
+dataset = "vi-VN"
+variant = "batch"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_transcribe_1_model_evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"

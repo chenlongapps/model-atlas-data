@@ -26,3 +26,138 @@ top_k = false
 [limit]
 context = 128_000
 output = 2_048
+
+[[benchmarks]]
+name = "ViDoRe V3"
+score = 85.8
+metric = "RCP-nDCG@10"
+variant = "parsed text"
+published_date = "2026-09-30"
+dataset = "eight enterprise domains"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "FinanceBench"
+score = 80.1
+metric = "RCP-nDCG@10"
+variant = "text retrieval"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "FinQA"
+score = 90
+metric = "RCP-nDCG@10"
+variant = "text retrieval"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "ViDoRe V3"
+score = 85
+metric = "RCP-nDCG@10"
+variant = "text retrieval"
+published_date = "2026-09-30"
+dataset = "Finance"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere parsed-document suite"
+score = 84.8
+metric = "RCP-nDCG@10"
+variant = "Gemini 1.5 Flash parser"
+published_date = "2026-09-30"
+dataset = "Vendor-created: Cohere / parsed-document suite"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere fused text-image retrieval suite"
+score = 82.3
+metric = "nDCG@10"
+variant = "Fused text-image retrieval"
+published_date = "2026-09-30"
+dataset = "Vendor-created: Cohere / five datasets"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere page-image finance suite"
+score = 77.0
+metric = "nDCG@10"
+variant = "Page-image retrieval"
+published_date = "2026-09-30"
+dataset = "Vendor-created: Cohere / five finance datasets"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "RepairBench"
+score = 86.9
+metric = "RCP-nDCG@10"
+variant = "parsed PDF"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "CoFiF"
+score = 87.4
+metric = "RCP-nDCG@10"
+variant = "parsed PDF; FR"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "FinanceBench"
+score = 81.5
+metric = "RCP-nDCG@10"
+variant = "parsed PDF"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "MPQMA"
+score = 82.3
+metric = "RCP-nDCG@10"
+variant = "parsed PDF"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "RepairBench"
+score = 83.1
+metric = "nDCG@10"
+variant = "fused text-image; multilingual subsets"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "FinanceBench"
+score = 66.1
+metric = "nDCG@10"
+variant = "page image"
+published_date = "2026-09-30"
+source = "https://cohere.com/blog/embed-5"
+source_type = "official"
+evaluator = "Cohere"

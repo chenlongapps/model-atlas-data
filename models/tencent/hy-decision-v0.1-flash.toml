@@ -38,3 +38,43 @@ output = 0
 label = "Documentation"
 url = "https://cloud.tencent.com/document/product/1823/143067"
 type = "docs"
+
+[[benchmarks]]
+source = "https://indonesia.tencentcloud.com/document/product/1300/87736"
+source_type = "official"
+evaluator = "Tencent"
+name = "Hy Decision multimodal evaluation"
+score = 98
+metric = "Agreement with Jev"
+unit = "percent"
+dataset = "Vendor-created: Tencent / Image/video Q&A"
+
+[[benchmarks]]
+source = "https://indonesia.tencentcloud.com/document/product/1300/87736"
+source_type = "official"
+evaluator = "Tencent"
+name = "Hy Decision multimodal evaluation"
+score = 100
+metric = "Completion rate"
+unit = "percent"
+dataset = "Vendor-created: Tencent / JevCanvas software integration"
+
+[[benchmarks]]
+source = "https://indonesia.tencentcloud.com/document/product/1300/87736"
+source_type = "official"
+evaluator = "Tencent"
+name = "Hy Decision multimodal evaluation"
+score = 100
+metric = "Accuracy"
+unit = "percent"
+dataset = "Vendor-created: Tencent / handwritten and standard image classification"
+
+[[benchmarks]]
+source = "https://indonesia.tencentcloud.com/document/product/1300/87736"
+source_type = "official"
+evaluator = "Tencent"
+name = "Hy Decision multimodal evaluation"
+score = 100
+metric = "Completion rate"
+unit = "percent"
+dataset = "Vendor-created: Tencent / simulated production workshop item classification"

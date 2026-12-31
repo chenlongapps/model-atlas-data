@@ -50,3 +50,13 @@ effort = "max"
 metric = "functional recovery accuracy"
 source = "https://www.vals.ai/benchmarks/mysterymechanism"
 variant = "binary functional equivalence on private structural probes; noise-aware error thresholds"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "MysteryMechanism"
+score = 25.2
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"

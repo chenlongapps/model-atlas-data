@@ -1,0 +1,16 @@
+id = "arena-agent"
+name = "Arena Agent IPS"
+category = "agent"
+metric = "IPS score"
+unit = "score"
+higher_is_better = true
+url = "https://arena.ai/leaderboard"
+organization = "Arena"
+methodology = "https://arena.ai/blog/agent-arena-methodology/"
+description = "Legacy aggregate IPS score based on real agent-session signals, distinct from anchored indices."
+scoring = "Higher published scores rank better within the same leaderboard and category; separate variants and publication snapshots are not merged."
+format = "leaderboard"
+verified_on = "2026-12-31"
+sources = ["https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", "https://arena.ai/blog/agent-arena-methodology/"]
+license = "CC BY 4.0 (published Arena leaderboard dataset)"
+capabilities = ["agent"]

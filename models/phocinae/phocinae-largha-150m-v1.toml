@@ -39,3 +39,43 @@ url = "https://huggingface.co/Phocinae/Phocinae-Largha-150M-v1"
 label = "Model card"
 url = "https://huggingface.co/Phocinae/Phocinae-Largha-150M-v1"
 type = "model_card"
+
+[[benchmarks]]
+name = "typed-decisions"
+score = 0.791
+metric = "accuracy"
+variant = "curated clean re-score; fitted specialist; teacher agreement not correctness"
+dataset = "en"
+source = "https://github.com/Phocinae/Phocinae-Largha-150M-v1/blob/main/BENCHMARKS.md"
+source_type = "official"
+evaluator = "Phocinae"
+
+[[benchmarks]]
+name = "typed-decisions"
+score = 0.989
+metric = "accuracy"
+variant = "clean re-score; untouched 1500 decisions only"
+dataset = "en"
+source = "https://github.com/Phocinae/Phocinae-Largha-150M-v1/blob/main/BENCHMARKS.md"
+source_type = "official"
+evaluator = "Phocinae"
+
+[[benchmarks]]
+name = "typed-decisions"
+score = 0.848
+metric = "accuracy"
+variant = "in-mix fitted; translated cases; teacher agreement"
+dataset = "zh"
+source = "https://github.com/Phocinae/Phocinae-Largha-150M-v1/blob/main/BENCHMARKS.md"
+source_type = "official"
+evaluator = "Phocinae"
+
+[[benchmarks]]
+name = "JevBench"
+score = 0.5455
+metric = "accuracy"
+variant = "126/231; eligibility not established"
+dataset = "public-231"
+source = "https://github.com/Phocinae/Phocinae-Largha-150M-v1/blob/main/BENCHMARKS.md"
+source_type = "official"
+evaluator = "Phocinae"

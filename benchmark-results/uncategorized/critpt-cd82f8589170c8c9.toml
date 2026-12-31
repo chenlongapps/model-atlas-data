@@ -2,6 +2,53 @@
 groups = []
 
 [[unranked]]
+model_id = "inclusionai/ling-3.1-flash-1019"
+[unranked.result]
+name = "CritPt"
+score = 26
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "CritPt"
+score = 53.5
+dataset = "Hard"
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "2"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "CritPt"
+score = 40
+dataset = "Hard"
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "2"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "CritPt"
+score = 10.86
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"
+
+[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "CritPt"
@@ -9,6 +56,40 @@ score = 16.3
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "CritPt"
+score = 17.4
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "CritPt"
+score = 15.4
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "sensenova/sensenova-6.9-flash"
+[unranked.result]
+name = "CritPt"
+score = 55.71
+dataset = "Full Set"
+evaluator = "SenseTime"
+published_date = "2026-12-14"
+source = "https://www.sensetime.com/jp/news/sensenova-6-9-flash-launch-20261214-1902"
+source_type = "official"
+version = "2"
 
 [[unranked]]
 model_id = "zhipuai/glm-5.2"

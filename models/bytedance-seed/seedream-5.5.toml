@@ -29,3 +29,541 @@ output = 0
 [[links]]
 url = "https://docs.byteplus.com/docs/en/modelark/seedream-5-5"
 type = "docs"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1419.3481798649877
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1440.9226287635558
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1430.644850310669
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1460.4012954052582
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit_agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1293.0326898130465
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1317.3788861088171
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "3d_modeling"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1311.5585408108886
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1305.6552589740436
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "art"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1312.3676122937563
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "cartoon"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1291.8040483296054
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "commercial_design"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1308.873566598988
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "photorealistic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1330.860493577083
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "portraits"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1308.4282097427854
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "text_rendering"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Seedream 5.5 Text Rendering Quality"
+score = 0.4
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "severe text corruption rate"
+dataset = "Vendor-created: ByteDance Seed / Chinese and English, including densely arranged small text"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 Text Rendering Quality"
+score = 1.7
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "minor text corruption rate"
+dataset = "Vendor-created: ByteDance Seed / Chinese and English, including densely arranged small text"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 20.72
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Text Structure"
+variant = "image-to-image; comparator=GPT Image 2.5 Sunburst; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 3.82
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Text Structure"
+variant = "image-to-image; comparator=Nano Banana 2.1; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 18.54
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Text Structure"
+variant = "image-to-image; comparator=Seedream 5.0 Pro; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 16.01
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Text Structure"
+variant = "text-to-image; comparator=GPT Image 2.5 Sunburst; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 5.23
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Text Structure"
+variant = "text-to-image; comparator=Nano Banana 2.1; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 5.0
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Text Structure"
+variant = "text-to-image; comparator=Seedream 5.0 Pro; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 36.05
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Realism"
+variant = "image-to-image; comparator=GPT Image 2.5 Sunburst; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = -6.18
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Realism"
+variant = "image-to-image; comparator=Nano Banana 2.1; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 55.62
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Realism"
+variant = "image-to-image; comparator=Seedream 5.0 Pro; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 37.29
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Realism"
+variant = "text-to-image; comparator=GPT Image 2.5 Sunburst; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 21.79
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Realism"
+variant = "text-to-image; comparator=Nano Banana 2.1; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "Seedream 5.5 pairwise evaluation"
+score = 39.44
+source = "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/"
+source_type = "official"
+evaluator = "ByteDance Seed"
+metric = "GSB"
+dataset = "Vendor-created: ByteDance Seed / Realism"
+variant = "text-to-image; comparator=Seedream 5.0 Pro; positive favors Seedream 5.5"
+published_date = "2026-11-09"
+unit = "percent"
+
+[[benchmarks]]
+name = "AIM-T2I"
+score = 0.511
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Overall"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Binding"
+score = 0.59
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Binding"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Counting"
+score = 0.42
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Counting"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Dense layout"
+score = 0.58
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Dense layout"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Knowledge"
+score = 0.45
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Knowledge"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Long text"
+score = 0.67
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Long text"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Spatial"
+score = 0.44
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Spatial"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API; ~1MP; opaque background"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena"
+score = 1535.41
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Overall"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=overall&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Photorealism"
+score = 1543.17
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Photorealism"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=photorealism&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Portrait & fashion"
+score = 1521.44
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Portrait & fashion"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=portrait&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Product & commercial"
+score = 1518.44
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Product & commercial"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=product&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Illustration & anime"
+score = 1549.38
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Illustration & anime"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=illustration&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Concept art & fantasy"
+score = 1541.29
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Concept art & fantasy"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=concept&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Landscape & nature"
+score = 1541.96
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Landscape & nature"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=landscape&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Architecture & interiors"
+score = 1536.13
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Architecture & interiors"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=architecture&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Typography"
+score = 1542.53
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Typography"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=typography&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Prompt adherence"
+score = 1550.16
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Prompt adherence"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=adherence&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Glamour"
+score = 1511.4
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Glamour"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=glamour&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"

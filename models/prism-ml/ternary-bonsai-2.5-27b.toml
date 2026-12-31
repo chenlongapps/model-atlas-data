@@ -43,3 +43,221 @@ url = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
 label = "Model card"
 url = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
 type = "model_card"
+
+[[benchmarks]]
+name = "τ²-Bench"
+score = 82
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "BFCL v3"
+score = 72.6
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode; native"
+
+[[benchmarks]]
+name = "BFCL v4"
+score = 67.2
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "AppWorld"
+score = 90.5
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "AppWorld"
+score = 89.3
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+metric = "scenario completion rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "Terminal-Bench 2.1"
+score = 60.1
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "SWE-bench Verified"
+score = 75.6
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 27
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "MMLU-Redux"
+score = 89.1
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 87.7
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "AA-LCR"
+score = 76
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "AIME26"
+score = 94.2
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "HMMT26"
+score = 86
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "LiveCodeBench v6"
+score = 83
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "BigCodeBench"
+score = 60.3
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "IFBench"
+score = 71
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "IFEval"
+score = 90.8
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "CharXiv"
+score = 81.6
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "A-OKVQA"
+score = 88.6
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "OmniDocBench v1.6"
+score = 90.1
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "RealWorldQA"
+score = 81.7
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "HallusionBench"
+score = 81.5
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 77.6
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"
+
+[[benchmarks]]
+name = "MathVision"
+score = 84.5
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+evaluator = "PrismML"
+effort = "xhigh"
+variant = "thinking mode"

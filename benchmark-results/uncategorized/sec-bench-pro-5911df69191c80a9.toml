@@ -2,6 +2,29 @@
 groups = []
 
 [[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "SEC-bench Pro"
+score = 83.4
+dataset = "183-task May 2026 JavaScript engine split"
+evaluator = "Google DeepMind"
+harness = "Antigravity"
+metric = "pass@1"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_model_evaluation.pdf"
+source_type = "official"
+variant = "Fairwind Program; average over 3 independent attempts; highest available thinking setting"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "SEC-bench Pro"
+score = 88.2
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
+variant = "Fairwind Program"
+
+[[unranked]]
 model_id = "google/gemini-4-neon"
 [unranked.result]
 name = "SEC-bench Pro"
@@ -11,3 +34,14 @@ harness = "Antigravity"
 metric = "pass@1"
 source = "https://deepmind.google/models/model-cards/gemini-4-neon/"
 variant = "Mean of three independent attempts per task"
+
+[[unranked]]
+model_id = "stepfun/step-5"
+[unranked.result]
+name = "SEC-bench Pro"
+score = 64.48
+evaluator = "StepFun"
+metric = "accuracy"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+unit = "percent"

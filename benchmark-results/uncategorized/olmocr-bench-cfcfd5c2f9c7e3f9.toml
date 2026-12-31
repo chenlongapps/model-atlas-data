@@ -8,3 +8,207 @@ name = "olmOCR-bench"
 score = 85.5
 metric = "score"
 source = "https://huggingface.co/lightonai/LightOnOCR-3-0.8B"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 89.6
+dataset = "ArXiv"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 87.6
+dataset = "Old scans math"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 90.8
+dataset = "Tables"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 48.7
+dataset = "Old scans"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 88.2
+dataset = "Headers/footers"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 85.2
+dataset = "Multi-column"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 94.1
+dataset = "Long tiny text"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 99.7
+dataset = "Base"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 91.1
+dataset = "ArXiv"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 89.1
+dataset = "Old scans math"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 90.2
+dataset = "Tables"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 52.5
+dataset = "Old scans"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 89.2
+dataset = "Headers/footers"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 85.6
+dataset = "Multi-column"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 93.2
+dataset = "Long tiny text"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 99.5
+dataset = "Base"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "olmOCR-bench"
+score = 86.3
+dataset = "Overall"
+evaluator = "LightOn AI"
+metric = "score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"

@@ -36,3 +36,45 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16"
+
+[[benchmarks]]
+name = "ViDoRe"
+score = 58.02
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+version = "3"
+variant = "embed; image modality; 1120px longest edge"
+unit = "percent"
+
+[[benchmarks]]
+name = "ViDoRe"
+score = 57.8
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+version = "3"
+variant = "embed; text modality; 1120px longest edge"
+unit = "percent"
+
+[[benchmarks]]
+name = "ViDoRe"
+score = 58.82
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+version = "3"
+variant = "embed; image + text modality; 1120px longest edge"
+unit = "percent"
+
+[[benchmarks]]
+name = "MIRACL-VISION"
+score = 68.93
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+variant = "embed; image modality; 1120px longest edge"

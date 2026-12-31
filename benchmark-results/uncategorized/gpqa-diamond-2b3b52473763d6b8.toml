@@ -18,3 +18,43 @@ score = 87.9
 metric = "Avg@4"
 source = "https://huggingface.co/openpangu/openPangu-2.0-Pro/blob/4a18c03499972a726512788562c5960f213c43e8/README.md"
 variant = "thinking"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "GPQA-Diamond"
+score = 94.2
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[unranked.result]
+name = "GPQA-Diamond"
+score = 93.2
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+source_type = "official"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "GPQA-Diamond"
+score = 89.52
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"
+
+[[unranked]]
+model_id = "upstage/solar-mini-4-5"
+[unranked.result]
+name = "GPQA-Diamond"
+score = 88.1
+evaluator = "Upstage"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"

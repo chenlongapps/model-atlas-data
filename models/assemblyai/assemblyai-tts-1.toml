@@ -25,3 +25,202 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 25.689
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 14
+metric = "published leaderboard score (accuracy field)"
+dataset = "de — German"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 47.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "en — English (US)"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 24
+metric = "published leaderboard score (accuracy field)"
+dataset = "es — Spanish (Spain)"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 28.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "fr — French"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 20.134
+metric = "published leaderboard score (accuracy field)"
+dataset = "it — Italian"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 20
+metric = "published leaderboard score (accuracy field)"
+dataset = "pt — Portuguese (Brazil)"
+variant = "Vals AI model: assemblyai/assemblyai-tts-1; provider=Assemblyai"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "AssemblyAI TTS pronunciation set"
+score = 93.7
+source = "https://www.assemblyai.com/blog/text-to-speech-api"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "entity accuracy"
+unit = "percent"
+date = "2026-10-28"
+
+[[benchmarks]]
+name = "AssemblyAI TTS word accuracy"
+score = 99
+source = "https://www.assemblyai.com/blog/text-to-speech-api"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "word accuracy"
+unit = "percent"
+dataset = "Seed-TTS and LibriSpeech (equal-weighted)"
+
+[[benchmarks]]
+name = "AssemblyAI TTS predicted MOS"
+score = 3.85
+source = "https://www.assemblyai.com/blog/text-to-speech-api"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "predicted MOS"
+unit = "1–5"
+
+[[benchmarks]]
+name = "TTSDS prosody"
+score = 85.5
+source = "https://www.assemblyai.com/blog/text-to-speech-api"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "prosody realism"
+unit = "0–100"
+
+[[benchmarks]]
+name = "AssemblyAI TTS speaker similarity"
+score = 0.64
+source = "https://www.assemblyai.com/blog/text-to-speech-api"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "cosine similarity"
+
+[[benchmarks]]
+name = "AssemblyAI TTS time to first byte"
+score = 47
+source = "https://www.assemblyai.com/blog/text-to-speech-api"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "median time to first byte"
+unit = "ms"
+variant = "single client, 30 prompts, 3 rounds, 4 stock voices"
+date = "2026-10-28"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-27"
+harness = "8105d7a462f604bc09a1af04fa0088623f791261"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p50"
+score = 171.1
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-27"
+harness = "8105d7a462f604bc09a1af04fa0088623f791261"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p90"
+score = 295.5
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-27"
+harness = "8105d7a462f604bc09a1af04fa0088623f791261"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; utmos22-strong"
+metric = "predicted MOS mean"
+score = 4.496
+unit = "1–5"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-27"
+harness = "8105d7a462f604bc09a1af04fa0088623f791261"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot; judge nova-3"
+metric = "word error rate"
+score = 0.0313
+unit = "ratio"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-27"
+harness = "8105d7a462f604bc09a1af04fa0088623f791261"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot; judge whisper-1"
+metric = "word error rate"
+score = 0.0284
+unit = "ratio"

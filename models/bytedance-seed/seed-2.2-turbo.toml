@@ -56,3 +56,150 @@ top_k = false
 [limit]
 context = 1_048_576
 output = 262_144
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1671.4328584665398
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1671.4328584665398
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1629.0729052903816
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-html"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1687.012558528131
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-react"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1730
+metric = "Elo"
+dataset = "gaming"
+source = "https://arena.ai/leaderboard/code/webdev/gaming/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1670
+metric = "Elo"
+dataset = "reference-based-design"
+source = "https://arena.ai/leaderboard/code/webdev/reference-based-design/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1707
+metric = "Elo"
+dataset = "fullstack"
+source = "https://arena.ai/leaderboard/code/webdev/fullstack/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1659
+metric = "Elo"
+dataset = "content-creation-tools"
+source = "https://arena.ai/leaderboard/code/webdev/content-creation-tools/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1679
+metric = "Elo"
+dataset = "frontend"
+source = "https://arena.ai/leaderboard/code/webdev/frontend/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1612
+metric = "Elo"
+dataset = "data-analytics"
+source = "https://arena.ai/leaderboard/code/webdev/data-analytics/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1629
+metric = "Elo"
+dataset = "html"
+source = "https://arena.ai/leaderboard/code/webdev/html/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1687
+metric = "Elo"
+dataset = "react"
+source = "https://arena.ai/leaderboard/code/webdev/react/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1657
+metric = "Elo"
+dataset = "consumer-product"
+source = "https://arena.ai/leaderboard/code/webdev/consumer-product/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1692
+metric = "Elo"
+dataset = "brand-marketing"
+source = "https://arena.ai/leaderboard/code/webdev/brand-marketing/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"
+
+[[benchmarks]]
+name = "Code Arena WebDev"
+score = 1651
+metric = "Elo"
+dataset = "3d"
+source = "https://arena.ai/leaderboard/code/webdev/3d/models/seed-2.2-turbo-6dve"
+source_type = "independent"
+evaluator = "Arena"

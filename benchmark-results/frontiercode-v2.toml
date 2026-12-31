@@ -262,6 +262,19 @@ variant = "three attempts per task; blocking-check and anti-cheat gating; GPT-6 
 version = "2.0"
 
 [[results]]
+model_id = "stepfun/step-5"
+[results.result]
+name = "FrontierCode"
+score = 25.1
+evaluator = "StepFun"
+metric = "weighted rubric score"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+unit = "percent"
+variant = "FrontierCode-AA"
+version = "2.0"
+
+[[results]]
 model_id = "meta/muse-ember-1.0"
 [results.result]
 name = "FrontierCode"

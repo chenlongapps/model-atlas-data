@@ -27,3 +27,47 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 5.7
+metric = "Macro-average WER/CER"
+unit = "percent"
+dataset = "35 languages"
+variant = "Realtime delay 2400 ms"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6
+metric = "Macro-average WER/CER"
+unit = "percent"
+dataset = "35 languages"
+variant = "Realtime delay 960 ms"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6.4
+metric = "Macro-average WER/CER"
+unit = "percent"
+dataset = "35 languages"
+variant = "Realtime delay 480 ms"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 7.4
+metric = "Macro-average WER/CER"
+unit = "percent"
+dataset = "35 languages"
+variant = "Realtime delay 240 ms"

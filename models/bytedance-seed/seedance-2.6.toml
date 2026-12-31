@@ -54,3 +54,39 @@ output = 0
 [[links]]
 url = "https://ark.volcengine.com/region:cn-beijing/docs/seedance-2-5-and-2-6"
 type = "docs"
+
+[[benchmarks]]
+name = "Arena Image-to-Video"
+score = 1571.2320239199657
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard; 720p"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_to_video/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Arena Text-to-Video"
+score = 1582.7857135143527
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard; 720p"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_video/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Arena Video Edit"
+score = 1442.9867788394886
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard; 720p"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/video_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-22"

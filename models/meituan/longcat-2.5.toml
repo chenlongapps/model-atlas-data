@@ -45,3 +45,285 @@ variant = "candidate_id=longcat:LongCat-2.5:default"
 cost = 2.46644396
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 88.4
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context; mean of three independent runs"
+version = "2.1"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 38.5
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context"
+version = "4.0"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "ProgramBench"
+score = 25.5
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context"
+metric = "Almost Resolved"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 64.6
+variant = "Thinking on; T=1.0, top_p=0.95; 1M context; mean of three independent runs"
+version = "1.1"
+harness = "mini-swe-agent"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "PaperBench"
+score = 82.1
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "SWE Atlas"
+score = 58.3
+variant = "Thinking on; T=1.0, top_p=0.95; Claude Opus 4.5 judge, majority vote over three judgments; mean of three independent runs"
+dataset = "Codebase QnA"
+harness = "Claude Code 2.1.116"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "SWE Atlas"
+score = 55.2
+variant = "Thinking on; T=1.0, top_p=0.95"
+dataset = "Refactoring"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "SWE Atlas"
+score = 47.8
+variant = "Thinking on; T=1.0, top_p=0.95; Claude Opus 4.5 judge, majority vote over three judgments; mean of three independent runs"
+dataset = "Test Writing"
+harness = "Claude Code 2.1.116"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "NL2Repo"
+score = 60.5
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "LongCat AppDev"
+score = 73.7
+variant = "Thinking on; T=1.0, top_p=0.95"
+dataset = "Vendor-created: Meituan / internal AppDev"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 91.9
+variant = "Thinking on; T=1.0, top_p=0.95; 1024 rounds, 256K discard threshold; search and browse_with_goal only"
+harness = "Custom lightweight Verify / Discard-All harness"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "AutomationBench"
+score = 51.8
+variant = "Thinking on; T=1.0, top_p=0.95"
+version = "1.0.6"
+dataset = "600 public tasks"
+harness = "official evaluation code"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "HLE"
+score = 63.1
+variant = "Thinking on; T=1.0, top_p=0.95; with tools; maximum generation length 256K"
+dataset = "full set"
+harness = "Claude Code 2.1.116"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "ALE"
+score = 38.5
+variant = "Thinking on; T=1.0, top_p=0.95"
+version = "1.1"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "ResearchRubrics"
+score = 81.0
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "MCP Atlas"
+score = 83.1
+variant = "Thinking on; T=0.7, top_p=0.95, 256K context"
+effort = "max"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "JobBench"
+score = 65.4
+variant = "Thinking on; T=1.0, top_p=0.95; official chained rubrics, gemini-3.6-flash judge"
+dataset = "Main 65"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "SkillsBench"
+score = 63.3
+variant = "Thinking on; T=1.0, top_p=0.95; top_k=-1"
+version = "1.1"
+dataset = "87 tasks"
+harness = "Codex"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "GDPVal-AA rubrics"
+score = 84.8
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "FrontierScience"
+score = 77.0
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "SpreadsheetBench"
+score = 34.9
+variant = "Thinking on; T=1.0, top_p=0.95"
+version = "2"
+harness = "Claude Code 2.1.116"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "FinSearchComp"
+score = 63.4
+variant = "Thinking on; T=1.0, top_p=0.95"
+dataset = "T3"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "Claw-Eval"
+score = 78.3
+variant = "Thinking on; T=1.0, top_p=0.95"
+metric = "Pass^3"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "LongCatClawBench (FORTE)"
+score = 83.3
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "3DCodeBench"
+score = 55.4
+variant = "Thinking on; T=1.0, top_p=0.95"
+dataset = "Text→3D"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "Vision2Web"
+score = 78.6
+variant = "Thinking on; T=1.0, top_p=0.95; top_k=50; 256K context"
+harness = "Claude Code 2.1.7"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "CharXiv-RQ"
+score = 90.2
+variant = "Thinking on; T=1.0, top_p=0.95; with tools; 131972 generation tokens max"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "MathVision"
+score = 96.5
+variant = "Thinking on; T=1.0, top_p=0.95; with tools; 131972 generation tokens max"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "VideoMME"
+score = 85.2
+variant = "Thinking on; T=1.0, top_p=0.95; up to 2048 frames, 1 fps, up to 256 tokens per frame"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "PosterBench"
+score = 77.4
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"
+
+[[benchmarks]]
+name = "LongCatClawBench-MM (FORTE-MM)"
+score = 72.1
+variant = "Thinking on; T=1.0, top_p=0.95"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+evaluator = "Meituan"

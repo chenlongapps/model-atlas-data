@@ -13,3 +13,55 @@ source = "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intellig
 source_type = "official"
 unit = "percent"
 variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-1b"
+[unranked.result]
+name = "MMMU"
+score = 56.89
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-1b"
+[unranked.result]
+name = "MMMU"
+score = 55
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "MMMU"
+score = 80.22
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "MMMU"
+score = 80
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"
+
+[[unranked]]
+model_id = "tether/visionpsy2-850m"
+[unranked.result]
+name = "MMMU"
+score = 46.67
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+unit = "percent"
+variant = "non-thinking"

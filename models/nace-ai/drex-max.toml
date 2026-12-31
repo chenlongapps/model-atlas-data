@@ -50,3 +50,889 @@ type = "license"
 [[weights]]
 url = "https://huggingface.co/nace-ai/drex-max-v1"
 format = "safetensors"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 66.6
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 67.52
+metric = "Public index, skill"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 75.4
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 66.94
+metric = "Public index, breadth"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9793
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1694 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6971
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 685 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.8839
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 508 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.9032
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3080 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.9561
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7967
+metric = "selected quality (quality objective)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.7273
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 88 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.5764
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2500 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.8392
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 123 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.7709
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3200 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.9532
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.6454
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2628 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.6305
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6624
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.8786
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 14033 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.5612
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 196 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9924
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2376 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9727
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1172 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.9519
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1267 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9794
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10042 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.8336
+metric = "accuracy (4- and 10-choice)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2638 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.2454
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.6968
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 752 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.3127
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1650 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.4988
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 220 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.6273
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.4115
+metric = "per-review F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1565 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9458
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 979 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.7333
+metric = "Sarcasm F1 · track A, English"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4600 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7834
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3006 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.864
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.8684
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 570 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.8542
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1996
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 501 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.5084
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1676 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.752
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.7283
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 12032 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.9368
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5507 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.8483
+metric = "F1 on hallucinated class"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2700 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.8788
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4000 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.8639
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3652 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.8049
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 528 requests"
+variant = "Official board: Nace.AI Drex Max v1 (27B); private BF16 loader"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Nace-Deepinfra"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.184
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000304
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.235
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000295
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000309
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000307
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.473
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000314
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.214
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000295
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench"
+score = 56.87
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/drex-max; provider=Nace.AI; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench.Bm-tAefv.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-02"
+harness = "rctbench"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 67.52
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Public text; 37 benchmarks"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 75.4
+metric = "Raw score"
+dataset = "Public text; 37 benchmarks"
+version = "0.4"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 57.1
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Knowledge & Reasoning"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 72.2
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Language"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 68.8
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Retrieval"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 81.9
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Tools"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 53.4
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Arts"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "JevBench"
+score = 92.2
+metric = "Accuracy"
+unit = "percent"
+dataset = "231 items"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Bench"
+score = 94.3
+metric = "Accuracy"
+unit = "percent"
+version = "4"
+dataset = "1071 items"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 73.92
+metric = "Chance-corrected skill"
+unit = "points"
+version = "0.4"
+dataset = "Public vision"
+variant = "Image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "CV-Bench"
+score = 77.4
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "BLINK"
+score = 59.9
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "RealWorldQA"
+score = 72.3
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "CharXiv"
+score = 80.5
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "InfographicVQA"
+score = 97.3
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Mind2Web"
+score = 84.2
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Winoground"
+score = 85.0
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "KIE (CORD+FUNSD)"
+score = 92.4
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Hateful Memes"
+score = 40.6
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "R-Bench-M"
+score = 38.6
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "MMMU-Pro vision"
+score = 47.3
+metric = "Chance-corrected skill"
+unit = "points"
+variant = "Decision Index 0.4 vision protocol; image cap 1638400 pixels"
+
+[[benchmarks]]
+source = "https://huggingface.co/nace-ai/drex-max-v1"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Decision Index"
+score = 64
+metric = "Score"
+variant = "Rounded score reported by Nace; four-component index"

@@ -60,3 +60,140 @@ quantization = "mxfp8"
 label = "Hugging Face (BF16)"
 url = "https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16"
 quantization = "bf16"
+
+[[benchmarks]]
+name = "DeepSWE 1.1"
+score = 58.0
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "SWE-sweep"
+score = 2.35
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "ProgramBench (alm. res.)"
+score = 16.5
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "Terminal-Bench 2.1"
+score = 81.0
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "AutomationBench v1.0.6"
+score = 74.5
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "PI-AutomationBench"
+score = 89.5
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "EnterpriseOps-Gym"
+score = 45.0
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "APEX-Agents 1.1 (pass@1)"
+score = 64.3
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "GDP.pdf 1.0"
+score = 16.3
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "PI-OfficeQA v2"
+score = 76.3
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "HLE-Diamond (text only)"
+score = 68.3
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "RuneScapeBench (30m log-skill)"
+score = 5.19
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "FutureSim (Brier Skill)"
+score = 0.117
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+variant = "highest reasoning setting"
+harness = "native RLM"
+
+[[benchmarks]]
+name = "GameDevBench"
+score = 58.1
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+evaluator = "Prime Intellect"
+unit = "percent"
+variant = "highest reasoning setting"
+harness = "native RLM"

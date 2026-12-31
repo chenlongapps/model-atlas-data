@@ -37,3 +37,13 @@ type = "model_card"
 label = "Announcement"
 url = "https://microsoft.ai/news/introducing-mai-image-2-7/"
 type = "announcement"
+
+[[benchmarks]]
+name = "StudyArena Image"
+score = 1174
+metric = "leaderboard rating"
+dataset = "Overall"
+source = "https://studyarena.com/leaderboard/image"
+source_type = "independent"
+evaluator = "StudyArena"
+variant = "166 votes; snapshot 2026-12-31"

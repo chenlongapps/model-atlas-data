@@ -13,6 +13,19 @@ source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
 version = "1.1"
 
 [[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "SkillsBench"
+score = 63.3
+dataset = "87 tasks"
+evaluator = "Meituan"
+harness = "Codex"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; top_k=-1"
+version = "1.1"
+
+[[unranked]]
 model_id = "tencent/hy3"
 [unranked.result]
 name = "SkillsBench"

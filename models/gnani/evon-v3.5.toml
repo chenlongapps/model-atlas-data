@@ -23,3 +23,212 @@ top_k = true
 [limit]
 context = 131_072
 output = 131_072
+
+[[benchmarks]]
+name = "MILU"
+score = 79.2
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "BharatMath"
+score = 87.8
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "IFEval-Hi"
+score = 75.2
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "IndicIFEval-Ground"
+score = 66.6
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "IndicIFEval-Trans"
+score = 63.3
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "IndicSafe"
+score = 88.4
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "SANSKRITI"
+score = 92
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "GSM8K"
+score = 95.8
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "MMLU"
+score = 88.5
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "IFEval"
+score = 86.5
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "HumanEval+"
+score = 90.5
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "Indic MATH-500"
+score = 93.2
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "Indic GSM8K"
+score = 90.6
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "Indic JEE-Bench"
+score = 77.6
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "Indic HumanEval"
+score = 93.9
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "Indic SWE-bench"
+score = 15.1
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "NPCI tau"
+score = 54.8
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "tau²-bench"
+score = 38.6
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+
+[[benchmarks]]
+name = "IndicQA"
+score = 40.3
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+metric = "F1"
+
+[[benchmarks]]
+name = "XQuAD-IN"
+score = 57.7
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+metric = "F1"
+
+[[benchmarks]]
+name = "XQuAD"
+score = 79.3
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+metric = "F1"
+
+[[benchmarks]]
+name = "IndicIFEval"
+score = 70.6
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+variant = "published paper looser scoring method"
+
+[[benchmarks]]
+name = "AIME 2026"
+score = 75
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+variant = "thinking on"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 68.2
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+variant = "thinking on"
+
+[[benchmarks]]
+name = "MT-Bench"
+score = 8.63
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+unit = "points / 10"
+
+[[benchmarks]]
+name = "MT-Bench"
+score = 7.95
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+dataset = "Hindi"
+unit = "points / 10"
+
+[[benchmarks]]
+name = "FLORES-IN"
+score = 43.6
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+metric = "chrF++"
+variant = "English into 10 most-used Indian languages"
+
+[[benchmarks]]
+name = "FLORES-IN"
+score = 32.1
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+evaluator = "Gnani AI"
+metric = "chrF++"
+variant = "English into all 29 Indian languages"

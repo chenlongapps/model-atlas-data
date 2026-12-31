@@ -59,3 +59,186 @@ metric = "overall score"
 effort = "max"
 variant = "model_id=step-5; configuration_id=sha256:9afb06930f4d4932286c0d6d37ff32cb3a40bfe5c45e09f3a2d1aeea95f2d74d; local_sol_max_review; Original papers graded with frozen rules"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 44.4
+metric = "task resolution rate"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+version = "4.1"
+cost = 5.3
+cost_unit = "USD/task"
+
+[[benchmarks]]
+name = "FrontierCode"
+score = 25.1
+metric = "weighted rubric score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+version = "2.0"
+variant = "FrontierCode-AA"
+
+[[benchmarks]]
+name = "SWE-Sweep"
+score = 3.88
+metric = "task resolution rate"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 74.8
+metric = "score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+harness = "mini-swe-agent"
+variant = "official DeepSWE settings; benchmark version not stated"
+
+[[benchmarks]]
+name = "AA-Briefcase"
+score = 1479
+metric = "Elo"
+unit = "Elo points"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+version = "1.1"
+
+[[benchmarks]]
+name = "AutomationBench-AA"
+score = 65.5
+metric = "partial-credit score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+
+[[benchmarks]]
+name = "Office Core"
+score = 65.8
+metric = "score out of 100"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+
+[[benchmarks]]
+name = "DeskWork Arena"
+score = 68
+metric = "head-to-head preference win rate"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+dataset = "103 office tasks"
+variant = "Step 5 versus Step 5 Preview; 25.2% ties"
+
+[[benchmarks]]
+name = "Terminal-Bench-Science"
+score = 22.9
+metric = "pass@1"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+version = "0.1"
+
+[[benchmarks]]
+name = "SEC-bench Pro"
+score = 64.48
+metric = "accuracy"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+
+[[benchmarks]]
+name = "ExploitGym"
+score = 19.91
+metric = "end-to-end task success rate"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+dataset = "869 planned tasks"
+variant = "6h equivalent token generation time, not wall clock"
+
+[[benchmarks]]
+name = "ExploitBench"
+score = 65.24
+metric = "score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+dataset = "V8"
+harness = "AutoNudge"
+variant = "300-turn budget"
+
+[[benchmarks]]
+name = "Frontier AI R&D Benchmark"
+score = 49.4
+metric = "score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+
+[[benchmarks]]
+name = "Frontier AutoData Bench"
+score = 25
+metric = "normalized score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+variant = "Qwen-3.5-35B-A3B-Base fine-tuning; between base and researcher-tuned instruct model"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 63.9
+metric = "score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+version = "4.0"
+dataset = "12 machine learning tasks subset"
+
+[[benchmarks]]
+name = "RSI Bench"
+score = 10.7
+metric = "score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+dataset = "39-task subset"
+
+[[benchmarks]]
+name = "StepFun Internal Software Engineering Evaluation"
+score = 63.8
+metric = "average score"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+
+[[benchmarks]]
+name = "StepFun Coding Agent Harness Evaluation"
+score = 69.2
+metric = "average pass rate"
+unit = "percent"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+evaluator = "StepFun"
+dataset = "12 coding agent harnesses"

@@ -39,3 +39,581 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/turion-ai/turion-jev-31b"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 70.47
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 66.16
+metric = "Public index, skill"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 73.96
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 65.56
+metric = "Public index, breadth"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9758
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1694 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.7036
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 685 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.8543
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 508 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.8267
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3080 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.9244
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7997
+metric = "selected quality (quality objective)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.6477
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 88 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.0465
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2500 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.8263
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 123 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.8022
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3200 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.9858
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.6655
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2628 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.3885
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6664
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.8974
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 14033 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.5561
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 196 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9933
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2376 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9795
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1172 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.9092
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1267 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9246
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10042 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.8275
+metric = "accuracy (4- and 10-choice)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2638 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.2338
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.7181
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 752 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.3339
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1650 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.5152
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 220 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.6193
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.4421
+metric = "per-review F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1565 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9373
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 979 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.6838
+metric = "Sarcasm F1 · track A, English"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4600 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7927
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3006 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.8317
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.893
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 570 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.878
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1577
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 501 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.5274
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1676 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.958
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.7441
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 12032 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.8275
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5507 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.813
+metric = "F1 on hallucinated class"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2700 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.8095
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4000 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.8206
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3652 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.7992
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 528 requests"
+variant = "Official board: Turion Jev 31B; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "Turion.AI"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 66.16
+source = "https://huggingface.co/turion-ai/turion-jev-31b"
+source_type = "official"
+evaluator = "Turion"
+version = "0.3"
+dataset = "public index"
+variant = "FP8; own run of public suite"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 70.47
+version = "0.4.1"
+dataset = "Full score"
+variant = "private tests run by leaderboard lab on 1 RTX PRO 6000; FP8 at load"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/raw/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index leaderboard lab"
+metric = "Full score"
+unit = "score"

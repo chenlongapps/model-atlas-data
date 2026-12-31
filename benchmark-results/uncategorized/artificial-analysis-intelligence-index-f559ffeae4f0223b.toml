@@ -9,3 +9,53 @@ score = 27.6
 date = "2026-06-09"
 metric = "index score"
 source = "https://artificialanalysis.ai/articles/north-mini-code-cohere-s-small-coding-focused-moe-model"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.1-flash-1019"
+[unranked.result]
+name = "Artificial Analysis Intelligence Index"
+score = 44
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "independent"
+version = "4.3.2"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.1-flash-1019"
+[unranked.result]
+name = "Artificial Analysis Intelligence Index"
+score = 30
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "independent"
+version = "5"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.2-air"
+[unranked.result]
+name = "Artificial Analysis Intelligence Index"
+score = 23
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "independent"
+version = "5.0.1"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.2-flash"
+[unranked.result]
+name = "Artificial Analysis Intelligence Index"
+score = 33
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "independent"
+version = "5.0.2"
+
+[[unranked]]
+model_id = "subquadratic/subq-savant-1.5"
+[unranked.result]
+name = "Artificial Analysis Intelligence Index"
+score = 37
+evaluator = "Artificial Analysis"
+source = "https://subq.ai/subq-savant-1-5"
+source_type = "independent"
+variant = "highest reasoning setting"

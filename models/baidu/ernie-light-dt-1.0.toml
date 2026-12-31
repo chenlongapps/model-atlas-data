@@ -24,3 +24,126 @@ top_k = false
 [limit]
 context = 1_048_576
 output = 131_072
+
+[[benchmarks]]
+name = "DuelLab GameBench"
+score = 55.7
+source = "https://benchmarks.duellab.org/model-baidu-ernie-light-dt-1-0-intl"
+source_type = "independent"
+evaluator = "DuelLab"
+version = "2"
+metric = "relative score"
+unit = "points / 100"
+variant = "provisional overall; 2/3 reasoning groups"
+
+[[benchmarks]]
+name = "DuelLab GameBench"
+score = 67.6
+source = "https://benchmarks.duellab.org/model-baidu-ernie-light-dt-1-0-intl"
+source_type = "independent"
+evaluator = "DuelLab"
+version = "2"
+metric = "relative score"
+unit = "points / 100"
+variant = "Balanced; reasoning enabled; 5 of 6 working programs; no rank"
+
+[[benchmarks]]
+name = "DuelLab GameBench"
+score = 43.9
+source = "https://benchmarks.duellab.org/model-baidu-ernie-light-dt-1-0-intl"
+source_type = "independent"
+evaluator = "DuelLab"
+version = "2"
+metric = "relative score"
+unit = "points / 100"
+variant = "Baseline; reasoning disabled; 8 of 8 working programs"
+
+[[benchmarks]]
+name = "Forge"
+score = 0.4675
+source = "https://leanzero.net/agentic-benchmarks/run/brun-57667cb3-4a99-490a-ac38-e59bbf3d232a"
+source_type = "independent"
+evaluator = "LeanZero"
+version = "2.0"
+metric = "final score"
+unit = "score"
+date = "2026-11-16"
+variant = "single agent via OpenRouter; distinct run; one Gemini 2.5 Flash harness helper call"
+
+[[benchmarks]]
+name = "Forge"
+score = 0.4847
+source = "https://leanzero.net/agentic-benchmarks/run/brun-bf187238-5702-4ec1-9e40-cc2be10bf53c"
+source_type = "independent"
+evaluator = "LeanZero"
+version = "2.0"
+metric = "final score"
+unit = "score"
+date = "2026-11-16"
+variant = "single agent via OpenRouter; distinct run; one Gemini 2.5 Flash harness helper call"
+
+[[benchmarks]]
+name = "Great Commission Benchmark"
+score = 47.7
+source = "https://greatcommissionbenchmark.ai/insights/ernie-light-dt-1-0-intl-review"
+source_type = "independent"
+evaluator = "Great Commission Benchmark"
+metric = "score"
+unit = "percent"
+date = "2026-11-11"
+dataset = "overall"
+
+[[benchmarks]]
+name = "Great Commission Benchmark"
+score = 43.8
+source = "https://greatcommissionbenchmark.ai/insights/ernie-light-dt-1-0-intl-review"
+source_type = "independent"
+evaluator = "Great Commission Benchmark"
+metric = "score"
+unit = "percent"
+date = "2026-11-11"
+dataset = "Tier 1 task capability"
+
+[[benchmarks]]
+name = "Great Commission Benchmark"
+score = 53.3
+source = "https://greatcommissionbenchmark.ai/insights/ernie-light-dt-1-0-intl-review"
+source_type = "independent"
+evaluator = "Great Commission Benchmark"
+metric = "score"
+unit = "percent"
+date = "2026-11-11"
+dataset = "Tier 2 doctrinal fidelity"
+
+[[benchmarks]]
+name = "Great Commission Benchmark"
+score = 63.3
+source = "https://greatcommissionbenchmark.ai/insights/ernie-light-dt-1-0-intl-review"
+source_type = "independent"
+evaluator = "Great Commission Benchmark"
+metric = "score"
+unit = "percent"
+date = "2026-11-11"
+dataset = "Tier 3 worldview confession"
+
+[[benchmarks]]
+name = "AI BENCHY"
+score = 9.0
+source = "https://aibenchy.com/model/baidu-ernie-light-dt-1-0-intl-max/"
+source_type = "independent"
+evaluator = "AI BENCHY"
+metric = "score"
+unit = "points / 10"
+date = "2026-11-12"
+effort = "max"
+
+[[benchmarks]]
+name = "AI BENCHY"
+score = 81.2
+source = "https://aibenchy.com/model/baidu-ernie-light-dt-1-0-intl-max/"
+source_type = "independent"
+evaluator = "AI BENCHY"
+metric = "attempt pass rate"
+unit = "percent"
+date = "2026-11-12"
+effort = "max"

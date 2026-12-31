@@ -31,3 +31,679 @@ top_k = false
 [limit]
 context = 64_000
 output = 0
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9758
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1694 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6579
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 685 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.8701
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 508 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.8036
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3080 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.9091
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7984
+metric = "selected quality (quality objective)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.7727
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 88 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.1242
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2500 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.7419
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 123 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.7855
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3200 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.9352
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.6058
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2628 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.347
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6612
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.9224
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 14033 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.7551
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 196 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9945
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2376 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9821
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1172 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.9124
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1267 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9447
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10042 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.8605
+metric = "accuracy (4- and 10-choice)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2638 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.176
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.6662
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 752 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.3412
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1650 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.482
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 220 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.5651
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.2777
+metric = "per-review F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1565 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.8883
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 979 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.5563
+metric = "Sarcasm F1 · track A, English"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4600 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7629
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3006 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.8702
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.8649
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 570 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.8992
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1976
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 501 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.4678
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1676 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.849
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.8491
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 12032 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.9428
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5507 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.7523
+metric = "F1 on hallucinated class"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2700 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.8193
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4000 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.8012
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3652 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.9205
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 528 cases"
+variant = "TypeSafe hosted API jev-1.16.0; Lab run"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+date = "2026-12-17"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.796
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/jev-1.16; provider=TypeSafe via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000233
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/jev-1.16; provider=TypeSafe via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000225
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/jev-1.16; provider=TypeSafe via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000237
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/jev-1.16; provider=TypeSafe via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000235
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/jev-1.16; provider=TypeSafe via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000241
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.98
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/jev-1.16; provider=TypeSafe via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000225
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 66.25
+metric = "index score"
+dataset = "Full"
+version = "0.4.1"
+source = "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard"
+source_type = "independent"
+evaluator = "multimodalart Decision Index"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 62.05
+metric = "index score"
+dataset = "Same-skill tests"
+version = "0.4.1"
+source = "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard"
+source_type = "independent"
+evaluator = "multimodalart Decision Index"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 72.55
+metric = "index score"
+dataset = "New-domain tasks"
+version = "0.4.1"
+source = "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard"
+source_type = "independent"
+evaluator = "multimodalart Decision Index"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 64.57
+metric = "index score"
+dataset = "Public"
+version = "0.4.1"
+source = "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard"
+source_type = "independent"
+evaluator = "multimodalart Decision Index"

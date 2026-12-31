@@ -1,0 +1,15 @@
+id = "dasha-phone-tts-details-recovered"
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+category = "audio"
+organization = "Dasha AI"
+higher_is_better = true
+url = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+description = "Text-to-speech using scripted telephone prompts and recognition-based grading."
+scoring = "Published measurement under the specified audio conditions, input set and recognizer; compare only matching configurations."
+format = "dataset"
+capabilities = ["audio", "speech"]
+verified_on = "2026-12-31"
+license = "CC BY 4.0 (Dasha published experiment data)"
+sources = ["https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"]

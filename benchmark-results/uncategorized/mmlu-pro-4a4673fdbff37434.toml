@@ -2,6 +2,26 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "MMLU-Pro"
+score = 81
+evaluator = "Affine"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+
+[[unranked]]
+model_id = "nace-ai/drex-max-v2"
+[unranked.result]
+name = "MMLU-Pro"
+score = 77.7
+evaluator = "Nace.AI"
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+variant = "Decision model protocol"
+
+[[unranked]]
 model_id = "nvidia/nemotron-3.5-lightning"
 [unranked.result]
 name = "MMLU-Pro"
@@ -12,8 +32,39 @@ source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF
 variant = "BF16; reasoning"
 
 [[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "MMLU-Pro"
+score = 83.45
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "MMLU-Pro"
+score = 84.2
+effort = "maximum"
+evaluator = "Ricursive AI"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16"
+
+[[unranked]]
 model_id = "sakana/sakana-namazu"
 [unranked.result]
 name = "MMLU-Pro"
 score = 90.33
 source = "https://console.sakana.ai/models?model=sakana-namazu"
+
+[[unranked]]
+model_id = "swiss-ai/apertus-v1.5-8b"
+[unranked.result]
+name = "MMLU-Pro"
+score = 49.2
+evaluator = "Swiss AI Initiative"
+source = "https://huggingface.co/swiss-ai/Apertus-v1.5-8B"
+source_type = "official"
+variant = "Released +SDPO checkpoint; non-thinking"

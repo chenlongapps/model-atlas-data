@@ -1,0 +1,14 @@
+id = "decision-index-v0.4.1"
+name = "Decision Index"
+metric = "Full score"
+unit = "score"
+category = "composite"
+organization = "Decision Index"
+url = "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard"
+description = "Evaluates typed decision models on private same-skill and private new-domain tests alongside a separate public index."
+scoring = "Full score weights private same-skill tests 60% and private new-domain tests 40%, after mapping each to the public scale with untuned stock models."
+higher_is_better = true
+verified_on = "2026-12-31"
+version = "0.4.1"
+capabilities = ["composite"]
+format = "dataset"

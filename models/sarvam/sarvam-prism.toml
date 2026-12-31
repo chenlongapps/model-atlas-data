@@ -36,3 +36,99 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/sarvamai/prism"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 67
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam recreation of Artificial Analysis Decision Index"
+score = 65.9
+variant = "private knowledge test replaced by curated hard questions"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam Indian-language decision benchmark"
+score = 82.5
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam three decision indices"
+score = 71.8
+metric = "average"
+variant = "Jev, Sarvam AA recreation, internal Indian languages"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam internal cybersecurity benchmark"
+score = 89
+metric = "accuracy"
+variant = "5517 questions, nine tasks"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam agent-run judging"
+score = 75
+metric = "accuracy"
+dataset = "Did the task succeed?"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam agent-run judging"
+score = 86.4
+metric = "accuracy"
+dataset = "Does the run need human review?"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam agent-run judging"
+score = 69.6
+metric = "accuracy"
+dataset = "Which agent caused failure?"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam agent-run judging"
+score = 78.5
+metric = "accuracy"
+dataset = "All questions"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam decision calibration"
+score = 2.2
+metric = "actual error rate"
+variant = "confidence >=90%"
+dataset = "English"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"
+
+[[benchmarks]]
+name = "Sarvam decision calibration"
+score = 4.4
+metric = "actual error rate"
+variant = "confidence >=90%"
+dataset = "Indian languages"
+source = "https://www.sarvam.ai/blogs/sarvam-prism"
+source_type = "official"
+evaluator = "Sarvam AI"

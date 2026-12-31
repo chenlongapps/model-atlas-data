@@ -25,3 +25,267 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "AIM-T2I"
+score = 0.549
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Overall"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Binding"
+score = 0.58
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Binding"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Counting"
+score = 0.42
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Counting"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Dense layout"
+score = 0.59
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Dense layout"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Knowledge"
+score = 0.57
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Knowledge"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Long text"
+score = 0.79
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Long text"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "AIM-T2I - Spatial"
+score = 0.51
+metric = "weighted requirement completion"
+unit = "score"
+dataset = "Spatial"
+source = "https://aimultiple.com/text-to-image-models"
+source_type = "independent"
+evaluator = "AIMultiple"
+harness = "Fine-tuned pplx-decider-v1.3; fal API defaults; ~1MP"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Typography and layout"
+score = 95.3
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Typography and layout"
+source = "https://www.gradually.ai/en/ai-models/flux-3-image/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; original first output"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Product photography"
+score = 54.9
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Product photography"
+source = "https://www.gradually.ai/en/ai-models/flux-3-image/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; original first output"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Character and detail"
+score = 98.3
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Character and detail"
+source = "https://www.gradually.ai/en/ai-models/flux-3-image/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; original first output"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Infographic"
+score = 90.4
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Infographic"
+source = "https://www.gradually.ai/en/ai-models/flux-3-image/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; original first output"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena"
+score = 1485.32
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Overall"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=overall&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Photorealism"
+score = 1481.15
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Photorealism"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=photorealism&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Portrait & fashion"
+score = 1472.66
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Portrait & fashion"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=portrait&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Product & commercial"
+score = 1510.34
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Product & commercial"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=product&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Illustration & anime"
+score = 1491.38
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Illustration & anime"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=illustration&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Concept art & fantasy"
+score = 1475.74
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Concept art & fantasy"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=concept&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Landscape & nature"
+score = 1479.16
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Landscape & nature"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=landscape&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Architecture & interiors"
+score = 1488.77
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Architecture & interiors"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=architecture&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Typography"
+score = 1494.2
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Typography"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=typography&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Prompt adherence"
+score = 1487.32
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Prompt adherence"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=adherence&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Glamour"
+score = 1474.83
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Glamour"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=glamour&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"

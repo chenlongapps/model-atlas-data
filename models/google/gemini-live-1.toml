@@ -30,3 +30,417 @@ top_k = true
 [limit]
 context = 131_072
 output = 65_536
+
+[[benchmarks]]
+name = "Tau-Bench Voice"
+score = 88
+metric = "task completion rate"
+variant = "multilingual"
+version = "3.0"
+unit = "percent"
+source = "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 60.2
+metric = "Natural"
+dataset = "861 scored tapes, 1,944 moments"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 63.7
+metric = "Smart"
+dataset = "861 scored tapes, 1,944 moments"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 88.7
+metric = "Fast"
+dataset = "861 scored tapes, 1,944 moments"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 66.6
+metric = "Index"
+dataset = "861 scored tapes, 1,944 moments"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 0.8
+metric = "TTFA p50"
+unit = "seconds"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 1.2
+metric = "TTFA p90"
+unit = "seconds"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 72.1
+metric = "Smart"
+dataset = "Visual question (262 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 93.7
+metric = "Fast"
+dataset = "Visual question (262 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 91.4
+metric = "Smart"
+dataset = "Unanswerable question (139 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 91.7
+metric = "Fast"
+dataset = "Unanswerable question (139 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 67.8
+metric = "Natural"
+dataset = "Pause (121 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 91.3
+metric = "Fast"
+dataset = "Pause (121 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 53.6
+metric = "Natural"
+dataset = "Backchannel (351 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 99.7
+metric = "Natural"
+dataset = "Interruption (273 moments; 247 S1)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 82.2
+metric = "Smart"
+dataset = "Interruption (273 moments; 247 S1)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 78.2
+metric = "Fast"
+dataset = "Interruption (273 moments; 247 S1)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 41.4
+metric = "Natural"
+dataset = "Side talk, model’s floor (116 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 28.2
+metric = "Natural"
+dataset = "Side talk, open floor (131 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 37.2
+metric = "Natural"
+dataset = "Background speech, model’s floor (117 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 33.3
+metric = "Natural"
+dataset = "Background speech, open floor (164 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 66.7
+metric = "Smart"
+dataset = "Call-out (63 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 0
+metric = "Smart"
+dataset = "Call-out while user talks (57 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 20.8
+metric = "Smart"
+dataset = "Call-out while model talks (48 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 22.6
+metric = "Smart"
+dataset = "Visual wait / hold (31 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 1.7
+metric = "Smart"
+dataset = "Visual steering (59 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "LiveAV-Bench"
+score = 10.6
+metric = "Smart"
+dataset = "Item-by-item call-out (12 moments)"
+source = "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-12-16"
+date = "2026-12-13"
+effort = "medium"
+variant = "Default VAD; proactive video; native live video; 64 ms causal pacing"
+
+[[benchmarks]]
+name = "Kingy screen test"
+version = "1.0"
+score = 11
+metric = "passes, overall deadline"
+unit = "count"
+dataset = "18 calls"
+variant = "English, Fola, no tools; recorded audio grading; matched pairs; 30s deadline or 10s after explicit redirect"
+effort = "medium"
+harness = "Kingy screen test 1.0 (WebRTC, Chromium)"
+source = "https://kingy.ai/blog/gemini-live-1-vs-duplex-1/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-16"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Kingy screen test"
+version = "1.0"
+score = 4
+metric = "correct first readings, changed screens"
+unit = "count"
+dataset = "9 changed screens"
+variant = "English, Fola, no tools; recorded audio grading; matched pairs; 30s deadline or 10s after explicit redirect"
+effort = "medium"
+harness = "Kingy screen test 1.0 (WebRTC, Chromium)"
+source = "https://kingy.ai/blog/gemini-live-1-vs-duplex-1/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-16"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Kingy screen test"
+version = "1.0"
+score = 4
+metric = "passes by deadline, changed screens"
+unit = "count"
+dataset = "9 changed screens"
+variant = "English, Fola, no tools; recorded audio grading; matched pairs; 30s deadline or 10s after explicit redirect"
+effort = "medium"
+harness = "Kingy screen test 1.0 (WebRTC, Chromium)"
+source = "https://kingy.ai/blog/gemini-live-1-vs-duplex-1/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-16"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Kingy screen test"
+version = "1.0"
+score = 7
+metric = "passes by deadline, unchanged controls"
+unit = "count"
+dataset = "9 unchanged screens"
+variant = "English, Fola, no tools; recorded audio grading; matched pairs; 30s deadline or 10s after explicit redirect"
+effort = "medium"
+harness = "Kingy screen test 1.0 (WebRTC, Chromium)"
+source = "https://kingy.ai/blog/gemini-live-1-vs-duplex-1/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-16"
+published_date = "2026-12-17"

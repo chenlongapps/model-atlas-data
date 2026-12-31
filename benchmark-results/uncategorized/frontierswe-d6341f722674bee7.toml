@@ -11,6 +11,17 @@ metric = "dominance score"
 source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
 
 [[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "FrontierSWE"
+score = 31.5
+evaluator = "Amazon Frontier Model Research"
+metric = "Score"
+source = "https://huggingface.co/Amazon-FMR/Ergo"
+source_type = "official"
+version = "2"
+
+[[unranked]]
 model_id = "anthropic/claude-fable-5-2"
 [unranked.result]
 name = "FrontierSWE"
@@ -19,6 +30,26 @@ date = "2026-11-09"
 metric = "score"
 source = "https://www.anthropic.com/claude-fable-and-mythos-5-2"
 variant = "highest available effort; safeguards on"
+version = "2"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "FrontierSWE"
+score = 55
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"
+version = "2"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "FrontierSWE"
+score = 61.2
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
 version = "2"
 
 [[unranked]]

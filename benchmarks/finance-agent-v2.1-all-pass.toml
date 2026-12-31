@@ -1,0 +1,16 @@
+id = "finance-agent-v2.1-all-pass"
+name = "Finance Agent v2.1"
+metric = "all-pass rate"
+unit = "percent"
+category = "professional-work"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/fabv2-1"
+organization = "Vals AI"
+description = "Financial research and modeling questions checked against a rubric."
+scoring = "Measures the share of tasks passing all required checks, distinct from partial credit."
+format = "dataset"
+capabilities = ["professional-work"]
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 100
+version = "2.1"

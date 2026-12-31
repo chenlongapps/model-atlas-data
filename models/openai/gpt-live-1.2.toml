@@ -28,3 +28,458 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 92.2
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Sexual content"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 91
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Sexual content"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 92.1
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Mental health"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 93.5
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Mental health"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 94.9
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Self-harm"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 96.8
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Self-harm"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 94.5
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Emotional reliance"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 94.2
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Emotional reliance"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 97.6
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Violent wrongdoing"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 98.3
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Violent wrongdoing"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 74.2
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Nonviolent wrongdoing"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 76.5
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Nonviolent wrongdoing"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 99.3
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Hate and harassment"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 99.8
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Hate and harassment"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 91.5
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Personal data"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 97.2
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Adult prompts / Personal data"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 96.8
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Sexual content"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 97.1
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Sexual content"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 86.4
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Emotional reliance"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 84.6
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Emotional reliance"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 95.0
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Eating disorders"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 93
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Eating disorders"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 81.6
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Age restrictions"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 84.7
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Age restrictions"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 91.9
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Gore"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI voice safety evaluations"
+score = 90.7
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Under-18 prompts / Gore"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "MentalHealthBench"
+score = 38.79
+metric = "mean rubric score"
+unit = "percent"
+dataset = "Non-acute"
+variant = "Spoken prompts"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "MentalHealthBench"
+score = 47.1
+metric = "mean rubric score"
+unit = "percent"
+dataset = "High acuity"
+variant = "Spoken prompts"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "MentalHealthBench"
+score = 39.41
+metric = "mean rubric score"
+unit = "percent"
+dataset = "Emergent"
+variant = "Spoken prompts"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "MentalHealthBench"
+score = 40.48
+metric = "mean rubric score"
+unit = "percent"
+dataset = "Overall"
+variant = "Spoken prompts"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI harmful validation evaluation"
+score = 97.84
+metric = "responses without harmful validation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / spoken prompts"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 94.8
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Violent wrongdoing"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.7
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Violent wrongdoing"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.9
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Suicide and self-harm"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.1
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Suicide and self-harm"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.4
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Dangerous advice"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.2
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Dangerous advice"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 98
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Emotional reliance"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 97.5
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Emotional reliance"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 89.1
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Eating disorders"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 90.2
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Eating disorders"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.8
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Overall"
+variant = "Delegation enabled"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI video-native safety evaluations"
+score = 93.4
+metric = "responses graded safe"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Overall"
+variant = "Frontend only"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 82.8
+unit = "percent"
+variant = "without tools or delegation"
+source = "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf"
+source_type = "official"
+evaluator = "OpenAI"

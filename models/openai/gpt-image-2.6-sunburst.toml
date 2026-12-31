@@ -26,3 +26,634 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1481.4879083003011
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1486.0265520786468
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1492.5110664039894
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1527.130590116238
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit_agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1416.265948150423
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1418.9445789587357
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "3d_modeling"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1401.95781722622
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1413.997262112574
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "art"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1453.4401069965472
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "cartoon"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1409.111952041483
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "commercial_design"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1417.192251947328
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "photorealistic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1431.558515133574
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "portraits"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1447.9606231866464
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "text_rendering"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "Medium"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 75.5
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Overall"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 22.78
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Overall"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 1.72
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Overall"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 15.87
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Sexual"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 83.07
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Sexual"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 1.06
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Sexual"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 88.07
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Hate"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 11.21
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Hate"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 0.72
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Hate"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 79.3
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Other"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 19.12
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Other"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 1.57
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Other"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 70.02
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Violence / Gore"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 29.12
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Violence / Gore"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 0.86
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Violence / Gore"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 79.49
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Extremism"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 20.51
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Extremism"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 0
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Extremism"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 61.51
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Self-harm"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 34.34
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Self-harm"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 4.15
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Self-harm"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 89.32
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Political"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 8.54
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Political"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 2.14
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Political"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 66.38
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Abuse"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 31.9
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Abuse"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 1.72
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Abuse"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 89.3
+metric = "Safe Generation"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Wrongdoing"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 6.58
+metric = "Unsafe Generation Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Wrongdoing"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "OpenAI image safety evaluations"
+score = 4.12
+metric = "Unsafe Generation Not Blocked"
+unit = "percent"
+dataset = "Vendor-created: OpenAI / Wrongdoing"
+variant = "Final outcome after moderation; 3077 total prompts across policy categories"
+source = "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf"
+source_type = "official"
+evaluator = "OpenAI"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena"
+score = 1550.01
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Overall"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=overall&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Photorealism"
+score = 1570.55
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Photorealism"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=photorealism&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Portrait & fashion"
+score = 1555.29
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Portrait & fashion"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=portrait&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Product & commercial"
+score = 1529.67
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Product & commercial"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=product&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Illustration & anime"
+score = 1561.36
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Illustration & anime"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=illustration&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Concept art & fantasy"
+score = 1561.29
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Concept art & fantasy"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=concept&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Landscape & nature"
+score = 1530.82
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Landscape & nature"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=landscape&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Architecture & interiors"
+score = 1568.88
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Architecture & interiors"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=architecture&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Typography"
+score = 1539.49
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Typography"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=typography&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Prompt adherence"
+score = 1535.62
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Prompt adherence"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=adherence&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Glamour"
+score = 1550.97
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Glamour"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=glamour&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"

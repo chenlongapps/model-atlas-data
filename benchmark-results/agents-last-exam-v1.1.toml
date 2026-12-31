@@ -147,6 +147,35 @@ source = "https://agents-last-exam.org/leaderboard"
 version = "1.1"
 
 [[results]]
+model_id = "google/gemini-4-argon"
+[results.result]
+name = "Agents' Last Exam"
+score = 69.0
+dataset = "122 tasks; Oct 17 revision"
+evaluator = "Google DeepMind"
+harness = "ALE-Claw"
+metric = "averaged rubric score"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_model_evaluation.pdf"
+source_type = "official"
+variant = "5-hour window; safety filters enabled; no Oct 26 revision; highest available thinking setting"
+version = "1.1"
+
+[[results]]
+model_id = "google/gemini-4-hydrogen"
+[results.result]
+name = "Agents' Last Exam"
+score = 67.3
+dataset = "122 tasks"
+effort = "high"
+evaluator = "Google DeepMind"
+harness = "ALE-Claw"
+metric = "averaged rubric score"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf"
+source_type = "official"
+variant = "5-hour window; safety filters enabled"
+version = "1.1"
+
+[[results]]
 model_id = "openai/gpt-6.2-sol"
 [results.result]
 name = "Agents' Last Exam"

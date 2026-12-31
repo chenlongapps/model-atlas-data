@@ -11,6 +11,18 @@ source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
 variant = "no tools"
 
 [[results]]
+model_id = "nvidia/nemotron-3.5-transcribe-30b-a4b"
+[results.result]
+name = "GPQA"
+score = 62.12
+dataset = "text reasoning"
+evaluator = "NVIDIA"
+metric = "accuracy"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+source_type = "official"
+unit = "percent"
+
+[[results]]
 model_id = "openai/gpt-4o-mini"
 [results.result]
 name = "GPQA"

@@ -1,0 +1,17 @@
+id = "epoch-simpleqa-verified-accuracy"
+name = "SimpleQA Verified"
+metric = "accuracy"
+unit = "percent"
+category = "factuality"
+higher_is_better = true
+url = "https://epoch.ai/benchmarks/simpleqa-verified"
+organization = "Epoch AI"
+description = "A checked set of short factual questions, evaluated by Epoch AI."
+scoring = "Accuracy under the evaluator’s answer-grading protocol."
+capabilities = ["factuality"]
+format = "dataset"
+verified_on = "2026-12-31"
+license = "CC BY 4.0 (Epoch AI published evaluation results)"
+sources = ["https://epoch.ai/benchmarks/use-this-data", "https://epoch.ai/benchmarks/simpleqa-verified"]
+min_score = 0
+max_score = 100

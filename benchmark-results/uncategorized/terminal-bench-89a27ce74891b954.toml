@@ -2,6 +2,33 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 60.2
+dataset = "89 tasks × 5 trials"
+evaluator = "Affine"
+harness = "Claude Code 2.1.126"
+metric = "task resolution rate"
+source = "https://affine.io/paper.html"
+source_type = "official"
+unit = "percent"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn; 89 tasks × 5 runs, 4 h limit, 32 CPU / 48 GB per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "Terminal-Bench"
+score = 27.7
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "Harbor"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+version = "2.1"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-27b"
 [unranked.result]
 name = "Terminal-Bench"
@@ -23,11 +50,33 @@ variant = "5h timeout"
 version = "2.1"
 
 [[unranked]]
+model_id = "alibaba/qwen4-35b-a3b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 21.2
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+source_type = "independent"
+version = "4.1"
+
+[[unranked]]
 model_id = "alibaba/qwen4-max"
 [unranked.result]
 name = "Terminal-Bench"
 score = 48.5
 source = "https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ"
+version = "4.0"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Terminal-Bench"
+score = 46.2
+evaluator = "Amazon Frontier Model Research"
+metric = "pass@1"
+source = "https://huggingface.co/Amazon-FMR/Ergo"
+source_type = "official"
+unit = "percent"
 version = "4.0"
 
 [[unranked]]
@@ -38,6 +87,18 @@ score = 39.2
 metric = "score"
 source = "https://www.anthropic.com/claude-haiku-5-5"
 version = "4.0.0"
+
+[[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 81.2
+evaluator = "Ornith"
+harness = "Claude Code 2.1.126"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "5-run mean; parser=json; temperature=1.0; top_p=1.0; max_new_tokens=131072; modified Qwen chat template"
+version = "2.1"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4-flash-vision-exp"
@@ -62,6 +123,17 @@ variant = "max effort"
 version = "2.1"
 
 [[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Terminal-Bench"
+score = 61.1
+evaluator = "DeepSeek"
+harness = "Claude Code"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+source_type = "official"
+version = "4.1"
+
+[[unranked]]
 model_id = "google/gemini-4-hydrogen"
 [unranked.result]
 name = "Terminal-Bench"
@@ -71,6 +143,19 @@ harness = "mini-swe-agent vision"
 metric = "cheating-adjusted accuracy"
 source = "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
 variant = "Google self-computed; Average Reward over 5 attempts per task"
+version = "4.1"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.7
+evaluator = "Google DeepMind"
+harness = "Google Antigravity CLI"
+metric = "cheating-adjusted accuracy"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf"
+source_type = "official"
+variant = "Average over 5 attempts per task; safety filters enabled"
 version = "4.1"
 
 [[unranked]]
@@ -85,6 +170,42 @@ variant = "Evaluated by Artificial Analysis; reported by Google"
 version = "4.1"
 
 [[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Terminal-Bench"
+score = 60
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-helium/"
+source_type = "official"
+unit = "percent"
+variant = "Cheating adjusted"
+version = "4.1"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 88.4
+evaluator = "Meituan"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context; mean of three independent runs"
+version = "2.1"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 38.5
+evaluator = "Meituan"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context"
+version = "4.0"
+
+[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "Terminal-Bench"
@@ -93,6 +214,107 @@ date = "2026-10-15"
 harness = "Terminus 2"
 source = "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
 variant = "xhigh effort"
+version = "2.1"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 44.4
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "4.1"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 47
+effort = "Max"
+evaluator = "Artificial Analysis"
+harness = "Mistral Vibe"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "4.1"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Terminal-Bench"
+score = 32.8
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "4.1"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Terminal-Bench"
+score = 25.8
+effort = "Max"
+evaluator = "Artificial Analysis"
+harness = "Mistral Vibe"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "4.1"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4-1t-a52b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 41.4
+evaluator = "Artificial Analysis"
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+unit = "percent"
+variant = "Coding Agent Index run"
+version = "4.0"
+
+[[unranked]]
+model_id = "paperinstruments/ultramarine-1-flash"
+[unranked.result]
+name = "Terminal-Bench"
+score = 83.2
+dataset = "89 official tasks"
+effort = "max"
+evaluator = "Paper Instruments"
+harness = "Claude Code 2.1.207"
+published_date = "2026-10-14"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+source_type = "official"
+variant = "one trial per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "Terminal-Bench"
+score = 54.9
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "BF16; web retrieval solutions counted unsuccessful"
+version = "2.1"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "Terminal-Bench"
+score = 53.7
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; web retrieval solutions counted unsuccessful"
 version = "2.1"
 
 [[unranked]]
@@ -105,6 +327,270 @@ date = "2026-10-07"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B/blob/main/.eval_results/Beam-1.0-501B-A23B.yaml"
 variant = "BF16"
 version = "2.1"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 78.9
+dataset = "harborframework/terminal-bench-2.1"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+version = "2.1"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Terminal-Bench"
+score = 78.4
+dataset = "harborframework/terminal-bench-2.1"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+version = "2.1"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "Terminal-Bench"
+score = 80.5
+effort = "maximum"
+evaluator = "Ricursive AI"
+harness = "Terminus 2"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16; 128K sequence length with summarization"
+version = "2.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 72.2
+cost = 1.53
+cost_unit = "USD/task"
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "mini-swe-agent"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 67.7
+cost = 0.82
+cost_unit = "USD/task"
+effort = "high"
+evaluator = "Sakana AI"
+harness = "mini-swe-agent"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 65.6
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 90.6
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 57.7
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 85.8
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 61.4
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 88.4
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 59.3
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 82.4
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 65.6
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 86.1
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 62.4
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "4.0"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench"
+score = 79
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+version = "2.1"
+
+[[unranked]]
+model_id = "stepfun/step-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 63.9
+dataset = "12 machine learning tasks subset"
+evaluator = "StepFun"
+metric = "score"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+unit = "percent"
+version = "4.0"
+
+[[unranked]]
+model_id = "subquadratic/subq-savant-1.5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 49
+evaluator = "Artificial Analysis"
+source = "https://subq.ai/subq-savant-1-5"
+source_type = "independent"
+unit = "percent"
+variant = "top published configuration in developer coding agent"
+version = "4.1"
 
 [[unranked]]
 model_id = "tencent/hy3"
@@ -140,6 +626,16 @@ metric = "score"
 source = "https://hy.tencent.ai/research/hy4-flash"
 variant = "up to 500 turns; 13-hour timeout per trial; 16 CPUs; 32 GB RAM; three GPU-dependent tasks additionally receive a single H100 GPU; highest available reasoning setting"
 version = "4.0"
+
+[[unranked]]
+model_id = "upstage/solar-mini-4-5"
+[unranked.result]
+name = "Terminal-Bench"
+score = 82.4
+evaluator = "Upstage"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+version = "2.1"
 
 [[unranked]]
 model_id = "xai/grok-4.7"

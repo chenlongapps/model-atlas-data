@@ -27,3 +27,12 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Text to Image Leaderboard: UI/UX Design"
+score = 1082
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+metric = "Elo"
+variant = "open weights leaderboard"

@@ -2,6 +2,17 @@
 groups = []
 
 [[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "AIME26"
+score = 94.2
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"
+
+[[unranked]]
 model_id = "sakana/sakana-namazu"
 [unranked.result]
 name = "AIME26"

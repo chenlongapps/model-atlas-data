@@ -31,3 +31,27 @@ top_k = false
 [limit]
 context = 32_000
 output = 32_000
+
+[[benchmarks]]
+name = "Slop Off"
+score = 92
+metric = "Pages free of slop"
+unit = "percent"
+source = "https://tryjuice.ai/blog/slop-off"
+evaluator = "MagicPath"
+source_type = "official"
+dataset = "Vendor-created: MagicPath / Slop Off"
+variant = "One-shot; no best-of-n; no skills"
+published_date = "2026-12-04"
+
+[[benchmarks]]
+name = "Slop Off"
+score = 17.7
+metric = "Flaw checks failed"
+unit = "percent"
+source = "https://tryjuice.ai/blog/slop-off"
+evaluator = "MagicPath"
+source_type = "official"
+dataset = "Vendor-created: MagicPath / Slop Off"
+variant = "One-shot; no best-of-n; no skills"
+published_date = "2026-12-04"

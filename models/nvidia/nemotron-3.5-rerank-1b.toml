@@ -37,3 +37,45 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
+
+[[benchmarks]]
+name = "ViDoRe"
+score = 63.5
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+version = "3"
+variant = "rerank; image modality; 1120px longest edge; top 50 candidates retrieved by Nemotron-3.5-Embed-1B-BF16"
+unit = "percent"
+
+[[benchmarks]]
+name = "ViDoRe"
+score = 64.66
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+version = "3"
+variant = "rerank; text modality; 1120px longest edge; top 50 candidates retrieved by Nemotron-3.5-Embed-1B-BF16"
+unit = "percent"
+
+[[benchmarks]]
+name = "ViDoRe"
+score = 64.79
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+version = "3"
+variant = "rerank; image + text modality; 1120px longest edge; top 50 candidates retrieved by Nemotron-3.5-Embed-1B-BF16"
+unit = "percent"
+
+[[benchmarks]]
+name = "MIRACL-VISION"
+score = 72.17
+source = "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
+source_type = "official"
+evaluator = "NVIDIA"
+metric = "NDCG@10"
+variant = "rerank; image modality; 1120px longest edge; top 50 candidates retrieved by Nemotron-3.5-Embed-1B-BF16"

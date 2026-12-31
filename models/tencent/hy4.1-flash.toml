@@ -117,3 +117,170 @@ metric = "overall score"
 effort = "high"
 variant = "model_id=tencent/hy4.1-flash; configuration_id=sha256:6dd98a1c348df79d99047acac690836c00d389a16680902b1d95e46d160d3655; score_origin=worker_evaluation"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1632.2961215605092
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "High"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1632.2961215605092
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "High"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1596.8302239991976
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-html"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "High"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1649.8250148716056
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-react"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+effort = "High"
+
+[[benchmarks]]
+source = "https://huggingface.co/tencent/Hy4.1-flash"
+source_type = "official"
+evaluator = "Tencent Hunyuan"
+name = "OSWorld"
+score = 74.9
+metric = "Task success rate"
+unit = "percent"
+version = "2.1"
+harness = "WorkBuddy"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "Correct tool calls"
+unit = "count"
+score = 31
+dataset = "36 required tools; 60 replay cases"
+variant = "Reasoning off; OpenRouter"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "Median first visible text"
+unit = "ms"
+score = 973
+dataset = "60 replay cases, latency only for visible replies"
+variant = "Reasoning off; OpenRouter"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "P90 first visible text"
+unit = "ms"
+score = 1441
+dataset = "60 replay cases, latency only for visible replies"
+variant = "Reasoning off; OpenRouter"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "Decisions passed"
+unit = "count"
+score = 3
+dataset = "15 additional decisions"
+variant = "Reasoning off; OpenRouter 1024 output token limit"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "Correct tool calls"
+unit = "count"
+score = 31
+dataset = "36 required tools; 60 replay cases"
+variant = "Default; OpenRouter"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "Median first visible text"
+unit = "ms"
+score = 1760
+dataset = "60 replay cases, latency only for visible replies"
+variant = "Default; OpenRouter"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "P90 first visible text"
+unit = "ms"
+score = 3601
+dataset = "60 replay cases, latency only for visible replies"
+variant = "Default; OpenRouter"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"
+
+[[benchmarks]]
+name = "Dasha Phone Transcript Replay"
+metric = "Decisions passed"
+unit = "count"
+score = 0
+dataset = "15 additional decisions"
+variant = "Default; OpenRouter 1024 output token limit"
+source = "https://dasha.ai/blog/tencent-hy4-1-flash-test-calls"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-25"
+published_date = "2026-12-25"

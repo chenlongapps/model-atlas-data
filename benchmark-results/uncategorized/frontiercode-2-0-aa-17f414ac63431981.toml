@@ -11,3 +11,25 @@ effort = "Max"
 metric = "accuracy"
 source = "https://research.meta.ai/blog/muse-ember"
 version = "2.0"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "FrontierCode 2.0-AA"
+score = 24.9
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "FrontierCode 2.0-AA"
+score = 28.2
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"

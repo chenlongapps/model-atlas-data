@@ -16,3 +16,17 @@ name = "ERQA"
 score = 72.3
 metric = "score"
 source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+
+[[unranked]]
+model_id = "elorian-labs/glimpse-1.0"
+[unranked.result]
+name = "ERQA"
+score = 83.75
+effort = "max"
+evaluator = "Elorian"
+metric = "accuracy"
+published_date = "2026-10-16"
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+unit = "percent"
+variant = "Native agent harness"

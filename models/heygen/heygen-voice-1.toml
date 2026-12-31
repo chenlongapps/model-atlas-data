@@ -24,3 +24,79 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA Controlled Voice Arena"
+score = 1201
+metric = "Elo"
+unit = "rating"
+variant = "Voice-clone mode; Oct 9 2026 snapshot"
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "official"
+evaluator = "HeyGen"
+name = "HeyGen Narrator Preference"
+score = 61.5
+metric = "Share of decided votes"
+unit = "percent"
+dataset = "Vendor-created: HeyGen / narrator preference"
+variant = "Comparison against ElevenLabs v4; 1225 ratings; 5 languages; ties excluded"
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "official"
+evaluator = "HeyGen"
+name = "HeyGen Narrator Preference"
+score = 77.9
+metric = "Share of decided votes"
+unit = "percent"
+dataset = "Vendor-created: HeyGen / narrator preference"
+variant = "Comparison against Cartesia Sonic 3.6; 1225 ratings; 5 languages; ties excluded"
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "official"
+evaluator = "HeyGen"
+name = "HeyGen Narrator Preference"
+score = 68.1
+metric = "Share of decided votes"
+unit = "percent"
+dataset = "Vendor-created: HeyGen / narrator preference"
+variant = "Comparison against Inworld TTS-2; 1225 ratings; 5 languages; ties excluded"
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "official"
+evaluator = "HeyGen"
+name = "HeyGen Voice-clone Preference"
+score = 41.7
+metric = "Vote share"
+unit = "percent"
+dataset = "Vendor-created: HeyGen / platform voice-cloning votes"
+variant = "Three-way against Cartesia Sonic 3.6 and ElevenLabs v4; 6153 votes"
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "official"
+evaluator = "HeyGen"
+name = "HeyGen Voice-clone Preference"
+score = 62.2
+metric = "Vote share"
+unit = "percent"
+dataset = "Vendor-created: HeyGen / platform voice-cloning votes"
+variant = "Pairwise against ElevenLabs v4; 8332 votes"
+
+[[benchmarks]]
+source = "https://www.heygen.com/research/heygen-voice-scene-aware-voice-cloning"
+source_type = "official"
+evaluator = "HeyGen"
+name = "HeyGen Voice-clone Preference"
+score = 54.1
+metric = "Vote share"
+unit = "percent"
+dataset = "Vendor-created: HeyGen / platform voice-cloning votes"
+variant = "Pairwise against Cartesia Sonic 3.6; 7286 votes"

@@ -38,3 +38,269 @@ output = 0
 label = "Documentation"
 url = "https://docs.levanto.ai/"
 type = "docs"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.929
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/sage2; provider=Levanto via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000501
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.745
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/sage2; provider=Levanto via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000482
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/sage2; provider=Levanto via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.00051
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.744
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/sage2; provider=Levanto via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000508
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/sage2; provider=Levanto via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000518
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 95.153
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/sage2; provider=Levanto via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000485
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "WinoGrande"
+score = 88.0
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 1000 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "FinancialPhraseBank"
+score = 97.0
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 999 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "RAGTruth"
+score = 86.7
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 1500 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "JudgeBench"
+score = 81.7
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 350 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "BBH"
+score = 85.6
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 750 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "JevBench public hard"
+score = 81.2
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 101 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "TabFact"
+score = 89.4
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 500 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "ContractNLI"
+score = 76.7
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 510 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "Circa"
+score = 89.4
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 500 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "Belebele"
+score = 96.8
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 500 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "TruthfulQA binary"
+score = 80.6
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+effort = "reasoning off"
+dataset = "Levanto Decision panel; 500 rows"
+unit = "percent"
+
+[[benchmarks]]
+name = "Levanto Decision panel"
+score = 87.8
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "accuracy"
+dataset = "Vendor-created: Levanto Labs / 11 benchmarks; 7210 rows"
+effort = "reasoning off"
+unit = "percent"
+
+[[benchmarks]]
+name = "JevBench public"
+score = 193
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+metric = "correct tasks"
+dataset = "213 tasks"
+effort = "reasoning off"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 62.0
+source = "https://levanto.ai/benchmarks"
+source_type = "official"
+evaluator = "Levanto Labs"
+version = "0.2.1"
+dataset = "150759 rows"
+effort = "reasoning off"
+
+[[benchmarks]]
+name = "Extract Bench"
+score = 77.8
+source = "https://github.com/levantolabs/extract-bench"
+source_type = "official"
+evaluator = "Levanto Labs"
+version = "0.1"
+metric = "field accuracy"
+dataset = "held-out half of 10 sets; 28 Oct 2026 build; release check identical"
+variant = "API fast tier; rc9 preview; 28 Oct build, shipped build identical on extraction release check"
+unit = "percent"
+
+[[benchmarks]]
+name = "Extract Bench"
+score = 72.2
+source = "https://github.com/levantolabs/extract-bench"
+source_type = "official"
+evaluator = "Levanto Labs"
+version = "0.1"
+metric = "Not in the document correct"
+dataset = "held-out half of 10 sets; 28 Oct 2026 build; release check identical"
+variant = "API fast tier; rc9 preview; 28 Oct build, shipped build identical on extraction release check"
+unit = "percent"

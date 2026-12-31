@@ -62,3 +62,105 @@ type = "model_card"
 label = "Launch blog"
 url = "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
 type = "blog"
+
+[[benchmarks]]
+name = "Audio MultiChallenge"
+score = 59.69
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+source_type = "independent"
+evaluator = "Scale AI"
+variant = "text-output leaderboard"
+
+[[benchmarks]]
+name = "Big Bench Audio"
+score = 97
+unit = "percent"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+
+[[benchmarks]]
+name = "τ-Voice"
+score = 72.9
+metric = "Pass^1"
+unit = "percent"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+source_type = "independent"
+evaluator = "Sierra"
+
+[[benchmarks]]
+name = "VoiceBench"
+score = 90.6
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+source_type = "independent"
+evaluator = "VoiceBench"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.527
+metric = "accuracy"
+dataset = "EARS-bench accuracy"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.454
+metric = "accuracy"
+dataset = "Streaming accuracy"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.526
+metric = "accuracy"
+dataset = "Conversation dynamics"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.464
+metric = "accuracy"
+dataset = "Speakers"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.4
+metric = "accuracy"
+dataset = "Delivery"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.355
+metric = "accuracy"
+dataset = "Sound and signal"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"
+
+[[benchmarks]]
+name = "EARS-bench"
+score = 0.733
+metric = "accuracy"
+dataset = "Spoken content"
+variant = "chat model, reasoning off; leaderboard snapshot 2026-12-09"
+source = "https://huggingface.co/datasets/PolyAI/EARS-bench"
+source_type = "independent"
+evaluator = "PolyAI"

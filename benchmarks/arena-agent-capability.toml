@@ -1,0 +1,16 @@
+id = "arena-agent-capability"
+name = "Arena Agent Capability Index"
+category = "agent"
+metric = "Anchored index score"
+unit = "points"
+higher_is_better = true
+url = "https://arena.ai/leaderboard"
+organization = "Arena"
+methodology = "https://arena.ai/blog/introducing-the-agent-arena-index"
+description = "Anchored agent capability index, published by real-session category."
+scoring = "Higher published scores rank better within the same leaderboard and category; separate variants and publication snapshots are not merged."
+format = "leaderboard"
+verified_on = "2026-12-31"
+sources = ["https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", "https://arena.ai/blog/introducing-the-agent-arena-index"]
+license = "CC BY 4.0 (published Arena leaderboard dataset)"
+capabilities = ["agent"]

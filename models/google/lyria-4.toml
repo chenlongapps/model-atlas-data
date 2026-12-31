@@ -31,3 +31,42 @@ top_k = true
 [limit]
 context = 1_048_576
 output = 65_536
+
+[[benchmarks]]
+name = "Kingy Lyria 4 music editing test"
+score = 0
+metric = "passes"
+dataset = "35 instrumentals"
+variant = "Two-second silence, initial attempt; 35 dB threshold"
+source = "https://kingy.ai/blog/google-lyria-4-music-editing-test/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-15"
+published_date = "2026-12-15"
+unit = "count"
+
+[[benchmarks]]
+name = "Kingy Lyria 4 music editing test"
+score = 0
+metric = "passes"
+dataset = "35 instrumentals"
+variant = "Two-second silence, repeat; 35 dB threshold"
+source = "https://kingy.ai/blog/google-lyria-4-music-editing-test/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-15"
+published_date = "2026-12-15"
+unit = "count"
+
+[[benchmarks]]
+name = "Kingy Lyria 4 music editing test"
+score = 0
+metric = "passes"
+dataset = "35 instrumentals"
+variant = "Eight-second silence, on-schedule; 35 dB threshold"
+source = "https://kingy.ai/blog/google-lyria-4-music-editing-test/"
+source_type = "independent"
+evaluator = "Kingy AI"
+date = "2026-12-15"
+published_date = "2026-12-15"
+unit = "count"

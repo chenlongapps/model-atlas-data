@@ -2,6 +2,16 @@
 groups = []
 
 [[unranked]]
+model_id = "upstage/solar-mini-4-5"
+[unranked.result]
+name = "GDPval"
+score = 1561.0
+evaluator = "Upstage"
+metric = "Elo"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
+
+[[unranked]]
 model_id = "xai/grok-4.6"
 [unranked.result]
 name = "GDPval"

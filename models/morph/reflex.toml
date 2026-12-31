@@ -29,3 +29,163 @@ top_k = false
 [limit]
 context = 65_536
 output = 0
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 96.122
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/reflex; provider=Morph via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000219
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.745
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/reflex; provider=Morph via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000211
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/reflex; provider=Morph via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000222
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/reflex; provider=Morph via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000221
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.473
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/reflex; provider=Morph via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000227
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 82.398
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/reflex; provider=Morph via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000211
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "MedQA"
+score = 87.0
+metric = "accuracy"
+unit = "percent"
+variant = "MANTA evaluation; exact morph/reflex-20261103 endpoint; common answered questions"
+source = "https://huggingface.co/gevaertlab/MANTA-27B"
+source_type = "independent"
+evaluator = "Gevaert Lab"
+
+[[benchmarks]]
+name = "MedMCQA"
+score = 73.5
+metric = "accuracy"
+unit = "percent"
+variant = "MANTA evaluation; exact morph/reflex-20261103 endpoint; common answered questions"
+source = "https://huggingface.co/gevaertlab/MANTA-27B"
+source_type = "independent"
+evaluator = "Gevaert Lab"
+
+[[benchmarks]]
+name = "PubMedQA"
+score = 79.0
+metric = "accuracy"
+unit = "percent"
+variant = "MANTA evaluation; exact morph/reflex-20261103 endpoint; common answered questions"
+source = "https://huggingface.co/gevaertlab/MANTA-27B"
+source_type = "independent"
+evaluator = "Gevaert Lab"
+
+[[benchmarks]]
+name = "HEAD-QA"
+score = 87.5
+metric = "accuracy"
+unit = "percent"
+variant = "MANTA evaluation; exact morph/reflex-20261103 endpoint; common answered questions"
+source = "https://huggingface.co/gevaertlab/MANTA-27B"
+source_type = "independent"
+evaluator = "Gevaert Lab"
+
+[[benchmarks]]
+name = "MMLU-medical"
+score = 86.3
+metric = "accuracy"
+unit = "percent"
+variant = "MANTA evaluation; exact morph/reflex-20261103 endpoint; official test split; fixed randomized option order"
+source = "https://huggingface.co/gevaertlab/MANTA-27B"
+source_type = "independent"
+evaluator = "Gevaert Lab"
+
+[[benchmarks]]
+name = "MedXpertQA-Text"
+score = 32.3
+metric = "accuracy"
+unit = "percent"
+variant = "MANTA evaluation; exact morph/reflex-20261103 endpoint; official test split; fixed randomized option order"
+source = "https://huggingface.co/gevaertlab/MANTA-27B"
+source_type = "independent"
+evaluator = "Gevaert Lab"
+
+[[benchmarks]]
+name = "DecisionBench Authorship"
+score = 60.8
+source = "https://www.decisionbench.lol/authorship"
+source_type = "independent"
+evaluator = "DecisionBench"
+version = "1"
+metric = "balanced accuracy"
+unit = "percent"

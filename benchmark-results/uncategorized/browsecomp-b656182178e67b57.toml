@@ -2,6 +2,36 @@
 groups = []
 
 [[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "BrowseComp"
+score = 29.4
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "baidu/ernie-5.5-flash-preview"
+[unranked.result]
+name = "BrowseComp"
+score = 87.4
+evaluator = "Baidu"
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "BrowseComp"
+score = 78.5
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash"
 [unranked.result]
 name = "BrowseComp"
@@ -20,6 +50,37 @@ source = "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
 variant = "preview checkpoint; max effort"
 
 [[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "BrowseComp"
+score = 91.9
+evaluator = "Meituan"
+harness = "Custom lightweight Verify / Discard-All harness"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; 1024 rounds, 256K discard threshold; search and browse_with_goal only"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4-1t-a52b"
+[unranked.result]
+name = "BrowseComp"
+score = 84.5
+evaluator = "Mistral AI"
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "BrowseComp"
+score = 92.1
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "200K compact; 500 steps; temperature 1.0, top-p 1.0"
+
+[[unranked]]
 model_id = "nvidia/nemotron-3.5-lightning"
 [unranked.result]
 name = "BrowseComp"
@@ -28,6 +89,17 @@ harness = "NeMo Gym / NeMo Evaluator SDK"
 metric = "score"
 source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
 variant = "BF16; reasoning"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "BrowseComp"
+score = 78.0
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"
 
 [[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
@@ -39,6 +111,28 @@ source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16; with context management"
 
 [[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "BrowseComp"
+score = 76.7
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; with context management; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "BrowseComp"
+score = 75.6
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; with context management; T=0.7, top_p=0.99"
+
+[[unranked]]
 model_id = "tencent/hy3"
 [unranked.result]
 name = "BrowseComp"
@@ -47,3 +141,25 @@ harness = "Tencent internal search harness"
 metric = "score"
 source = "https://huggingface.co/tencent/Hy3"
 variant = "highest reasoning effort"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "BrowseComp"
+score = 79.0
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+source_type = "official"
+unit = "percent"
+variant = "Inkling 2 Mini with compaction"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "BrowseComp"
+score = 90.2
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"
+variant = "Inkling 2 Small with compaction"

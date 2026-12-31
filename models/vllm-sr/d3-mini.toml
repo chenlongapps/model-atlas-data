@@ -36,3 +36,705 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/vllm-sr/d3-mini"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 49.97
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 54.9
+metric = "Public index, skill"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 65.87
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 53.64
+metric = "Public index, breadth"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9551
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1694 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6442
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 685 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.8386
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 508 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.9275
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3080 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.9628
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7785
+metric = "selected quality (quality objective)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.375
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 88 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.4727
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2500 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.7469
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 123 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.6788
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3200 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.8946
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.5974
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2628 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.217
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6182
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.801
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 14033 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.449
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 196 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9886
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2376 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9548
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1172 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.9021
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1267 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9599
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10042 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.696
+metric = "accuracy (4- and 10-choice)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2638 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.1412
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.6077
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 752 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.1897
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1650 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.4509
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 220 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.5197
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.1738
+metric = "per-review F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1565 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9352
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 979 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.5022
+metric = "Sarcasm F1 · track A, English"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4600 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7055
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3006 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.8256
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.6456
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 570 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.7282
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1078
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 501 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.4117
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1676 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.7235
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.5887
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 12032 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.7145
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5507 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.7155
+metric = "F1 on hallucinated class"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2700 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.8153
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4000 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.8453
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3652 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.7614
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 528 requests"
+variant = "Official board: vLLM-SR d3-mini (4B); v3.1.0"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "official"
+evaluator = "vLLM Semantic Router"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "CV-Bench"
+score = 74.3
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "BLINK"
+score = 53.4
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "RealWorldQA"
+score = 57.3
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "CharXiv"
+score = 85
+variant = "Jev Decision Index public vision; approximate rebuild"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "InfographicVQA"
+score = 93.4
+variant = "Jev Decision Index public vision; approximate rebuild"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Mind2Web"
+score = 83.6
+variant = "Jev Decision Index public vision; approximate rebuild"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Winoground"
+score = 82
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "KIE"
+score = 96.9
+dataset = "CORD+FUNSD"
+variant = "Jev Decision Index public vision; approximate rebuild"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Moderation"
+score = 37.4
+dataset = "Hateful Memes"
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "R-Bench-M"
+score = 18.4
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 33.5
+dataset = "vision"
+variant = "Jev Decision Index public vision; internal evaluation"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Perception Test"
+score = 70.3
+metric = "top-1 accuracy"
+unit = "percent"
+dataset = "validation; all 19,140 questions"
+variant = "3-choice video QA; 2 frames/s"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Perception Test"
+score = 68.6
+metric = "top-1 accuracy"
+unit = "percent"
+dataset = "validation; Memory"
+variant = "3-choice video QA; 2 frames/s"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Perception Test"
+score = 65.3
+metric = "top-1 accuracy"
+unit = "percent"
+dataset = "validation; Abstraction"
+variant = "3-choice video QA; 2 frames/s"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Perception Test"
+score = 62.3
+metric = "top-1 accuracy"
+unit = "percent"
+dataset = "validation; Physics"
+variant = "3-choice video QA; 2 frames/s"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"
+
+[[benchmarks]]
+name = "Perception Test"
+score = 84.8
+metric = "top-1 accuracy"
+unit = "percent"
+dataset = "validation; Semantics"
+variant = "3-choice video QA; 2 frames/s"
+source = "https://huggingface.co/vllm-sr/d3-mini"
+source_type = "official"
+evaluator = "vLLM Semantic Router Team"

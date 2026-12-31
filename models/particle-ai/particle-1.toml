@@ -29,3 +29,51 @@ output = 131_072
 label = "Announcement"
 url = "https://particle.ai/blog/introducing-particle-1"
 type = "announcement"
+
+[[benchmarks]]
+name = "DeepSWE 1.1"
+score = 72.57
+source = "https://particle.ai/blog/introducing-particle-1"
+source_type = "official"
+evaluator = "Particle"
+metric = "task pass rate"
+unit = "percent"
+cost = 0.2211
+cost_unit = "USD/task"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 90.4
+source = "https://particle.ai/blog/introducing-particle-1"
+source_type = "official"
+evaluator = "Particle"
+metric = "accuracy"
+unit = "percent"
+
+[[benchmarks]]
+name = "Tau Airlines"
+score = 86
+source = "https://particle.ai/blog/introducing-particle-1"
+source_type = "official"
+evaluator = "Particle"
+metric = "accuracy"
+unit = "percent"
+
+[[benchmarks]]
+name = "Standard MMLU"
+score = 86.08
+source = "https://particle.ai/blog/introducing-particle-1"
+source_type = "official"
+evaluator = "Particle"
+metric = "accuracy"
+unit = "percent"
+
+[[benchmarks]]
+name = "BabyVision"
+score = 89.18
+source = "https://particle.ai/blog/introducing-particle-1"
+source_type = "official"
+evaluator = "Particle"
+metric = "accuracy"
+unit = "percent"
+variant = "with tools"

@@ -56,3 +56,547 @@ label = "NVFP4/FP8 weights and Rust/CUDA inference engine"
 url = "https://huggingface.co/respanai/span-02"
 format = "safetensors"
 quantization = "NVFP4/FP8"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 59.07
+metric = "Full score"
+version = "0.4.1"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 63.62
+metric = "Public index, skill"
+version = "0.4.1"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 72.77
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 62.76
+metric = "Public index, breadth"
+version = "0.4.1"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9622
+metric = "case exact accuracy"
+dataset = "Decision Index adapted typed-decision task; 1694 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6612
+metric = "nDCG@10"
+dataset = "Decision Index adapted typed-decision task; 685 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.8091
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 508 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.8562
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 3080 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.9262
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 5500 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7988
+metric = "selected quality (quality objective)"
+dataset = "Decision Index adapted typed-decision task; 10000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 1
+metric = "case exact accuracy"
+dataset = "Decision Index adapted typed-decision task; 88 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.6666
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 2500 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.7808
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 123 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.7807
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 3200 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.9504
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.621
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2628 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.639
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6224
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.8612
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 14033 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.4694
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 196 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9895
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2376 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9735
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 1172 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.8863
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 1267 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.943
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 10042 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.9121
+metric = "accuracy (4- and 10-choice)"
+dataset = "Decision Index adapted typed-decision task; 2638 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.1814
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.6649
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 752 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.3497
+metric = "case exact accuracy"
+dataset = "Decision Index adapted typed-decision task; 1650 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.4623
+metric = "nDCG@10"
+dataset = "Decision Index adapted typed-decision task; 220 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.587
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.342
+metric = "per-review F1"
+dataset = "Decision Index adapted typed-decision task; 1565 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9251
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 979 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.5392
+metric = "Sarcasm F1 · track A, English"
+dataset = "Decision Index adapted typed-decision task; 4600 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7735
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 3006 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.8225
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 5500 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.8228
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 570 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.8052
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1238
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 501 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.4749
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 1676 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.8115
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.7303
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 12032 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.8763
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5507 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.8085
+metric = "F1 on hallucinated class"
+dataset = "Decision Index adapted typed-decision task; 2700 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.8073
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 4000 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.8628
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 3652 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.7367
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 528 requests"
+variant = "NVFP4 experts; FP8 dense; author serving; gated short thinking (about 19% of questions)"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "official"
+evaluator = "Respan"
+version = "0.4.1"
+unit = "0-1"

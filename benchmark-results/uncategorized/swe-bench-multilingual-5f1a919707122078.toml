@@ -30,6 +30,28 @@ source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
 
 [[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Multilingual"
+score = 78.1
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Multilingual"
+score = 77.5
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
 model_id = "tencent/hy3"
 [unranked.result]
 name = "SWE-Bench Multilingual"

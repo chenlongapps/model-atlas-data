@@ -2,6 +2,41 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "LongBench"
+score = 57.1
+evaluator = "Affine"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20"
+version = "2"
+
+[[unranked]]
+model_id = "google/gemini-decision-2"
+[unranked.result]
+name = "LongBench"
+score = 64
+evaluator = "Google DeepMind"
+metric = "accuracy"
+published_date = "2026-12-15"
+source = "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+source_type = "official"
+version = "2"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-bolt-e4b"
+[unranked.result]
+name = "LongBench"
+score = 50.5
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+source_type = "official"
+variant = "BF16; reasoning mode; 48K"
+version = "2"
+
+[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "LongBench"
@@ -9,4 +44,39 @@ score = 67.5
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
+version = "2"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "LongBench"
+score = 67.6
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+version = "2"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "LongBench"
+score = 67.2
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+version = "2"
+
+[[unranked]]
+model_id = "subquadratic/subq-savant-1.4"
+[unranked.result]
+name = "LongBench"
+score = 68
+evaluator = "Subquadratic"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+variant = "8K–2M context range"
 version = "2"

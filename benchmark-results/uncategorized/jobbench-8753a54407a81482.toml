@@ -2,6 +2,17 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "JobBench"
+score = 23.96
+evaluator = "Affine"
+harness = "Claude Code 2.1.126"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn; Qwen4-Max judge"
+
+[[unranked]]
 model_id = "alibaba/qwen3.8-27b"
 [unranked.result]
 name = "JobBench"
@@ -31,6 +42,18 @@ model_id = "alibaba/qwen4-max"
 name = "JobBench"
 score = 68.5
 source = "https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "JobBench"
+score = 65.4
+dataset = "Main 65"
+evaluator = "Meituan"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; official chained rubrics, gemini-3.6-flash judge"
 
 [[unranked]]
 model_id = "meta/muse-spark-1.1"
@@ -79,6 +102,61 @@ date = "2026-07-16"
 metric = "score"
 source = "https://www.kimi.com/blog/kimi-k3"
 variant = "max effort"
+
+[[unranked]]
+model_id = "paperinstruments/ultramarine-1-flash"
+[unranked.result]
+name = "JobBench"
+score = 62.9
+dataset = "Main-65"
+effort = "max"
+evaluator = "Paper Instruments"
+harness = "OpenCode"
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+version = "2"
+
+[[unranked]]
+model_id = "paperinstruments/ultramarine-1.5-flash"
+[unranked.result]
+name = "JobBench"
+score = 74.8
+dataset = "Main-65"
+effort = "xhigh"
+evaluator = "Paper Instruments"
+harness = "OpenCode"
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+version = "2"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "JobBench"
+score = 49.6
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "JobBench"
+score = 70.5
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "upstage/solar-mini-4-5"
+[unranked.result]
+name = "JobBench"
+score = 54.4
+evaluator = "Upstage"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
 
 [[unranked]]
 model_id = "xiaomi/mimo-v2.5-pro"

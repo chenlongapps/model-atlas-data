@@ -1,0 +1,12 @@
+id = "ifmtbench"
+name = "IFMTBench"
+category = "translation"
+metric = "Score"
+unit = "points"
+higher_is_better = true
+url = "https://aclanthology.org/2026.findings-emnlp.1016/"
+organization = "Tencent Hunyuan"
+description = "Measures instruction-following while translating across seven high-resource languages, using single- and multiple-constraint tasks."
+methodology = "https://huggingface.co/datasets/tencent/IFMTBench"
+verified_on = "2026-12-31"
+capabilities = ["translation"]

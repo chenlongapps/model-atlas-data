@@ -112,6 +112,43 @@ source = "https://deepmind.google/models/model-cards/gemini-4-neon/"
 version = "2.0"
 
 [[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "FrontierCode"
+score = 24.7
+effort = "Max"
+evaluator = "Artificial Analysis"
+harness = "Mistral Vibe"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "2.0"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "FrontierCode"
+score = 19.2
+effort = "Max"
+evaluator = "Artificial Analysis"
+harness = "Mistral Vibe"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "2.0"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4-1t-a52b"
+[unranked.result]
+name = "FrontierCode"
+score = 19.7
+evaluator = "Mistral AI"
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+unit = "percent"
+version = "2.0"
+
+[[unranked]]
 model_id = "openai/gpt-6-astra"
 [unranked.result]
 name = "FrontierCode"

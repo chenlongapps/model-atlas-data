@@ -26,3 +26,107 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Seed-TTS"
+score = 1.3
+source = "https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "WER"
+unit = "percent"
+dataset = "263 clips"
+
+[[benchmarks]]
+name = "LibriSpeech"
+score = 1.1
+source = "https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1"
+source_type = "official"
+evaluator = "AssemblyAI"
+metric = "WER"
+unit = "percent"
+dataset = "49 clips"
+
+[[benchmarks]]
+name = "Speko TTS benchmark"
+score = 0.78
+metric = "robustness"
+source = "https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1"
+source_type = "independent"
+evaluator = "Speko"
+
+[[benchmarks]]
+name = "Speko TTS benchmark"
+score = 60
+metric = "median time to first audio byte"
+unit = "ms"
+dataset = "English"
+variant = "US East"
+source = "https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1"
+source_type = "independent"
+evaluator = "Speko"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-12-07"
+harness = "51437a44665029149229515f3e6d6ab2f1a1f02d"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p50"
+score = 157.8
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-12-07"
+harness = "51437a44665029149229515f3e6d6ab2f1a1f02d"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p90"
+score = 186.7
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-12-07"
+harness = "51437a44665029149229515f3e6d6ab2f1a1f02d"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; utmos22-strong"
+metric = "predicted MOS mean"
+score = 4.458
+unit = "1–5"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-12-07"
+harness = "51437a44665029149229515f3e6d6ab2f1a1f02d"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; transcriber agreement; 219 hard parts"
+metric = "hard parts read correctly"
+score = 0.895
+unit = "ratio"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-12-07"
+harness = "51437a44665029149229515f3e6d6ab2f1a1f02d"
+dataset = "corpus 0.3.0"
+variant = "voice Audrey; provider assemblyai-streaming; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot; consensus transcribers"
+metric = "word error rate"
+score = 0.0084
+unit = "ratio"

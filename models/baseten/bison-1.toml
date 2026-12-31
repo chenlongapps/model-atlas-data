@@ -40,3 +40,146 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/baselabs/bison-1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.082
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000518
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000499
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000527
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000525
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.746
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000538
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 95.663
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000501
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench"
+score = 36.863
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench.Bm-tAefv.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-02"
+harness = "rctbench"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 55.295
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/bison-1; provider=Baseten; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+name = "LongMemEval"
+score = 84.8
+source = "https://huggingface.co/baselabs/bison-1"
+source_type = "official"
+evaluator = "Base Labs"
+dataset = "M"
+variant = "128k tokens"
+
+[[benchmarks]]
+name = "LongMemEval"
+score = 87.1
+source = "https://huggingface.co/baselabs/bison-1"
+source_type = "official"
+evaluator = "Base Labs"
+dataset = "S"
+variant = "128k tokens"
+
+[[benchmarks]]
+name = "DecisionBench Authorship"
+score = 62.5
+source = "https://www.decisionbench.lol/authorship"
+source_type = "independent"
+evaluator = "DecisionBench"
+version = "1"
+metric = "balanced accuracy"
+unit = "percent"

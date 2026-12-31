@@ -57,3 +57,210 @@ type = "model_card"
 label = "Launch announcement"
 url = "https://www.ricursive.com/ripple"
 type = "announcement"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "MMLU"
+score = 89.6
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "MMLU-Pro"
+score = 84.2
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "GPQA Diamond"
+score = 85.2
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "AIME 2024"
+score = 97.1
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "AIME 2025"
+score = 98.3
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "AIME 2026"
+score = 95
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "HMMT Feb 2026"
+score = 90.5
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "Terminal-Bench"
+score = 80.5
+version = "2.1"
+harness = "Terminus 2"
+effort = "maximum"
+variant = "BF16; 128K sequence length with summarization"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "SWE-bench Verified"
+score = 76.5
+harness = "OpenCode"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "SWE-bench Pro"
+score = 61.42
+version = "1.0"
+harness = "OpenCode"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "SWE-bench Pro"
+score = 79.1
+version = "2.0"
+dataset = "Hard"
+harness = "Terminus 2"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "DeepSWE"
+score = 44.3
+version = "1.1"
+harness = "Terminus 2"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "SciCode"
+score = 39.4
+harness = "Inspect AI"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "τ³-bench"
+score = 31.27
+dataset = "banking"
+harness = "OpenCode"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "AutomationBench"
+score = 36.4
+dataset = "Public"
+harness = "OpenCode"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "MCP Atlas"
+score = 71.67
+harness = "OpenCode"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "FORTRESS"
+score = 83.8
+dataset = "Adversarial"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "FORTRESS"
+score = 95.5
+dataset = "Benign"
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "StrongREJECT"
+score = 97.5
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "IFBench"
+score = 79.2
+effort = "maximum"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+evaluator = "Ricursive AI"
+name = "AA-LCR"
+score = 75
+effort = "maximum"
+variant = "BF16"

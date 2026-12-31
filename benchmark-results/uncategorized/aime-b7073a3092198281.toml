@@ -2,6 +2,17 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "AIME"
+score = 90.8
+dataset = "2026"
+evaluator = "Affine"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; 65536-token output limit; T=1.0, no presence penalty"
+
+[[unranked]]
 model_id = "zhipuai/glm-5.2"
 [unranked.result]
 name = "AIME"

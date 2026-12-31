@@ -1,0 +1,16 @@
+id = "hlab-vals-v1.1-criteria"
+name = "HLAB-Vals-1.1"
+metric = "criteria pass rate"
+unit = "percent"
+category = "professional-work"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/hlab"
+organization = "Vals AI"
+description = "Legal deliverables on the Harvey held-out task set, evaluated by Vals using two judges."
+scoring = "Mean fraction of individual rubric criteria that each judge passes, distinct from all-pass task resolution."
+format = "dataset"
+capabilities = ["professional-work"]
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 100
+version = "1.1"

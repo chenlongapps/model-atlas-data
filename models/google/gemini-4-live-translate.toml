@@ -31,3 +31,59 @@ top_k = false
 [limit]
 context = 16_384
 output = 16_384
+
+[[benchmarks]]
+name = "S2S AutoMQM"
+score = 0.64
+metric = "translation quality"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+dataset = "1,500 segments across FLORAS, ACL 60/60, MCIF; 12 language pairs"
+
+[[benchmarks]]
+name = "UTMOSv2"
+score = 3.08
+metric = "MOS"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+dataset = "1,500 segments across FLORAS, ACL 60/60, MCIF; 12 language pairs"
+
+[[benchmarks]]
+name = "WavLM Similarity"
+score = 0.24
+metric = "speaker similarity"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+dataset = "1,500 segments across FLORAS, ACL 60/60, MCIF; 12 language pairs"
+
+[[benchmarks]]
+name = "WavLM Consistency"
+score = 0.7
+metric = "mean adjacent-chunk speaker similarity"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+dataset = "1,500 segments across FLORAS, ACL 60/60, MCIF; 12 language pairs"
+
+[[benchmarks]]
+name = "Start Offset"
+score = 1.83
+metric = "latency"
+unit = "s"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+dataset = "1,500 segments across FLORAS, ACL 60/60, MCIF; 12 language pairs"
+
+[[benchmarks]]
+name = "S2S ASR-StreamYAAL"
+score = 4.81
+metric = "word-level latency"
+unit = "s"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf"
+source_type = "official"
+evaluator = "Google DeepMind"
+dataset = "1,500 segments across FLORAS, ACL 60/60, MCIF; 12 language pairs"

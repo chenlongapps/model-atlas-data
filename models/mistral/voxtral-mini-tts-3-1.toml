@@ -28,3 +28,211 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "WER"
+unit = "percent"
+score = 3.81
+dataset = "24 prompts, 56 details"
+variant = "24 kHz; recognizer as judge: GPT-4o mini Transcribe; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "CER"
+unit = "percent"
+score = 2.61
+dataset = "24 prompts, 56 details"
+variant = "24 kHz; recognizer as judge: GPT-4o mini Transcribe; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+score = 53
+dataset = "24 prompts, 56 details"
+variant = "24 kHz; recognizer as judge: GPT-4o mini Transcribe; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "WER"
+unit = "percent"
+score = 4.1
+dataset = "24 prompts, 56 details"
+variant = "8 kHz; recognizer as judge: GPT-4o mini Transcribe; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "CER"
+unit = "percent"
+score = 2.6
+dataset = "24 prompts, 56 details"
+variant = "8 kHz; recognizer as judge: GPT-4o mini Transcribe; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+score = 52
+dataset = "24 prompts, 56 details"
+variant = "8 kHz; recognizer as judge: GPT-4o mini Transcribe; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "WER"
+unit = "percent"
+score = 25.65
+dataset = "24 prompts, 56 details"
+variant = "24 kHz; recognizer as judge: Deepgram Nova-3; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "CER"
+unit = "percent"
+score = 11.09
+dataset = "24 prompts, 56 details"
+variant = "24 kHz; recognizer as judge: Deepgram Nova-3; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+score = 47
+dataset = "24 prompts, 56 details"
+variant = "24 kHz; recognizer as judge: Deepgram Nova-3; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "WER"
+unit = "percent"
+score = 25.18
+dataset = "24 prompts, 56 details"
+variant = "8 kHz; recognizer as judge: Deepgram Nova-3; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "CER"
+unit = "percent"
+score = 9.76
+dataset = "24 prompts, 56 details"
+variant = "8 kHz; recognizer as judge: Deepgram Nova-3; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Details recovered"
+unit = "count"
+score = 48
+dataset = "24 prompts, 56 details"
+variant = "8 kHz; recognizer as judge: Deepgram Nova-3; includes recognizer error"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Median audible onset"
+unit = "ms"
+score = 644.55
+dataset = "Streaming synthesis"
+variant = "Solo; 40 calls"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "P90 audible onset"
+unit = "ms"
+score = 994.43
+dataset = "Streaming synthesis"
+variant = "Solo; 40 calls"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "Median audible onset"
+unit = "ms"
+score = 826.05
+dataset = "Streaming synthesis"
+variant = "10 concurrent; 20 calls"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone TTS"
+metric = "P90 audible onset"
+unit = "ms"
+score = 1464.42
+dataset = "Streaming synthesis"
+variant = "10 concurrent; 20 calls"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"

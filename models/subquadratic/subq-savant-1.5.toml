@@ -51,3 +51,89 @@ variant = "candidate_id=openrouter:subquadratic/subq-savant-1.5:max"
 cost = 2.384876
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "RULER"
+score = 90.8
+unit = "percent"
+variant = "4M tokens"
+source = "https://subq.ai/subq-savant-1-5"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 39
+metric = "passed tasks"
+unit = "count"
+dataset = "43 questions"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter; provider defaults; one run"
+source = "https://plotly.com/blog/subq-savant-1-5-plotly-data-analytics-bench/"
+evaluator = "Plotly"
+source_type = "independent"
+date = "2026-12-22"
+published_date = "2026-12-22"
+cost = 0.58
+cost_unit = "USD / full 43-question run (actual promotional billed cost)"
+
+[[benchmarks]]
+name = "Artificial Analysis Coding Agent Index"
+score = 51.3
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "top published configuration in developer coding agent"
+source = "https://subq.ai/subq-savant-1-5"
+
+[[benchmarks]]
+name = "SWE Atlas QnA"
+score = 73.7
+source_type = "independent"
+evaluator = "Artificial Analysis"
+unit = "percent"
+variant = "top published configuration in developer coding agent"
+source = "https://subq.ai/subq-savant-1-5"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 49
+source_type = "independent"
+evaluator = "Artificial Analysis"
+version = "4.1"
+unit = "percent"
+variant = "top published configuration in developer coding agent"
+source = "https://subq.ai/subq-savant-1-5"
+
+[[benchmarks]]
+name = "Frontier Code"
+score = 31.1
+source_type = "independent"
+evaluator = "Artificial Analysis"
+unit = "percent"
+variant = "top published configuration in developer coding agent"
+source = "https://subq.ai/subq-savant-1-5"
+
+[[benchmarks]]
+name = "Automation Bench-AA"
+score = 76.1
+source_type = "independent"
+evaluator = "Artificial Analysis"
+unit = "percent"
+source = "https://subq.ai/subq-savant-1-5"
+
+[[benchmarks]]
+name = "Terminal-Bench Science"
+score = 32.9
+source_type = "independent"
+evaluator = "Artificial Analysis"
+unit = "percent"
+variant = "highest reasoning setting"
+source = "https://subq.ai/subq-savant-1-5"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 37
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "highest reasoning setting"
+source = "https://subq.ai/subq-savant-1-5"

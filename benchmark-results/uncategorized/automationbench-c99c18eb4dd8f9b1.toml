@@ -47,6 +47,16 @@ source = "https://www.anthropic.com/claude-opus-5-system-card"
 variant = "max effort"
 
 [[unranked]]
+model_id = "baidu/ernie-5.5-flash-preview"
+[unranked.result]
+name = "AutomationBench"
+score = 61.9
+evaluator = "Baidu"
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash-0731"
 [unranked.result]
 name = "AutomationBench"
@@ -95,6 +105,38 @@ dataset = "Private set"
 source = "https://deepmind.google/models/model-cards/gemini-3-7-flash/"
 
 [[unranked]]
+model_id = "liquid/lfm2.5-24b-a2b"
+[unranked.result]
+name = "AutomationBench"
+score = 27.69
+evaluator = "Liquid AI"
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "AutomationBench"
+score = 41.29
+dataset = "public"
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "AutomationBench"
+score = 51.8
+dataset = "600 public tasks"
+evaluator = "Meituan"
+harness = "official evaluation code"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95"
+version = "1.0.6"
+
+[[unranked]]
 model_id = "meta/muse-spark-1.2"
 [unranked.result]
 name = "AutomationBench"
@@ -138,6 +180,16 @@ variant = "max effort; Artificial Analysis AutomationBench-AA"
 version = "1.0.6"
 
 [[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "AutomationBench"
+score = 59.9
+evaluator = "Mistral AI"
+source = "https://mistral.ai/news/mistral-large-4/"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
 model_id = "moonshotai/kimi-k3"
 [unranked.result]
 name = "AutomationBench"
@@ -157,6 +209,19 @@ metric = "success rate"
 source = "https://openai.com/index/gpt-6-astra/"
 
 [[unranked]]
+model_id = "paperinstruments/ultramarine-1-flash"
+[unranked.result]
+name = "AutomationBench"
+score = 50.2
+dataset = "600 public tasks"
+effort = "max"
+evaluator = "Paper Instruments"
+harness = "upstream harness v1.0.6"
+published_date = "2026-10-14"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+source_type = "official"
+
+[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "AutomationBench"
@@ -164,6 +229,84 @@ score = 39.3
 dataset = "public"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "AutomationBench"
+score = 38.2
+dataset = "public"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "AutomationBench"
+score = 39.8
+dataset = "public"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "AutomationBench"
+score = 36.4
+dataset = "Public"
+effort = "maximum"
+evaluator = "Ricursive AI"
+harness = "OpenCode"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "AutomationBench"
+score = 55.3
+cost = 0.29
+cost_unit = "USD/task"
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "mini-swe-agent"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "AutomationBench"
+score = 53.2
+cost = 0.14
+cost_unit = "USD/task"
+effort = "high"
+evaluator = "Sakana AI"
+harness = "mini-swe-agent"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+
+[[unranked]]
+model_id = "sensenova/sensenova-6.9-flash"
+[unranked.result]
+name = "AutomationBench"
+score = 56.78
+evaluator = "SenseTime"
+published_date = "2026-12-14"
+source = "https://www.sensetime.com/jp/news/sensenova-6-9-flash-launch-20261214-1902"
+source_type = "official"
+version = "1.0.6"
 
 [[unranked]]
 model_id = "xiaomi/mimo-v2.5-pro"

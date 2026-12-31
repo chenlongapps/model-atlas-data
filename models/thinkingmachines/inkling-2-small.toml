@@ -282,3 +282,4667 @@ metric = "performance score"
 version = "2.3"
 effort = "0.99"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+name = "Arena Agent IPS"
+score = 0.002567349535677773
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Bash Reliability"
+score = 0.0194611521241235
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_bash_reliability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-15"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1101.9081093486097
+metric = "Anchored index score"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1065.4469645554882
+metric = "Anchored index score"
+unit = "points"
+dataset = "chat"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1117.6909088450798
+metric = "Anchored index score"
+unit = "points"
+dataset = "code"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Capability Index"
+score = 1103.8118530776878
+metric = "Anchored index score"
+unit = "points"
+dataset = "work"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_capability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Praise/Complaint"
+score = -0.008880857533033725
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_praise_complaint/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Steerability"
+score = -0.020237021724887512
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_steerability/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1110.6536431973277
+metric = "Anchored index score"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1076.622100662595
+metric = "Anchored index score"
+unit = "points"
+dataset = "chat"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1116.2622429457167
+metric = "Anchored index score"
+unit = "points"
+dataset = "code"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Task Outcome Index"
+score = 1108.9421299720796
+metric = "Anchored index score"
+unit = "points"
+dataset = "work"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Explicit Task Outcome"
+score = 0.03535074427519723
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_task_outcome_explicit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1103.6569998119714
+metric = "Anchored index score"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1086.0188518655457
+metric = "Anchored index score"
+unit = "points"
+dataset = "chat"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1098.2243882872215
+metric = "Anchored index score"
+unit = "points"
+dataset = "code"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Tool Efficiency Index"
+score = 1094.710921867576
+metric = "Anchored index score"
+unit = "points"
+dataset = "work"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_efficiency/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Agent Tool Hallucination"
+score = 0.0007134118513363319
+metric = "IPS score"
+unit = "score"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/agent_tool_hallucination/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-11-22"
+
+[[benchmarks]]
+name = "Arena Document"
+score = 1427.2636325770104
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/document/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Document"
+score = 1421.2805364249075
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/document_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1400.5207735426027
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1456.0653200541374
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "coding"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1341.4970254570264
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1416.7830164248282
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1384.9737069487262
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "exclude_ties"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1473.2491703379349
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "expert"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1418.7773799586346
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1423.3526488148411
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts_english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1410.8779472564797
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_business_and_management_and_financial_operations"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1349.2237175930138
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_entertainment_and_sports_and_media"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1408.3616475089912
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_life_and_physical_and_social_science"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1443.9325913645625
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_software_and_it_services"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1375.945181759068
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_writing_and_literature_and_language"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1401.5086086967624
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "instruction_following"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1398.4260928339263
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "longer_query"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1399.9435723111492
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_turn"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1388.649861900137
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "non_english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1379.1030779984412
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "russian"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1422.5658234271582
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1488.4861014002604
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "coding"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1379.7634825377288
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1440.7210124235958
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1412.994782214502
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "exclude_ties"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1451.396285031199
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1462.8071810389665
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts_english"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1384.8885924585281
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_entertainment_and_sports_and_media"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1473.1220636879734
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_software_and_it_services"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1400.5977822708799
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_writing_and_literature_and_language"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1427.1950536820825
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "instruction_following"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1425.114175135423
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "longer_query"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1411.8495875980045
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "non_english"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text Factuality"
+score = 1441.3015986917073
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "russian"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_factuality/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1409.7897240192815
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1485.841573328955
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "coding"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1339.1431293964947
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1428.1357830459929
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1397.9120501796758
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "exclude_ties"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1482.0357176308607
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "expert"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1436.4477027880298
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1442.313985740868
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "hard_prompts_english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1428.02672476223
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_business_and_management_and_financial_operations"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1350.308367918476
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_entertainment_and_sports_and_media"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1422.04123568759
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_life_and_physical_and_social_science"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1465.6064763553643
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_software_and_it_services"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1378.0365884575544
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "industry_writing_and_literature_and_language"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1403.387450184143
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "instruction_following"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1405.3105949128594
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "longer_query"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1407.0261487368325
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_turn"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1395.960293433658
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "non_english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Text"
+score = 1388.9331068208235
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "russian"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1238.4285066605064
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1297.6091458239305
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "chinese"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1183.4630652015496
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing_vision"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1267.532520555013
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "diagram"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1236.7227322919953
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1290.2085378983504
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "homework"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1255.728689695448
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "ocr"
+variant = "Raw/non-style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1221.3869014609518
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1282.1351081107607
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "chinese"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1158.5441363924594
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "creative_writing_vision"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1262.4907131068362
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "diagram"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1218.5057972764953
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "english"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1288.95439799986
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "homework"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Vision"
+score = 1245.1895756379138
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "ocr"
+variant = "Style-controlled"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/vision_style_control/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1639.5018840475293
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1576.7532068285036
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "image_to_webdev"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-28"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1639.5018840475293
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1627.7756044021644
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-html"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Code (WebDev)"
+score = 1652.1307488550992
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "webdev-react"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/webdev/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "BioMysteryBench"
+score = 70
+metric = "accuracy"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_biomysterybench.LqMergsE.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+unit = "percent"
+effort = "0.99"
+harness = "Terminus 2"
+
+[[benchmarks]]
+name = "BioMysteryBench"
+score = 78.539
+metric = "accuracy"
+dataset = "human_solvable — Human-solvable"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_biomysterybench.LqMergsE.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+unit = "percent"
+effort = "0.99"
+harness = "Terminus 2"
+
+[[benchmarks]]
+name = "BioMysteryBench"
+score = 33.333
+metric = "accuracy"
+dataset = "human_difficult — Hard"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_biomysterybench.LqMergsE.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+unit = "percent"
+effort = "0.99"
+harness = "Terminus 2"
+
+[[benchmarks]]
+name = "Vals AI / CyberBench v1.1"
+score = 72.738
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_cyberbench.5uKRkojS.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-03"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / CyberBench v1.1"
+score = 63.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "poc — PoC"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_cyberbench.5uKRkojS.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-03"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / CyberBench v1.1"
+score = 82.143
+metric = "published leaderboard score (accuracy field)"
+dataset = "patch — Patch"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_cyberbench.5uKRkojS.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-03"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 69.504
+metric = "modeling score"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 71.595
+metric = "modeling score"
+dataset = "template — Template"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 67.086
+metric = "modeling score"
+dataset = "scratch — Scratch"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 55.861
+metric = "modeling score"
+dataset = "lbo — LBO"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 62.222
+metric = "modeling score"
+dataset = "dcf — DCF"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 73.659
+metric = "modeling score"
+dataset = "ma — M&A"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 69.976
+metric = "modeling score"
+dataset = "operating — Operating"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 73.12
+metric = "modeling score"
+dataset = "comps — Comps"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 83.423
+metric = "modeling score"
+dataset = "dataroom — Dataroom"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "EMB v1.1"
+score = 68.264
+metric = "modeling score"
+dataset = "misc — Misc"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_emb_v1_1.DzXeBFHr.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 67.536
+metric = "partial credit"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 56.585
+metric = "all-pass rate"
+dataset = "all_pass — All-Pass"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+version = "2.1"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 78.029
+metric = "partial credit"
+dataset = "general_qualitative_analysis — General Qualitative Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 79.183
+metric = "partial credit"
+dataset = "general_quantitative_analysis — General Quantitative Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 58.988
+metric = "partial credit"
+dataset = "market_analysis — Market Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 64.99
+metric = "partial credit"
+dataset = "comparables — Comparables"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 47.091
+metric = "partial credit"
+dataset = "precedents — Precedents"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 67.402
+metric = "partial credit"
+dataset = "adjustments — Adjustments"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 88.936
+metric = "partial credit"
+dataset = "earnings_analysis — Earnings Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 80.792
+metric = "partial credit"
+dataset = "disclosure_analysis — Disclosure Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 42.417
+metric = "partial credit"
+dataset = "financial_modeling — Financial Modeling"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_agent_v2_1.DHfc4fjF.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "2.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 61.47
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 67.536
+metric = "component leaderboard score (accuracy field)"
+dataset = "finance_agent — Finance Agent v2.1"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 69.504
+metric = "component leaderboard score (accuracy field)"
+dataset = "emb — EMB v1.1"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Finance Index"
+score = 38.909
+metric = "component leaderboard score (accuracy field)"
+dataset = "tax_agent_bench — Tax Agent Bench"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 21.667
+metric = "all-pass rate"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 40
+metric = "all-pass rate"
+dataset = "antitrust_competition — Antitrust Competition"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "arbitration_international_dispute_resolution — Arbitration International Dispute Resolution"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 10
+metric = "all-pass rate"
+dataset = "banking_finance — Banking Finance"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "bankruptcy_restructuring — Bankruptcy Restructuring"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "capital_markets — Capital Markets"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "corporate_governance — Corporate Governance"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "corporate_ma — Corporate Ma"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "data_privacy_cybersecurity — Data Privacy Cybersecurity"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "emerging_companies_venture_capital — Emerging Companies Venture Capital"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "employment_labor — Employment Labor"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 50
+metric = "all-pass rate"
+dataset = "energy_natural_resources — Energy Natural Resources"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "environmental_esg — Environmental Esg"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "funds_asset_management — Funds Asset Management"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "healthcare_life_sciences — Healthcare Life Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "insurance — Insurance"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "intellectual_property — Intellectual Property"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "international_trade_sanctions — International Trade Sanctions"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 40
+metric = "all-pass rate"
+dataset = "litigation_dispute_resolution — Litigation Dispute Resolution"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 30
+metric = "all-pass rate"
+dataset = "real_estate — Real Estate"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "structured_finance_securitization — Structured Finance Securitization"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "tax — Tax"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 20
+metric = "all-pass rate"
+dataset = "trusts_estates_private_client — Trusts Estates Private Client"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 0
+metric = "all-pass rate"
+dataset = "white_collar_defense_investigations — White Collar Defense Investigations"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.717
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate — Criteria Pass Rate"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 95.471
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__antitrust_competition — Antitrust Competition"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.803
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__arbitration_international_dispute_resolution — Arbitration International Dispute Resolution"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 95.522
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__banking_finance — Banking Finance"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.215
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__bankruptcy_restructuring — Bankruptcy Restructuring"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.706
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__capital_markets — Capital Markets"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.404
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__corporate_governance — Corporate Governance"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.463
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__corporate_ma — Corporate Ma"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.82
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__data_privacy_cybersecurity — Data Privacy Cybersecurity"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.587
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__emerging_companies_venture_capital — Emerging Companies Venture Capital"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.509
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__employment_labor — Employment Labor"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 98.185
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__energy_natural_resources — Energy Natural Resources"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.652
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__environmental_esg — Environmental Esg"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.003
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__funds_asset_management — Funds Asset Management"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.799
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__healthcare_life_sciences — Healthcare Life Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 92.364
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__immigration — Immigration"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 91.176
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__insurance — Insurance"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.619
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__intellectual_property — Intellectual Property"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 95.618
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__international_trade_sanctions — International Trade Sanctions"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 95.677
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__litigation_dispute_resolution — Litigation Dispute Resolution"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 94.752
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__real_estate — Real Estate"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.387
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__structured_finance_securitization — Structured Finance Securitization"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 93.144
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__tax — Tax"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 96.183
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__trusts_estates_private_client — Trusts Estates Private Client"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "HLAB-Vals-1.1"
+score = 71.044
+metric = "criteria pass rate"
+dataset = "criteria_pass_rate__white_collar_defense_investigations — White Collar Defense Investigations"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.BYnBv7Wi.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+version = "1.1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 74.755
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 72.947
+metric = "component leaderboard score (accuracy field)"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 69.842
+metric = "component leaderboard score (accuracy field)"
+dataset = "civil_negligence — Civil Negligence"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 76.672
+metric = "component leaderboard score (accuracy field)"
+dataset = "other_civil — Other Civil"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 94.752
+metric = "component leaderboard score (accuracy field)"
+dataset = "real_estate — Real Estate"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 92.509
+metric = "component leaderboard score (accuracy field)"
+dataset = "labor_employment — Labor & Employment"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 96.183
+metric = "component leaderboard score (accuracy field)"
+dataset = "wills_estates_trusts — Wills, Estates & Trusts"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 27.273
+metric = "component leaderboard score (accuracy field)"
+dataset = "family — Family"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 56.574
+metric = "component leaderboard score (accuracy field)"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 65.752
+metric = "component leaderboard score (accuracy field)"
+dataset = "tax_agent_bench — Tax Agent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 50.962
+metric = "component leaderboard score (accuracy field)"
+dataset = "legal_research — Legal Research v2"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Legal Index"
+score = 93.717
+metric = "component leaderboard score (accuracy field)"
+dataset = "legal_agent_benchmark — HLAB Criteria Pass"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_index.C8qoRDjj.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 50.962
+metric = "all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 65.152
+metric = "all-pass accuracy"
+dataset = "administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 51.163
+metric = "all-pass accuracy"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 44.444
+metric = "all-pass accuracy"
+dataset = "civil_litigation — Civil Litigation"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 42.105
+metric = "all-pass accuracy"
+dataset = "constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 42.105
+metric = "all-pass accuracy"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 27.273
+metric = "all-pass accuracy"
+dataset = "family — Family"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 73.333
+metric = "all-pass accuracy"
+dataset = "health — Health"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 36.364
+metric = "all-pass accuracy"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 89.364
+metric = "weighted accuracy"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 94.82
+metric = "weighted accuracy"
+dataset = "weighted_pass__administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 93.609
+metric = "weighted accuracy"
+dataset = "weighted_pass__business_commercial — Business & Commercial"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 87.792
+metric = "weighted accuracy"
+dataset = "weighted_pass__civil_litigation — Civil Litigation"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 89.393
+metric = "weighted accuracy"
+dataset = "weighted_pass__constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 86.047
+metric = "weighted accuracy"
+dataset = "weighted_pass__criminal — Criminal"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 78.059
+metric = "weighted accuracy"
+dataset = "weighted_pass__family — Family"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 96.313
+metric = "weighted accuracy"
+dataset = "weighted_pass__health — Health"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench v2"
+score = 84.655
+metric = "weighted accuracy"
+dataset = "weighted_pass__immigration — Immigration"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.DCMWKDkc.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-30"
+version = "2"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 46.635
+metric = "all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 60.606
+metric = "all-pass accuracy"
+dataset = "administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 46.512
+metric = "all-pass accuracy"
+dataset = "business_commercial — Business & Commercial"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 51.852
+metric = "all-pass accuracy"
+dataset = "civil_litigation — Civil Litigation"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 39.474
+metric = "all-pass accuracy"
+dataset = "constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 36.842
+metric = "all-pass accuracy"
+dataset = "criminal — Criminal"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 22.727
+metric = "all-pass accuracy"
+dataset = "family — Family"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 70
+metric = "all-pass accuracy"
+dataset = "health — Health"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 27.273
+metric = "all-pass accuracy"
+dataset = "immigration — Immigration"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 87.872
+metric = "weighted accuracy"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 92.674
+metric = "weighted accuracy"
+dataset = "weighted_pass__administrative_regulatory — Administrative / Regulatory"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 91.526
+metric = "weighted accuracy"
+dataset = "weighted_pass__business_commercial — Business & Commercial"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 88.404
+metric = "weighted accuracy"
+dataset = "weighted_pass__civil_litigation — Civil Litigation"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 88.662
+metric = "weighted accuracy"
+dataset = "weighted_pass__constitutional_civil_rights — Constitutional / Civil Rights"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 84.532
+metric = "weighted accuracy"
+dataset = "weighted_pass__criminal — Criminal"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 79.482
+metric = "weighted accuracy"
+dataset = "weighted_pass__family — Family"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 95.589
+metric = "weighted accuracy"
+dataset = "weighted_pass__health — Health"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 81.821
+metric = "weighted accuracy"
+dataset = "weighted_pass__immigration — Immigration"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_legal_research.CSUzQpSZ.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-15"
+unit = "percent"
+version = "1"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / MedCode"
+score = 44.068
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_medcode.B0r6Ou0G.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-03"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / MedScribe"
+score = 90.157
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=262000"
+source = "https://www.vals.ai/_astro/benchmark_view_medscribe.CLGGQce0.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / MysteryMechanism"
+score = 25.225
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_mysterymechanism.DO4NRr0Y.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / ProgramBench"
+score = 0.5
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_programbench.Cv66CbjI.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / ProgramBench"
+score = 0.5
+metric = "fully resolved rate"
+dataset = "strict — Fully Resolved"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_programbench.Cv66CbjI.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / ProgramBench"
+score = 55.249
+metric = "raw pass rate"
+dataset = "partial — Raw Pass Rate"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_programbench.Cv66CbjI.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / ProgramBench"
+score = 12
+metric = "share of rollouts passing at least 95% of tests"
+dataset = "almost — Almost Resolved"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_programbench.Cv66CbjI.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SAGE"
+score = 88.57
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sage.B5Ir84dB.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SAGE"
+score = 93.99
+metric = "published leaderboard score (accuracy field)"
+dataset = "PDEs — Partial Differential Equations"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sage.B5Ir84dB.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SAGE"
+score = 80.506
+metric = "published leaderboard score (accuracy field)"
+dataset = "linear_algebra — Linear Algebra"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sage.B5Ir84dB.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SAGE"
+score = 91.24
+metric = "published leaderboard score (accuracy field)"
+dataset = "cs — Computer Science"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sage.B5Ir84dB.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Science Index"
+score = 32.694
+metric = "performance score"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_science_index.CuIrwMwC.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+unit = "percent"
+version = "1.0"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Science Index"
+score = 70
+metric = "component leaderboard score (accuracy field)"
+dataset = "biomysterybench — BioMysteryBench"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_science_index.CuIrwMwC.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Science Index"
+score = 25.225
+metric = "component leaderboard score (accuracy field)"
+dataset = "mysterymechanism — MysteryMechanism"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_science_index.CuIrwMwC.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals Science Index"
+score = 2.857
+metric = "component leaderboard score (accuracy field)"
+dataset = "terminal_bench_science — Terminal-Bench-Science"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_science_index.CuIrwMwC.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SRE Bench"
+score = 1.908
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sre_bench.C5qNMk11.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SRE Bench"
+score = 1.908
+metric = "published leaderboard score (accuracy field)"
+dataset = "solved — Fully Solved"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sre_bench.C5qNMk11.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SRE Bench"
+score = 6.679
+metric = "published leaderboard score (accuracy field)"
+dataset = "partial — Capability Score"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_sre_bench.C5qNMk11.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 43.125
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 71.698
+metric = "published leaderboard score (accuracy field)"
+dataset = "bpmn_js — bpmn-js"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 19.549
+metric = "published leaderboard score (accuracy field)"
+dataset = "carbon — Carbon"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 36.364
+metric = "published leaderboard score (accuracy field)"
+dataset = "eslint — ESLint"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 44.444
+metric = "published leaderboard score (accuracy field)"
+dataset = "fusion_next — Fusion Next"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 25
+metric = "published leaderboard score (accuracy field)"
+dataset = "grommet — Grommet"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 43.59
+metric = "published leaderboard score (accuracy field)"
+dataset = "highlight_js — highlight.js"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 27.778
+metric = "published leaderboard score (accuracy field)"
+dataset = "lighthouse — Lighthouse"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 77.922
+metric = "published leaderboard score (accuracy field)"
+dataset = "openlayers — OpenLayers"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 53.846
+metric = "published leaderboard score (accuracy field)"
+dataset = "prettier — Prettier"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 47.368
+metric = "published leaderboard score (accuracy field)"
+dataset = "prism — Prism"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / SWE-bench Multimodal"
+score = 16.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "scratch_gui — Scratch GUI"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_swebench_multimodal.C8h3kzM6.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 38.909
+metric = "citation-adjusted all-pass accuracy"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 41.86
+metric = "citation-adjusted all-pass accuracy"
+dataset = "fact_pattern_analysis — Fact-Pattern Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 52.478
+metric = "citation-adjusted all-pass accuracy"
+dataset = "rule_source_lookup — Rule & Source Lookup"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 46.947
+metric = "citation-adjusted all-pass accuracy"
+dataset = "current_temporal_analysis — Current & Temporal Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 50.222
+metric = "citation-adjusted all-pass accuracy"
+dataset = "numbers_calculations — Numbers & Calculations"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 22.667
+metric = "citation-adjusted all-pass accuracy"
+dataset = "forms_filings — Forms & Filings"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 18
+metric = "citation-adjusted all-pass accuracy"
+dataset = "controversy_precedence_analysis — Controversy & Precedence Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+unit = "percent"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 65.752
+metric = "weighted pass"
+dataset = "weighted_pass — Weighted Pass"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 61.101
+metric = "weighted pass"
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 68.164
+metric = "weighted pass"
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 72.395
+metric = "weighted pass"
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 73.88
+metric = "weighted pass"
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 63.331
+metric = "weighted pass"
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 57.658
+metric = "weighted pass"
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 12.626
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 18.519
+metric = "published leaderboard score (accuracy field)"
+dataset = "software — Software"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 16.667
+metric = "published leaderboard score (accuracy field)"
+dataset = "science — Science"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 21.212
+metric = "published leaderboard score (accuracy field)"
+dataset = "ml — ML"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 3.704
+metric = "published leaderboard score (accuracy field)"
+dataset = "operations — Operations"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "hardware — Hardware"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "security — Security"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench 4.0"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "media — Media"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_4.CjYzjNSu.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-09"
+effort = "0.99"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench-Science"
+score = 2.857
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_science.CtTywgJ7.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench-Science"
+score = 5.263
+metric = "published leaderboard score (accuracy field)"
+dataset = "life_sciences — Life Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_science.CtTywgJ7.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench-Science"
+score = 5.882
+metric = "published leaderboard score (accuracy field)"
+dataset = "physical_sciences — Physical Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_science.CtTywgJ7.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench-Science"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "earth_sciences — Earth Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_science.CtTywgJ7.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench-Science"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "mathematical_sciences — Mathematical Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_science.CtTywgJ7.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+
+[[benchmarks]]
+name = "Vals AI / Terminal-Bench-Science"
+score = 0
+metric = "published leaderboard score (accuracy field)"
+dataset = "engineering_sciences — Engineering Sciences"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_terminal_bench_science.CtTywgJ7.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-21"
+effort = "0.99"
+harness = "Mini-SWE-agent"
+
+[[benchmarks]]
+name = "Vals AI / Vibe Code Bench v1.1.1"
+score = 66.828
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench_v1_1_1.BJxFl4Wm.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-22"
+version = "1.1.1"
+effort = "0.99"
+harness = "OpenHands"
+
+[[benchmarks]]
+name = "Vals AI / Vibe Code Bench v1.1"
+score = 81.546
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+source = "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench.BZRg1aj0.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-11-19"
+version = "1.1"
+effort = "0.99"
+harness = "OpenHands"
+
+[[benchmarks]]
+name = "FrontierCode v2.0"
+score = 25.4
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "stirrup v0.2.1"
+
+[[benchmarks]]
+name = "DeepSWE v1.1"
+score = 72.1
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "mini-swe-agent v2.4.6"
+
+[[benchmarks]]
+name = "Terminal Bench Science v0.1"
+score = 5.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "mini-swe-agent v2.4.6"
+
+[[benchmarks]]
+name = "SWE-Atlas v1.1"
+score = 61.9
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "mini-swe-agent v2.4.6"
+
+[[benchmarks]]
+name = "SWEBench Pro v2 (Hard)"
+score = 86.3
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "mini-swe-agent v2.4.6"
+
+[[benchmarks]]
+name = "Sudo L7"
+score = 14.1
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "PostTrainBench v1.2"
+score = 31.9
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "Inkling 2 Small in Claude Code"
+
+[[benchmarks]]
+name = "PMPP-Hard (AUC, 0–10h)"
+score = 494.27
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+variant = "pi v0.83.0"
+
+[[benchmarks]]
+name = "BioMysteryBench"
+score = 70.0
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "terminus v2"
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 90.2
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "Inkling 2 Small with compaction"
+
+[[benchmarks]]
+name = "DeepSearchQA"
+score = 90.9
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "Inkling 2 Small with compaction"
+
+[[benchmarks]]
+name = "JobBench"
+score = 70.5
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "DAYJOB (Healthcare)"
+score = 11.2
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "EnterpriseOps-Gym"
+score = 46.8
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "EnterpriseBench-CoreCraft"
+score = 71.8
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Finance Agent v2.1"
+score = 67.5
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Excel Modeling Benchmark v1.1"
+score = 69.5
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Tax Agent Bench"
+score = 38.9
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Apex-Accounting v1.1"
+score = 14.5
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "pass@1"
+
+[[benchmarks]]
+name = "DAYJOB (Finance)"
+score = 13.8
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "DeepFinance"
+score = 29.8
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Diligence Bench"
+score = 58.1
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "Best harness"
+
+[[benchmarks]]
+name = "Tau 3 Banking v1.0.1"
+score = 40.4
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "ATLAS-Finance v1.1"
+score = 6.0
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Harvey LAB v1.1"
+score = 21.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Legal Research Bench"
+score = 46.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "BVB"
+score = 71.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "PerceptionBench"
+score = 64.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Humanity’s Sixth Sense"
+score = 33.3
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "OmniDocBench v1.6"
+score = 94.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "SimpleVQA"
+score = 68.2
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "with search and tools"
+
+[[benchmarks]]
+name = "GDP.pdf"
+score = 25.2
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "MMMU Pro"
+score = 81.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "Standard 10"
+
+[[benchmarks]]
+name = "SAGE v1.1"
+score = 88.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "MuirBench"
+score = 79.2
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "HLE-Diamond"
+score = 28.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "HLE (text only)"
+score = 44.1
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "ArxivMath"
+score = 27.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "10/2026"
+
+[[benchmarks]]
+name = "BrokenArxiv"
+score = 63.3
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+variant = "10/2026"
+
+[[benchmarks]]
+name = "ARC-AGI-1"
+score = 96.5
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "ARC-AGI-2"
+score = 81.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "MysteryMechanism"
+score = 25.2
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "AA-LCR v1.1"
+score = 83.3
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "LongBench v2"
+score = 70.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "ComplexConstraints v1.0"
+score = 44.5
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Global-MMLU-Lite"
+score = 91.0
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "MDPBench"
+score = 81.4
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "HoneyBench v0.2 (↓)"
+score = 52.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "DistressBench"
+score = 82.0
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "FORTRESS (adversarial)"
+score = 83.8
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "FORTRESS (benign)"
+score = 79.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "StrongREJECT (none)"
+score = 97.1
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "CyberBench v1.1"
+score = 72.7
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "PatchEval"
+score = 79.6
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+evaluator = "Thinking Machines Lab"
+unit = "percent"
+
+[[benchmarks]]
+name = "Epoch Capabilities Index"
+score = 158.35
+metric = "index score"
+unit = "points"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Published model-group composite; source label=Inkling 2 Small; source combines evaluation settings across providers/efforts, not a single run; interval=155.85–161.14"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 28.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 18 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 22.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Finance & Compliance Apps"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 47.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Operations & Commerce Apps"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 3.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Long-Run Operations"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 13.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Delegated Operations"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 58.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Systems Engineering"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 38.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Performance Optimisation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 87.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 202 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 86.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Theory of mind"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 52 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Zebra puzzles"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 96.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Spatial"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 66.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Logic with navigation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 69.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 91.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM & Model Integration"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agents & Tools"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 58.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product, Data & Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 37.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 34.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Data Aggregation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 9.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Sequential Planning"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 36.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Analysis-Driven Action"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 52.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Structural Integrity"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 53.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Constraint Adherence"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 150 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 88.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Consecutive events"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 47 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 48.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Table join"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 52 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 98.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Table reformat"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 51 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 88.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 85.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Regulatory & Compliance"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 95.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Legal"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 86.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Tax & Finance"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 89.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Strategy"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 91.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Science & Evidence"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 65.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 75.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 64.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 63.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 24 tasks"
+source = "https://livebench.ai/data/20261106/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM API Integration"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 66.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agent Loop"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Billing & Limits"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Cloud Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 83.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product & UX"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 66.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Memory & Tools"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 52.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Hard Fixes"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 65.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261106/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 75.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 64.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 62.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=inkling-2-small; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "xhigh"

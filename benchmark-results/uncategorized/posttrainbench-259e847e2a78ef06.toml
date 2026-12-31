@@ -2,6 +2,15 @@
 groups = []
 
 [[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "PostTrainBench"
+score = 45.3
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"
+
+[[unranked]]
 model_id = "tencent/hy4"
 [unranked.result]
 name = "PostTrainBench"

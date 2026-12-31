@@ -43,3 +43,22 @@ type = "announcement"
 label = "Documentation"
 url = "https://docs.langchain.com/langsmith/trajectory-model-openrouter"
 type = "docs"
+
+[[benchmarks]]
+name = "LangChain internal trajectory evaluation"
+score = 77.3
+metric = "mean across macro-averaged balanced accuracy and macro-F1"
+dataset = "Vendor-created: LangChain / six internal agents, 23767 QA pairs, 27 questions"
+source = "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+source_type = "official"
+evaluator = "LangChain"
+
+[[benchmarks]]
+name = "LangChain internal trajectory evaluation"
+score = 74.8
+metric = "evidence span match"
+unit = "percent"
+dataset = "Vendor-created: LangChain / internal benchmark"
+source = "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+source_type = "official"
+evaluator = "LangChain"

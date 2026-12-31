@@ -26,3 +26,68 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Dasha Phone ASR"
+metric = "WER"
+unit = "percent"
+score = 26.79
+dataset = "62 saved 8 kHz phone clips"
+variant = "OpenRouter file upload; no hints/context"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone ASR"
+metric = "CER"
+unit = "percent"
+score = 21.43
+dataset = "62 saved 8 kHz phone clips"
+variant = "OpenRouter file upload; no hints/context"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone ASR"
+metric = "Details recovered"
+unit = "count"
+score = 38
+dataset = "Healthcare + multilingual details (38)"
+variant = "OpenRouter file upload"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone ASR"
+metric = "Median request latency"
+unit = "ms"
+score = 734.045
+dataset = "62 saved 8 kHz phone clips"
+variant = "OpenRouter file upload"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"
+
+[[benchmarks]]
+name = "Dasha Phone ASR"
+metric = "P90 request latency"
+unit = "ms"
+score = 1149.791
+dataset = "62 saved 8 kHz phone clips"
+variant = "OpenRouter file upload"
+source = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+date = "2026-12-22"
+published_date = "2026-12-22"

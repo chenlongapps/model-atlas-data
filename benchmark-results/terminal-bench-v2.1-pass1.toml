@@ -287,6 +287,20 @@ variant = "medium"
 version = "2.1"
 
 [[results]]
+model_id = "recursive/flint-v1.1"
+[results.result]
+name = "Terminal-Bench"
+score = 64.5
+evaluator = "Recursive"
+harness = "Terminus 2"
+metric = "pass@1"
+source = "https://huggingface.co/RecursiveSI/flint-v1.1"
+source_type = "official"
+unit = "percent"
+variant = "Mean of 5 attempts; web retrieval solutions count unsuccessful; temperature 1.0, top-p 0.95, top-k 20"
+version = "2.1"
+
+[[results]]
 model_id = "moonshotai/kimi-k2.6"
 [results.result]
 name = "Terminal-Bench"

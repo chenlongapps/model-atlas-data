@@ -61,3 +61,203 @@ version = "2.0.0"
 variant = "Average pass@1 over at least 5 attempts; no internet access; timeout up to 5 hours; temperature 1.0; top-p 0.95; top-k 20"
 harness = "mini-swe-agent"
 source = "https://huggingface.co/RecursiveSI/flint"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "Terminal-Bench"
+score = 54.9
+unit = "percent"
+version = "2.1"
+variant = "BF16; web retrieval solutions counted unsuccessful"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "SWE-bench Verified"
+score = 74.2
+unit = "percent"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "LiveCodeBench"
+score = 80.3
+unit = "percent"
+version = "6"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "IFBench"
+score = 89.2
+unit = "percent"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "IFEval"
+score = 95.1
+unit = "percent"
+variant = "BF16"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "Terminal-Bench"
+score = 53.7
+unit = "percent"
+version = "2.1"
+variant = "NVFP4; web retrieval solutions counted unsuccessful"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "SWE-bench Pro"
+score = 88.5
+unit = "percent"
+version = "2"
+variant = "NVFP4"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "SWE-bench Verified"
+score = 74.1
+unit = "percent"
+variant = "NVFP4"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "LiveCodeBench"
+score = 80.8
+unit = "percent"
+version = "6"
+variant = "NVFP4"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "IFBench"
+score = 88.1
+unit = "percent"
+variant = "NVFP4"
+
+[[benchmarks]]
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+evaluator = "Recursive"
+name = "IFEval"
+score = 94.6
+unit = "percent"
+variant = "NVFP4"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 73.989898989899
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV gpqa_diamond.csv; source model=flint; run ID=3D3yEPVWsJ6NW6BChRHTbx; source Best score (across scorers)=0.73989898989899; source stderr=0.02645174600925935; Epoch AI official evaluation, not vendor score"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 70.89646464646465
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV gpqa_diamond.csv; source model=flint-int4-gguf; run ID=3fW8YxrH2qQ3ffEE3usEtA; source Best score (across scorers)=0.7089646464646465; source stderr=0.027483762390030517; Epoch AI official evaluation, not vendor score"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "OTIS Mock AIME 2024-2025"
+score = 82.5
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV otis_mock_aime_2024_2025.csv; source model=flint; run ID=VyDkEkHB5m3W5MLSQEKS4f; source Best score (across scorers)=0.825; source stderr=0.04790431329560243"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "OTIS Mock AIME 2024-2025"
+score = 83.05555555555556
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV otis_mock_aime_2024_2025.csv; source model=flint-int4-gguf; run ID=9xhDvJoN3s98iXv8bzQaaY; source Best score (across scorers)=0.8305555555555556; source stderr=0.047199935323054845"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "SimpleQA Verified"
+score = 6.9
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV simpleqa_verified.csv; source model=flint; run ID=Lf3T589zGDPoh8PrabxDPh; source Best score (across scorers)=0.069; source stderr=0.008018934050315124"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "SimpleQA Verified"
+score = 7.3
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV simpleqa_verified.csv; source model=flint-int4-gguf; run ID=Y2mhcfQXzu7qru4Zew496b; source Best score (across scorers)=0.073; source stderr=0.008230354715243976"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "Mystery Game Puzzles"
+score = 9.0
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV mystery_game_puzzles.csv; source model=flint; run ID=TgcY72tnqsPdfHAEokETeC; source Best score (across scorers)=0.09; source stderr=0.02876234912646613"
+published_date = "2026-12-31"
+date = "2026-12-03"
+
+[[benchmarks]]
+name = "Mystery Game Puzzles"
+score = 13.0
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV mystery_game_puzzles.csv; source model=flint-int4-gguf; run ID=GQd9T6W62u9QPtaPBLRYLG; source Best score (across scorers)=0.13; source stderr=0.03379976689896311"
+published_date = "2026-12-31"
+date = "2026-12-03"

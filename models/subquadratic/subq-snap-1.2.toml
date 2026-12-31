@@ -28,3 +28,67 @@ top_k = false
 [limit]
 context = 393_216
 output = 0
+
+[[benchmarks]]
+name = "Decision LCR"
+score = 68.4
+version = "1.1"
+source = "https://subq.ai/subq-snap-1-2"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "Decision LongBench"
+score = 66.3
+version = "2"
+dataset = "items up to 256K tokens"
+source = "https://subq.ai/subq-snap-1-2"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "Decision InfiniteBench"
+score = 85.9
+dataset = "three core tasks"
+source = "https://subq.ai/subq-snap-1-2"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "Artificial Analysis Decision Index"
+score = 73
+source_type = "independent"
+evaluator = "Artificial Analysis"
+source = "https://subq.ai/subq-snap-1-2"
+
+[[benchmarks]]
+name = "Typed Decisions"
+score = 0
+metric = "top-answer change rate"
+source = "https://subq.ai/subq-snap-1-2"
+source_type = "official"
+evaluator = "Subquadratic"
+unit = "percent"
+dataset = "600 enterprise workflow decisions; each rotation of options"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 75.4
+metric = "skill above chance"
+source = "https://subq.ai/subq-snap-1-2"
+source_type = "official"
+evaluator = "Subquadratic"
+unit = "percent"
+version = "0.3"
+dataset = "Enterprise-16"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 69.05
+metric = "skill above chance"
+source = "https://subq.ai/subq-snap-1-2"
+source_type = "official"
+evaluator = "Subquadratic"
+unit = "percent"
+version = "0.3"
+dataset = "full publicly available partition"

@@ -2,10 +2,110 @@
 groups = []
 
 [[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "AIME 2026"
+score = 96.0
+dataset = "English"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "AIME 2026"
+score = 90.0
+dataset = "German"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "gnani/evon-v3.5"
+[unranked.result]
+name = "AIME 2026"
+score = 75
+evaluator = "Gnani AI"
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+variant = "thinking on"
+
+[[unranked]]
+model_id = "literal-labs/whittle-9b"
+[unranked.result]
+name = "AIME 2026"
+score = 85.4
+dataset = "full test set"
+evaluator = "Literal Labs"
+published_date = "2026-12-01"
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "AIME 2026"
+score = 76.46
+evaluator = "OpenBMB"
+metric = "avg@16"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct"
+
+[[unranked]]
+model_id = "ovh/olala-mini-7a1b"
+[unranked.result]
+name = "AIME 2026"
+score = 52.7
+evaluator = "OVHcloud"
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"
 [unranked.result]
 name = "AIME 2026"
 score = 97.7
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "AIME 2026"
+score = 98.0
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "AIME 2026"
+score = 97.5
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "AIME 2026"
+score = 95
+effort = "maximum"
+evaluator = "Ricursive AI"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
 variant = "BF16"

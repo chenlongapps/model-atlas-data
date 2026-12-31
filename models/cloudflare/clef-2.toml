@@ -49,3 +49,833 @@ type = "model_card"
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/Cloudflare/clef-2"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 61.73
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 76.8
+metric = "Public index, skill"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 82.08
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 76.56
+metric = "Public index, breadth"
+version = "0.4.1"
+dataset = "public suite (typed-decision adaptations)"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9935
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1694 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6548
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 685 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.9429
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 508 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.9605
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3080 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.9905
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.7994
+metric = "selected quality (quality objective)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.8977
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 88 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.444
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2500 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.8436
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 123 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.7025
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3200 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.9908
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.8162
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2628 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.875
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.7598
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.9751
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 14033 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.7245
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 196 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9983
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2376 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9966
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1172 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.9834
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1267 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9968
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 10042 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.8438
+metric = "accuracy (4- and 10-choice)"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2638 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.2618
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.9481
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 752 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.4594
+metric = "case exact accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1650 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.4658
+metric = "nDCG@10"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 220 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.7263
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.3064
+metric = "per-review F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1565 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9813
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 979 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.9306
+metric = "Sarcasm F1 · track A, English"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4600 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7034
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3006 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.8214
+metric = "macro-F1"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5500 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.9491
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 570 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.9862
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.4591
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 501 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.7768
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 1676 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.9975
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.9096
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 12032 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.9573
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 5507 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.7768
+metric = "F1 on hallucinated class"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 2700 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.915
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 4000 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.9685
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 3652 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.8939
+metric = "accuracy"
+version = "0.4.1"
+dataset = "Public typed-decision adaptation; 528 requests"
+variant = "Official board: clef-2; BF16 revision 0fe0dd3; max_length 65536"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.163
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.00126
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.745
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.001214
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.745
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.001282
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.21
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.001275
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.001309
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 93.112
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.001218
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 18.233
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/clef-2; provider=Cloudflare; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+name = "BFCL"
+score = 99.4
+metric = "case exact"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "ToolRet"
+score = 65.3
+metric = "nDCG@10"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "API-Bank"
+score = 94.9
+metric = "accuracy"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Home appliances"
+score = 87.5
+metric = "case exact"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "When2Call"
+score = 96.7
+metric = "accuracy"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "BANKING77"
+score = 96
+metric = "macro-F1"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "CLINC150+OOS"
+score = 99
+metric = "macro-F1"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "BRIGHT"
+score = 47.2
+metric = "nDCG@10"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Amazon ESCI"
+score = 72.9
+metric = "macro-F1"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "PhishNChips"
+score = 99.8
+metric = "accuracy"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "MMLU-Pro"
+score = 91
+metric = "accuracy"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "MuSR"
+score = 94.9
+metric = "accuracy"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "When2Call"
+score = 99.5
+metric = "Decision Score"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "EvalSafe-O*NET"
+score = 95.2
+metric = "Decision Score"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "HLE"
+score = 60.1
+metric = "Decision Score"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Invoice processing"
+score = 72.2
+variant = "TypeSafe workflow eval"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Customer service"
+score = 74.5
+variant = "TypeSafe workflow eval"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Security incidents"
+score = 71.7
+variant = "TypeSafe workflow eval"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Agent trace observability"
+score = 75.2
+variant = "TypeSafe workflow eval"
+source = "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-12-11"

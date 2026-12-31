@@ -13,3 +13,13 @@ effort = "xhigh"
 metric = "accuracy"
 source = "https://www.vals.ai/models/alibaba_qwen4-max"
 version = "1"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Legal Research Bench"
+score = 46.6
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"

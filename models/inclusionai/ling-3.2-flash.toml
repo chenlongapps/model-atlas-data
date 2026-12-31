@@ -65,3 +65,52 @@ version = "V3"
 effort = "default"
 variant = "candidate_id=bailing:Ling-3.2-flash:default"
 source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 72.1
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+unit = "percent"
+
+[[benchmarks]]
+name = "Terminal-Bench-Science 0.1"
+score = 19.1
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "pass rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 33
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+version = "5.0.2"
+
+[[benchmarks]]
+name = "GDP.pdf"
+score = 24.8
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "all-pass rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "OmniDocBench 1.5"
+score = 92.1
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "AA-Briefcase v1.1"
+score = 1534
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "Elo"

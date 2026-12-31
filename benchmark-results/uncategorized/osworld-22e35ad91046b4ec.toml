@@ -35,6 +35,118 @@ variant = "official offline subset without internet access"
 version = "2.1"
 
 [[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "OSWorld"
+score = 69.2
+dataset = "Offline subset"
+evaluator = "Google DeepMind"
+metric = "Partial score"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"
+version = "2.0"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "OSWorld"
+score = 81.5
+dataset = "Offline subset"
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
+version = "2.1"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "OSWorld"
+score = 61.7
+dataset = "0808 Full release"
+evaluator = "MiniMax"
+source = "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+source_type = "official"
+version = "2.0"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "OSWorld"
+score = 80.0
+dataset = "Full Set"
+effort = "Max"
+evaluator = "MiniMax"
+harness = "Claude Code"
+source = "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+source_type = "official"
+variant = "MiniMax Computer-Use MCP"
+version = "2.1"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "OSWorld"
+score = 69.4
+dataset = "Full Set"
+effort = "low"
+evaluator = "MiniMax"
+harness = "Claude Code"
+metric = "score"
+source = "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+source_type = "official"
+unit = "percent"
+variant = "MiniMax Computer-Use MCP"
+version = "2.1"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "OSWorld"
+score = 74.6
+dataset = "Full Set"
+effort = "medium"
+evaluator = "MiniMax"
+harness = "Claude Code"
+metric = "score"
+source = "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+source_type = "official"
+unit = "percent"
+variant = "MiniMax Computer-Use MCP"
+version = "2.1"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "OSWorld"
+score = 75
+dataset = "Full Set"
+effort = "high"
+evaluator = "MiniMax"
+harness = "Claude Code"
+metric = "score"
+source = "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+source_type = "official"
+unit = "percent"
+variant = "MiniMax Computer-Use MCP"
+version = "2.1"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "OSWorld"
+score = 78.4
+dataset = "Full Set"
+effort = "xhigh"
+evaluator = "MiniMax"
+harness = "Claude Code"
+metric = "score"
+source = "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+source_type = "official"
+unit = "percent"
+variant = "MiniMax Computer-Use MCP"
+version = "2.1"
+
+[[unranked]]
 model_id = "openai/gpt-5.6-luna"
 [unranked.result]
 name = "OSWorld"
@@ -74,3 +186,16 @@ effort = "Xhigh"
 metric = "partial reward"
 source = "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
 version = "2.0"
+
+[[unranked]]
+model_id = "tencent/hy4.1-flash"
+[unranked.result]
+name = "OSWorld"
+score = 74.9
+evaluator = "Tencent Hunyuan"
+harness = "WorkBuddy"
+metric = "Task success rate"
+source = "https://huggingface.co/tencent/Hy4.1-flash"
+source_type = "official"
+unit = "percent"
+version = "2.1"

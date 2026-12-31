@@ -42,3 +42,74 @@ output = 32_768
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+
+[[benchmarks]]
+name = "AutomationBench-AA"
+score = 61
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+unit = "percent"
+
+[[benchmarks]]
+name = "GDP.pdf"
+score = 16
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "all-pass rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "AA-Briefcase v1.1"
+score = 1340
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "Elo"
+
+[[benchmarks]]
+name = "Terminal-Bench 4.0"
+score = 27
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "pass rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 23
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+version = "5.0.1"
+
+[[benchmarks]]
+name = "Harvey LAB-AA v1.1"
+score = 87.7
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "criterion pass rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "Harvey LAB-AA v1.1"
+score = 8.3
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "all-pass rate"
+unit = "percent"
+variant = "before material hallucination check"
+
+[[benchmarks]]
+name = "Harvey LAB-AA v1.1"
+score = 0.8
+source = "https://huggingface.co/inclusionAI/Ling-3.2-air"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "all-pass rate"
+unit = "percent"
+variant = "after material hallucination check"

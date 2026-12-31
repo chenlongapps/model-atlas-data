@@ -43,3 +43,12 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/turion-ai/turion-extract-alpha"
+
+[[benchmarks]]
+name = "SystemOne Extract Index"
+score = 75.3
+source = "https://huggingface.co/turion-ai/turion-extract-alpha"
+source_type = "official"
+evaluator = "Turion"
+version = "0.1"
+variant = "BF16; training/test overlap excluded (110 requests), score unchanged"

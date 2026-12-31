@@ -16,6 +16,15 @@ unit = "percent"
 variant = "targeted vulnerability reproduction; no thinking, default effort, temperature and top_p; think tool enabled for interleaved thinking"
 
 [[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "CyberGym"
+score = 80.0
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash-0731"
 [unranked.result]
 name = "CyberGym"
@@ -54,6 +63,17 @@ score = 88.1
 metric = "pass@1"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
 variant = "reasoning_effort=100"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "CyberGym"
+score = 82.2
+evaluator = "MiniMax"
+harness = "Claude Code 2.1.263"
+source = "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+source_type = "official"
+variant = "1M context"
 
 [[unranked]]
 model_id = "xiaomi/mimo-v2.5-pro"

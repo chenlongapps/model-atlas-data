@@ -1,0 +1,16 @@
+id = "vidore-v3"
+name = "ViDoRe"
+metric = "NDCG@10"
+unit = "percent"
+category = "retrieval"
+organization = "ViDoRe"
+url = "https://huggingface.co/blog/QuentinJG/introducing-vidore-v3"
+description = "Evaluates visual document retrieval across ten datasets in professional domains, including complex document layouts and multilingual queries."
+scoring = "NDCG@10; compare retrieval versus reranking candidate setup and document modality independently."
+higher_is_better = true
+verified_on = "2026-12-31"
+version = "3"
+min_score = 0
+max_score = 100
+capabilities = ["retrieval"]
+format = "dataset"

@@ -2,6 +2,20 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "DeepSWE"
+score = 3.24
+dataset = "113 tasks × 3 attempts"
+evaluator = "Affine"
+harness = "Claude Code 2.1.126"
+metric = "avg@1"
+source = "https://affine.io/paper.html"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; 128K context, 32K output per turn; 3 h per attempt"
+version = "1.1"
+
+[[unranked]]
 model_id = "alibaba/qwen3.7-max"
 [unranked.result]
 name = "DeepSWE"
@@ -41,12 +55,33 @@ source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
 version = "1.1"
 
 [[unranked]]
+model_id = "alibaba/qwen4-35b-a3b"
+[unranked.result]
+name = "DeepSWE"
+score = 61.8
+evaluator = "Qwen Team"
+source = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+source_type = "official"
+version = "1.1"
+
+[[unranked]]
 model_id = "alibaba/qwen4-max"
 [unranked.result]
 name = "DeepSWE"
 score = 75.7
 source = "https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ"
 version = "1.1"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "DeepSWE"
+score = 74.2
+evaluator = "Amazon Frontier Model Research"
+metric = "pass@1"
+source = "https://huggingface.co/Amazon-FMR/Ergo"
+source_type = "official"
+unit = "percent"
 
 [[unranked]]
 model_id = "deepreinforce/ornith-1.5-35b-a3b"
@@ -111,6 +146,28 @@ variant = "avg@3 (three-run mean)"
 version = "1.1"
 
 [[unranked]]
+model_id = "inclusionai/ling-3.2-flash"
+[unranked.result]
+name = "DeepSWE"
+score = 72.1
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "DeepSWE"
+score = 64.6
+evaluator = "Meituan"
+harness = "mini-swe-agent"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; 1M context; mean of three independent runs"
+version = "1.1"
+
+[[unranked]]
 model_id = "mistral/mistral-large-4"
 [unranked.result]
 name = "DeepSWE"
@@ -140,6 +197,212 @@ effort = "Max"
 metric = "score"
 source = "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
 version = "1.1"
+
+[[unranked]]
+model_id = "paperinstruments/ultramarine-1-flash"
+[unranked.result]
+name = "DeepSWE"
+score = 61.5
+dataset = "113 tasks"
+effort = "max"
+evaluator = "Paper Instruments"
+harness = "Pier with mini-SWE-agent"
+published_date = "2026-10-14"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+source_type = "official"
+variant = "four attempts per task"
+version = "1.1"
+
+[[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "DeepSWE"
+score = 27
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"
+
+[[unranked]]
+model_id = "radixark/daisyrose-27b"
+[unranked.result]
+name = "DeepSWE"
+score = 46.2
+effort = "xhigh"
+evaluator = "RadixArk"
+harness = "mini-swe-agent"
+published_date = "2026-11-18"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+variant = "8 repetitions; higher of BF16/FP8 runs"
+version = "1.1"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "DeepSWE"
+score = 43.0
+dataset = "datacurve/deep-swe"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+version = "1.1"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "DeepSWE"
+score = 42.7
+dataset = "datacurve/deep-swe"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+version = "1.1"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "DeepSWE"
+score = 44.3
+effort = "maximum"
+evaluator = "Ricursive AI"
+harness = "Terminus 2"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16"
+version = "1.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 85
+cost = 0.56
+cost_unit = "USD/task"
+effort = "high"
+evaluator = "Sakana AI"
+harness = "mini-swe-agent"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 80.5
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 84.1
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Sakana Code"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 83.5
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 81.7
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Codex"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 82
+effort = "xhigh"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "DeepSWE"
+score = 79.1
+effort = "high"
+evaluator = "Sakana AI"
+harness = "Pi"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "three trials per task"
+
+[[unranked]]
+model_id = "sensenova/sensenova-6.9-flash"
+[unranked.result]
+name = "DeepSWE"
+score = 79.65
+evaluator = "SenseTime"
+published_date = "2026-12-14"
+source = "https://www.sensetime.com/jp/news/sensenova-6-9-flash-launch-20261214-1902"
+source_type = "official"
+version = "1.1"
+
+[[unranked]]
+model_id = "stepfun/step-5"
+[unranked.result]
+name = "DeepSWE"
+score = 74.8
+evaluator = "StepFun"
+harness = "mini-swe-agent"
+metric = "score"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+unit = "percent"
+variant = "official DeepSWE settings; benchmark version not stated"
+
+[[unranked]]
+model_id = "subquadratic/subq-savant-1.4"
+[unranked.result]
+name = "DeepSWE"
+score = 66.4
+evaluator = "Subquadratic"
+metric = "avg@4"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
 
 [[unranked]]
 model_id = "tencent/hy3"
@@ -174,6 +437,15 @@ metric = "score (%)"
 source = "https://unbiased.ai/blog/pareto-26-10-preview/"
 variant = "Pareto 26.10 preview; preliminary October 1 run"
 version = "1.1"
+
+[[unranked]]
+model_id = "upstage/solar-mini-4-5"
+[unranked.result]
+name = "DeepSWE"
+score = 59.7
+evaluator = "Upstage"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
 
 [[unranked]]
 model_id = "xai/grok-4.5"

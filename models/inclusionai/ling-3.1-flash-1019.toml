@@ -61,3 +61,50 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+
+[[benchmarks]]
+name = "AA-Briefcase"
+score = 1524
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "AutomationBench-AA"
+score = 68
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+evaluator = "inclusionAI"
+unit = "percent"
+
+[[benchmarks]]
+name = "CritPt"
+score = 26
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+evaluator = "inclusionAI"
+unit = "percent"
+
+[[benchmarks]]
+name = "SciCode"
+score = 57
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+evaluator = "inclusionAI"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 44
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+version = "4.3.2"
+
+[[benchmarks]]
+name = "Artificial Analysis Intelligence Index"
+score = 30
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+version = "5"

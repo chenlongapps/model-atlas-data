@@ -42,3 +42,1627 @@ output = 0
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 7.77
+metric = "WER"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "6 sets"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "CHiME-6"
+score = 13.26
+metric = "WER"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "far-field conversations"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "EdAcc"
+score = 11.99
+metric = "WER"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "accented English"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "Voices in the Wild (VITW)"
+score = 4.86
+metric = "WER"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "8 conditions"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.99
+metric = "WER/CER"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "14 languages; CER for zh, ja, ko"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 7.05
+metric = "WER/CER"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "8 languages with English"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "HushBench"
+score = 0
+metric = "clips with any output"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech"
+score = 84.65
+metric = "disfluency F1"
+unit = "percent"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+dataset = "English"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "ASR throughput"
+score = 4310
+metric = "RTFx"
+unit = "RTFx"
+variant = "vLLM; one H100"
+published_date = "2026-12-07"
+dataset = "long audio"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "ASR throughput"
+score = 3969
+metric = "RTFx"
+unit = "RTFx"
+variant = "vLLM; one H100"
+published_date = "2026-12-07"
+dataset = "long audio with word timestamps"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.98
+metric = "WER"
+unit = "percent"
+dataset = "en"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.06
+metric = "WER"
+unit = "percent"
+dataset = "es"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.73
+metric = "WER"
+unit = "percent"
+dataset = "fr"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.45
+metric = "WER"
+unit = "percent"
+dataset = "de"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 1.21
+metric = "WER"
+unit = "percent"
+dataset = "it"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.57
+metric = "WER"
+unit = "percent"
+dataset = "pt"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.48
+metric = "WER"
+unit = "percent"
+dataset = "nl"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.72
+metric = "WER"
+unit = "percent"
+dataset = "pl"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.05
+metric = "WER"
+unit = "percent"
+dataset = "el"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.23
+metric = "WER"
+unit = "percent"
+dataset = "ar"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.28
+metric = "CER"
+unit = "percent"
+dataset = "ja"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.28
+metric = "CER"
+unit = "percent"
+dataset = "ko"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.05
+metric = "WER"
+unit = "percent"
+dataset = "vi"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 6.84
+metric = "CER"
+unit = "percent"
+dataset = "zh"
+variant = "Automatic language detection; verbatim mode; Cohere text normalization"
+published_date = "2026-12-07"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+source_type = "official"
+evaluator = "Cohere Labs"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 73.9
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 64.3
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 66.9
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 66.1
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 54.0
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 58.8
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 53.6
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 60.5
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 63.9
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 41.8
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 37.6
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 39.4
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 36.7
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 31.9
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 34.2
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 32.3
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 37.6
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 38.5
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 75.1
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 67.8
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 68.0
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 70.3
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 60.9
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 63.2
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 64.3
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 66.4
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 71.4
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 42.6
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 40.6
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 40.3
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 39.2
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 37.0
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 36.9
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 40.0
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 41.5
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 42.6
+metric = "word timestamp F1 at 20 ms"
+unit = "percent"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 16.5
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 20.9
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 18.5
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 19.7
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 25.8
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 22.1
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 23.4
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 25.2
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 19.2
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "ASR+TS; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 28.6
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 31.2
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 30.5
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 32.7
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 36.0
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 34.8
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 33.7
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 34.8
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 29.2
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "ASR+TS; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 16.8
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 22.6
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 18.9
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 20.8
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 30.6
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 23.3
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 25.7
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 25.6
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 20.1
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "forced alignment; boundary head; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 28.4
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 31.7
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 30.5
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 33.3
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 38.5
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 35.4
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 33.5
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 34.3
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 30.0
+metric = "mean absolute error of matched word boundaries"
+unit = "ms"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "forced alignment; CTC mode; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 1.9
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT clean"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 10.0
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT noise"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 2.5
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / TIMIT reverberation"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 8.9
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye clean"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 22.3
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye noise"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 10.3
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / Buckeye reverberation"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 22.8
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo en"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 12.8
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / DoReCo fr"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Cohere word timestamp evaluation"
+score = 12.0
+metric = "WER"
+unit = "percent"
+dataset = "Vendor-created: Cohere / IFA nl"
+variant = "ASR+TS; FA-Bench scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 3.64
+metric = "WER vs verbatim reference"
+unit = "percent"
+dataset = "English"
+variant = "verbatim mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 18.9
+metric = "WER vs clean reference"
+unit = "percent"
+dataset = "English"
+variant = "verbatim mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 11.32
+metric = "WER vs verbatim reference"
+unit = "percent"
+dataset = "German"
+variant = "verbatim mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 22.78
+metric = "WER vs clean reference"
+unit = "percent"
+dataset = "German"
+variant = "verbatim mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 68.59
+metric = "disfluency F1"
+unit = "percent"
+dataset = "German"
+variant = "verbatim mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 9.9
+metric = "WER vs verbatim reference"
+unit = "percent"
+dataset = "English"
+variant = "clean mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 11.79
+metric = "WER vs clean reference"
+unit = "percent"
+dataset = "English"
+variant = "clean mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 21.2
+metric = "disfluency F1"
+unit = "percent"
+dataset = "English"
+variant = "clean mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 22.76
+metric = "WER vs verbatim reference"
+unit = "percent"
+dataset = "German"
+variant = "clean mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 6.11
+metric = "WER vs clean reference"
+unit = "percent"
+dataset = "German"
+variant = "clean mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Nyra Verbatim Speech Benchmark"
+score = 3.39
+metric = "disfluency F1"
+unit = "percent"
+dataset = "German"
+variant = "clean mode; official benchmark scorer"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 6.58
+metric = "WER"
+unit = "percent"
+dataset = "Earnings-21"
+variant = "Automatic language detection; verbatim mode; standard WER without kaldialign"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 10.25
+metric = "WER"
+unit = "percent"
+dataset = "Earnings-22"
+variant = "Automatic language detection; verbatim mode; standard WER without kaldialign"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 10.98
+metric = "WER"
+unit = "percent"
+dataset = "CORAAL"
+variant = "Automatic language detection; verbatim mode; standard WER without kaldialign"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 8.1
+metric = "WER"
+unit = "percent"
+dataset = "AppTek call-center dialogues"
+variant = "Automatic language detection; verbatim mode; standard WER without kaldialign"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 8.83
+metric = "WER"
+unit = "percent"
+dataset = "Rev16"
+variant = "Automatic language detection; verbatim mode; standard WER without kaldialign"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "Long-form ASR"
+score = 1.88
+metric = "WER"
+unit = "percent"
+dataset = "TED-LIUM"
+variant = "Automatic language detection; verbatim mode; standard WER without kaldialign"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 21.02
+metric = "WER"
+unit = "percent"
+dataset = "ar + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 8.26
+metric = "WER"
+unit = "percent"
+dataset = "de + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 1.6
+metric = "WER"
+unit = "percent"
+dataset = "es + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 6.52
+metric = "WER"
+unit = "percent"
+dataset = "fr + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 3.45
+metric = "WER"
+unit = "percent"
+dataset = "it + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 4.77
+metric = "CER"
+unit = "percent"
+dataset = "ja + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 7.64
+metric = "CER"
+unit = "percent"
+dataset = "ko + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "SwitchLingua"
+score = 3.14
+metric = "CER"
+unit = "percent"
+dataset = "zh + en"
+variant = "Automatic language detection; verbatim mode; normalization for non-English language"
+source = "https://arxiv.org/pdf/2612.19230"
+source_type = "official"
+evaluator = "Cohere Labs"
+published_date = "2026-12-11"
+
+[[benchmarks]]
+name = "FA-Bench"
+score = 0.683
+metric = "word timestamp F1 at 20 ms"
+unit = "ratio"
+dataset = "TIMIT and Buckeye"
+variant = "ASR with timestamps; pre-release tested, public release checked against it"
+source = "https://www.olewave.com/en/leaderboard/fa-bench"
+source_type = "independent"
+evaluator = "Olewave"
+published_date = "2026-12-26"
+date = "2026-11-30"
+
+[[benchmarks]]
+name = "FA-Bench"
+score = 19.5
+metric = "word MAE"
+unit = "ms"
+dataset = "TIMIT and Buckeye"
+variant = "ASR with timestamps; pre-release tested, public release checked against it"
+source = "https://www.olewave.com/en/leaderboard/fa-bench"
+source_type = "independent"
+evaluator = "Olewave"
+published_date = "2026-12-26"
+date = "2026-11-30"
+
+[[benchmarks]]
+name = "FA-Bench"
+score = 6.1
+metric = "WER"
+unit = "percent"
+dataset = "TIMIT and Buckeye"
+variant = "ASR with timestamps; pre-release tested, public release checked against it"
+source = "https://www.olewave.com/en/leaderboard/fa-bench"
+source_type = "independent"
+evaluator = "Olewave"
+published_date = "2026-12-26"
+date = "2026-11-30"
+
+[[benchmarks]]
+name = "FA-Bench"
+score = 0.71
+metric = "word timestamp F1 at 20 ms"
+unit = "ratio"
+dataset = "TIMIT and Buckeye"
+variant = "forced alignment; pre-release tested, public release checked against it"
+source = "https://www.olewave.com/en/leaderboard/fa-bench"
+source_type = "independent"
+evaluator = "Olewave"
+published_date = "2026-12-26"
+date = "2026-11-30"
+
+[[benchmarks]]
+name = "FA-Bench"
+score = 20.9
+metric = "word MAE"
+unit = "ms"
+dataset = "TIMIT and Buckeye"
+variant = "forced alignment; pre-release tested, public release checked against it"
+source = "https://www.olewave.com/en/leaderboard/fa-bench"
+source_type = "independent"
+evaluator = "Olewave"
+published_date = "2026-12-26"
+date = "2026-11-30"

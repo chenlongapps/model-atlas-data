@@ -2,6 +2,30 @@
 groups = []
 
 [[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "AIME 2025"
+score = 96.9
+dataset = "English"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "AIME 2025"
+score = 87.5
+dataset = "German"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "AIME 2025"
@@ -14,3 +38,24 @@ source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=25"
 source_type = "official"
 unit = "percent"
 variant = "adaptive thinking; mean over 5 trials; default temperature and top_p; without tools; possible contamination noted by Anthropic"
+
+[[unranked]]
+model_id = "ovh/olala-mini-7a1b"
+[unranked.result]
+name = "AIME 2025"
+score = 61.3
+evaluator = "OVHcloud"
+source = "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "ricursiveai/ripple-65b-preview"
+[unranked.result]
+name = "AIME 2025"
+score = 98.3
+effort = "maximum"
+evaluator = "Ricursive AI"
+source = "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+source_type = "official"
+variant = "BF16"

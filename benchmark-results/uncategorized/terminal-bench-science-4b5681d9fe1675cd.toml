@@ -56,6 +56,19 @@ variant = "Google self-computed; averaged over 5 attempts per task"
 version = "0.1"
 
 [[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Terminal-Bench-Science"
+score = 52.9
+evaluator = "Google DeepMind"
+harness = "Google Antigravity CLI"
+metric = "average reward"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf"
+source_type = "official"
+variant = "Average over 3 attempts per task; safety filters enabled"
+version = "0.1"
+
+[[unranked]]
 model_id = "google/gemini-4-neon"
 [unranked.result]
 name = "Terminal-Bench-Science"
@@ -65,6 +78,17 @@ harness = "mini-swe-agent vision"
 metric = "Average Reward"
 source = "https://deepmind.google/models/model-cards/gemini-4-neon/"
 variant = "Mean reward over five attempts per task"
+version = "0.1"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.3-flash"
+[unranked.result]
+name = "Terminal-Bench-Science"
+score = 39
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+unit = "percent"
 version = "0.1"
 
 [[unranked]]
@@ -85,6 +109,34 @@ cost = 10.28
 cost_unit = "USD/task"
 source = "https://openai.com/index/introducing-gpt-6-3-astra/"
 variant = "score and cost per task as published by OpenAI; the post does not say who ran it or which metric is shown"
+version = "0.1"
+
+[[unranked]]
+model_id = "sakana/fugu-max-v2"
+[unranked.result]
+name = "Terminal-Bench-Science"
+score = 69
+cost = 1.48
+cost_unit = "USD/task"
+effort = "high"
+evaluator = "Sakana AI"
+harness = "mini-swe-agent"
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+unit = "percent"
+variant = "mean of three repetitions"
+version = "0.1"
+
+[[unranked]]
+model_id = "stepfun/step-5"
+[unranked.result]
+name = "Terminal-Bench-Science"
+score = 22.9
+evaluator = "StepFun"
+metric = "pass@1"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+unit = "percent"
 version = "0.1"
 
 [[unranked]]

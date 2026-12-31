@@ -25,3 +25,39 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Dasha phone test"
+score = 50
+source = "https://dasha.ai/blog/alibaba-qwen-audio-3-1-phone-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+metric = "details read correctly"
+variant = "OpenRouter; voice longanhuan_v3.1"
+dataset = "Evaluator-created: Dasha.AI / 56 details in 24 English scripts; 8 kHz G.711 μ-law"
+harness = "Deepgram Nova-3"
+published_date = "2026-12-27"
+unit = "count"
+
+[[benchmarks]]
+name = "Dasha phone test"
+score = 55
+source = "https://dasha.ai/blog/alibaba-qwen-audio-3-1-phone-test"
+source_type = "independent"
+evaluator = "Dasha.AI"
+metric = "details read correctly"
+variant = "OpenRouter; voice longanhuan_v3.1"
+dataset = "Evaluator-created: Dasha.AI / 56 details in 24 English scripts; 8 kHz G.711 μ-law"
+harness = "OpenAI GPT-4o mini Transcribe"
+published_date = "2026-12-27"
+unit = "count"
+
+[[benchmarks]]
+name = "Artificial Analysis Speech Arena"
+score = 1175
+metric = "Elo"
+variant = "Controlled Voice Arena"
+source = "https://qwenaudio.github.io/en/blog/tts-plus-artificial-analysis/"
+evaluator = "Artificial Analysis"
+source_type = "independent"
+published_date = "2026-12-01"

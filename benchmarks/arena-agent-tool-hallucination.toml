@@ -1,0 +1,16 @@
+id = "arena-agent-tool-hallucination"
+name = "Arena Agent Tool Hallucination"
+category = "agent"
+metric = "IPS score"
+unit = "score"
+higher_is_better = true
+url = "https://arena.ai/leaderboard"
+organization = "Arena"
+methodology = "https://arena.ai/resources/agent-arena-signals"
+description = "IPS score for tool hallucination signals; score direction follows the leaderboard, not hallucination percentage."
+scoring = "Higher published scores rank better within the same leaderboard and category; separate variants and publication snapshots are not merged."
+format = "leaderboard"
+verified_on = "2026-12-31"
+sources = ["https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", "https://arena.ai/resources/agent-arena-signals"]
+license = "CC BY 4.0 (published Arena leaderboard dataset)"
+capabilities = ["agent"]

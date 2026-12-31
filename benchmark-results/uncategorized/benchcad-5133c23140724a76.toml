@@ -2,6 +2,28 @@
 groups = []
 
 [[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "BenchCAD"
+score = 72.8
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "without tools"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "BenchCAD"
+score = 92.7
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+variant = "with tools"
+
+[[unranked]]
 model_id = "openai/gpt-6-astra"
 [unranked.result]
 name = "BenchCAD"

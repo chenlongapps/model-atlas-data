@@ -27,3 +27,13 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+source = "https://www.heygen.com/heygen-answers"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA Video Arena: Text to Video"
+score = 1144
+metric = "Elo"
+unit = "rating"
+variant = "Silent video; snapshot 2026-10-26; vendor-reported"

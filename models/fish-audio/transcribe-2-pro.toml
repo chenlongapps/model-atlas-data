@@ -25,3 +25,37 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "FLEURS"
+score = 12.9
+source = "https://fish.audio/blog/fish-audio-transcribe-2/"
+source_type = "official"
+evaluator = "Fish Audio"
+metric = "error rate"
+dataset = "39 languages"
+published_date = "2026-12-02"
+unit = "percent"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 10.1
+source = "https://fish.audio/blog/fish-audio-transcribe-2/"
+source_type = "official"
+evaluator = "Fish Audio"
+metric = "error rate"
+dataset = "39 languages"
+variant = "language passed"
+published_date = "2026-12-02"
+unit = "percent"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.2
+source = "https://fish.audio/blog/fish-audio-transcribe-2/"
+source_type = "official"
+evaluator = "Fish Audio"
+metric = "error rate"
+dataset = "English"
+published_date = "2026-12-02"
+unit = "percent"

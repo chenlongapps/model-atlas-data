@@ -12,3 +12,3191 @@ cost_unit = "USD/test"
 effort = "xhigh"
 metric = "all-pass accuracy"
 source = "https://www.vals.ai/models/alibaba_qwen4-max"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.031
+dataset = "weighted_pass — Weighted Pass"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.211
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.249
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.954
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 80.023
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.688
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.851
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.298
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.356
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 56.909
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 66.623
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.838
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 65.05
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.286
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.008
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.481
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.032
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 65.974
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 86.365
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.091
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 58.203
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 62.203
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 59.228
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 66.389
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 56.197
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.78
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.821
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 54.091
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.704
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.569
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 62.249
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.725
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 88.15
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.567
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.19
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.538
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 59.774
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 52.087
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.673
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 85.747
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 57.215
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.361
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.908
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.524
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.819
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.003
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 79.503
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 79.399
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.236
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.699
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.404
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.048
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.946
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 87.457
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 65.645
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.691
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 79.027
+dataset = "weighted_pass — Weighted Pass"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 81.198
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.042
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 88.175
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 84.803
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.999
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.414
+dataset = "weighted_pass — Weighted Pass"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.089
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 79
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.321
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 88.509
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.711
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.43
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.439
+dataset = "weighted_pass — Weighted Pass"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.875
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 87.95
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.386
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 85.419
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 81.224
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.192
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 79.791
+dataset = "weighted_pass — Weighted Pass"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.723
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 81.833
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 81.571
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 92.521
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.207
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.653
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.01
+dataset = "weighted_pass — Weighted Pass"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.99
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.908
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.309
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 91.058
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.83
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.572
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 48.57
+dataset = "weighted_pass — Weighted Pass"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 51.474
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 38.505
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 50.442
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.478
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 44.802
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 43.463
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.121
+dataset = "weighted_pass — Weighted Pass"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 59.458
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 59.638
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.37
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.664
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.483
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.703
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 52.066
+dataset = "weighted_pass — Weighted Pass"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 43.596
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.287
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 47.221
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.911
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 50.385
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 45.667
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.161
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.563
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.655
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 77.655
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.438
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 69.85
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.362
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.001
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.764
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.105
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.312
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.278
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.552
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.097
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 62.715
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 50.785
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 57.664
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 58.878
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 84.51
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 75.287
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 54.339
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.592
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.607
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.321
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.632
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.617
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.453
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 62.915
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.727
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 65.916
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.934
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.889
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 84.074
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.769
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 69.296
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.519
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.119
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.901
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.186
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 86.679
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.312
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 55.125
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.294
+dataset = "weighted_pass — Weighted Pass"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 57.242
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.848
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.214
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.381
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.661
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 50.042
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "high"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.868
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 69.035
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 54.232
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.803
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.863
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 62.06
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 57.973
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 55.036
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 54.04
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 46.114
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 55.648
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.925
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 55.577
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 45.343
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.629
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 65.93
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 46.955
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 70.432
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 78.077
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.673
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.142
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 62.902
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 58.77
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 47.24
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 66.311
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 84.253
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 58.872
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.757
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 66.69
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 64.384
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 49.87
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.622
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 84.199
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 66.193
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.874
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 67.717
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.918
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.272
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 71.01
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 80.762
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.371
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.45
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 56.511
+dataset = "weighted_pass — Weighted Pass"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 52.212
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 49.445
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 54.671
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 77.947
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 55.875
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 50.779
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 41.325
+dataset = "weighted_pass — Weighted Pass"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 33.027
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 35.852
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 44.304
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 60.337
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 49.515
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 28.511
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 65.752
+dataset = "weighted_pass — Weighted Pass"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 61.101
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 68.164
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 72.395
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.88
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 63.331
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 57.658
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 38.9
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.931
+dataset = "weighted_pass — Weighted Pass"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 76.001
+dataset = "weighted_pass__fact_pattern_analysis — Fact-Pattern Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.114
+dataset = "weighted_pass__rule_source_lookup — Rule & Source Lookup"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 73.915
+dataset = "weighted_pass__current_temporal_analysis — Current & Temporal Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 83.539
+dataset = "weighted_pass__numbers_calculations — Numbers & Calculations"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 74.909
+dataset = "weighted_pass__forms_filings — Forms & Filings"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Tax Agent Bench"
+score = 66.641
+dataset = "weighted_pass__controversy_precedence_analysis — Controversy & Precedence Analysis"
+effort = "max"
+evaluator = "Vals AI"
+metric = "weighted pass"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_tax_agent_bench.EabsTv-g.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"

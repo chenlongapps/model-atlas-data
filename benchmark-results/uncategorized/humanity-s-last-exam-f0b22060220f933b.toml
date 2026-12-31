@@ -2,6 +2,30 @@
 groups = []
 
 [[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 21.5
+dataset = "English"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 15.9
+dataset = "German"
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "eval-framework"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
 model_id = "alibaba/qwen3.6-35b-a3b"
 [unranked.result]
 name = "Humanity's Last Exam"
@@ -108,6 +132,26 @@ source = "https://www.anthropic.com/claude-opus-5-5"
 variant = "with tools; production safeguards"
 
 [[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 48.0
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "with tools; Claude 4.6 Opus judge"
+
+[[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 37.68
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "without tools; Claude 4.6 Opus judge"
+
+[[unranked]]
 model_id = "google/gemma-4-12b-it"
 [unranked.result]
 name = "Humanity's Last Exam"
@@ -122,6 +166,74 @@ name = "Humanity's Last Exam"
 score = 22.7
 dataset = "cais/hle"
 source = "https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/main/.eval_results/hle.yaml"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 7.17
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+variant = "no tools"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 13.9
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+variant = "with tools"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 36.0
+dataset = "cais/hle"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; no tools; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 34.8
+dataset = "cais/hle"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; no tools; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 51.1
+dataset = "cais/hle"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; with tools; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 51.1
+dataset = "cais/hle"
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; with tools; T=0.7, top_p=0.99"
 
 [[unranked]]
 model_id = "tencent/hy3"

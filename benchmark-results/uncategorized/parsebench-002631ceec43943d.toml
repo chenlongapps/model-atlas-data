@@ -8,3 +8,159 @@ name = "ParseBench"
 score = 74.6
 metric = "mean"
 source = "https://huggingface.co/lightonai/LightOnOCR-3-0.8B"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "ParseBench"
+score = 84.5
+dataset = "Tables"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "ParseBench"
+score = 64.7
+dataset = "Charts"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "ParseBench"
+score = 88.9
+dataset = "Content faithfulness"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "ParseBench"
+score = 66.7
+dataset = "Semantic formatting"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "ParseBench"
+score = 68.2
+dataset = "Visual grounding"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-0.8b"
+[unranked.result]
+name = "ParseBench"
+score = 80.1
+dataset = "Overall (3 cats)"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 83.8
+dataset = "Tables"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 66.1
+dataset = "Charts"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 89.9
+dataset = "Content faithfulness"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 67.6
+dataset = "Semantic formatting"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 68.3
+dataset = "Visual grounding"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 80.4
+dataset = "Overall (3 cats)"
+evaluator = "LightOn AI"
+metric = "Score"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"
+
+[[unranked]]
+model_id = "lightonai/lightonocr-3-4b"
+[unranked.result]
+name = "ParseBench"
+score = 75.1
+dataset = "Overall (5 cats)"
+evaluator = "LightOn AI"
+metric = "mean"
+source = "https://huggingface.co/blog/lightonai/lightonocr-3"
+source_type = "official"
+variant = "Official LightOnOCR-3 benchmark postprocessing"

@@ -2,6 +2,15 @@
 groups = []
 
 [[unranked]]
+model_id = "alibaba/qwen4-35b-a3b"
+[unranked.result]
+name = "HealthBench Professional"
+score = 47.4
+evaluator = "Qwen Team"
+source = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+source_type = "official"
+
+[[unranked]]
 model_id = "alibaba/qwen4-max"
 [unranked.result]
 name = "HealthBench Professional"
@@ -17,3 +26,103 @@ date = "2026-07-24"
 metric = "score"
 source = "https://www.anthropic.com/claude-opus-5-system-card"
 variant = "max effort"
+
+[[unranked]]
+model_id = "inclusionai/lingsante-3.1-air-vl"
+[unranked.result]
+name = "HealthBench Professional"
+score = 49.59
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL/resolve/main/assets/benchmark-results.png"
+source_type = "official"
+variant = "Thinking enabled; temperature=0.6, top_p=0.95, top_k=20"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "HealthBench Professional"
+score = 62.7
+evaluator = "OpenAI"
+metric = "length-adjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-1-terra"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "HealthBench Professional"
+score = 64.2
+evaluator = "OpenAI"
+metric = "unadjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-1-terra"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "HealthBench Professional"
+score = 66.3
+evaluator = "OpenAI"
+metric = "length-adjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "HealthBench Professional"
+score = 66.0
+evaluator = "OpenAI"
+metric = "unadjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "HealthBench Professional"
+score = 65.9
+evaluator = "OpenAI"
+metric = "length-adjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "HealthBench Professional"
+score = 65.5
+evaluator = "OpenAI"
+metric = "unadjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "HealthBench Professional"
+score = 65.3
+effort = "max"
+evaluator = "OpenAI"
+metric = "length-adjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-3-astra/held-out-evaluations"
+source_type = "official"
+unit = "points"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "HealthBench Professional"
+score = 68.2
+effort = "max"
+evaluator = "OpenAI"
+metric = "unadjusted score"
+source = "https://deploymentsafety.openai.com/gpt-6-3-astra/held-out-evaluations"
+source_type = "official"
+unit = "points"

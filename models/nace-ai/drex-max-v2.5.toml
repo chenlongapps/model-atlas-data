@@ -40,3 +40,69 @@ output = 0
 label = "Documentation"
 url = "https://console.nace.ai/docs/drex/guides/drex-max"
 type = "docs"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Decision Index"
+score = 80.7
+metric = "Score"
+version = "2.1"
+variant = "Vendor-reported score; Dec 24 2026 snapshot"
+cost = 119
+cost_unit = "USD per million tasks"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA-Paperclip"
+score = 84
+metric = "Score"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA-Symmetry"
+score = 94
+metric = "Score"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "EvalSafe-O*NET-AA"
+score = 90
+metric = "Score"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "AA-Omniscience-Decision"
+score = 70
+metric = "Score"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "HLE-MultiChoice"
+score = 52
+metric = "Score"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "When2Call"
+score = 97
+metric = "Score"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"

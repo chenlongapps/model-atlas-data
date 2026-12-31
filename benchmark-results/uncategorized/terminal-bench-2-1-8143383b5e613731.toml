@@ -54,3 +54,47 @@ score = 40.6
 metric = "percent"
 source = "https://huggingface.co/deepreinforce-ai/Ornith-1.0-9B"
 variant = "Claude Code"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "Terminal-Bench 2.1"
+score = 12.92
+evaluator = "Liquid AI"
+harness = "OpenCode"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "Terminal-Bench 2.1"
+score = 60.67
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"
+
+[[unranked]]
+model_id = "prime-intellect/intellect-4"
+[unranked.result]
+name = "Terminal-Bench 2.1"
+score = 81.0
+evaluator = "Prime Intellect"
+harness = "native RLM"
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+unit = "percent"
+variant = "highest reasoning setting"
+
+[[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "Terminal-Bench 2.1"
+score = 60.1
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"

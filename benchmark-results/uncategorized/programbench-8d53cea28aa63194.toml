@@ -9,6 +9,17 @@ score = 31.5
 source = "https://mp.weixin.qq.com/s/pJUt0xwD6H-WMyzd8TjZaQ"
 
 [[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "ProgramBench"
+score = 23.5
+evaluator = "Amazon Frontier Model Research"
+metric = "Almost resolved"
+source = "https://huggingface.co/Amazon-FMR/Ergo"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4.1-flash"
 [unranked.result]
 name = "ProgramBench"
@@ -24,6 +35,64 @@ model_id = "deepseek/deepseek-v4.1-flash-1017"
 name = "ProgramBench"
 score = 29.1
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+
+[[unranked]]
+model_id = "inclusionai/ling-3.3-flash"
+[unranked.result]
+name = "ProgramBench"
+score = 43.3
+dataset = "all 200 tasks"
+evaluator = "inclusionAI"
+harness = "Claude Code"
+metric = "Almost Solved pass@1 (≥95% test pass rate)"
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+version = "1.2.5"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "ProgramBench"
+score = 25.5
+evaluator = "Meituan"
+harness = "Claude Code 2.1.280"
+metric = "Almost Resolved"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "ProgramBench"
+score = 40.0
+effort = "Max"
+evaluator = "MiniMax"
+harness = "OpenCode v2.2.7"
+source = "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf"
+source_type = "official"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "ProgramBench"
+score = 31.5
+effort = "max"
+evaluator = "Moonshot AI"
+harness = "Claude Code"
+metric = "binary score (≥95% task test score)"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[unranked.result]
+name = "ProgramBench"
+score = 54.5
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+source_type = "official"
 
 [[unranked]]
 model_id = "tencent/hy4"

@@ -2,6 +2,67 @@
 groups = []
 
 [[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "IFEval"
+score = 84.5
+evaluator = "Affine"
+metric = "prompt-strict"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; no presence penalty, ≤65536 tokens"
+
+[[unranked]]
+model_id = "affine/affine-i-9b"
+[unranked.result]
+name = "IFEval"
+score = 87.8
+evaluator = "Affine"
+metric = "prompt-loose"
+source = "https://huggingface.co/affine-sn120/Affine-I-9B"
+source_type = "official"
+variant = "Thinking on; vLLM 0.35; T=0.6, top_p=0.95, top_k=20; no presence penalty, ≤65536 tokens"
+
+[[unranked]]
+model_id = "gnani/evon-v3.5"
+[unranked.result]
+name = "IFEval"
+score = 86.5
+evaluator = "Gnani AI"
+source = "https://www.gnani.ai/resources/blogs/introducing-gnani-evon-v3-5-indic-llm"
+source_type = "official"
+
+[[unranked]]
+model_id = "liquid/lfm2.5-24b-a2b"
+[unranked.result]
+name = "IFEval"
+score = 96.75
+evaluator = "Liquid AI"
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+
+[[unranked]]
+model_id = "liquid/lfm3-1.7b"
+[unranked.result]
+name = "IFEval"
+score = 96.66
+evaluator = "Liquid AI"
+source = "https://huggingface.co/LiquidAI/LFM3-1.7B"
+source_type = "official"
+
+[[unranked]]
+model_id = "literal-labs/whittle-9b"
+[unranked.result]
+name = "IFEval"
+score = 88.2
+dataset = "full test set"
+evaluator = "Literal Labs"
+published_date = "2026-12-01"
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+
+[[unranked]]
 model_id = "meituan/longcat-2.0"
 [unranked.result]
 name = "IFEval"
@@ -9,3 +70,58 @@ score = 90.0
 date = "2026-06-30"
 metric = "accuracy"
 source = "https://github.com/meituan-longcat/longcat-2.0"
+
+[[unranked]]
+model_id = "prism-ml/ternary-bonsai-2.5-27b"
+[unranked.result]
+name = "IFEval"
+score = 90.8
+effort = "xhigh"
+evaluator = "PrismML"
+source = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+source_type = "official"
+variant = "thinking mode"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "IFEval"
+score = 95.1
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "BF16"
+
+[[unranked]]
+model_id = "recursive/flint"
+[unranked.result]
+name = "IFEval"
+score = 94.6
+evaluator = "Recursive"
+source = "https://huggingface.co/RecursiveSI/flint"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4"
+
+[[unranked]]
+model_id = "recursive/flint-v1.1"
+[unranked.result]
+name = "IFEval"
+score = 96.2
+evaluator = "Recursive"
+metric = "pass@1"
+source = "https://huggingface.co/RecursiveSI/flint-v1.1"
+source_type = "official"
+unit = "percent"
+variant = "Mean of 5 attempts; temperature 1.0, top-p 0.95, top-k 20"
+
+[[unranked]]
+model_id = "swiss-ai/apertus-v1.5-8b"
+[unranked.result]
+name = "IFEval"
+score = 90.0
+evaluator = "Swiss AI Initiative"
+source = "https://huggingface.co/swiss-ai/Apertus-v1.5-8B"
+source_type = "official"
+variant = "Released +SDPO checkpoint; non-thinking"

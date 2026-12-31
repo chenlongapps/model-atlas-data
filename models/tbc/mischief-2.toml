@@ -30,3 +30,58 @@ output = 0
 [[links]]
 url = "https://www.prnewswire.com/news-releases/the-biological-computing-co-launches-mischief-2-delivering-14x-faster-ai-video-generation-through-discoveries-from-living-neurons-302972502.html"
 type = "announcement"
+
+[[benchmarks]]
+name = "PAI-Bench (TBC normalized teacher gap)"
+score = 128
+source = "https://www.tbc.co/post/biological-oscillatory-dynamics-maintain-quality-in-few-step-video-generation"
+source_type = "official"
+evaluator = "The Biological Computing Co."
+metric = "PAI-Bench quality mean"
+unit = "percent"
+dataset = "PAI-Bench generation variant; 1044 prompts"
+variant = "MiniMax H3 oscillatory student served as mischief 2; image-to-video 768 × 1344; four denoising steps; teacher gap 0% four-step / 100% full 50-step teacher"
+
+[[benchmarks]]
+name = "PAI-Bench (TBC normalized teacher gap)"
+score = 152
+source = "https://www.tbc.co/post/biological-oscillatory-dynamics-maintain-quality-in-few-step-video-generation"
+source_type = "official"
+evaluator = "The Biological Computing Co."
+metric = "VideoReward teacher-gap recovery"
+unit = "percent"
+dataset = "PAI-Bench generation variant; 1044 prompts"
+variant = "MiniMax H3 oscillatory student served as mischief 2; image-to-video 768 × 1344; four denoising steps; teacher gap 0% four-step / 100% full 50-step teacher"
+
+[[benchmarks]]
+name = "PAI-Bench (TBC normalized teacher gap)"
+score = 122
+source = "https://www.tbc.co/post/biological-oscillatory-dynamics-maintain-quality-in-few-step-video-generation"
+source_type = "official"
+evaluator = "The Biological Computing Co."
+metric = "MUSIQ teacher-gap recovery"
+unit = "percent"
+dataset = "PAI-Bench generation variant; 1044 prompts"
+variant = "MiniMax H3 oscillatory student served as mischief 2; image-to-video 768 × 1344; four denoising steps; teacher gap 0% four-step / 100% full 50-step teacher"
+
+[[benchmarks]]
+name = "PAI-Bench (TBC normalized teacher gap)"
+score = 22
+source = "https://www.tbc.co/post/biological-oscillatory-dynamics-maintain-quality-in-few-step-video-generation"
+source_type = "official"
+evaluator = "The Biological Computing Co."
+metric = "static clip rate"
+unit = "percent"
+dataset = "PAI-Bench generation variant; 1044 prompts"
+variant = "MiniMax H3 oscillatory student served as mischief 2; image-to-video 768 × 1344; four denoising steps; absolute static clip fraction, lower better"
+
+[[benchmarks]]
+name = "TBC human preference study"
+score = 55
+source = "https://www.tbc.co/post/biological-oscillatory-dynamics-maintain-quality-in-few-step-video-generation"
+source_type = "official"
+evaluator = "The Biological Computing Co."
+metric = "pairwise preference"
+unit = "percent"
+dataset = "90 videos; 20 raters per seed; two seeds"
+variant = "versus rank-16 LoRA; 95% CI 50.2–59.6"

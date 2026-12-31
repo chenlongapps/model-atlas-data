@@ -33,3 +33,111 @@ output = 0
 label = "Documentation"
 url = "https://console.nace.ai/docs/drex/guides/drex-max"
 type = "docs"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 77.3
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / 48 held-out finance test sets"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 89.5
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / News & headlines"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 87.1
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / Banking & support intent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 92.3
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / Documents & extraction"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 96.7
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / Financial QA & filings"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 48.3
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / Credit & risk"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 53.8
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / Monetary policy"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 73.0
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / ESG & climate"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Drex Finance Index"
+score = 41.5
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Vendor-created: Nace.AI / Markets & reasoning"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "JevBench"
+score = 94.4
+metric = "Accuracy"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/introducing-drex-for-finance"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Bench"
+score = 94.6
+metric = "Accuracy"
+unit = "percent"

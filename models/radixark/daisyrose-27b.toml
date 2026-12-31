@@ -56,3 +56,180 @@ type = "announcement"
 [[links]]
 url = "https://huggingface.co/RadixArk/DaisyRose-27B"
 type = "weights"
+
+[[benchmarks]]
+name = "Terminal Bench"
+score = 12
+metric = "pass@1"
+variant = "8 repetitions; higher of BF16/FP8 runs"
+version = "4.1"
+effort = "xhigh"
+harness = "internal mini-swe-agent with summarization"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "Terminal Bench"
+score = 75.5
+variant = "5 repetitions; higher of BF16/FP8 runs"
+version = "2.1"
+effort = "xhigh"
+harness = "Terminus 2"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 46.2
+variant = "8 repetitions; higher of BF16/FP8 runs"
+version = "1.1"
+effort = "xhigh"
+harness = "mini-swe-agent"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "SWE Bench Pro"
+score = 94.7
+variant = "5 repetitions; higher of BF16/FP8 runs"
+dataset = "Full (642 tasks)"
+version = "2"
+effort = "xhigh"
+harness = "mini-swe-agent"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "HLE"
+score = 34.3
+variant = "5 repetitions; GPT-6 Luna grader; no tools; higher of BF16/FP8 runs"
+dataset = "text only"
+effort = "xhigh"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "IFBench"
+score = 82.4
+metric = "prompt-level loose accuracy"
+variant = "4 repetitions per prompt (300); final response, thinking excluded; higher of BF16/FP8 runs"
+effort = "xhigh"
+harness = "official allenai/IFBench scorer"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 90.7
+variant = "8 repetitions per question (198); answer order reshuffled; higher of BF16/FP8 runs"
+effort = "xhigh"
+harness = "simple-evals"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+evaluator = "RadixArk"
+published_date = "2026-11-18"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 34
+metric = "questions passed"
+unit = "count"
+dataset = "43 questions"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"
+cost = 1.44
+cost_unit = "USD/run"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 20
+metric = "questions passed"
+unit = "count"
+dataset = "20 analytics questions"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 5
+metric = "questions passed"
+unit = "count"
+dataset = "5 ambiguous questions"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 5
+metric = "questions passed"
+unit = "count"
+dataset = "5 impossible requests"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 1
+metric = "questions passed"
+unit = "count"
+dataset = "3 data quality questions"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 2
+metric = "questions passed"
+unit = "count"
+dataset = "5 statistics traps"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"
+
+[[benchmarks]]
+name = "DataAnalyticsBench"
+score = 1
+metric = "questions passed"
+unit = "count"
+dataset = "5 hidden needles"
+harness = "Plotly Studio Embedded"
+variant = "OpenRouter, DeepInfra; single run; private synthetic wind-energy data; tool-use grading"
+source = "https://plotly.com/blog/daisyrose-27b-plotly-data-analytics-bench/"
+source_type = "independent"
+evaluator = "Plotly"
+published_date = "2026-11-21"

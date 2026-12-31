@@ -41,3 +41,547 @@ url = "https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-NVFP4"
 [[weights]]
 label = "Hugging Face (FP8)"
 url = "https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-FP8"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 55.92
+metric = "Full score"
+version = "0.4.1"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 58.21
+metric = "Public index, skill"
+version = "0.4.1"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 68.49
+metric = "Public index, raw accuracy"
+version = "0.4.1"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 57.5
+metric = "Public index, breadth"
+version = "0.4.1"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+
+[[benchmarks]]
+name = "Decision Index / BFCL"
+score = 0.9599
+metric = "case exact accuracy"
+dataset = "Decision Index adapted typed-decision task; 1694 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ToolRet"
+score = 0.6613
+metric = "nDCG@10"
+dataset = "Decision Index adapted typed-decision task; 685 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / API-Bank"
+score = 0.8228
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 508 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BANKING77"
+score = 0.8353
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 3080 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / CLINC150+OOS"
+score = 0.8857
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 5500 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / RouterBench"
+score = 0.799
+metric = "selected quality (quality objective)"
+dataset = "Decision Index adapted typed-decision task; 10000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Home appliance simulator"
+score = 0.4886
+metric = "case exact accuracy"
+dataset = "Decision Index adapted typed-decision task; 88 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / SGD/SGD-X"
+score = 0.6792
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 2500 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ContractNLI"
+score = 0.7699
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 123 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ANLI"
+score = 0.7204
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 3200 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BPoMP"
+score = 0.8978
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Humicroedit"
+score = 0.6244
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2628 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / POP909-CL"
+score = 0.6585
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / cfcolor"
+score = 0.6282
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / MMLU"
+score = 0.8308
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 14033 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / GPQA Diamond"
+score = 0.4541
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 196 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Easy"
+score = 0.9878
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2376 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ARC-Challenge"
+score = 0.9693
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 1172 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / WinoGrande"
+score = 0.8485
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 1267 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / HellaSwag"
+score = 0.9153
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 10042 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / GSM8K"
+score = 0.754
+metric = "accuracy (4- and 10-choice)"
+dataset = "Decision Index adapted typed-decision task; 2638 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ChessBench"
+score = 0.1778
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / MuSR"
+score = 0.6636
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 752 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / SATA-Bench"
+score = 0.3412
+metric = "case exact accuracy"
+dataset = "Decision Index adapted typed-decision task; 1650 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BRIGHT"
+score = 0.4715
+metric = "nDCG@10"
+dataset = "Decision Index adapted typed-decision task; 220 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Amazon ESCI"
+score = 0.5516
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / ACOS"
+score = 0.282
+metric = "per-review F1"
+dataset = "Decision Index adapted typed-decision task; 1565 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / FinEntity"
+score = 0.9063
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 979 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / iSarcasmEval"
+score = 0.6807
+metric = "Sarcasm F1 · track A, English"
+dataset = "Decision Index adapted typed-decision task; 4600 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / VAST"
+score = 0.7712
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 3006 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / NLI4CT"
+score = 0.7883
+metric = "macro-F1"
+dataset = "Decision Index adapted typed-decision task; 5500 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / CRUXEval"
+score = 0.7386
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 570 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / CLadder"
+score = 0.7178
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / HLE"
+score = 0.1178
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 501 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / Habermas Machine"
+score = 0.4535
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 1676 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / PhishNChips phishing decisions"
+score = 0.7955
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 2000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / MMLU-Pro"
+score = 0.6639
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 12032 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / BBH"
+score = 0.8141
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 5507 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / RAGTruth"
+score = 0.8025
+metric = "F1 on hallucinated class"
+dataset = "Decision Index adapted typed-decision task; 2700 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / HoVer"
+score = 0.7933
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 4000 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / When2Call"
+score = 0.675
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 3652 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"
+
+[[benchmarks]]
+name = "Decision Index / New Yorker"
+score = 0.7367
+metric = "accuracy"
+dataset = "Decision Index adapted typed-decision task; 528 requests"
+variant = "NVFP4"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+version = "0.4.1"
+unit = "0-1"

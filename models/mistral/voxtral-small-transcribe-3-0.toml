@@ -25,3 +25,805 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4
+metric = "Macro-average WER/CER"
+unit = "percent"
+dataset = "45 language intersection"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.1
+metric = "Macro-average WER/CER"
+unit = "percent"
+dataset = "45 language intersection"
+variant = "Language inferred"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-3/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Diarization"
+score = 18.4
+metric = "Mean cpWER/cpCER"
+unit = "percent"
+dataset = "AMI-IHM, AMI-SDM, Switchboard, Switchboard CallHome, AISHELL-4"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "AA-WER Index"
+score = 2.1
+metric = "WER"
+unit = "percent"
+variant = "Non-streaming; verbatim; language forcing; Earnings file-level no chunking; vendor-reported 2026-10-20"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.6
+metric = "WER"
+unit = "percent"
+dataset = "Arabic (ar)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.8
+metric = "WER"
+unit = "percent"
+dataset = "Bengali (bn)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.5
+metric = "WER"
+unit = "percent"
+dataset = "Bulgarian (bg)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.4
+metric = "WER"
+unit = "percent"
+dataset = "Catalan (ca)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6.7
+metric = "CER"
+unit = "percent"
+dataset = "Chinese (zh)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.9
+metric = "WER"
+unit = "percent"
+dataset = "Czech (cs)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 5.1
+metric = "WER"
+unit = "percent"
+dataset = "Danish (da)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.1
+metric = "WER"
+unit = "percent"
+dataset = "Dutch (nl)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.5
+metric = "WER"
+unit = "percent"
+dataset = "English (en)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.9
+metric = "WER"
+unit = "percent"
+dataset = "Estonian (et)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.4
+metric = "WER"
+unit = "percent"
+dataset = "Finnish (fi)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.6
+metric = "WER"
+unit = "percent"
+dataset = "French (fr)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.4
+metric = "WER"
+unit = "percent"
+dataset = "German (de)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.9
+metric = "WER"
+unit = "percent"
+dataset = "Greek (el)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 5.2
+metric = "WER"
+unit = "percent"
+dataset = "Gujarati (gu)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.3
+metric = "WER"
+unit = "percent"
+dataset = "Hindi (hi)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 5.0
+metric = "WER"
+unit = "percent"
+dataset = "Hungarian (hu)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6.3
+metric = "WER"
+unit = "percent"
+dataset = "Icelandic (is)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.6
+metric = "WER"
+unit = "percent"
+dataset = "Indonesian (id)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 1.1
+metric = "WER"
+unit = "percent"
+dataset = "Italian (it)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.7
+metric = "CER"
+unit = "percent"
+dataset = "Japanese (ja)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.0
+metric = "WER"
+unit = "percent"
+dataset = "Kannada (kn)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.3
+metric = "CER"
+unit = "percent"
+dataset = "Korean (ko)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.8
+metric = "WER"
+unit = "percent"
+dataset = "Latvian (lv)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 7.1
+metric = "WER"
+unit = "percent"
+dataset = "Lithuanian (lt)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.4
+metric = "WER"
+unit = "percent"
+dataset = "Macedonian (mk)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.9
+metric = "WER"
+unit = "percent"
+dataset = "Malay (ms)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.9
+metric = "WER"
+unit = "percent"
+dataset = "Malayalam (ml)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.9
+metric = "WER"
+unit = "percent"
+dataset = "Marathi (mr)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.2
+metric = "WER"
+unit = "percent"
+dataset = "Norwegian (no)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 8.8
+metric = "WER"
+unit = "percent"
+dataset = "Persian (fa)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.3
+metric = "WER"
+unit = "percent"
+dataset = "Polish (pl)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.4
+metric = "WER"
+unit = "percent"
+dataset = "Portuguese (pt)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.8
+metric = "WER"
+unit = "percent"
+dataset = "Romanian (ro)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.5
+metric = "WER"
+unit = "percent"
+dataset = "Russian (ru)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 2.5
+metric = "WER"
+unit = "percent"
+dataset = "Slovak (sk)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6.1
+metric = "WER"
+unit = "percent"
+dataset = "Slovenian (sl)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 1.8
+metric = "WER"
+unit = "percent"
+dataset = "Spanish (es)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.0
+metric = "WER"
+unit = "percent"
+dataset = "Swedish (sv)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 5.2
+metric = "WER"
+unit = "percent"
+dataset = "Filipino (fil)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6.3
+metric = "WER"
+unit = "percent"
+dataset = "Telugu (te)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.0
+metric = "CER"
+unit = "percent"
+dataset = "Thai (th)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 4.0
+metric = "WER"
+unit = "percent"
+dataset = "Turkish (tr)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.3
+metric = "WER"
+unit = "percent"
+dataset = "Ukrainian (uk)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.8
+metric = "WER"
+unit = "percent"
+dataset = "Vietnamese (vi)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 6.8
+metric = "CER"
+unit = "percent"
+dataset = "Burmese (my)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 7.7
+metric = "CER"
+unit = "percent"
+dataset = "Khmer (km)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 17.9
+metric = "WER"
+unit = "percent"
+dataset = "Luxembourgish (lb)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 11.6
+metric = "WER"
+unit = "percent"
+dataset = "Maltese (mt)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 9.2
+metric = "WER"
+unit = "percent"
+dataset = "Odia (or)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 10.7
+metric = "WER"
+unit = "percent"
+dataset = "Punjabi (pa)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 3.6
+metric = "WER"
+unit = "percent"
+dataset = "Serbian (sr)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FLEURS"
+score = 8.4
+metric = "WER"
+unit = "percent"
+dataset = "Tamil (ta)"
+variant = "Language forcing"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "AMI-IHM"
+score = 20.8
+metric = "cpWER"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "AMI-SDM"
+score = 26
+metric = "cpWER"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Switchboard"
+score = 6.6
+metric = "cpWER"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Switchboard CallHome"
+score = 12.3
+metric = "cpWER"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "AISHELL-4"
+score = 26.4
+metric = "cpCER"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Earnings-22"
+score = 94.6
+metric = "Keyphrase recall"
+unit = "percent"
+dataset = "10-minute segments"
+variant = "Keyphrase context provided"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Earnings-22"
+score = 81.4
+metric = "Keyphrase recall"
+unit = "percent"
+dataset = "10-minute segments"
+variant = "Without context"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 4
+metric = "UER"
+unit = "percent"
+dataset = "English (en-US)"
+variant = "Without context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 3.8
+metric = "UER"
+unit = "percent"
+dataset = "English (en-US)"
+variant = "With previous-utterance context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 12.1
+metric = "UER"
+unit = "percent"
+dataset = "Spanish (es-MX)"
+variant = "Without context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 11.4
+metric = "UER"
+unit = "percent"
+dataset = "Spanish (es-MX)"
+variant = "With previous-utterance context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 19.1
+metric = "UER"
+unit = "percent"
+dataset = "Turkish (tr-TR)"
+variant = "Without context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 14.1
+metric = "UER"
+unit = "percent"
+dataset = "Turkish (tr-TR)"
+variant = "With previous-utterance context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 26.5
+metric = "UER"
+unit = "percent"
+dataset = "Vietnamese (vi-VN)"
+variant = "Without context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 18.8
+metric = "UER"
+unit = "percent"
+dataset = "Vietnamese (vi-VN)"
+variant = "With previous-utterance context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 35.7
+metric = "UER"
+unit = "percent"
+dataset = "Chinese (zh-CN)"
+variant = "Without context; gold previous-turn transcripts; GPT-4.1 judge"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "μ-Bench"
+score = 23.3
+metric = "UER"
+unit = "percent"
+dataset = "Chinese (zh-CN)"
+variant = "With previous-utterance context; gold previous-turn transcripts; GPT-4.1 judge"

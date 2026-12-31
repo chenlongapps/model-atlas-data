@@ -13,6 +13,15 @@ source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
 source_type = "official"
 
 [[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "SWE-sweep"
+score = 9.6
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
+
+[[unranked]]
 model_id = "google/gemini-4-hydrogen"
 [unranked.result]
 name = "SWE-sweep"
@@ -42,3 +51,36 @@ effort = "xhigh"
 harness = "mini-swe-agent vision"
 metric = "subtask-weighted reward"
 source = "https://deepmind.google/models/model-cards/gemini-4-neon/"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "SWE-sweep"
+score = 9.1
+evaluator = "Google DeepMind"
+harness = "mini-SWE"
+source = "https://deepmind.google/models/model-cards/gemini-helium/"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "SWE-sweep"
+score = 18.9
+evaluator = "Google DeepMind"
+harness = "Antigravity CLI"
+source = "https://deepmind.google/models/model-cards/gemini-helium/"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "prime-intellect/intellect-4"
+[unranked.result]
+name = "SWE-sweep"
+score = 2.35
+evaluator = "Prime Intellect"
+harness = "native RLM"
+source = "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+source_type = "official"
+variant = "highest reasoning setting"

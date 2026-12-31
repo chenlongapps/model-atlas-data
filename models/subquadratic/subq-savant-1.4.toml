@@ -40,3 +40,65 @@ version = "V3"
 effort = "max"
 variant = "candidate_id=opencode-responses:subq-savant-1.4-free:max"
 source = "https://modeldial.com/data/overview.json"
+
+[[benchmarks]]
+name = "RULER"
+score = 92.6
+dataset = "13 tasks"
+metric = "accuracy"
+unit = "percent"
+variant = "4M tokens"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "RULER"
+score = 98.0
+dataset = "13 tasks"
+metric = "accuracy"
+unit = "percent"
+variant = "128K tokens"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "AA-LCR"
+score = 84.5
+metric = "avg@3"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "LongBench"
+score = 68
+version = "2"
+variant = "8K–2M context range"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "Fin-RATE"
+score = 52.2
+dataset = "random subset 600 samples, 200 per task"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 66.4
+metric = "avg@4"
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 92.4
+source = "https://subq.ai/introducing-subq-savant"
+source_type = "official"
+evaluator = "Subquadratic"

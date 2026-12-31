@@ -531,6 +531,20 @@ variant = "Official regrade of 4.0 submissions"
 version = "4.1.0"
 
 [[results]]
+model_id = "stepfun/step-5"
+[results.result]
+name = "Terminal-Bench"
+score = 44.4
+cost = 5.3
+cost_unit = "USD/task"
+evaluator = "StepFun"
+metric = "task resolution rate"
+source = "https://www.stepfun.com/step-5?lang=zh"
+source_type = "official"
+unit = "percent"
+version = "4.1"
+
+[[results]]
 model_id = "zhipuai/glm-5.4"
 [results.result]
 name = "Terminal-Bench"

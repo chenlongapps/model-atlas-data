@@ -2,6 +2,51 @@
 groups = []
 
 [[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "GraphWalks"
+score = 99.7
+evaluator = "Google DeepMind"
+metric = "BFS (F1)"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"
+variant = "Up to 128k"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "GraphWalks"
+score = 84.2
+evaluator = "Google DeepMind"
+metric = "BFS (F1)"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"
+variant = "256k to 1M"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "GraphWalks"
+score = 96.2
+evaluator = "Google DeepMind"
+metric = "BFS (F1)"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
+variant = "256k to 1M"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "GraphWalks"
+score = 58.5
+dataset = "200 problems, 256k to 1M"
+evaluator = "Google DeepMind"
+metric = "BFS F1"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf"
+source_type = "official"
+variant = "safety filters enabled"
+
+[[unranked]]
 model_id = "google/gemini-4-neon"
 [unranked.result]
 name = "GraphWalks"
@@ -10,3 +55,26 @@ dataset = "200 problems with 256K–1M tokens of context"
 effort = "xhigh"
 metric = "BFS F1"
 source = "https://deepmind.google/models/model-cards/gemini-4-neon/"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "GraphWalks"
+score = 86.8
+evaluator = "Google DeepMind"
+metric = "BFS (F1)"
+source = "https://deepmind.google/models/model-cards/gemini-helium/"
+source_type = "official"
+unit = "percent"
+variant = "256k to 1M"
+
+[[unranked]]
+model_id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+[unranked.result]
+name = "GraphWalks"
+score = 89.71
+evaluator = "NVIDIA"
+harness = "NeMo Gym"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+source_type = "official"
+variant = "SuperGA BF16"

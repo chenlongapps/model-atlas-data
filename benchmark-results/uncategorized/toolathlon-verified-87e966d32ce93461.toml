@@ -2,6 +2,26 @@
 groups = []
 
 [[unranked]]
+model_id = "baidu/ernie-5.5-flash-preview"
+[unranked.result]
+name = "Toolathlon-Verified"
+score = 75.0
+evaluator = "Baidu"
+source = "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+source_type = "official"
+variant = "highest available reasoning setting; official harness when available, otherwise Claude Code"
+
+[[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "Toolathlon-Verified"
+score = 70.8
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "official evaluation service; maximum tokens 128K"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash-0731"
 [unranked.result]
 name = "Toolathlon-Verified"

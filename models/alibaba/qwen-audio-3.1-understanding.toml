@@ -22,3 +22,113 @@ top_k = false
 [limit]
 context = 65_536
 output = 65_536
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 4.9
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Clean dictation"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 6.6
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Noisy dictation"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 6.6
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / MP3 dictation"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 6.6
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / WebM dictation"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 4.9
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / M4A dictation"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 0
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Short clips (4)"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 2
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Brief clean two-speaker"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 2
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Brief noisy two-speaker"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 4.8
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Screening call phone"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"
+
+[[benchmarks]]
+name = "Recruitly transcription benchmark"
+score = 3.8
+source = "https://recruitly.io/resources/qwen-audio-3-1-understanding-tested"
+source_type = "independent"
+evaluator = "Recruitly"
+metric = "WER"
+unit = "percent"
+dataset = "Evaluator-created: Recruitly / Screening call noisy"
+variant = "numeric digits and words treated the same; Cloudflare AI Gateway"

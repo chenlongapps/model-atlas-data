@@ -8,3 +8,12 @@ name = "LVBench"
 score = 76.6
 metric = "score"
 source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "LVBench"
+score = 91.7
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-argon/"
+source_type = "official"

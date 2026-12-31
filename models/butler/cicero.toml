@@ -51,3 +51,85 @@ quantization = "nvfp4"
 label = "Model card"
 url = "https://huggingface.co/butler-compute/Cicero"
 type = "model_card"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 87
+version = "0.4.1"
+dataset = "Tools & Automation"
+metric = "chance-corrected skill"
+unit = "points"
+harness = "official evaluation kit"
+source = "https://huggingface.co/butler-compute/Cicero"
+source_type = "official"
+evaluator = "Butler Compute"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 76.1
+version = "0.4.1"
+dataset = "Retrieval & Classification"
+metric = "chance-corrected skill"
+unit = "points"
+harness = "official evaluation kit"
+source = "https://huggingface.co/butler-compute/Cicero"
+source_type = "official"
+evaluator = "Butler Compute"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 74.6
+version = "0.4.1"
+dataset = "Language Understanding"
+metric = "chance-corrected skill"
+unit = "points"
+harness = "official evaluation kit"
+source = "https://huggingface.co/butler-compute/Cicero"
+source_type = "official"
+evaluator = "Butler Compute"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 64.4
+version = "0.4.1"
+dataset = "Arts & Human Taste"
+metric = "chance-corrected skill"
+unit = "points"
+harness = "official evaluation kit"
+source = "https://huggingface.co/butler-compute/Cicero"
+source_type = "official"
+evaluator = "Butler Compute"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 56.1
+version = "0.4.1"
+dataset = "Knowledge & Reasoning"
+metric = "chance-corrected skill"
+unit = "points"
+harness = "official evaluation kit"
+source = "https://huggingface.co/butler-compute/Cicero"
+source_type = "official"
+evaluator = "Butler Compute"
+
+[[benchmarks]]
+name = "Jev Decision Index"
+score = 71.33
+version = "0.4.1"
+dataset = "public suite overall"
+metric = "chance-corrected skill"
+unit = "points"
+harness = "official evaluation kit"
+source = "https://huggingface.co/butler-compute/Cicero"
+source_type = "official"
+evaluator = "Butler Compute"
+
+[[benchmarks]]
+name = "BRIGHT"
+score = 32.1
+metric = "nDCG@10"
+unit = "points"
+variant = "same retrieval candidates for every system"
+source = "https://butlercompute.com/research/cicero/"
+source_type = "official"
+evaluator = "Butler Compute"

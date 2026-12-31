@@ -24,3 +24,78 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 97.4
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+published_date = "2026-12-02"
+metric = "accuracy"
+dataset = "Shorthand"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 97.1
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+published_date = "2026-12-02"
+metric = "accuracy"
+dataset = "Words whose reading depends on context"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 91.1
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+published_date = "2026-12-02"
+metric = "accuracy"
+dataset = "Exact sequences"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 92.9
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+published_date = "2026-12-02"
+metric = "accuracy"
+dataset = "Names of brands, places and technical terms"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Pronunciation Robustness"
+score = 95.8
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+published_date = "2026-12-02"
+metric = "accuracy"
+dataset = "Overall"
+unit = "percent"
+
+[[benchmarks]]
+name = "Artificial Analysis Speech Arena"
+score = 1342
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+published_date = "2026-12-02"
+metric = "Elo"
+variant = "Provider Voice Arena"
+
+[[benchmarks]]
+name = "Cekura TTS benchmark"
+score = 100
+metric = "accuracy"
+source = "https://fish.audio/blog/fish-audio-s3-pro/"
+source_type = "independent"
+evaluator = "Cekura"
+published_date = "2026-12-02"
+unit = "percent"

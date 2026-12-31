@@ -60,3 +60,390 @@ type = "license"
 label = "Hugging Face: MiniMax-H3-Image"
 url = "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
 format = "safetensors"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1357.7667554984541
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1344.1095813462289
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1364.4591956985582
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1346.8450243261498
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit_agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1199.4181766164918
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1209.0154388719398
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "3d_modeling"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1199.994804690015
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1195.2054806917386
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "art"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1193.4119549228885
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "cartoon"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1208.4531885003873
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "commercial_design"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1209.8728704367466
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "photorealistic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1201.69158837109
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "portraits"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1232.5435683720318
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "text_rendering"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 10.6
+metric = "P50 median latency"
+dataset = "Text-to-Image"
+variant = "1K (1024×1024); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 10.5
+metric = "P50 median latency"
+dataset = "Text-to-Image"
+variant = "2K (2048×2048); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 16
+metric = "P50 median latency"
+dataset = "Text-to-Image"
+variant = "4K (4096×4096); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 14.2
+metric = "P50 median latency"
+dataset = "Image Editing · 1 Input Image"
+variant = "1K (1024×1024); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 13.7
+metric = "P50 median latency"
+dataset = "Image Editing · 1 Input Image"
+variant = "2K (2048×2048); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 18.2
+metric = "P50 median latency"
+dataset = "Image Editing · 1 Input Image"
+variant = "4K (4096×4096); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 17.3
+metric = "P50 median latency"
+dataset = "Image Editing · 3 Input Images"
+variant = "1K (1024×1024); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 15.8
+metric = "P50 median latency"
+dataset = "Image Editing · 3 Input Images"
+variant = "2K (2048×2048); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "MiniMax H3-Image latency"
+score = 21.4
+metric = "P50 median latency"
+dataset = "Image Editing · 3 Input Images"
+variant = "4K (4096×4096); Standard"
+unit = "seconds"
+source = "https://www.minimax.io/blog/minimax-h3-image"
+source_type = "official"
+evaluator = "MiniMax"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena"
+score = 1500.08
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Overall"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=overall&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Photorealism"
+score = 1501.39
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Photorealism"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=photorealism&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Portrait & fashion"
+score = 1494.35
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Portrait & fashion"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=portrait&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Product & commercial"
+score = 1524.29
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Product & commercial"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=product&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Illustration & anime"
+score = 1438.91
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Illustration & anime"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=illustration&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Concept art & fantasy"
+score = 1482.99
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Concept art & fantasy"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=concept&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Landscape & nature"
+score = 1551.73
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Landscape & nature"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=landscape&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Architecture & interiors"
+score = 1514.49
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Architecture & interiors"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=architecture&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Typography"
+score = 1493.28
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Typography"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=typography&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Prompt adherence"
+score = 1524.66
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Prompt adherence"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=adherence&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Glamour"
+score = 1476.01
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Glamour"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=glamour&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"

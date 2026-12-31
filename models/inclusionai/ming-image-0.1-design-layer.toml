@@ -28,3 +28,123 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.0574
+metric = "RGB L1"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=0"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.0359
+metric = "RGB L1"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=1"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.0343
+metric = "RGB L1"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=2"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.032
+metric = "RGB L1"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=3"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.0317
+metric = "RGB L1"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=4"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.0314
+metric = "RGB L1"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=5"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.8923
+metric = "Alpha soft IoU"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=0"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.9288
+metric = "Alpha soft IoU"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=1"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.9362
+metric = "Alpha soft IoU"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=2"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.9406
+metric = "Alpha soft IoU"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=3"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.9416
+metric = "Alpha soft IoU"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=4"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "Crello layer decomposition"
+score = 0.9424
+metric = "Alpha soft IoU"
+dataset = "Crello test set"
+variant = "CLEAR-1024 (Ours); maximum allowed layer merges=5"
+source = "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design-Layer/resolve/main/assets/performance.webp"
+source_type = "official"
+evaluator = "inclusionAI"

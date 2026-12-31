@@ -24,3 +24,51 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Typography and layout"
+score = 30.8
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Typography and layout"
+source = "https://www.gradually.ai/en/ai-models/qwen-image-2.1-pro/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; OpenRouter qwen/qwen-image-2.1-pro; 1K; n=1"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Product photography"
+score = 96.5
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Product photography"
+source = "https://www.gradually.ai/en/ai-models/qwen-image-2.1-pro/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; OpenRouter qwen/qwen-image-2.1-pro; 1K; n=1"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Character and detail"
+score = 84.1
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Character and detail"
+source = "https://www.gradually.ai/en/ai-models/qwen-image-2.1-pro/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; OpenRouter qwen/qwen-image-2.1-pro; 1K; n=1"
+
+[[benchmarks]]
+name = "GraduallyBench Image v2 - Infographic"
+score = 48.8
+metric = "pairwise preference score"
+unit = "score"
+version = "2"
+dataset = "Infographic"
+source = "https://www.gradually.ai/en/ai-models/qwen-image-2.1-pro/"
+source_type = "independent"
+evaluator = "Gradually"
+harness = "Claude Opus 5.5 and GPT-6 Astra blind pairwise; OpenRouter qwen/qwen-image-2.1-pro; 1K; n=1"

@@ -24,3 +24,68 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p50"
+score = 288.8
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p90"
+score = 339
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; utmos22-strong"
+metric = "predicted MOS mean"
+score = 4.322
+unit = "1–5"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; transcriber agreement; 219 hard parts"
+metric = "hard parts read correctly"
+score = 0.8676
+unit = "ratio"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot; consensus transcribers"
+metric = "word error rate"
+score = 0.0147
+unit = "ratio"

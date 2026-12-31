@@ -1,0 +1,11 @@
+id = "uncheatable-eval"
+name = "Uncheatable Eval"
+category = "general"
+metric = "compression ratio"
+unit = "percent"
+higher_is_better = false
+url = "https://github.com/Jellyfish042/uncheatable_eval"
+description = "Dynamic evaluation of base models by compression of newly published held-out text; lower compression ratio indicates better prediction."
+scoring = "Negative log probabilities are converted into compression rates; record dataset month and domain, and raw versus style-controlled settings separately."
+verified_on = "2026-12-31"
+capabilities = ["general"]

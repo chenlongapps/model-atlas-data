@@ -24,3 +24,14 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Krea image-editing latency"
+score = 8.0
+metric = "mean latency"
+unit = "s"
+dataset = "2K output; one reference"
+variant = "Fast; measured through fal API; request to finished image"
+source = "https://www.krea.ai/blog/krea-3-technical-report"
+source_type = "official"
+evaluator = "Krea"

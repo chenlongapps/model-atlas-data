@@ -25,3 +25,136 @@ top_k = false
 [limit]
 context = 32_768
 output = 0
+
+[[benchmarks]]
+name = "Cohere multilingual reranking suite"
+score = 91.2
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / Spanish"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere multilingual reranking suite"
+score = 90.5
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / French"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere multilingual reranking suite"
+score = 90.6
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / German"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere multilingual reranking suite"
+score = 89.7
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / Arabic"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere multilingual reranking suite"
+score = 89.4
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / Japanese"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere multilingual reranking suite"
+score = 91.8
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / Korean"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere parsed PDF reranking suite"
+score = 89.9
+metric = "RCP-nDCG@10"
+dataset = "Vendor-created: Cohere / 47 datasets"
+variant = "Gemini 1.5 Flash parser"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere relevance calibration evaluation"
+score = 0.058
+metric = "expected calibration error"
+dataset = "Vendor-created: Cohere / Humans"
+variant = "Raw scores; no recalibration"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "Cohere relevance calibration evaluation"
+score = 0.057
+metric = "expected calibration error"
+dataset = "Vendor-created: Cohere / NIST"
+variant = "Raw scores; no recalibration"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "BRIGHT"
+score = 82.2
+metric = "RCP-nDCG@10"
+dataset = "12 datasets"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "ViDoRe V3"
+score = 92.2
+dataset = "8 datasets"
+metric = "RCP-nDCG@10"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "BEIR"
+score = 90.4
+dataset = "13 datasets"
+metric = "RCP-nDCG@10"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"
+
+[[benchmarks]]
+name = "nanoMTEB"
+score = 87.3
+dataset = "13 datasets"
+metric = "RCP-nDCG@10"
+published_date = "2026-10-21"
+source = "https://cohere.com/blog/rerank-5"
+source_type = "official"
+evaluator = "Cohere"

@@ -1,0 +1,17 @@
+id = "epoch-spireclimb"
+name = "SpireClimb"
+metric = "win rate"
+unit = "percent"
+category = "games"
+higher_is_better = true
+url = "https://epoch.ai/benchmarks/spireclimb"
+organization = "Epoch AI"
+description = "Measures agents playing two Slay the Spire games at maximum tested difficulties using a computer-use harness."
+scoring = "Published win rate for the combined evaluation or explicitly identified game configuration; avoid mixing conditions."
+capabilities = ["games"]
+format = "interactive"
+verified_on = "2026-12-31"
+license = "CC BY 4.0 (Epoch AI published evaluation results)"
+sources = ["https://epoch.ai/benchmarks/use-this-data", "https://epoch.ai/benchmarks/spireclimb"]
+min_score = 0
+max_score = 100

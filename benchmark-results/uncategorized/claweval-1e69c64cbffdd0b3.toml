@@ -2,6 +2,16 @@
 groups = []
 
 [[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "ClawEval"
+score = 79.4
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "temperature=0.6; 256K context"
+
+[[unranked]]
 model_id = "stepfun/step-3.7-flash"
 [unranked.result]
 name = "ClawEval"

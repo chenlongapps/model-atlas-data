@@ -30,3 +30,504 @@ type = "announcement"
 label = "Official model documentation"
 url = "https://console.sakana.ai/models?model=fugu"
 type = "docs"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 72.2
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "xhigh"
+cost = 1.53
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+version = "4.0"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 67.7
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.82
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+version = "4.0"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 85
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.56
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 76.9
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "xhigh"
+cost = 0.89
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 76.1
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.46
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 89
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.03
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+dataset = "Vision"
+
+[[benchmarks]]
+name = "SWE-Fish"
+score = 80.2
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "xhigh"
+cost = 0.29
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+version = "2.0"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "SWE-Fish"
+score = 76.7
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.16
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+version = "2.0"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "AutomationBench"
+score = 55.3
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "xhigh"
+cost = 0.29
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "AutomationBench"
+score = 53.2
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.14
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "Tau3-Banking"
+score = 52.9
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 0.27
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "Terminal-Bench-Science"
+score = 69
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+effort = "high"
+cost = 1.48
+cost_unit = "USD/task"
+variant = "mean of three repetitions"
+version = "0.1"
+harness = "mini-swe-agent"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 65.6
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "xhigh"
+variant = "three trials per task"
+version = "4.0"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 80.5
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "xhigh"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 90.6
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "xhigh"
+variant = "three trials per task"
+version = "2.1"
+
+[[benchmarks]]
+name = "SWE-Bench Pro"
+score = 58.1
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "xhigh"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 82.3
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "xhigh"
+variant = "one trial per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 57.7
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "high"
+variant = "three trials per task"
+version = "4.0"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 84.1
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "high"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 85.8
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "high"
+variant = "three trials per task"
+version = "2.1"
+
+[[benchmarks]]
+name = "SWE-Bench Pro"
+score = 57.8
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "high"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 75
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Sakana Code"
+effort = "high"
+variant = "one trial per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 61.4
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "xhigh"
+variant = "three trials per task"
+version = "4.0"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 83.5
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "xhigh"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 88.4
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "xhigh"
+variant = "three trials per task"
+version = "2.1"
+
+[[benchmarks]]
+name = "SWE-Bench Pro"
+score = 57.2
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "xhigh"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 71.8
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "xhigh"
+variant = "one trial per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 59.3
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "high"
+variant = "three trials per task"
+version = "4.0"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 81.7
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "high"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 82.4
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "high"
+variant = "three trials per task"
+version = "2.1"
+
+[[benchmarks]]
+name = "SWE-Bench Pro"
+score = 57.9
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "high"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 79.8
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Codex"
+effort = "high"
+variant = "one trial per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 65.6
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "xhigh"
+variant = "three trials per task"
+version = "4.0"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 82
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "xhigh"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 86.1
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "xhigh"
+variant = "three trials per task"
+version = "2.1"
+
+[[benchmarks]]
+name = "SWE-Bench Pro"
+score = 53.7
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "xhigh"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 79.8
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "xhigh"
+variant = "one trial per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 62.4
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "high"
+variant = "three trials per task"
+version = "4.0"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 79.1
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "high"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 79
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "high"
+variant = "three trials per task"
+version = "2.1"
+
+[[benchmarks]]
+name = "SWE-Bench Pro"
+score = 69.4
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "high"
+variant = "three trials per task"
+
+[[benchmarks]]
+name = "SWE-Atlas-QnA"
+score = 58.1
+source = "https://sakana.ai/sakana-code-release/"
+source_type = "official"
+evaluator = "Sakana AI"
+unit = "percent"
+harness = "Pi"
+effort = "high"
+variant = "one trial per task"

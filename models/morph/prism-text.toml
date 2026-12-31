@@ -29,3 +29,13 @@ top_k = false
 [limit]
 context = 16_384
 output = 0
+
+[[benchmarks]]
+name = "DecisionBench Authorship"
+score = 97.5
+source = "https://www.decisionbench.lol/authorship"
+source_type = "independent"
+evaluator = "DecisionBench"
+version = "1"
+metric = "balanced accuracy"
+unit = "percent"

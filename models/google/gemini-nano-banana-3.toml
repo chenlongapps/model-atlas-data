@@ -44,3 +44,440 @@ top_k = false
 [limit]
 context = 131_072
 output = 65_536
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1469.9171265602042
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1456.7146777393416
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1490.3316274841598
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Image Edit"
+score = 1502.8224846910528
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "multi_image_edit_agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/image_edit/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1338.174489015393
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "overall"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1347.2392309368724
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "3d_modeling"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1304.9533373067065
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "agentic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1305.7981186333689
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "art"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1350.4913552884111
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "cartoon"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1327.2471640486908
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "commercial_design"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1343.7892084524444
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "photorealistic"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1335.748662256569
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "portraits"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Arena Text-to-Image"
+score = 1363.7066666356309
+metric = "Bradley-Terry rating"
+unit = "points"
+dataset = "text_rendering"
+variant = "Published leaderboard"
+source = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8226a72a031d8136aab7123fcb36842d9796a4ca/text_to_image/latest-00000-of-00001.parquet"
+source_type = "independent"
+evaluator = "Arena"
+published_date = "2026-12-29"
+
+[[benchmarks]]
+name = "Google image generation: Visual Design"
+score = 1015
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±19.5"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Color Control"
+score = 1033
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±20.5"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Font Control"
+score = 1034
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±19.5"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: World Knowledge"
+score = 0.776
+variant = "December 2026 evaluation"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Text Rendering"
+score = 0.716
+variant = "December 2026 evaluation"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Transparency"
+score = 0.93
+variant = "December 2026 evaluation"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Agentic Thinking"
+score = 0.601
+variant = "December 2026 evaluation"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Layered SVG"
+score = 1093
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±14"
+dataset = "Text-to-Image"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Character Consistency"
+score = 1053
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±14"
+dataset = "Editing"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Mask/Ink-Based Editing"
+score = 1072
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±16"
+dataset = "Editing"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Layer Decomposition"
+score = 1109
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±24"
+dataset = "Editing"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Product Consistency"
+score = 1053
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±15"
+dataset = "Editing"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Stylization"
+score = 1040
+metric = "Elo"
+variant = "December 2026 evaluation; reported ±17.5"
+dataset = "Editing"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "Google image generation: Precise Edit"
+score = 0.824
+variant = "December 2026 evaluation"
+dataset = "Editing"
+effort = "Thinking"
+source = "https://deepmind.google/models/model-cards/nano-banana-3/"
+source_type = "official"
+evaluator = "Google DeepMind"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena"
+score = 1545.39
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Overall"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=overall&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Photorealism"
+score = 1567.34
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Photorealism"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=photorealism&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Portrait & fashion"
+score = 1519.18
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Portrait & fashion"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=portrait&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Product & commercial"
+score = 1528.28
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Product & commercial"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=product&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Illustration & anime"
+score = 1514.61
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Illustration & anime"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=illustration&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Concept art & fantasy"
+score = 1536.4
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Concept art & fantasy"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=concept&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Landscape & nature"
+score = 1558.17
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Landscape & nature"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=landscape&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Architecture & interiors"
+score = 1568.19
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Architecture & interiors"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=architecture&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Typography"
+score = 1565.11
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Typography"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=typography&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Prompt adherence"
+score = 1546.23
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Prompt adherence"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=adherence&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"
+
+[[benchmarks]]
+name = "BudgetPixel AI Image Arena - Glamour"
+score = 1552.23
+metric = "Bradley-Terry Elo"
+unit = "points"
+dataset = "Glamour"
+source = "https://api.budgetpixel.com/api/v1/public/arena/leaderboard?category=glamour&retired=1"
+source_type = "independent"
+evaluator = "BudgetPixel AI Image Arena"
+published_date = "2026-12-31"
+harness = "Blind community pairwise voting; same prompts; default settings and resolution"

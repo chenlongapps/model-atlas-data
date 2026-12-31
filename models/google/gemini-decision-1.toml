@@ -61,3 +61,213 @@ top_k = false
 [limit]
 context = 262_144
 output = 0
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 97.5
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000518
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.49
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000499
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.745
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000527
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.488
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000525
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.728
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000538
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 90.051
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000501
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench"
+score = 29.13
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench.Bm-tAefv.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-02"
+harness = "rctbench"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 39.424
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/gemini-decision-1; provider=Google; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+name = "JevBench"
+score = 92.2
+metric = "Top-1 accuracy"
+dataset = "Public split"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "Amazon ESCI"
+score = 58.7
+metric = "Macro-F1"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "New Yorker Caption"
+score = 79.7
+metric = "Top-1 accuracy"
+dataset = "Text-only"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "Mind2Web Multimodal"
+score = 86.2
+metric = "Top-1 accuracy"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "PubMedQA"
+score = 79.8
+metric = "Top-1 accuracy"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "Global-MMLU-Lite"
+score = 86
+metric = "Top-1 accuracy"
+dataset = "Non-English"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "When2Call"
+score = 79.9
+metric = "Top-1 accuracy"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "MMAU"
+score = 71.8
+metric = "Top-1 accuracy"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "Video-MME"
+score = 69.1
+metric = "Top-1 accuracy"
+variant = "No subtitles"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"
+
+[[benchmarks]]
+name = "Google Decision shared evals"
+score = 0.025
+metric = "Top-1 ECE"
+dataset = "7 shared evals"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+evaluator = "Google DeepMind"
+published_date = "2026-11-11"

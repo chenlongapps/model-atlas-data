@@ -20,3 +20,14 @@ harness = "Claude Code"
 metric = "score"
 source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
 variant = "gpt-5.4-2026-03-05 judge"
+
+[[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "Vision2Web"
+score = 78.6
+evaluator = "Meituan"
+harness = "Claude Code 2.1.7"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; top_k=50; 256K context"

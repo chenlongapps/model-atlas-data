@@ -40,3 +40,36 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/pipecat-ai/phonellm-mini-alpha-2"
+
+[[benchmarks]]
+name = "PhoneBench Alpha 2"
+score = 75.6
+metric = "aggregate grade"
+unit = "percent"
+effort = "thinking off"
+published_date = "2026-10-15"
+source = "https://www.pipecat.ai/benchmarks/phonebench-alpha-2"
+source_type = "official"
+evaluator = "Pipecat"
+
+[[benchmarks]]
+name = "PhoneBench Alpha 2"
+score = 5.9
+metric = "tool-call failure rate"
+unit = "percent"
+effort = "thinking off"
+published_date = "2026-10-15"
+source = "https://www.pipecat.ai/benchmarks/phonebench-alpha-2"
+source_type = "official"
+evaluator = "Pipecat"
+
+[[benchmarks]]
+name = "PhoneBench Alpha 2"
+score = 7.9
+metric = "major-error turn rate"
+unit = "percent"
+effort = "thinking off"
+published_date = "2026-10-15"
+source = "https://www.pipecat.ai/benchmarks/phonebench-alpha-2"
+source_type = "official"
+evaluator = "Pipecat"

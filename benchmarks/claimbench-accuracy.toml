@@ -1,0 +1,16 @@
+id = "claimbench-accuracy"
+name = "ClaimBench"
+metric = "classification accuracy"
+unit = "percent"
+category = "factuality"
+higher_is_better = true
+url = "https://www.vals.ai/benchmarks/claimbench"
+organization = "Vals AI"
+description = "Classifies claims paired with excerpts of company 10-K filings into support, contradiction or no evidence."
+scoring = "Fraction of correct classification labels in the main leaderboard, distinct from the held-out selective coverage at a calibrated error threshold."
+format = "dataset"
+capabilities = ["factuality"]
+verified_on = "2026-12-31"
+min_score = 0
+max_score = 100
+version = "1"

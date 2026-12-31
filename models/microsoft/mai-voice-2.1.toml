@@ -24,3 +24,145 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 57.538
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 29.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "de — German"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 54
+metric = "published leaderboard score (accuracy field)"
+dataset = "en — English (US)"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 68
+metric = "published leaderboard score (accuracy field)"
+dataset = "es — Spanish (Spain)"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 54
+metric = "published leaderboard score (accuracy field)"
+dataset = "fr — French"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 84.564
+metric = "published leaderboard score (accuracy field)"
+dataset = "it — Italian"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 55.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "pt — Portuguese (Brazil)"
+variant = "Vals AI model: microsoft/MAI-Voice-2.1; provider=Microsoft"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p50"
+score = 861.4
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot"
+metric = "time to first audio p90"
+score = 1316.8
+unit = "ms"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; utmos22-strong"
+metric = "predicted MOS mean"
+score = 4.179
+unit = "1–5"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; transcriber agreement; 219 hard parts"
+metric = "hard parts read correctly"
+score = 0.8676
+unit = "ratio"
+
+[[benchmarks]]
+name = "CK-TTS Auto"
+source = "https://benchmarks.cekura.ai/data/tts-benchmark.json"
+source_type = "independent"
+evaluator = "Cekura"
+date = "2026-10-13"
+harness = "e18fc366529b56496db08c92fbc0ba37f1cc2c57"
+dataset = "corpus 0.3.0"
+variant = "voice en-US-Harper; provider azure-speech; method tts/0.1; sample rate 24000 Hz; repeats 3; one-shot; consensus transcribers"
+metric = "word error rate"
+score = 0.0146
+unit = "ratio"

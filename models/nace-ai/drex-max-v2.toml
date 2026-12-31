@@ -36,3 +36,323 @@ output = 0
 label = "Documentation"
 url = "https://console.nace.ai/docs/drex/guides/drex-max"
 type = "docs"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.286
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000303
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.235
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000294
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000308
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000306
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.473
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000314
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.724
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000294
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals AI / RollerCoasterTycoonBench v1.1"
+score = 46.533
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: decision/drex-max-v2; provider=Nace.AI; reasoning=False"
+source = "https://www.vals.ai/_astro/benchmark_view_rctbench_v1_1.CkNsSrck.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+version = "1.1"
+harness = "rctbench_v1_1"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Index"
+score = 71.8
+metric = "Chance-corrected skill"
+unit = "points"
+dataset = "Public"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "JevBench"
+score = 93.5
+metric = "Accuracy"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Decision Bench"
+score = 94.3
+metric = "Accuracy"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "DecideBench"
+score = 99.3
+metric = "Item accuracy"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "DecideBench"
+score = 98.5
+metric = "Pair accuracy"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "Game Bench"
+score = 68.2
+metric = "Win percentage"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "MMLU-Pro"
+score = 77.7
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "HLE"
+score = 25
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "CRUXEval"
+score = 85
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "ARC-Challenge"
+score = 97.9
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "ARC-Easy"
+score = 99.2
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "HellaSwag"
+score = 98.2
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "OSWorld-Verified"
+score = 0.786
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "OSWorld-V2"
+score = 0.746
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "BFCL"
+score = 98.4
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "ToolRet"
+score = 73.9
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "When2Call"
+score = 91.8
+variant = "Decision model protocol"
+
+[[benchmarks]]
+source = "https://www.nace.ai/blog/drex-max-v2"
+source_type = "official"
+evaluator = "Nace.AI"
+name = "RAGTruth"
+score = 85.8
+variant = "Decision model protocol"
+
+[[benchmarks]]
+name = "Artificial Analysis Decision Index"
+score = 77
+metric = "Score"
+version = "2.1"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported score; Dec 24 2026 snapshot"
+cost = 137
+cost_unit = "USD per million tasks"
+
+[[benchmarks]]
+name = "AA-Paperclip"
+score = 79
+metric = "Score"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+name = "AA-Symmetry"
+score = 91
+metric = "Score"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+name = "EvalSafe-O*NET-AA"
+score = 89
+metric = "Score"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+name = "AA-Omniscience-Decision"
+score = 60
+metric = "Score"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+name = "HLE-MultiChoice"
+score = 50
+metric = "Score"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"
+
+[[benchmarks]]
+name = "When2Call"
+score = 96
+metric = "Score"
+source = "https://www.nace.ai/blog/drex-max-v2-5"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Vendor-reported rounded score; Decision Index v2.1 Dec 24 2026 snapshot"

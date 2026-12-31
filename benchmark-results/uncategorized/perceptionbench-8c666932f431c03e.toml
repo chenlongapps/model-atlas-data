@@ -12,3 +12,43 @@ harness = "Meta common internal framework"
 metric = "pass@1"
 source = "https://research.meta.ai/blog/muse-ember"
 variant = "with tools: bash terminal, file viewer and editor; official gpt-oss-120b judge and prompt"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "PerceptionBench"
+score = 68.3
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+source_type = "official"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[unranked.result]
+name = "PerceptionBench"
+score = 68.3
+effort = "max"
+evaluator = "Moonshot AI"
+source = "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+source_type = "official"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "PerceptionBench"
+score = 57.5
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "PerceptionBench"
+score = 64.7
+evaluator = "Thinking Machines Lab"
+source = "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+source_type = "official"
+unit = "percent"

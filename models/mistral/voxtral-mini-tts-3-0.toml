@@ -25,3 +25,121 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 60.534
+metric = "published leaderboard score (accuracy field)"
+dataset = "overall"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 40
+metric = "published leaderboard score (accuracy field)"
+dataset = "de — German"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 45.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "en — English (US)"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 68
+metric = "published leaderboard score (accuracy field)"
+dataset = "es — Spanish (Spain)"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 53.333
+metric = "published leaderboard score (accuracy field)"
+dataset = "fr — French"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 80.537
+metric = "published leaderboard score (accuracy field)"
+dataset = "it — Italian"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+name = "Vals AI / Multilingual Healthcare TTS"
+score = 76
+metric = "published leaderboard score (accuracy field)"
+dataset = "pt — Portuguese (Brazil)"
+variant = "Vals AI model: mistral/voxtral-mini-tts-3-0; provider=Mistral"
+source = "https://www.vals.ai/_astro/benchmark_view_multilingual_healthcare_tts.k0axTHRk.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-17"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-3/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Voice Code Bench"
+score = 79.7
+metric = "Faithful clips"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-3/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Pronunciation control"
+score = 86.8
+metric = "Pronunciation accuracy"
+unit = "percent"
+dataset = "Vendor-created: Mistral AI / pronunciation control"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-3/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Multilingual TTS quality"
+score = 3.16
+metric = "Judge score"
+unit = "points"
+dataset = "Vendor-created: Mistral AI / multilingual TTS quality"
+variant = "Gemini 3.8 Flash judge; 1–5 scale"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/voxtral-3/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Expressive English TTS"
+score = 3.13
+metric = "Judge score"
+unit = "points"
+dataset = "Vendor-created: Mistral AI / expressive English TTS"
+variant = "Gemini 3.8 Flash judge; 1–5 scale"

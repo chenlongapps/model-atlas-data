@@ -23,6 +23,51 @@ source = "https://www.anthropic.com/claude-opus-5-system-card"
 variant = "max effort"
 
 [[unranked]]
+model_id = "inclusionai/ling-3.1-flash-1019"
+[unranked.result]
+name = "AA-Briefcase"
+score = 1524
+evaluator = "inclusionAI"
+source = "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+source_type = "official"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "AA-Briefcase"
+score = 58.7
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "1.1"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "AA-Briefcase"
+score = 54.6
+effort = "Max"
+evaluator = "Artificial Analysis"
+source = "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+source_type = "independent"
+variant = "Quoted in developer model card"
+version = "1.1"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "AA-Briefcase"
+score = 1393
+evaluator = "Artificial Analysis"
+metric = "Elo"
+source = "https://mistral.ai/news/mistral-large-4/"
+source_type = "independent"
+unit = "rating"
+variant = "Vendor-reported preview score"
+
+[[unranked]]
 model_id = "moonshotai/kimi-k3"
 [unranked.result]
 name = "AA-Briefcase"

@@ -41,3 +41,14 @@ type = "announcement"
 label = "Guide"
 url = "https://dev.meta.ai/docs/muse-realtime-voice"
 type = "docs"
+
+[[benchmarks]]
+name = "Artificial Analysis Speech-to-Speech Index"
+score = 87
+source = "https://research.meta.ai/blog/muse-realtime-voice"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+variant = "Muse Ember 1.0 Max backend; private evaluation"
+cost = 1.41
+cost_unit = "USD/hour of input audio"
+published_date = "2026-12-17"

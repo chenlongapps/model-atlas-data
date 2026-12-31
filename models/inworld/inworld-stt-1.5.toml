@@ -42,3 +42,267 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "Pipecat conversational set"
+score = 2.53
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "English"
+variant = "streaming, average 5 runs"
+
+[[benchmarks]]
+name = "VoxPopuli"
+score = 3.77
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "English parliament speeches"
+variant = "streaming, average 5 runs"
+
+[[benchmarks]]
+name = "WildASR"
+score = 5.14
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Far-field microphone"
+variant = "English; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "WildASR"
+score = 4.24
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Phone codec"
+variant = "English; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "WildASR"
+score = 3.9
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Clean audio"
+variant = "English; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "WildASR"
+score = 6.72
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Clipped audio"
+variant = "English; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "WildASR"
+score = 4.75
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Noise between words"
+variant = "English; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "WildASR"
+score = 5.15
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Reverberation"
+variant = "English; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 2.49
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Italian"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.96
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "German"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 7.87
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "CER"
+unit = "percent"
+dataset = "Japanese"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9.52
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Arabic"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.18
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "CER"
+unit = "percent"
+dataset = "Mandarin"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.89
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "English"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.58
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Portuguese"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 3.1
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Spanish"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 8.59
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Hindi"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 5.99
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Russian"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.78
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "French"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 14.79
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Macedonian"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 4.95
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "CER"
+unit = "percent"
+dataset = "Cantonese"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9.27
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Polish"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 17.94
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Filipino"
+variant = "test split; streaming, average 5 runs"
+
+[[benchmarks]]
+name = "FLEURS"
+score = 9.47
+source = "https://inworld.ai/blog/introducing-realtime-stt-1-5"
+source_type = "official"
+evaluator = "Inworld"
+metric = "WER"
+unit = "percent"
+dataset = "Malay"
+variant = "test split; streaming, average 5 runs"

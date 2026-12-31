@@ -2,6 +2,70 @@
 groups = []
 
 [[unranked]]
+model_id = "elorian-labs/glimpse-1.0"
+[unranked.result]
+name = "Video-MME"
+score = 56.68
+dataset = "with subtitles"
+effort = "max"
+evaluator = "Elorian"
+metric = "Grouped rubric score"
+published_date = "2026-10-16"
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+variant = "Native agent harness"
+version = "2"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Video-MME"
+score = 64.1
+effort = "high"
+evaluator = "Google DeepMind"
+metric = "group score"
+source = "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf"
+source_type = "official"
+variant = "video and audio; no tools"
+version = "2"
+
+[[unranked]]
+model_id = "google/gemini-decision-1"
+[unranked.result]
+name = "Video-MME"
+score = 69.1
+evaluator = "Google DeepMind"
+metric = "Top-1 accuracy"
+published_date = "2026-11-11"
+source = "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+source_type = "official"
+variant = "No subtitles"
+
+[[unranked]]
+model_id = "google/gemini-decision-2"
+[unranked.result]
+name = "Video-MME"
+score = 84
+evaluator = "Google DeepMind"
+metric = "accuracy"
+published_date = "2026-12-15"
+source = "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+source_type = "official"
+variant = "No subtitles"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Video-MME"
+score = 64.6
+evaluator = "Google DeepMind"
+metric = "Group score"
+source = "https://deepmind.google/models/model-cards/gemini-helium/"
+source_type = "official"
+unit = "percent"
+version = "2"
+
+[[unranked]]
 model_id = "meta/muse-spark-open"
 [unranked.result]
 name = "Video-MME"
@@ -10,3 +74,25 @@ date = "2026-10-15"
 source = "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
 variant = "xhigh effort"
 version = "2"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "Video-MME"
+score = 76.4
+dataset = "w/o subs"
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 4x visual token compression"
+
+[[unranked]]
+model_id = "openbmb/minicpm-v-4.7-35b-a3b"
+[unranked.result]
+name = "Video-MME"
+score = 74.7
+dataset = "w/o subs"
+evaluator = "OpenBMB"
+source = "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+source_type = "official"
+variant = "Instruct; 16x visual token compression"

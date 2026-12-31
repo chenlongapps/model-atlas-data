@@ -38,6 +38,15 @@ metric = "score"
 source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
 
 [[unranked]]
+model_id = "alibaba/qwen4-35b-a3b"
+[unranked.result]
+name = "NL2Repo"
+score = 51.7
+evaluator = "Qwen Team"
+source = "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+source_type = "official"
+
+[[unranked]]
 model_id = "deepreinforce/ornith-1.0-35b"
 [unranked.result]
 name = "NL2Repo"
@@ -60,6 +69,16 @@ name = "NL2Repo"
 score = 27.2
 metric = "percent"
 source = "https://huggingface.co/deepreinforce-ai/Ornith-1.0-9B"
+
+[[unranked]]
+model_id = "deepreinforce/ornith-1.5-122b"
+[unranked.result]
+name = "NL2Repo"
+score = 51.2
+evaluator = "Ornith"
+source = "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+source_type = "official"
+variant = "temperature=1.0; top_p=1.0; 400K context; 48K output; blocked specified GitHub repositories and pip packages"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4-flash-0731"
@@ -110,6 +129,17 @@ score = 68.2
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
 
 [[unranked]]
+model_id = "meituan/longcat-2.5"
+[unranked.result]
+name = "NL2Repo"
+score = 60.5
+evaluator = "Meituan"
+harness = "Claude Code 2.1.280"
+source = "https://huggingface.co/meituan-longcat/LongCat-2.5"
+source_type = "official"
+variant = "Thinking on; T=1.0, top_p=0.95; 512K context"
+
+[[unranked]]
 model_id = "tencent/hy3"
 [unranked.result]
 name = "NL2Repo"
@@ -118,6 +148,15 @@ harness = "Claude Code"
 metric = "score"
 source = "https://huggingface.co/tencent/Hy3"
 variant = "highest reasoning effort; 250 turns; 12000s timeout"
+
+[[unranked]]
+model_id = "upstage/solar-mini-4-5"
+[unranked.result]
+name = "NL2Repo"
+score = 51.9
+evaluator = "Upstage"
+source = "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+source_type = "official"
 
 [[unranked]]
 model_id = "zhipuai/glm-5.2"

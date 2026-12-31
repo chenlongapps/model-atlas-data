@@ -71,3 +71,110 @@ score = 41
 metric = "index score"
 version = "5.1.1"
 source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+
+[[benchmarks]]
+name = "Terminal-Bench-Science"
+score = 39
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+version = "0.1"
+unit = "percent"
+
+[[benchmarks]]
+name = "HLE Diamond"
+score = 37.1
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "AutomationBench-AA"
+score = 78.7
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "GDP.pdf"
+score = 38
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "all requirements met"
+unit = "percent"
+
+[[benchmarks]]
+name = "AA-Omniscience"
+score = 20.8
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "hallucination rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "AA-Omniscience"
+score = 34
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "accuracy"
+unit = "percent"
+
+[[benchmarks]]
+name = "Terminal-Bench 4.1"
+score = 61.1
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "DeepSWE v1.1"
+score = 74.3
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "ProgramBench"
+score = 43.3
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+harness = "Claude Code"
+version = "1.2.5"
+dataset = "all 200 tasks"
+metric = "Almost Solved pass@1 (≥95% test pass rate)"
+
+[[benchmarks]]
+name = "Toolathlon"
+score = 72.2
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+variant = "28 of 108 tasks modified; anti-hacking safeguards"
+
+[[benchmarks]]
+name = "OfficeQAPro v2"
+score = 68.2
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+harness = "Claude Code v2.1.152"
+variant = "PDF page images + official pre-parsed JSON files; online retrieval prohibited"
+
+[[benchmarks]]
+name = "MedXpertQA-MM"
+score = 80.3
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+
+[[benchmarks]]
+name = "AA-Briefcase v1.1"
+score = 1633
+source = "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+source_type = "official"
+evaluator = "inclusionAI"
+metric = "Elo"

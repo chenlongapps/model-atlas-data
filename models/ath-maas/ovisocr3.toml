@@ -40,3 +40,504 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 96.74
+metric = "overall"
+version = "1.6"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "MDPBench"
+score = 88.8
+metric = "overall"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "PureDocBench"
+score = 82.31
+metric = "overall"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 93.63
+metric = "overall"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 88.8
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 65.9
+dataset = "EN"
+version = "2"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 61.3
+dataset = "ZH"
+version = "2"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 90.5
+dataset = "KIE"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+metric = "accepted answer rate"
+unit = "percent"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 83.01
+dataset = "KIE"
+version = "2"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "CC-OCR"
+score = 88.69
+dataset = "KIE"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "In-house KIE Bench"
+score = 77.73
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "DocFigCapBench"
+score = 90.97
+metric = "Localization F1"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "DocFigCapBench"
+score = 6.93
+metric = "Caption Score"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "CrossTabBench"
+score = 97.07
+metric = "Relation F1"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "CrossTabBench"
+score = 96.2
+metric = "Relation Precision"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "CrossTabBench"
+score = 97.96
+metric = "Relation Recall"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "CrossTabBench"
+score = 89.66
+metric = "Reconstruction TEDS"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "MPDocBench-Parse"
+score = 92.04
+metric = "Truncated Table TEDS"
+source = "https://huggingface.co/ATH-MaaS/OvisOCR3"
+source_type = "official"
+evaluator = "ATH-MaaS"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 0.0261
+metric = "Text Edit"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 97.66
+metric = "Formula CDM"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 95.16
+metric = "Table TEDS"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 97.46
+metric = "Table TEDS-S"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 0.1137
+metric = "Reading Order Edit"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+version = "1.6"
+
+[[benchmarks]]
+name = "PureDocBench"
+score = 85.89
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Clean"
+
+[[benchmarks]]
+name = "PureDocBench"
+score = 82.98
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Digital"
+
+[[benchmarks]]
+name = "PureDocBench"
+score = 78.05
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Real"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 93.76
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Scanning"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 93.2
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Warping"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 93.62
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Screen Photography"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 94.1
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Illumination"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 93.47
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Skew"
+
+[[benchmarks]]
+name = "MDPBench"
+score = 93.0
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Digital"
+
+[[benchmarks]]
+name = "MDPBench"
+score = 87.4
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Photo"
+
+[[benchmarks]]
+name = "MDPBench"
+score = 89.5
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Latin"
+
+[[benchmarks]]
+name = "MDPBench"
+score = 88.0
+metric = "Overall"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Non-Latin"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 94.7
+metric = "accepted answer rate"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Text Recognition"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 83.5
+metric = "accepted answer rate"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Scene Text-centric VQA"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 90.0
+metric = "accepted answer rate"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Doc-oriented VQA"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 76.0
+metric = "accepted answer rate"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "Handwritten Mathematical Expression Recognition"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 76.9
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Text recognition"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 66.5
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Text detection"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 69.9
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Text spotting"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 87.7
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Relationship extraction"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 59.2
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Element parsing"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 34.6
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Mathematical calculation"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 73.2
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Visual text understanding"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 59.2
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "EN; Knowledge reasoning"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 80.4
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "CN; Text recognition"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 75.9
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "CN; Relationship extraction"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 47.9
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "CN; Element parsing"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 62.0
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "CN; Visual text understanding"
+version = "2"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 40.4
+metric = "category score"
+source = "https://arxiv.org/html/2610.33066v1"
+source_type = "official"
+evaluator = "ATH-MaaS"
+published_date = "2026-10-20"
+dataset = "CN; Knowledge reasoning"
+version = "2"

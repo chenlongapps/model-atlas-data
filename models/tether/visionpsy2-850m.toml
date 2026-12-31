@@ -53,3 +53,236 @@ type = "announcement"
 [[links]]
 url = "https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2"
 type = "blog"
+
+[[benchmarks]]
+name = "DocVQA"
+score = 95.55
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "TextVQA"
+score = 85.9
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "ChartQA"
+score = 81.2
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "OCRBench v2"
+score = 49.43
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 70.8
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+metric = "100 × (1 - edit distance)"
+
+[[benchmarks]]
+name = "InfoVQA"
+score = 75.19
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "CC-OCR"
+score = 76.67
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "SEEDBench"
+score = 75.09
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MMBench v1.1"
+score = 76.55
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "RealWorldQA"
+score = 70.98
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "BLINK"
+score = 58.55
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MME-RealWorld"
+score = 56.72
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MUIRBench"
+score = 68.42
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MMIU"
+score = 53.95
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "ScienceQA"
+score = 88.89
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MathVista"
+score = 68.7
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "AI2D"
+score = 79.27
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MMStar"
+score = 62.27
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MMMU"
+score = 46.67
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MMVet"
+score = 57.71
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "BabyVision"
+score = 15.72
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+
+[[benchmarks]]
+name = "MM-IFEval"
+score = 58.35
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+metric = "strict instruction-following accuracy"
+
+[[benchmarks]]
+name = "POPE"
+score = 88.07
+source = "https://huggingface.co/qvac/VisionPsy2-850M"
+source_type = "official"
+evaluator = "Tether AI Research"
+harness = "VLMEvalKit"
+variant = "non-thinking"
+unit = "percent"
+metric = "F1"

@@ -27,3 +27,181 @@ top_k = false
 [limit]
 context = 1_048_576
 output = 131_072
+
+[[benchmarks]]
+name = "PI Knowledge Work"
+score = 68.8
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+version = "1.1"
+metric = "rubric score"
+effort = "max"
+dataset = "Vendor-created: Paper Instruments / PI Knowledge Work"
+
+[[benchmarks]]
+name = "SpreadsheetBench 2 Verified"
+score = 38.1
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+metric = "pass rate"
+harness = "mini-swe-agent"
+effort = "max"
+
+[[benchmarks]]
+name = "APEX-Agents Pro"
+score = 19.6
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+metric = "rubric score"
+dataset = "public tasks"
+harness = "ReAct Toolbelt"
+variant = "single run"
+effort = "max"
+
+[[benchmarks]]
+name = "JobBench"
+score = 62.9
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+version = "2"
+dataset = "Main-65"
+harness = "OpenCode"
+effort = "max"
+
+[[benchmarks]]
+name = "DiligenceBench"
+score = 50.6
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+harness = "H3 Finance"
+effort = "max"
+
+[[benchmarks]]
+name = "BankerToolBench"
+score = 81.2
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+version = "1.2"
+metric = "mean rubric score"
+variant = "single run"
+effort = "max"
+
+[[benchmarks]]
+name = "BankerToolBench"
+score = 12
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+version = "1.2"
+metric = "pass@1"
+variant = "single run"
+effort = "max"
+
+[[benchmarks]]
+name = "CoworkerBench"
+score = 10
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/models"
+version = "1.0.0"
+metric = "Strict Pass@1"
+harness = "Paper Instruments best harness"
+variant = "single run"
+effort = "max"
+
+[[benchmarks]]
+name = "PI Knowledge Work"
+score = 59.3
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+metric = "rubric score"
+harness = "Feather"
+effort = "max"
+variant = "262144-token context; GPT-5.6 Terra judge; original internal task suite"
+cost = 0.13
+cost_unit = "USD/task"
+published_date = "2026-10-14"
+dataset = "Vendor-created: Paper Instruments / PI Knowledge Work"
+
+[[benchmarks]]
+name = "FrontierFinance"
+score = 53.3
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+metric = "R_all"
+harness = "Finance Agent v2"
+effort = "max"
+variant = "Appendix E tool limits; 300-second tool budget including serving; Samaya three-judge grader"
+dataset = "220 queries"
+published_date = "2026-10-14"
+
+[[benchmarks]]
+name = "FrontierFinance"
+score = 58.1
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+metric = "R_all"
+harness = "Finance Agent v2"
+effort = "max"
+variant = "without official 300-second tool budget; Samaya three-judge grader"
+dataset = "220 queries"
+published_date = "2026-10-14"
+
+[[benchmarks]]
+name = "AutomationBench"
+score = 50.2
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+harness = "upstream harness v1.0.6"
+effort = "max"
+dataset = "600 public tasks"
+published_date = "2026-10-14"
+
+[[benchmarks]]
+name = "APEX-Agents"
+score = 57.0
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+version = "1.1"
+metric = "Pass@1"
+harness = "Mercor Loop agent"
+effort = "max"
+variant = "mean of 3 runs"
+published_date = "2026-10-14"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 83.2
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+version = "2.1"
+harness = "Claude Code 2.1.207"
+effort = "max"
+variant = "one trial per task"
+dataset = "89 official tasks"
+published_date = "2026-10-14"
+
+[[benchmarks]]
+name = "DeepSWE"
+score = 61.5
+source_type = "official"
+evaluator = "Paper Instruments"
+source = "https://www.paperinstruments.com/blog/ultramarine"
+version = "1.1"
+harness = "Pier with mini-SWE-agent"
+effort = "max"
+variant = "four attempts per task"
+dataset = "113 tasks"
+published_date = "2026-10-14"

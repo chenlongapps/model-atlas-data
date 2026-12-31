@@ -1,0 +1,12 @@
+id = "decisionbench-authorship-v1"
+name = "DecisionBench Authorship"
+version = "1"
+category = "factuality"
+metric = "balanced accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://www.decisionbench.lol/authorship"
+description = "120 paired human/AI-authored texts; evaluate human versus AI classification and optional provider attribution."
+scoring = "Mean of the rate of human text correctly identified as human and the rate of AI text correctly identified as AI; provider attribution not included."
+verified_on = "2026-12-31"
+capabilities = ["factuality"]

@@ -59,3 +59,101 @@ type = "announcement"
 [[links]]
 url = "https://docs.paperinstruments.com/docs/ultramarine/models"
 type = "docs"
+
+[[benchmarks]]
+name = "PI Knowledge Work"
+score = 78.1
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+version = "1.1"
+metric = "rubric score"
+effort = "xhigh"
+dataset = "Vendor-created: Paper Instruments / PI Knowledge Work"
+
+[[benchmarks]]
+name = "SpreadsheetBench 2 Verified"
+score = 51.0
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+metric = "pass rate"
+harness = "mini-swe-agent"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "APEX-Agents Pro"
+score = 29.7
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+metric = "rubric score"
+dataset = "public tasks"
+harness = "ReAct Toolbelt"
+variant = "mean of 4 runs"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "JobBench"
+score = 74.8
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+version = "2"
+dataset = "Main-65"
+harness = "OpenCode"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "DiligenceBench"
+score = 61.9
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+harness = "H3 Finance"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "BankerToolBench"
+score = 88
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+version = "1.2"
+metric = "mean rubric score"
+variant = "single run"
+effort = "high"
+
+[[benchmarks]]
+name = "BankerToolBench"
+score = 27
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+version = "1.2"
+metric = "pass@1"
+variant = "single run"
+effort = "high"
+
+[[benchmarks]]
+name = "CoworkerBench"
+score = 18
+source = "https://www.paperinstruments.com/models"
+source_type = "official"
+evaluator = "Paper Instruments"
+version = "1.0.0"
+metric = "Strict Pass@1"
+harness = "Paper Instruments best harness"
+variant = "single run"
+effort = "xhigh"
+
+[[benchmarks]]
+name = "BigFinanceBench"
+score = 48.0
+metric = "Final Answer"
+unit = "percent"
+dataset = "928 questions"
+harness = "BigFinanceBench minimal open-source harness"
+source = "https://bigfinancebench.com/"
+source_type = "independent"
+evaluator = "BigFinanceBench"

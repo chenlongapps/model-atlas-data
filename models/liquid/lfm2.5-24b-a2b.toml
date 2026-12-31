@@ -36,3 +36,116 @@ output = 131_072
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"
+
+[[benchmarks]]
+name = "AutomationBench"
+score = 27.69
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "BFCLv4"
+score = 65.01
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "ToolSandbox"
+score = 80.71
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "LiveClaw"
+score = 48.09
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "PinchBench"
+score = 83.18
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "τ³-Bench Banking"
+score = 8.04
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "WebArena Verified"
+score = 26.75
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 74.42
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "AA-Omniscience"
+score = -24.9
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "HLE"
+score = 7.4
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "IFEval"
+score = 96.75
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "IFBench"
+score = 74.69
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "Multi-IF"
+score = 84.38
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "MATH-500"
+score = 96.04
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+
+[[benchmarks]]
+name = "SWE-Bench Verified"
+score = 51
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"
+harness = "OpenCode"
+
+[[benchmarks]]
+name = "SciCode"
+score = 32.71
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+evaluator = "Liquid AI"

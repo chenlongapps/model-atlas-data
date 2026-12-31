@@ -54,3 +54,197 @@ type = "docs"
 [[links]]
 url = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
 type = "announcement"
+
+[[benchmarks]]
+name = "MMLU-Redux"
+score = 85.7
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 71.7
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "MuSR"
+score = 67.6
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "MATH-500"
+score = 98.6
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "GSM8K"
+score = 95.6
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "AIME 2026"
+score = 85.4
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "BFCL"
+score = 71.8
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+version = "3"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "BFCL"
+score = 77.8
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "Mobile"
+version = "4"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "τ²-bench"
+score = 82.2
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "HumanEval+"
+score = 90.2
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "MBPP+"
+score = 66.1
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "IFEval"
+score = 88.2
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "IFBench"
+score = 56.3
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 64.3
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "A-OKVQA"
+score = 87.2
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "CharXiv"
+score = 79.4
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 84.5
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+version = "1.6"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "RealWorldQA"
+score = 77.5
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+published_date = "2026-12-01"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 59.8
+source = "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html"
+source_type = "official"
+evaluator = "Literal Labs"
+variant = "thinking enabled; 8-bit activations; best of four full passes; Table 2 scores (not retention percentage)"
+dataset = "full test set"
+version = "2"
+published_date = "2026-12-01"

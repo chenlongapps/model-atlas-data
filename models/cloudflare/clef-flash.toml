@@ -64,3 +64,232 @@ type = "model_card"
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/Cloudflare/clef-flash"
+
+[[benchmarks]]
+name = "Decision Index"
+score = 44.43
+metric = "Full score"
+version = "0.4.1"
+dataset = "private same-skill / new-domain"
+variant = "Official board: Cloudflare clef-flash"
+source = "https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/283911ef15a51189f1e4d31f7d9dfeba6b45622f/data/index.json"
+source_type = "independent"
+evaluator = "Decision Index"
+published_date = "2026-12-31"
+unit = "score"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 84.847
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/clef-flash; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000199
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 98.98
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/clef-flash; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000192
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 96.429
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/clef-flash; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000203
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 94.629
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/clef-flash; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000202
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 74.3
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/clef-flash; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000207
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 59.949
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/clef-flash; provider=Cloudflare via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000193
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "BFCL"
+score = 98.76
+metric = "case exact"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "ToolRet"
+score = 66.43
+metric = "nDCG@10"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "API-Bank"
+score = 93.11
+metric = "accuracy"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "Home appliances"
+score = 97.73
+metric = "case exact"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "When2Call"
+score = 65.58
+metric = "accuracy"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "BANKING77"
+score = 90.93
+metric = "macro-F1"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "CLINC150+OOS"
+score = 66.77
+metric = "macro-F1"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "BRIGHT"
+score = 39.26
+metric = "nDCG@10"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "Amazon ESCI"
+score = 57.39
+metric = "macro-F1"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "PhishNChips"
+score = 75.05
+metric = "accuracy"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "Invoice processing"
+score = 57.1
+variant = "TypeSafe workflow eval"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "Customer service"
+score = 77
+variant = "TypeSafe workflow eval"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "Security incidents"
+score = 61.7
+variant = "TypeSafe workflow eval"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"
+
+[[benchmarks]]
+name = "Agent trace observability"
+score = 69.8
+variant = "TypeSafe workflow eval"
+source = "https://blog.cloudflare.com/clef-decision-models/"
+source_type = "official"
+evaluator = "Cloudflare"
+published_date = "2026-10-01"

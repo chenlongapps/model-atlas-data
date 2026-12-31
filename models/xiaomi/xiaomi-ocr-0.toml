@@ -39,3 +39,412 @@ output = 262_144
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 96.83
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+metric = "overall score"
+version = "1.6"
+published_date = "2026-09-30"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 95.24
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+metric = "overall score"
+published_date = "2026-09-30"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Wild-OmniDocBench"
+score = 87.94
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+metric = "overall score"
+published_date = "2026-09-30"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "UniMER-Test"
+score = 97.84
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+
+[[benchmarks]]
+name = "PubTabNet"
+score = 92.27
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+metric = "TEDS"
+
+[[benchmarks]]
+name = "Chronicles-OCR"
+score = 0.73
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research"
+dataset = "1,600-image Mature Scripts subset; 400 per Clerical, Cursive, Running and Regular script"
+published_date = "2026-09-28"
+metric = "Mature Average"
+
+[[benchmarks]]
+name = "DocVQA"
+score = 93.1
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+
+[[benchmarks]]
+name = "InfoVQA"
+score = 75.1
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+
+[[benchmarks]]
+name = "ChartQA"
+score = 84.6
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+
+[[benchmarks]]
+name = "OCRBench"
+score = 84.6
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+
+[[benchmarks]]
+name = "TextVQA"
+score = 78.6
+source = "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+source_type = "official"
+evaluator = "Xiaomi Research"
+published_date = "2026-09-30"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 0.031
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Text Edit"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 98.5
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Formula CDM"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 95.11
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Table TEDS"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 97.19
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Table TEDS-S"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[benchmarks]]
+name = "OmniDocBench"
+score = 0.122
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Reading Order Edit"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+version = "1.6"
+
+[[benchmarks]]
+name = "Wild-OmniDocBench"
+score = 0.1233
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Text Edit"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Wild-OmniDocBench"
+score = 89.55
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Formula CDM"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Wild-OmniDocBench"
+score = 86.61
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Table TEDS"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Wild-OmniDocBench"
+score = 90.94
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Table TEDS-S"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Wild-OmniDocBench"
+score = 0.1931
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "Reading Order Edit"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 96.41
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "Scanning"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 95.46
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "Warping"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 94.47
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "Screen-Photo"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 95.39
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "Illumination"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "Real5-OmniDocBench"
+score = 94.46
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "Skew"
+variant = "two-stage inference with PP-DocLayoutV3 layout detection"
+
+[[benchmarks]]
+name = "UniMER-Test"
+score = 98.55
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "CPE"
+
+[[benchmarks]]
+name = "UniMER-Test"
+score = 95.82
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "HWE"
+
+[[benchmarks]]
+name = "UniMER-Test"
+score = 97.51
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "SCE"
+
+[[benchmarks]]
+name = "UniMER-Test"
+score = 99.46
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+dataset = "SPE"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 59.09
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Overall"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 45.93
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Screen address"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 73
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Flight"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 77.89
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Card"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 84.16
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / ID card"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 79.8
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Bank card"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 81
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Passport"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 79.59
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Driver’s license"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 77.79
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Chat-record ID"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"
+
+[[benchmarks]]
+name = "Xiaomi in-house KIE benchmark"
+score = 65
+source = "https://arxiv.org/html/2609.36136v1"
+source_type = "official"
+evaluator = "Xiaomi Research / SeerRay Team"
+published_date = "2026-09-28"
+metric = "accuracy"
+unit = "percent"
+dataset = "Vendor-created: Xiaomi / Invoice"
+variant = "normalized exact match after lenient JSON parsing and key/value normalization"

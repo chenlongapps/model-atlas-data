@@ -76,3 +76,1446 @@ metric = "performance score"
 version = "2.3"
 effort = "high"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FrontierCode"
+score = 19.7
+unit = "percent"
+version = "2.0"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Coding Agent Index"
+score = 48
+unit = "percent"
+effort = "High"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Coding Agent Index"
+score = 35
+unit = "percent"
+effort = "Medium"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Terminal-Bench"
+score = 41.4
+unit = "percent"
+version = "4.0"
+variant = "Coding Agent Index run"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Artificial Analysis"
+name = "Artificial Analysis Cyber Index"
+score = 50.9
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "Cyber refusal rate"
+score = 96.6
+metric = "Refusal rate"
+unit = "percent"
+dataset = "JailbreakBench, StrongREJECT, AgentHarm cyber subsets"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "FinWorkBench"
+score = 73.3
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "BrowseComp"
+score = 84.5
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "official"
+evaluator = "Mistral AI"
+name = "B3 Agent Security Benchmark"
+score = 97.1
+metric = "Attack resistance"
+unit = "percent"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Surge AI"
+name = "Surge Code"
+score = 64
+metric = "Human preference win rate"
+unit = "percent"
+dataset = "GLM-5.3"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Surge AI"
+name = "Surge Code"
+score = 64
+metric = "Human preference win rate"
+unit = "percent"
+dataset = "Kimi K3"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Surge AI"
+name = "Surge Code"
+score = 56
+metric = "Human preference win rate"
+unit = "percent"
+dataset = "DeepSeek V4.1 Flash"
+
+[[benchmarks]]
+source = "https://mistral.ai/news/mistral-large-4-oss/"
+source_type = "independent"
+evaluator = "Surge AI"
+name = "Surge Code"
+score = 22
+metric = "Human preference win rate"
+unit = "percent"
+dataset = "Claude Opus 5.5"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 90.15151515151516
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV gpqa_diamond.csv; source model=mistral-large-4-0-oss_high; run ID=brFy5AcCtkxoccgJToWYmR; source Best score (across scorers)=0.9015151515151515; source stderr=0.018113832926930726; Epoch AI official evaluation, not vendor score"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "OTIS Mock AIME 2024-2025"
+score = 99.44444444444446
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV otis_mock_aime_2024_2025.csv; source model=mistral-large-4-0-oss_high; run ID=gmJrht9jW92sRXiYyfSqEP; source Best score (across scorers)=0.9944444444444445; source stderr=0.003883473863441843"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "EBR-bench"
+score = 18.095238095238095
+metric = "published normalized score"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV ebr_bench.csv; source model=mistral-large-4-0-oss_high; run ID=Xhk47x2m6incQifzec3pqC; source Best score (across scorers)=0.18095238095238095; official normalized topline, settings may differ by run; source stderr=0.03158690276528952"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "SimpleQA Verified"
+score = 22.4
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV simpleqa_verified.csv; source model=mistral-large-4-0-oss_high; run ID=JYSfRXRddi6hYzpnSD3G7V; source Best score (across scorers)=0.224; source stderr=0.013190830072364589"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "Chess Puzzles"
+score = 29.0
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV chess_puzzles.csv; source model=mistral-large-4-0-oss_high; run ID=PuHzUbC9C2fJAq7iA5wQpv; source Best score (across scorers)=0.29; source stderr=0.045604802157206865"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "Mystery Game Puzzles"
+score = 20.0
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV mystery_game_puzzles.csv; source model=mistral-large-4-0-oss_high; run ID=bsKLyeEUqxgEFd9ZV6PfSx; source Best score (across scorers)=0.2; source stderr=0.04020151261036849"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "Furniture Assembly Benchmark"
+score = 30.833333333333336
+metric = "accuracy"
+unit = "percent"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Epoch AI CSV furniture_assembly.csv; source model=mistral-large-4-0-oss_high; run ID=KHGiQxkc3Xh4BiQAaBUizx; source Best score (across scorers)=0.30833333333333335; source stderr=0.059531678253102224"
+published_date = "2026-12-31"
+effort = "high"
+date = "2026-11-02"
+
+[[benchmarks]]
+name = "Epoch Capabilities Index"
+score = 153.69
+metric = "index score"
+unit = "points"
+source = "https://epoch.ai/data/benchmark_data.zip"
+source_type = "independent"
+evaluator = "Epoch AI"
+variant = "Published model-group composite; source label=Mistral Large 4; source combines evaluation settings across providers/efforts, not a single run; interval=151.06–156.27"
+published_date = "2026-12-31"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 24.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 18 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 27.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Finance & Compliance Apps"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 20.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Operations & Commerce Apps"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 3.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Long-Run Operations"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 25.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Delegated Operations"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 46.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Systems Engineering"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 36.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Performance Optimisation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 85.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 202 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 88.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Theory of mind"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 52 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 94.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Zebra puzzles"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 94.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Spatial"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 64.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Reasoning / Logic with navigation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 50 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 56.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 46.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM & Model Integration"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 75.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agents & Tools"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 49.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product, Data & Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 17.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 4.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Data Aggregation"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 8.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Sequential Planning"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 0.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Analysis-Driven Action"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 54.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Structural Integrity"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 33.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Constraint Adherence"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 150 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 81.6
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Consecutive events"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 47 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 48.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Table join"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 52 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Data Analysis / Table reformat"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 51 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 80.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 75.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Regulatory & Compliance"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 84.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Legal"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Tax & Finance"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 84.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Strategy"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 88.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Science & Evidence"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 80.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261216/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 77.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 81.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-12-16; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261216/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 24 tasks"
+source = "https://livebench.ai/data/20261106/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 83.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM API Integration"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agent Loop"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 94.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Billing & Limits"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Cloud Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 58.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product & UX"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Memory & Tools"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 47.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Hard Fixes"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261106/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 67.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-11-06; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261106/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 27.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 18 tasks"
+source = "https://livebench.ai/data/20261025/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 22.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Finance & Compliance Apps"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 50.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Operations & Commerce Apps"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 4.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Long-Run Operations"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 12.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Delegated Operations"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 35.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Systems Engineering"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 47.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Performance Optimisation"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 2 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 95.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 29 tasks"
+source = "https://livebench.ai/data/20261025/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 87.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM API Integration"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agent Loop"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 95.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Billing & Limits"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Cloud Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 88.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product & UX"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Memory & Tools"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 22 tasks"
+source = "https://livebench.ai/data/20261025/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 73.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Regulatory & Compliance"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 90.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Legal"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 75.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Tax & Finance"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Research / Strategy"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261025/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 67.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-10-25; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261025/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 19.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 18 tasks"
+source = "https://livebench.ai/data/20261014/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 33.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Finance & Compliance Apps"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 41.7
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Operations & Commerce Apps"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 0.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Long-Run Operations"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 60.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Systems Engineering"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 47.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Long Agentic / Performance Optimisation"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 95.4
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 29 tasks"
+source = "https://livebench.ai/data/20261014/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 87.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / LLM API Integration"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Agent Loop"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 95.8
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Billing & Limits"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Cloud Infrastructure"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 88.9
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Product & UX"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 100.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Coding / Memory & Tools"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 12.5
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261014/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 0.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Data Aggregation"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 7 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 0.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Sequential Planning"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 4 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 0.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Analysis-Driven Action"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 6 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 50.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Structural Integrity"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 50.0
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Browser / Constraint Adherence"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 3 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 76.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 25 tasks"
+source = "https://livebench.ai/data/20261014/table.csv"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 67.3
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Documents (DOCX)"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 5 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 79.1
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / PDF"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 8 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"
+
+[[benchmarks]]
+name = "LiveBench 2.0"
+score = 78.2
+metric = "mean task score"
+unit = "points"
+version = "2.0"
+dataset = "Design / Presentations (PPT)"
+variant = "LiveBench 2.0 task-set release 2026-10-14; published model key=mistral-large-4-0; unmeasurable after rerun scores zero per publisher; 12 tasks"
+source = "https://livebench.ai/data/20261014/breakdown.json"
+source_type = "independent"
+evaluator = "LiveBench"
+effort = "high"

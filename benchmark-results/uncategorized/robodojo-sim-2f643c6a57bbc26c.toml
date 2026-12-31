@@ -11,3 +11,25 @@ effort = "Max"
 metric = "average success rate"
 source = "https://www.anthropic.com/claude-fable-and-mythos-5-2"
 variant = "internal run; safeguards on"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "RoboDojo Sim"
+score = 82.2
+effort = "max"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "RoboDojo Sim"
+score = 59.6
+effort = "max"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+source_type = "official"
+unit = "percent"

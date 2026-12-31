@@ -37,3 +37,129 @@ output = 256_000
 [[links]]
 url = "https://elorian.ai/blog/introducing-glimpse"
 type = "announcement"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "WGO Bench"
+score = 42.7
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "ERQA"
+score = 83.75
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "BabyVision"
+score = 95.36
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "Humanity's Sixth Sense"
+score = 46.36
+dataset = "image + video"
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "CharXiv-R"
+score = 92.9
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "UGC-VideoCap"
+score = 82.66
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "DREAM-1K"
+score = 76.04
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "TOMATO"
+score = 93.6
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "Video-MME"
+score = 56.68
+metric = "Grouped rubric score"
+version = "2"
+dataset = "with subtitles"
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "E.T. Bench"
+score = 63.55
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "FSC-147"
+score = 83.36
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"
+
+[[benchmarks]]
+source = "https://elorian.ai/blog/introducing-glimpse"
+source_type = "official"
+evaluator = "Elorian"
+name = "CountQA"
+score = 82.66
+effort = "max"
+published_date = "2026-10-16"
+variant = "Native agent harness"

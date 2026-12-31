@@ -27,3 +27,165 @@ top_k = false
 [limit]
 context = 65_536
 output = 50_000
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.082
+metric = "classification accuracy"
+dataset = "overall"
+variant = "Vals AI model: decision/mercury-decide; provider=Inception via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000102
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 97.959
+metric = "classification accuracy"
+dataset = "direct_support — Direct support"
+variant = "Vals AI model: decision/mercury-decide; provider=Inception via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 9.8e-05
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "missing_evidence — Missing evidence"
+variant = "Vals AI model: decision/mercury-decide; provider=Inception via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000104
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 99.744
+metric = "classification accuracy"
+dataset = "non_supporting_citation — Non-supporting citation"
+variant = "Vals AI model: decision/mercury-decide; provider=Inception via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000103
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 100
+metric = "classification accuracy"
+dataset = "numeric_discrepancy — Numeric discrepancy"
+variant = "Vals AI model: decision/mercury-decide; provider=Inception via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 0.000106
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "ClaimBench"
+score = 97.704
+metric = "classification accuracy"
+dataset = "subtle_contradiction — Subtle contradiction"
+variant = "Vals AI model: decision/mercury-decide; provider=Inception via OpenRouter; max_output_tokens=0"
+source = "https://www.vals.ai/_astro/benchmark_view_claimbench.WEkE1zib.json"
+source_type = "independent"
+evaluator = "Vals AI"
+published_date = "2026-12-29"
+unit = "percent"
+cost = 9.8e-05
+cost_unit = "USD/claim"
+version = "1"
+
+[[benchmarks]]
+name = "Vals claim verification"
+score = 0.978
+metric = "accuracy"
+dataset = "all 400 items"
+variant = "Mercury Decide as of 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"
+cost = 0.006
+cost_unit = "USD / 1,000 claims"
+
+[[benchmarks]]
+name = "Vals claim verification"
+score = 0.988
+metric = "accuracy"
+dataset = "subtle contradictions"
+variant = "Mercury Decide as of 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"
+
+[[benchmarks]]
+name = "Vals claim verification"
+score = 0.963
+metric = "accuracy"
+dataset = "direct support"
+variant = "Mercury Decide as of 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"
+
+[[benchmarks]]
+name = "LegalBench"
+score = 0.869
+metric = "accuracy"
+dataset = "13 subtasks; 33 items per subtask"
+variant = "Vals Mercury Decide evaluation 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"
+
+[[benchmarks]]
+name = "LegalBench"
+score = 0.821
+metric = "class-balanced accuracy"
+dataset = "13 subtasks; 33 items per subtask"
+variant = "Vals Mercury Decide evaluation 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"
+
+[[benchmarks]]
+name = "LegalBench"
+score = 0.97
+metric = "accuracy"
+dataset = "contract_nli_permissible_copy"
+variant = "Vals Mercury Decide evaluation 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"
+
+[[benchmarks]]
+name = "LegalBench"
+score = 0.97
+metric = "accuracy"
+dataset = "contract_nli_confidentiality_of_agreement"
+variant = "Vals Mercury Decide evaluation 2026-10-08"
+source = "https://www.vals.ai/research/evaluation-of-mercury-decide"
+source_type = "independent"
+evaluator = "Vals AI"

@@ -2,6 +2,21 @@
 groups = []
 
 [[unranked]]
+model_id = "radixark/daisyrose-27b"
+[unranked.result]
+name = "SWE Bench Pro"
+score = 94.7
+dataset = "Full (642 tasks)"
+effort = "xhigh"
+evaluator = "RadixArk"
+harness = "mini-swe-agent"
+published_date = "2026-11-18"
+source = "https://huggingface.co/RadixArk/DaisyRose-27B"
+source_type = "official"
+variant = "5 repetitions; higher of BF16/FP8 runs"
+version = "2"
+
+[[unranked]]
 model_id = "sakana/fugu"
 [unranked.result]
 name = "SWE Bench Pro"

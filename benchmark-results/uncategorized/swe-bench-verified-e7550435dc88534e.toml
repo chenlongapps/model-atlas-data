@@ -2,6 +2,27 @@
 groups = []
 
 [[unranked]]
+model_id = "aleph-alpha/bienenelfe-1"
+[unranked.result]
+name = "SWE-Bench Verified"
+score = 66.4
+effort = "high"
+evaluator = "Aleph Alpha"
+harness = "Harbor"
+source = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1"
+source_type = "official"
+
+[[unranked]]
+model_id = "liquid/lfm2.5-24b-a2b"
+[unranked.result]
+name = "SWE-Bench Verified"
+score = 51
+evaluator = "Liquid AI"
+harness = "OpenCode"
+source = "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
+source_type = "official"
+
+[[unranked]]
 model_id = "nvidia/nemotron-3.5-lightning"
 [unranked.result]
 name = "SWE-Bench Verified"
@@ -19,3 +40,25 @@ score = 81.6
 date = "2026-10-16"
 source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Verified"
+score = 80.2
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "SWE-Bench Verified"
+score = 80.7
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"

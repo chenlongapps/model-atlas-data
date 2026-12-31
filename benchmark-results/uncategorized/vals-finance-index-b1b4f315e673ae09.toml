@@ -2,6 +2,414 @@
 groups = []
 
 [[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Vals Finance Index"
+score = 66.683
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Vals Finance Index"
+score = 70.828
+dataset = "emb — EMB v1.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "alibaba/qwen4-max"
+[unranked.result]
+name = "Vals Finance Index"
+score = 40.35
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: alibaba/qwen4-max; provider=Alibaba; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Vals Finance Index"
+score = 61.72
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.818
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Amazon; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "amazon/ergo-1.0"
+[unranked.result]
+name = "Vals Finance Index"
+score = 23.731
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: amazon/ergo-1.0; provider=Bedrock; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Vals Finance Index"
+score = 69.47
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Vals Finance Index"
+score = 77.377
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Vals Finance Index"
+score = 32.092
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-fable-5-2; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.373
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.477
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-haiku-5-5"
+[unranked.result]
+name = "Vals Finance Index"
+score = 31.922
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-haiku-5-5; provider=Anthropic; compute_effort=max; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.896
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Vals Finance Index"
+score = 76.482
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-5-6"
+[unranked.result]
+name = "Vals Finance Index"
+score = 38.289
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-opus-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.008
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Vals Finance Index"
+score = 76
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "anthropic/claude-sonnet-5-6"
+[unranked.result]
+name = "Vals Finance Index"
+score = 30.987
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: anthropic/claude-sonnet-5-6; provider=Anthropic; compute_effort=high; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Vals Finance Index"
+score = 62.933
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Vals Finance Index"
+score = 69.173
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1017"
+[unranked.result]
+name = "Vals Finance Index"
+score = 44.35
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1017; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.218
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Vals Finance Index"
+score = 69.308
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Vals Finance Index"
+score = 41.765
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: deepseek/deepseek-v4.1-flash-1214; provider=DeepSeek; temperature=1; top_p=1; max_output_tokens=384000"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.658
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 74.828
+dataset = "emb — EMB v1.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-argon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 49.223
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-argon; provider=Google; temperature=1; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.162
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 76.468
+dataset = "emb — EMB v1.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 51.785
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-carbon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
 model_id = "google/gemini-4-hydrogen"
 [unranked.result]
 name = "Vals Finance Index"
@@ -14,6 +422,48 @@ source = "https://www.vals.ai/_astro/benchmark_view_finance_index.DyW6srHB.json"
 version = "1"
 
 [[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.118
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Vals Finance Index"
+score = 75.798
+dataset = "emb — EMB v1.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-hydrogen"
+[unranked.result]
+name = "Vals Finance Index"
+score = 52.305
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-hydrogen; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
 model_id = "google/gemini-4-neon"
 [unranked.result]
 name = "Vals Finance Index"
@@ -24,3 +474,915 @@ effort = "xhigh"
 metric = "accuracy"
 source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CqvuNh-a.json"
 version = "1"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 68.558
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 76.46
+dataset = "emb — EMB v1.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-4-neon"
+[unranked.result]
+name = "Vals Finance Index"
+score = 54.894
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-4-neon; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.241
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Vals Finance Index"
+score = 73.869
+dataset = "emb — EMB v1.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "google/gemini-helium"
+[unranked.result]
+name = "Vals Finance Index"
+score = 44.468
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: google/gemini-helium; provider=Google; max_output_tokens=1048576"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Vals Finance Index"
+score = 54.708
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Vals Finance Index"
+score = 57.88
+dataset = "emb — EMB v1.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "inception/mercury-3"
+[unranked.result]
+name = "Vals Finance Index"
+score = 18.169
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: inception/mercury-3; provider=Inception; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Vals Finance Index"
+score = 63.294
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Vals Finance Index"
+score = 69.36
+dataset = "emb — EMB v1.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-glimmer-1.5"
+[unranked.result]
+name = "Vals Finance Index"
+score = 27.764
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-glimmer-1.5-30b; provider=Self-hosted by Vals; temperature=1; top_p=0.95; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Vals Finance Index"
+score = 60.665
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Vals Finance Index"
+score = 61.983
+dataset = "emb — EMB v1.1"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Meta; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-spark-open"
+[unranked.result]
+name = "Vals Finance Index"
+score = 26.321
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "xhigh"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-spark-open; provider=Together AI; temperature=1; top_p=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.545
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Vals Finance Index"
+score = 72.503
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-1.0"
+[unranked.result]
+name = "Vals Finance Index"
+score = 36.269
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.575
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Vals Finance Index"
+score = 74.998
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "meta/muse-wonder-full"
+[unranked.result]
+name = "Vals Finance Index"
+score = 42.997
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: meta/muse-wonder-full; provider=Meta; temperature=1; max_output_tokens=131072"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 58.826
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.843
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M3.1-Flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 32.136
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M3.1-flash; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 66.667
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 72.835
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "minimax/MiniMax-M4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 44.507
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: minimax/MiniMax-M4; provider=MiniMax; compute_effort=max; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 63.012
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.889
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 39.348
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-flash; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Vals Finance Index"
+score = 61.884
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Vals Finance Index"
+score = 71.566
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-5-nano"
+[unranked.result]
+name = "Vals Finance Index"
+score = 36.238
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-5-nano; provider=Mistral AI; temperature=1; top_p=1; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 61.383
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 68.972
+dataset = "emb — EMB v1.1"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "mistral/mistral-large-4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 30.391
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "high"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: mistralai/mistral-large-4; provider=Mistral AI; temperature=1; top_p=0.95; max_output_tokens=256000"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Vals Finance Index"
+score = 61.488
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Vals Finance Index"
+score = 70
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "moonshotai/kimi-k3.1-pro"
+[unranked.result]
+name = "Vals Finance Index"
+score = 24.87
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: kimi/kimi-k3.1-pro; provider=Moonshot AI; temperature=1; top_p=0.95; max_output_tokens=262144"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 55.958
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 73.33
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.1-terra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 17.081
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.1-terra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 60.748
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 76.03
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-astra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 24.326
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Vals Finance Index"
+score = 58.913
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Vals Finance Index"
+score = 74.294
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.2-sol"
+[unranked.result]
+name = "Vals Finance Index"
+score = 24.839
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.2-sol; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 65.952
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 78.235
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Vals Finance Index"
+score = 31.027
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: openai/gpt-6.3-astra; provider=OpenAI; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 64.705
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 66.178
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 34.399
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4; provider=Tencent; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 60.812
+dataset = "finance_agent — Finance Agent v2.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 62.969
+dataset = "emb — EMB v1.1"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "tencent/hy4-flash"
+[unranked.result]
+name = "Vals Finance Index"
+score = 23.253
+dataset = "tax_agent_bench — Tax Agent Bench"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: tencent/hy4-flash; provider=Openrouter; temperature=0.9; top_p=1; max_output_tokens=65536"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Vals Finance Index"
+score = 56.539
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Vals Finance Index"
+score = 66.019
+dataset = "emb — EMB v1.1"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-mini"
+[unranked.result]
+name = "Vals Finance Index"
+score = 14.119
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-mini; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Vals Finance Index"
+score = 67.536
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Vals Finance Index"
+score = 69.504
+dataset = "emb — EMB v1.1"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "thinkingmachines/inkling-2-small"
+[unranked.result]
+name = "Vals Finance Index"
+score = 38.909
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "0.99"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: thinkingmachines/inkling-2-small; provider=Thinkingmachines; temperature=1; top_p=1; max_output_tokens=1024000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 62.552
+dataset = "finance_agent — Finance Agent v2.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 69.948
+dataset = "emb — EMB v1.1"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Zhipu AI; temperature=1; top_p=0.95; max_output_tokens=128000"
+
+[[unranked]]
+model_id = "zhipuai/glm-5.4"
+[unranked.result]
+name = "Vals Finance Index"
+score = 42.16
+dataset = "tax_agent_bench — Tax Agent Bench"
+effort = "max"
+evaluator = "Vals AI"
+metric = "component leaderboard score (accuracy field)"
+published_date = "2026-12-22"
+source = "https://www.vals.ai/_astro/benchmark_view_finance_index.CKW_d_Mo.json"
+source_type = "independent"
+variant = "Vals AI model: zai/glm-5.4; provider=Baseten; temperature=1; top_p=0.95; max_output_tokens=262000"

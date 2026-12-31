@@ -30,6 +30,18 @@ source = "https://www.anthropic.com/claude-fable-and-mythos-5-2"
 variant = "no tools; highest available effort; safeguards on"
 
 [[unranked]]
+model_id = "anthropic/claude-fable-5-2"
+[unranked.result]
+name = "Chartography"
+score = 66.4
+effort = "Medium"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+source_type = "official"
+unit = "percent"
+variant = "no tools"
+
+[[unranked]]
 model_id = "anthropic/claude-haiku-5-5"
 [unranked.result]
 name = "Chartography"
@@ -65,6 +77,15 @@ name = "Chartography"
 score = 64.3
 metric = "score"
 source = "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+
+[[unranked]]
+model_id = "google/gemini-4-carbon"
+[unranked.result]
+name = "Chartography"
+score = 72.5
+evaluator = "Google DeepMind"
+source = "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+source_type = "official"
 
 [[unranked]]
 model_id = "meta/muse-spark-1.1"

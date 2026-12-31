@@ -32,3 +32,13 @@ top_k = false
 [limit]
 context = 1_000_000
 output = 131_072
+
+[[benchmarks]]
+name = "Harvey's Legal Agent Benchmark"
+score = 19.17
+source = "https://www.vals.ai/benchmarks/hlab-v1"
+source_type = "independent"
+evaluator = "Vals AI"
+version = "1"
+metric = "task pass rate"
+unit = "percent"

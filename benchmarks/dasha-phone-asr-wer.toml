@@ -1,0 +1,15 @@
+id = "dasha-phone-asr-wer"
+name = "Dasha Phone ASR"
+metric = "WER"
+unit = "percent"
+category = "audio"
+organization = "Dasha AI"
+higher_is_better = false
+url = "https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"
+description = "Telephone speech transcription using saved 8 kHz audio clips."
+scoring = "Published measurement under the specified audio conditions, input set and recognizer; compare only matching configurations."
+format = "dataset"
+capabilities = ["audio", "speech"]
+verified_on = "2026-12-31"
+license = "CC BY 4.0 (Dasha published experiment data)"
+sources = ["https://dasha.ai/blog/mistral-voxtral-3-1-tts-transcribe-test"]

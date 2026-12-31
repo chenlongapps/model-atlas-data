@@ -11,6 +11,28 @@ source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
 variant = "BF16"
 
 [[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "τ3 Banking"
+score = 36.8
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "FP8; T=0.7, top_p=0.99"
+
+[[unranked]]
+model_id = "reflection/beam-1.0-501b-a23b"
+[unranked.result]
+name = "τ3 Banking"
+score = 35.4
+evaluator = "Reflection AI"
+source = "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+source_type = "official"
+unit = "percent"
+variant = "NVFP4; T=0.7, top_p=0.99"
+
+[[unranked]]
 model_id = "sakana/fugu"
 [unranked.result]
 name = "τ3 Banking"

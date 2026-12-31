@@ -1,0 +1,16 @@
+id = "epoch-capabilities-index"
+name = "Epoch Capabilities Index"
+metric = "index score"
+unit = "points"
+category = "composite"
+organization = "Epoch AI"
+higher_is_better = true
+url = "https://epoch.ai/eci"
+methodology = "https://epoch.ai/data/eci-documentation/methodology"
+description = "A statistical aggregate of overlapping benchmark results to estimate broad model capability."
+scoring = "Item response theory and Bayesian fitting, anchored to Claude 3.5 Sonnet = 130 and GPT-5 = 150. The source aggregates across available model evaluation settings; not a single-run score."
+capabilities = ["reasoning", "coding", "knowledge"]
+format = "composite"
+license = "CC BY 4.0 (Epoch AI published evaluation results)"
+sources = ["https://epoch.ai/benchmarks/use-this-data", "https://epoch.ai/eci"]
+verified_on = "2026-12-31"

@@ -10,3 +10,27 @@ date = "2026-11-09"
 metric = "score"
 source = "https://www.anthropic.com/claude-fable-and-mythos-5-2"
 variant = "highest available effort; lab-specific tasks"
+
+[[unranked]]
+model_id = "openai/gpt-6-cyber"
+[unranked.result]
+name = "CyScenarioBench"
+score = 11
+dataset = "11 challenges"
+evaluator = "Irregular"
+metric = "challenges solved at least once"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "independent"
+unit = "count"
+
+[[unranked]]
+model_id = "openai/gpt-6-cyber"
+[unranked.result]
+name = "CyScenarioBench"
+score = 61
+dataset = "11 challenges"
+evaluator = "Irregular"
+metric = "average success rate"
+source = "https://deploymentsafety.openai.com/gpt-6-cyber"
+source_type = "independent"
+unit = "percent"

@@ -36,3 +36,75 @@ top_k = false
 [limit]
 context = 0
 output = 0
+
+[[benchmarks]]
+name = "V-Pitfalls"
+score = 4.18
+metric = "Physical plausibility"
+unit = "points"
+source = "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+evaluator = "PixVerse"
+source_type = "official"
+dataset = "Vendor-created: PixVerse / V-Pitfalls"
+variant = "300 cases, 15 categories, 3 AI judges; chart label PixVerse Omni; 0–5 axis"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "V-Pitfalls"
+score = 4.54
+metric = "Causal ordering"
+unit = "points"
+source = "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+evaluator = "PixVerse"
+source_type = "official"
+dataset = "Vendor-created: PixVerse / V-Pitfalls"
+variant = "300 cases, 15 categories, 3 AI judges; chart label PixVerse Omni; 0–5 axis"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "V-Pitfalls"
+score = 4.67
+metric = "Visual realism"
+unit = "points"
+source = "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+evaluator = "PixVerse"
+source_type = "official"
+dataset = "Vendor-created: PixVerse / V-Pitfalls"
+variant = "300 cases, 15 categories, 3 AI judges; chart label PixVerse Omni; 0–5 axis"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "V-Pitfalls"
+score = 4.59
+metric = "Temporal consistency"
+unit = "points"
+source = "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+evaluator = "PixVerse"
+source_type = "official"
+dataset = "Vendor-created: PixVerse / V-Pitfalls"
+variant = "300 cases, 15 categories, 3 AI judges; chart label PixVerse Omni; 0–5 axis"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "V-Pitfalls"
+score = 4.31
+metric = "Instruction following"
+unit = "points"
+source = "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+evaluator = "PixVerse"
+source_type = "official"
+dataset = "Vendor-created: PixVerse / V-Pitfalls"
+variant = "300 cases, 15 categories, 3 AI judges; chart label PixVerse Omni; 0–5 axis"
+published_date = "2026-12-18"
+
+[[benchmarks]]
+name = "V-Pitfalls"
+score = 4.11
+metric = "Freedom from critical defects"
+unit = "points"
+source = "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+evaluator = "PixVerse"
+source_type = "official"
+dataset = "Vendor-created: PixVerse / V-Pitfalls"
+variant = "300 cases, 15 categories, 3 AI judges; chart label PixVerse Omni; 0–5 axis"
+published_date = "2026-12-18"
