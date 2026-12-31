@@ -58,6 +58,16 @@ Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos
 
 修改前阅读 [AGENTS.md](AGENTS.md)，具体格式见[数据规范](docs/data-format.md)。成绩只在模型 TOML 的 `[[benchmarks]]` 中维护，修改后运行构建并提交生成的 TOML。未知项省略，保留有效来源、原始精度及条件。新增 Benchmark 定义须先获用户确认。
 
+按模型查厂商自测成绩用 [official-benchmark-sync](.agents/skills/official-benchmark-sync/SKILL.md)，包括未定义的评测。来源分类见[成绩来源](docs/data-format.md#成绩来源)。例如
+
+- `$official-benchmark-sync model openai/gpt-4o-mini dry-run` 预览单模型
+- `$official-benchmark-sync lab deepseek` 检查一个机构
+- `$official-benchmark-sync incremental` 续查新模型、更新与失败项
+- `$official-benchmark-sync full 分批续查，收录证据充分的新评测定义` 遍历全库
+- `$official-benchmark-sync audit dry-run` 只读复核
+
+本地运行 `python3 -B .agents/skills/official-benchmark-sync/scripts/review.py stats` 查看覆盖率。进度留在 Git 忽略的 `temp/official-benchmark-sync/`，换工作区需单独迁移。统计以显式分类为准，历史未标注成绩仍计入任意成绩。
+
 用 [benchmark-discovery](.agents/skills/benchmark-discovery/SKILL.md) 发现新评测、预览未分类成绩的归属或回填历史成绩。已有评测的日常更新由 [model-sync](.agents/skills/model-sync/SKILL.md) 负责。见[调用示例与续查](docs/benchmark-sources.md#发现与回填)。
 
 ### 模型参数量

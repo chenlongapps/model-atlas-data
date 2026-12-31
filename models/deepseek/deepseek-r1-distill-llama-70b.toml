@@ -35,3 +35,75 @@ output = 32_768
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+
+# January 2025 release. Report v2, Table 15. Appendix D.1 gives task-specific sample counts (README gives a general 64).
+
+[[benchmarks]]
+name = "AIME 2024"
+score = 70.0
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question"
+dataset = "2024"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "AIME 2024"
+score = 86.7
+metric = "cons@64"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question; majority vote"
+dataset = "2024"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "MATH-500"
+score = 94.5
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 16 samples per question"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 65.2
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question; simple-evals prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "LiveCodeBench"
+score = 57.5
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 8 samples per question; CoT"
+dataset = "2024-08 to 2025-01"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "Codeforces"
+score = 1633
+metric = "rating"
+unit = "rating"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 16 samples per question"
+dataset = "10 Div. 2 contests, expert-crafted tests"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+published_date = "2026-01-04"

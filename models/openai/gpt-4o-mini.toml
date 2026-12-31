@@ -26,6 +26,8 @@ name = "Aider Polyglot"
 score = 3.6
 metric = "percent correct"
 source = "https://aider.chat/docs/leaderboards/"
+source_type = "independent"
+evaluator = "Aider"
 date = "2024-12-21"
 
 [[benchmarks]]
@@ -34,3 +36,96 @@ score = 22.9
 metric = "percent correct"
 source = "https://openrouter.ai/openai/gpt-4o-mini/benchmarks"
 date = "2026-03-11"
+
+# Release post, footnote 2. Exact snapshot and assistant prompt: https://github.com/openai/simple-evals
+
+[[benchmarks]]
+name = "MMLU"
+score = 82.0
+metric = "accuracy"
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+published_date = "2024-07-18"
+
+[[benchmarks]]
+name = "MGSM"
+score = 87.0
+metric = "accuracy"
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+published_date = "2024-07-18"
+
+[[benchmarks]]
+name = "HumanEval"
+score = 87.2
+metric = "functional correctness"
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+published_date = "2024-07-18"
+
+[[benchmarks]]
+name = "MMMU"
+score = 59.4
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+published_date = "2024-07-18"
+
+# Additional simple-evals columns for the same snapshot. MATH-500 applies only from o1 onward.
+
+[[benchmarks]]
+name = "GPQA"
+score = 40.2
+metric = "accuracy"
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message; answer regex tweak"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://github.com/openai/simple-evals"
+
+[[benchmarks]]
+name = "MATH"
+score = 70.2
+metric = "accuracy"
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://github.com/openai/simple-evals"
+
+[[benchmarks]]
+name = "DROP"
+score = 79.7
+metric = "F1"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message; 3-shot"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://github.com/openai/simple-evals"
+
+[[benchmarks]]
+name = "SimpleQA"
+score = 9.5
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"
+harness = "simple-evals"
+source_type = "official"
+evaluator = "OpenAI"
+source = "https://github.com/openai/simple-evals"

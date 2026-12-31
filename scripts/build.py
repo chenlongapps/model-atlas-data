@@ -2,6 +2,7 @@
 
 import argparse
 from contextlib import ExitStack
+from datetime import date
 import json
 import math
 from pathlib import Path
@@ -21,7 +22,7 @@ else:
 ROOT = Path(__file__).resolve().parent.parent
 SLUG = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
 RESULT_TEXT_FIELDS = ("name", "metric", "version", "dataset", "effort", "variant", "harness", "source", "date",
-                      "cost_unit", "cost_source")
+                      "cost_unit", "cost_source", "source_type", "evaluator", "unit", "published_date")
 
 
 def require(condition, message):
@@ -141,6 +142,18 @@ def validate_model(data):
         require(number(score) or text(score), f"{label}.score: expected a finite number or nonempty string")
         if "source" in result:
             require(http_url(result["source"]), f"{label}.source: expected an HTTP(S) URL")
+        if "source_type" in result:
+            require(result["source_type"] in ("official", "independent", "community"),
+                    f"{label}.source_type: expected official, independent or community")
+        if "source_type" in result or "evaluator" in result or "published_date" in result:
+            require("source" in result, f"{label}.source: provenance requires a source URL")
+        if "published_date" in result:
+            value = result["published_date"]
+            try:
+                valid = date.fromisoformat(value).isoformat() == value
+            except ValueError:
+                valid = False
+            require(valid, f"{label}.published_date: expected YYYY-MM-DD")
         require(("cost" in result) == ("cost_unit" in result),
                 f"{label}.cost: cost and cost_unit must be supplied together")
         if "cost" in result:
@@ -154,7 +167,9 @@ def validate_model(data):
         # Cost is an observation, not an evaluation condition. Cost metadata must
         # not hide duplicate/conflicting scores. Preserve future conditions.
         # Missing effort stays distinct from any explicit value; never infer defaults.
-        identity = json.dumps({k: v for k, v in result.items() if k not in {"score", *benchmark_results.COST_FIELDS}},
+        # Reclassifying a run or dating its publication cannot create a new run.
+        observations = {"score", "source_type", "published_date", "unit", *benchmark_results.COST_FIELDS}
+        identity = json.dumps({k: v for k, v in result.items() if k not in observations},
                               sort_keys=True, allow_nan=False)
         require(identity not in seen, f"{label}: duplicate or conflicting benchmark record")
         seen.add(identity)

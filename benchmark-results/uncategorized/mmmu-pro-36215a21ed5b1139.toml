@@ -2,6 +2,34 @@
 groups = []
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "MMMU-Pro"
+score = 73.9
+dataset = "Standard (10 options) and Vision"
+effort = "max"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=35"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; without tools; mean over both formats, 5 runs each"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "MMMU-Pro"
+score = 77.3
+dataset = "Standard (10 options) and Vision"
+effort = "max"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=35"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; image cropping tool; mean over both formats, 5 runs each"
+
+[[unranked]]
 model_id = "tencent/hy4"
 [unranked.result]
 name = "MMMU-Pro"

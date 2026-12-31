@@ -20,24 +20,37 @@ def valid_version(value):
     return isinstance(value, str) and bool(value.strip()) and value.strip().lower() not in PLACEHOLDER_VERSIONS
 
 
+class DefinitionIndex(dict):
+    """Keep selectors iterable for discovery tools, with units for scale checks."""
+
+    def __init__(self):
+        super().__init__()
+        self.units = {}
+
+
 def definition_index(definitions):
-    index = defaultdict(list)
+    index = DefinitionIndex()
     for identifier, definition in definitions:
         if "version" in definition and not valid_version(definition["version"]):
             continue
+        index.units[identifier] = definition.get("unit")
         versions = (definition.get("version"),)
         if "version" in definition:
             versions += tuple(v for v in definition.get("compatible_versions", []) if valid_version(v))
         for version in dict.fromkeys(versions):
-            index[definition.get("name"), version, definition.get("metric")].append(identifier)
-    return dict(index)
+            index.setdefault((definition.get("name"), version, definition.get("metric")), []).append(identifier)
+    return index
 
 
 def matching_definitions(result, index):
     if "version" in result and not valid_version(result["version"]):
         return ()
     key = (result.get("name"), result.get("version"), result.get("metric"))
-    return index.get(key, ())
+    matches = index.get(key, ())
+    # A scale mismatch vetoes a match. Units never resolve ambiguous definitions.
+    if len(matches) == 1 and "unit" in result and result["unit"] != index.units[matches[0]]:
+        return ()
+    return matches
 
 
 def sort_by_score(rows, higher_is_better):
@@ -75,7 +88,7 @@ def collect_results(models, definitions):
     warnings = []
     if unmatched or ambiguous:
         warnings.append(f"Benchmark 定义映射：未匹配 {unmatched} 条，歧义 {ambiguous} 条"
-                        "（要求 name/version/metric 匹配或使用定义声明的兼容版本；"
+                        "（显式单位须一致；要求 name/version/metric 匹配或使用定义声明的兼容版本；"
                         "仅双方均省略版本时匹配无版本定义；原始成绩全部保留）。")
     if missing_source:
         warnings.append(f"{missing_source} 条成绩未提供 source；原始成绩保留，来源需人工核实。")

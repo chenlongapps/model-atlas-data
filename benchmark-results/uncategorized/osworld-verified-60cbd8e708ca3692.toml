@@ -19,6 +19,20 @@ metric = "success rate"
 source = "https://www.anthropic.com/news/claude-fable-5-mythos-5"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "OSWorld-Verified"
+score = 72.7
+effort = "max"
+evaluator = "Anthropic"
+metric = "first-attempt success rate"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=22"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p; 1080p; maximum 100 action steps"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-4-7"
 [unranked.result]
 name = "OSWorld-Verified"

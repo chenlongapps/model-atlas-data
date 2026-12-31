@@ -11,6 +11,31 @@ metric = "success rate"
 source = "https://qwen.ai/blog?id=qwen3.7"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "MCP Atlas"
+score = 59.5
+effort = "max"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "MCP Atlas"
+score = 62.7
+effort = "high"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
+source_type = "official"
+unit = "percent"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash"
 [unranked.result]
 name = "MCP Atlas"

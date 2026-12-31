@@ -8,3 +8,17 @@ name = "MMLU"
 score = 67.3
 metric = "accuracy"
 source = "https://huggingface.co/microsoft/Phi-4-mini-instruct/resolve/main/README.md"
+
+[[unranked]]
+model_id = "openai/gpt-4o-mini"
+[unranked.result]
+name = "MMLU"
+score = 82.0
+evaluator = "OpenAI"
+harness = "simple-evals"
+metric = "accuracy"
+published_date = "2024-07-18"
+source = "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+source_type = "official"
+unit = "percent"
+variant = "gpt-4o-mini-2024-07-18; API assistant system message"

@@ -1,0 +1,9 @@
+id = "mgsm"
+name = "MGSM"
+category = "multilingual"
+description = "Measures answer accuracy on grade-school math word problems. MGSM translates 250 GSM8K problems into ten languages. Check the language selection and prompting protocol before comparing scores."
+metric = "accuracy"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/google-research/url-nlp/tree/main/mgsm"
+methodology = "https://arxiv.org/abs/2210.03057"

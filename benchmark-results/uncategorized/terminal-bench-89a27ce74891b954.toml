@@ -486,6 +486,54 @@ variant = "medium"
 version = "2.1"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "Terminal-Bench"
+score = 65.4
+effort = "max"
+evaluator = "Anthropic"
+harness = "Terminus-2"
+metric = "pass rate"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=20"
+source_type = "official"
+unit = "percent"
+variant = "Harbor; default parser; 1x guaranteed / 3x ceiling; 1x timeouts; adaptive thinking; 89 tasks x 15 trials over 3 batches"
+version = "2.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "Terminal-Bench"
+score = 61.1
+effort = "medium"
+evaluator = "Anthropic"
+harness = "Terminus-2"
+metric = "pass rate"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=20"
+source_type = "official"
+unit = "percent"
+variant = "Harbor; default parser; 1x guaranteed / 3x ceiling; 1x timeouts"
+version = "2.0"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "Terminal-Bench"
+score = 55.1
+effort = "low"
+evaluator = "Anthropic"
+harness = "Terminus-2"
+metric = "pass rate"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=20"
+source_type = "official"
+unit = "percent"
+variant = "Harbor; default parser; 1x guaranteed / 3x ceiling; 1x timeouts"
+version = "2.0"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-4-7"
 [unranked.result]
 name = "Terminal-Bench"

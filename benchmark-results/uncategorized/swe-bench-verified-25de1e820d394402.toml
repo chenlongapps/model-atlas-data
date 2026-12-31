@@ -2,6 +2,48 @@
 groups = []
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "SWE-bench Verified"
+score = 80.84
+dataset = "500 tasks"
+effort = "max"
+evaluator = "Anthropic"
+metric = "resolved"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=19"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; mean over 25 trials; default temperature and top_p; thinking blocks included"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "SWE-bench Verified"
+score = 81.42
+evaluator = "Anthropic"
+metric = "resolved"
+published_date = "2026-02-05"
+source = "https://www.anthropic.com/news/claude-opus-4-6"
+source_type = "official"
+unit = "percent"
+variant = "modified prompt encouraging tool use and test writing; see system card §2.4"
+
+[[unranked]]
+model_id = "deepseek/deepseek-r1"
+[unranked.result]
+name = "SWE-bench Verified"
+score = 49.2
+evaluator = "DeepSeek"
+harness = "Agentless"
+metric = "Resolved"
+published_date = "2026-01-04"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+source_type = "official"
+unit = "percent"
+variant = "max generation 32768 tokens"
+
+[[unranked]]
 model_id = "huawei/openpangu-2.0-flash"
 [unranked.result]
 name = "SWE-bench Verified"

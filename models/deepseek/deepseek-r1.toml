@@ -37,6 +37,8 @@ name = "Aider Polyglot"
 score = 56.9
 metric = "percent correct"
 source = "https://aider.chat/docs/leaderboards/"
+source_type = "independent"
+evaluator = "Aider"
 date = "2025-01-20"
 
 [[benchmarks]]
@@ -59,3 +61,231 @@ score = 6.1
 metric = "success rate"
 source = "https://openrouter.ai/deepseek/deepseek-r1/benchmarks"
 date = "2026-03-11"
+
+# January 2025 release. Report v2, Table 8. Appendix D.1 gives task-specific sample counts (README gives a general 64).
+
+[[benchmarks]]
+name = "AIME 2024"
+score = 79.8
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question"
+dataset = "2024"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "MATH-500"
+score = 97.3
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 16 samples per question"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 71.5
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question; simple-evals prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "LiveCodeBench"
+score = 65.9
+metric = "Pass@1-COT"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 8 samples per question; CoT"
+dataset = "2024-08 to 2025-01"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "Codeforces"
+score = 2029
+metric = "rating"
+unit = "rating"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 16 samples per question"
+dataset = "10 Div. 2 contests, expert-crafted tests"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "MMLU-Redux"
+score = 92.9
+metric = "EM"
+unit = "percent"
+variant = "max generation 32768 tokens; zero-shot, Zero-Eval prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "MMLU-Pro"
+score = 84.0
+metric = "EM"
+unit = "percent"
+variant = "max generation 32768 tokens; modified zero-shot prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "DROP"
+score = 92.2
+metric = "F1"
+variant = "max generation 32768 tokens; 3-shot, simple-evals prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "IF-Eval"
+score = 83.3
+metric = "Prompt Strict"
+unit = "percent"
+variant = "max generation 32768 tokens"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "SimpleQA"
+score = 30.1
+metric = "Correct"
+unit = "percent"
+variant = "max generation 32768 tokens; simple-evals prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "FRAMES"
+score = 82.5
+metric = "accuracy"
+unit = "percent"
+variant = "max generation 32768 tokens"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "AlpacaEval"
+score = 87.6
+metric = "LC-winrate"
+unit = "percent"
+variant = "max generation 32768 tokens"
+version = "2.0"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "ArenaHard"
+score = 92.3
+variant = "max generation 32768 tokens; GPT-4-1106 judge"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "Codeforces"
+score = 96.3
+metric = "percentile"
+unit = "percentile"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 16 samples per question"
+dataset = "10 Div. 2 contests, expert-crafted tests"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+# Report label: SWE Verified. Appendix D.1 identifies SWE-Bench verified.
+name = "SWE-bench Verified"
+score = 49.2
+metric = "Resolved"
+unit = "percent"
+variant = "max generation 32768 tokens"
+harness = "Agentless"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+# Report label: Aider-Polyglot (Acc.), distinct from the Aider leaderboard run.
+name = "Aider Polyglot"
+score = 53.3
+metric = "accuracy"
+unit = "percent"
+variant = "max generation 32768 tokens; diff format"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "CNMO 2024"
+score = 78.8
+metric = "pass@1"
+unit = "percent"
+variant = "max generation 32768 tokens"
+dataset = "2024"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "CLUEWSC"
+score = 92.8
+metric = "EM"
+unit = "percent"
+variant = "max generation 32768 tokens; modified zero-shot prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "C-Eval"
+score = 91.8
+metric = "EM"
+unit = "percent"
+variant = "max generation 32768 tokens; modified zero-shot prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
+name = "C-SimpleQA"
+score = 63.7
+metric = "Correct"
+unit = "percent"
+variant = "max generation 32768 tokens"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"

@@ -472,9 +472,11 @@ name = "Humanity's Last Exam"
 score = 34.44
 dataset = "Final original HLE; 2,500 public questions, multimodal"
 effort = "max"
+evaluator = "Scale Labs"
 harness = "Scale Labs leaderboard"
 metric = "accuracy"
 source = "https://labs.scale.com/leaderboard/humanitys_last_exam"
+source_type = "independent"
 variant = "Scale Labs evaluation; temperature=0.0 when configurable (otherwise provider-stated); o3-mini-2025-01-31 extractor/judge; tool use not stated"
 
 [[unranked]]
@@ -483,10 +485,39 @@ model_id = "anthropic/claude-opus-4-6"
 name = "Humanity's Last Exam"
 score = 19.0
 dataset = "Final original HLE; 2,500 public questions, multimodal"
+evaluator = "Scale Labs"
 harness = "Scale Labs leaderboard"
 metric = "accuracy"
 source = "https://labs.scale.com/leaderboard/humanitys_last_exam"
+source_type = "independent"
 variant = "non-thinking; Scale Labs evaluation; temperature=0.0 when configurable (otherwise provider-stated); o3-mini-2025-01-31 extractor/judge; tool use not stated"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 40.0
+dataset = "2500 questions, multimodal"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=42"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; without tools; Claude Sonnet 4.5 grader"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "Humanity's Last Exam"
+score = 53.0
+dataset = "2500 questions, multimodal"
+effort = "max"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=42"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; web search and fetch; code execution; programmatic tool calling; compaction at 50k tokens up to 3M; domain blocklist; Claude Sonnet 4.5 grader; rescored"
 
 [[unranked]]
 model_id = "anthropic/claude-opus-4-7"

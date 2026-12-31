@@ -107,6 +107,8 @@ effort = "max"
 variant = "Scale Labs evaluation; temperature=0.0 when configurable (otherwise provider-stated); o3-mini-2025-01-31 extractor/judge; tool use not stated"
 harness = "Scale Labs leaderboard"
 source = "https://labs.scale.com/leaderboard/humanitys_last_exam"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "Humanity's Last Exam"
@@ -116,3 +118,462 @@ dataset = "Final original HLE; 2,500 public questions, multimodal"
 variant = "non-thinking; Scale Labs evaluation; temperature=0.0 when configurable (otherwise provider-stated); o3-mini-2025-01-31 extractor/judge; tool use not stated"
 harness = "Scale Labs leaderboard"
 source = "https://labs.scale.com/leaderboard/humanitys_last_exam"
+source_type = "independent"
+evaluator = "Scale Labs"
+
+# Claude Opus 4.6 System Card, March 6 revision. Pages refer to the PDF.
+# Release table and footnotes: https://www.anthropic.com/news/claude-opus-4-6
+
+[[benchmarks]]
+name = "SWE-bench Verified"
+score = 80.84
+metric = "resolved"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 25 trials; default temperature and top_p; thinking blocks included"
+dataset = "500 tasks"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=19"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "SWE-bench Verified"
+score = 81.42
+metric = "resolved"
+unit = "percent"
+variant = "modified prompt encouraging tool use and test writing; see system card §2.4"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/news/claude-opus-4-6"
+published_date = "2026-02-05"
+
+[[benchmarks]]
+name = "SWE-bench Multilingual"
+score = 77.83
+metric = "resolved"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 25 trials; default temperature and top_p; thinking blocks included"
+dataset = "300 tasks, 9 programming languages"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=19"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 65.4
+metric = "pass rate"
+unit = "percent"
+effort = "max"
+variant = "Harbor; default parser; 1x guaranteed / 3x ceiling; 1x timeouts; adaptive thinking; 89 tasks x 15 trials over 3 batches"
+version = "2.0"
+harness = "Terminus-2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=20"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 61.1
+metric = "pass rate"
+unit = "percent"
+effort = "medium"
+variant = "Harbor; default parser; 1x guaranteed / 3x ceiling; 1x timeouts"
+version = "2.0"
+harness = "Terminus-2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=20"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Terminal-Bench"
+score = 55.1
+metric = "pass rate"
+unit = "percent"
+effort = "low"
+variant = "Harbor; default parser; 1x guaranteed / 3x ceiling; 1x timeouts"
+version = "2.0"
+harness = "Terminus-2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=20"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenRCA"
+score = 33.6
+metric = "accuracy"
+unit = "percent"
+variant = "mean over 3 runs; all root cause elements must match"
+dataset = "Market"
+harness = "OpenRCA authors' agent harness"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenRCA"
+score = 37.3
+metric = "accuracy"
+unit = "percent"
+variant = "mean over 3 runs; all root cause elements must match"
+dataset = "Banking"
+harness = "OpenRCA authors' agent harness"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenRCA"
+score = 32.7
+metric = "accuracy"
+unit = "percent"
+variant = "mean over 3 runs; all root cause elements must match"
+dataset = "Telecom"
+harness = "OpenRCA authors' agent harness"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenRCA"
+score = 34.9
+metric = "accuracy"
+unit = "percent"
+variant = "mean over 3 runs; all root cause elements must match"
+dataset = "Overall"
+harness = "OpenRCA authors' agent harness"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "τ²-bench"
+score = 91.89
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+dataset = "Retail"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "τ²-bench"
+score = 99.25
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+dataset = "Telecom"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=21"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OSWorld-Verified"
+score = 72.7
+metric = "first-attempt success rate"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p; 1080p; maximum 100 action steps"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=22"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GPQA Diamond"
+score = 91.31
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=25"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "AIME 2025"
+score = 99.79
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p; without tools; possible contamination noted by Anthropic"
+dataset = "2025"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=25"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "MMMLU"
+score = 91.05
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+dataset = "all 14 non-English languages"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=25"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Real-World Finance"
+score = 64.1
+metric = "mean task completion"
+unit = "percent"
+variant = "code execution and tool use; rubric and preference grading"
+dataset = "Vendor-created: Anthropic / Real-World Finance; overall, approximately 50 tasks"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=28"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "MCP Atlas"
+score = 59.5
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "MCP Atlas"
+score = 62.7
+unit = "percent"
+effort = "high"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenAI MRCR"
+score = 91.9
+metric = "Mean Match Ratio"
+variant = "64k extended thinking; 1M context; mean over 5 trials; default sampling"
+dataset = "8 needles, (128k, 256k]"
+version = "v2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=30"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenAI MRCR"
+score = 93.0
+metric = "Mean Match Ratio"
+effort = "max"
+variant = "adaptive thinking; 1M context; mean over 5 trials; default sampling"
+dataset = "8 needles, (128k, 256k]"
+version = "v2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=30"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenAI MRCR"
+score = 78.3
+metric = "Mean Match Ratio"
+variant = "64k extended thinking; 1M context; mean over 5 trials; default sampling; internal evaluation exceeds public API limit"
+dataset = "8 needles, (524k, 1024k]"
+version = "v2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=30"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "OpenAI MRCR"
+score = 76.0
+metric = "Mean Match Ratio"
+effort = "max"
+variant = "adaptive thinking; 1M context; mean over 5 trials; default sampling; internal evaluation exceeds public API limit"
+dataset = "8 needles, (524k, 1024k]"
+version = "v2"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=30"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 41.2
+metric = "F1"
+variant = "64k extended thinking; 1M context; mean over 5 trials; default sampling; internal evaluation exceeds public API limit; empty prediction and empty reference score F1=1; prompt specifies exact depth"
+dataset = "BFS 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=30"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 38.7
+metric = "F1"
+effort = "max"
+variant = "adaptive thinking; 1M context; mean over 5 trials; default sampling; internal evaluation exceeds public API limit; empty prediction and empty reference score F1=1; prompt specifies exact depth"
+dataset = "BFS 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=30"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 61.5
+metric = "F1"
+variant = "64k extended thinking; 1M context; mean over 5 trials; default sampling; empty prediction and empty reference score F1=1; prompt specifies exact depth"
+dataset = "BFS 256K subset of 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=31"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 61.1
+metric = "F1"
+effort = "max"
+variant = "adaptive thinking; 1M context; mean over 5 trials; default sampling; empty prediction and empty reference score F1=1; prompt specifies exact depth"
+dataset = "BFS 256K subset of 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=31"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 71.1
+metric = "F1"
+variant = "64k extended thinking; 1M context; mean over 5 trials; default sampling; internal evaluation exceeds public API limit; empty prediction and empty reference score F1=1"
+dataset = "Parents 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=31"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 72.0
+metric = "F1"
+effort = "max"
+variant = "adaptive thinking; 1M context; mean over 5 trials; default sampling; internal evaluation exceeds public API limit; empty prediction and empty reference score F1=1"
+dataset = "Parents 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=31"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 95.1
+metric = "F1"
+variant = "64k extended thinking; 1M context; mean over 5 trials; default sampling; empty prediction and empty reference score F1=1"
+dataset = "Parents 256K subset of 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=31"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "GraphWalks"
+score = 95.4
+metric = "F1"
+effort = "max"
+variant = "adaptive thinking; 1M context; mean over 5 trials; default sampling; empty prediction and empty reference score F1=1"
+dataset = "Parents 256K subset of 1M"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=31"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 73.9
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; without tools; mean over both formats, 5 runs each"
+dataset = "Standard (10 options) and Vision"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=35"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "MMMU-Pro"
+score = 77.3
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; image cropping tool; mean over both formats, 5 runs each"
+dataset = "Standard (10 options) and Vision"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=35"
+published_date = "2026-03-06"
+
+# March 6 changelog, p. 2: 83.97 -> 83.73 (rescored), 86.81 -> 86.57 (affected problems rerun).
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 83.73
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "no thinking; web search and fetch; programmatic tool calling; compaction at 50k tokens; up to 10M tokens; rescored"
+harness = "single-agent"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=39"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "BrowseComp"
+score = 86.57
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "no thinking; orchestrator compaction at 50k tokens, up to 1M tokens; 200k per subagent with web search, fetch and programmatic tool calling; affected problems rerun"
+harness = "multi-agent"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=40"
+published_date = "2026-03-06"
+
+# HLE with tools revised from 53.1 to 53.0 after improved cheating detection (system card p. 2).
+
+[[benchmarks]]
+name = "Humanity's Last Exam"
+score = 40.0
+unit = "percent"
+variant = "adaptive thinking; without tools; Claude Sonnet 4.5 grader"
+dataset = "2500 questions, multimodal"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=42"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Humanity's Last Exam"
+score = 53.0
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; web search and fetch; code execution; programmatic tool calling; compaction at 50k tokens up to 3M; domain blocklist; Claude Sonnet 4.5 grader; rescored"
+dataset = "2500 questions, multimodal"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=42"
+published_date = "2026-03-06"

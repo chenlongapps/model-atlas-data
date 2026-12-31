@@ -2,6 +2,36 @@
 groups = []
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "BrowseComp"
+score = 83.73
+effort = "max"
+evaluator = "Anthropic"
+harness = "single-agent"
+metric = "accuracy"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=39"
+source_type = "official"
+unit = "percent"
+variant = "no thinking; web search and fetch; programmatic tool calling; compaction at 50k tokens; up to 10M tokens; rescored"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "BrowseComp"
+score = 86.57
+effort = "max"
+evaluator = "Anthropic"
+harness = "multi-agent"
+metric = "accuracy"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=40"
+source_type = "official"
+unit = "percent"
+variant = "no thinking; orchestrator compaction at 50k tokens, up to 1M tokens; 200k per subagent with web search, fetch and programmatic tool calling; affected problems rerun"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-5"
 [unranked.result]
 name = "BrowseComp"

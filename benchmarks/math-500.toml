@@ -1,0 +1,10 @@
+id = "math-500"
+name = "MATH-500"
+category = "mathematics"
+description = "Measures single-response mathematical problem solving on 500 problems randomly held out from the MATH test split for PRM800K. Sampling and answer grading can vary across evaluations."
+organization = "OpenAI"
+metric = "pass@1"
+unit = "percent"
+higher_is_better = true
+url = "https://github.com/openai/prm800k"
+methodology = "https://arxiv.org/pdf/2501.12948v2#page=40"

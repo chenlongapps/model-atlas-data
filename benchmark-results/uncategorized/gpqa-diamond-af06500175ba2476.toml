@@ -35,6 +35,19 @@ metric = "score"
 source = "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "GPQA Diamond"
+score = 91.31
+effort = "max"
+evaluator = "Anthropic"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=25"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; mean over 5 trials; default temperature and top_p"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-4-7"
 [unranked.result]
 name = "GPQA Diamond"
@@ -42,6 +55,45 @@ score = 94.2
 date = "2026-04-23"
 metric = "accuracy"
 source = "https://openai.com/index/introducing-gpt-5-5/"
+
+[[unranked]]
+model_id = "deepseek/deepseek-r1"
+[unranked.result]
+name = "GPQA Diamond"
+score = 71.5
+evaluator = "DeepSeek"
+metric = "pass@1"
+published_date = "2026-01-04"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+source_type = "official"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question; simple-evals prompt"
+
+[[unranked]]
+model_id = "deepseek/deepseek-r1-distill-llama-70b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 65.2
+evaluator = "DeepSeek"
+metric = "pass@1"
+published_date = "2026-01-04"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+source_type = "official"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question; simple-evals prompt"
+
+[[unranked]]
+model_id = "deepseek/deepseek-r1-distill-qwen-32b"
+[unranked.result]
+name = "GPQA Diamond"
+score = 62.1
+evaluator = "DeepSeek"
+metric = "pass@1"
+published_date = "2026-01-04"
+source = "https://arxiv.org/pdf/2501.12948v2#page=61"
+source_type = "official"
+unit = "percent"
+variant = "max generation 32768 tokens; temperature 0.6; top_p 0.95; 64 samples per question; simple-evals prompt"
 
 [[unranked]]
 model_id = "deepseek/deepseek-v4-flash"
