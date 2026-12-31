@@ -18,6 +18,8 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 
 ## 工作流程
 
+发现或收录新 Benchmark、扩展评测分类和历史版本、整理未分类成绩或专项回填历史成绩时使用 [benchmark-discovery](.agents/skills/benchmark-discovery/SKILL.md)。默认增量，发现和预览只读。用户明确要求收录新评测时按指定范围核验并新增定义。收录不受 Android 展示限制。新定义自动进入 model-sync 日常轮查。
+
 用户要求同步模型数据时使用 [model-sync](.agents/skills/model-sync/SKILL.md)，默认联合增量更新已收录评测的成绩、成本、正式版本和开放权重模型参数量。明确指定专项或只读预览时遵守相应范围。Models.dev 自动同步仍按下文的上游同步规则执行。
 
 1. 检查已有模型、成绩及相关 Benchmark 定义，确认身份和版本。

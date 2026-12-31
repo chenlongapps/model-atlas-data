@@ -4,6 +4,20 @@
 
 本页汇总既有核验方法，不保证来源网页、资源 URL 或版本始终有效。每次导入仍须确认精确模型、版本、档位及实验条件；动态资源失效时从官方页面重新定位，不猜 URL。以下链接是核验入口，不是自动采集或再分发授权。
 
+## 发现与回填
+
+[benchmark-discovery](../.agents/skills/benchmark-discovery/SKILL.md) 通过中英文检索和本地历史记录扩展评测范围。下表仅列常用入口。静态、停更、小规模、区域性及新发布评测均可核验收录，客户端自行选择展示范围。
+
+| 请求示例 | 预期行为 |
+| --- | --- |
+| `$benchmark-discovery discover category 语音识别` | 只读发现候选，区分 CER 和 WER |
+| `$benchmark-discovery preview uncategorized model deepseek` | 预览该机构未分类记录的定义、翻译、归类和补分，检查全库映射影响 |
+| `$benchmark-discovery incremental source 指定平台，收录已核实的新评测` | 在指定来源范围内新增定义并追溯历史模型 |
+| `$benchmark-discovery backfill 指定评测 ID` | 仅补该评测的历史成绩 |
+| `$benchmark-discovery full 继续上次全量发现并收录新评测` | 按[分批进度](../.agents/skills/benchmark-discovery/references/search.md#分批与恢复)续查，报告未完成范围 |
+
+新增定义由 [model-sync](../.agents/skills/model-sync/SKILL.md) 动态读取。归档定义用于查重，不参与当前构建的成绩映射。
+
 ## 常用入口与成本字段
 
 | 来源 | 成绩与方法 | 成本口径 |

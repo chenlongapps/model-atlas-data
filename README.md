@@ -58,6 +58,8 @@ Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos
 
 修改前阅读 [AGENTS.md](AGENTS.md)，具体格式见[数据规范](docs/data-format.md)。成绩只在模型 TOML 的 `[[benchmarks]]` 中维护，修改后运行构建并提交生成的 TOML。未知项省略，保留有效来源、原始精度及条件。新增 Benchmark 定义须先获用户确认。
 
+用 [benchmark-discovery](.agents/skills/benchmark-discovery/SKILL.md) 发现新评测、预览未分类成绩的归属或回填历史成绩。已有评测的日常更新由 [model-sync](.agents/skills/model-sync/SKILL.md) 负责。见[调用示例与续查](docs/benchmark-sources.md#发现与回填)。
+
 ### 模型参数量
 
 使用 `metadata.modelatlas.parameters`，分别记录完整总量和每 token 激活量，单位 B；不从名称推断。见[字段规范](docs/data-format.md#模型参数量)与[核验方法](docs/model-parameters.md)。
