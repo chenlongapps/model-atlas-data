@@ -35,3 +35,9 @@ context = 1_048_576
 [[weights]]
 label = "Hugging Face"
 url = "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1"
+
+[metadata.modelatlas.parameters]
+total_billion = 75.128393984
+active_billion = 3.439874304
+sources = ["https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1"]
+notes = "Official model card reports 75,128,393,984 total parameters and 3,439,874,304 active parameters per token."

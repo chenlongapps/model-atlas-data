@@ -175,6 +175,19 @@ source = "https://www.vals.ai/benchmarks/vals_index"
 version = "2.3"
 
 [[results]]
+model_id = "moonshotai/kimi-k3.2-flash"
+[results.result]
+name = "Vals Index"
+score = 67.297
+cost = 1.008226
+cost_unit = "USD/test"
+evaluator = "Vals AI"
+metric = "performance score"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.zR2sugtQ.json"
+source_type = "independent"
+version = "2.3"
+
+[[results]]
 model_id = "google/gemini-4-hydrogen"
 [results.result]
 name = "Vals Index"

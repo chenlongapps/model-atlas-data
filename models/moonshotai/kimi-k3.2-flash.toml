@@ -1570,3 +1570,15 @@ source = "https://livebench.ai/data/20261216/breakdown.json"
 source_type = "independent"
 evaluator = "LiveBench"
 effort = "max"
+
+# Vals Index 2.3 overall, all eight component tasks present. Official model page confirms identity; no reasoning effort reported.
+[[benchmarks]]
+name = "Vals Index"
+score = 67.297
+metric = "performance score"
+version = "2.3"
+cost = 1.008226
+cost_unit = "USD/test"
+source = "https://www.vals.ai/_astro/benchmark_view_vals_index.zR2sugtQ.json"
+source_type = "independent"
+evaluator = "Vals AI"
