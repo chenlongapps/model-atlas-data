@@ -37,9 +37,11 @@ cost = 1653.02
 cost_unit = "USD/evaluation"
 dataset = "all 66 tasks"
 effort = "max"
+evaluator = "Terminal-Bench / Harbor"
 harness = "Codex"
 metric = "task resolution rate"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+source_type = "independent"
 version = "4.1.0"
 
 [[results]]
@@ -277,9 +279,11 @@ cost = 68.69
 cost_unit = "USD/evaluation"
 dataset = "all 66 tasks"
 effort = "max"
+evaluator = "Terminal-Bench / Harbor"
 harness = "Claude Code"
 metric = "task resolution rate"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+source_type = "independent"
 version = "4.1.0"
 
 [[results]]

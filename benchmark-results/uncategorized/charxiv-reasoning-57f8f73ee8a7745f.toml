@@ -40,6 +40,36 @@ source = "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
 variant = "with code interpreter"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "CharXiv Reasoning"
+score = 68.5
+dataset = "1,000 questions from the validation split"
+effort = "max"
+evaluator = "Anthropic"
+metric = "accuracy"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=36"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; without tools; mean over 5 runs"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "CharXiv Reasoning"
+score = 77.4
+dataset = "1,000 questions from the validation split"
+effort = "max"
+evaluator = "Anthropic"
+metric = "accuracy"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=36"
+source_type = "official"
+unit = "percent"
+variant = "adaptive thinking; simple image cropping tool; mean over 5 runs"
+
+[[unranked]]
 model_id = "google/gemini-3.1-pro-preview"
 [unranked.result]
 name = "CharXiv Reasoning"

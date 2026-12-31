@@ -479,9 +479,11 @@ model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "Terminal-Bench"
 score = 70.2
+evaluator = "Artificial Analysis"
 harness = "Claude Code"
 metric = "pass@1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
 variant = "medium"
 version = "2.1"
 

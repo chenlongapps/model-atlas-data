@@ -6,27 +6,33 @@ model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "SWE-Atlas Codebase QnA"
 score = 33.3
+evaluator = "Scale Labs"
 harness = "Claude Code"
 metric = "score"
 source = "https://labs.scale.com/leaderboard/sweatlas-qna"
+source_type = "independent"
 
 [[unranked]]
 model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "SWE-Atlas Codebase QnA"
 score = 30
+evaluator = "Scale Labs"
 harness = "Mini-SWE-Agent"
 metric = "score"
 source = "https://labs.scale.com/leaderboard/sweatlas-qna"
+source_type = "independent"
 
 [[unranked]]
 model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "SWE-Atlas Codebase QnA"
 score = 71.9
+evaluator = "Artificial Analysis"
 harness = "Claude Code"
 metric = "pass@1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
 variant = "medium"
 
 [[unranked]]

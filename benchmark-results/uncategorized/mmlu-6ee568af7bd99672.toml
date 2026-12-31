@@ -2,6 +2,18 @@
 groups = []
 
 [[unranked]]
+model_id = "deepseek/deepseek-r1"
+[unranked.result]
+name = "MMLU"
+score = 90.8
+evaluator = "DeepSeek"
+published_date = "2026-01-04"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+source_type = "official"
+unit = "percent"
+variant = "max generation 32768 tokens; simple-evals prompt"
+
+[[unranked]]
 model_id = "microsoft/phi-4-mini"
 [unranked.result]
 name = "MMLU"

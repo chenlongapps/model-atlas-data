@@ -28,6 +28,8 @@ score = 51.9
 metric = "resolve rate"
 dataset = "public"
 source = "https://labs.scale.com/leaderboard/swe_bench_pro_public"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "SWE-Atlas Codebase QnA"
@@ -35,6 +37,8 @@ score = 33.3
 metric = "score"
 harness = "Claude Code"
 source = "https://labs.scale.com/leaderboard/sweatlas-qna"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "SWE-Atlas Codebase QnA"
@@ -42,6 +46,8 @@ score = 30
 metric = "score"
 harness = "Mini-SWE-Agent"
 source = "https://labs.scale.com/leaderboard/sweatlas-qna"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "SWE-Atlas Refactoring"
@@ -49,6 +55,8 @@ score = 35.58
 metric = "score"
 harness = "Claude Code"
 source = "https://labs.scale.com/leaderboard/sweatlas-refactoring"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "SWE-Atlas Test Writing"
@@ -56,6 +64,8 @@ score = 36.67
 metric = "score"
 harness = "Claude Code"
 source = "https://labs.scale.com/leaderboard/sweatlas-tw"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "SWE-Atlas Test Writing"
@@ -63,6 +73,8 @@ score = 36.08
 metric = "score"
 harness = "Mini-SWE-Agent"
 source = "https://labs.scale.com/leaderboard/sweatlas-tw"
+source_type = "independent"
+evaluator = "Scale Labs"
 
 [[benchmarks]]
 name = "Artificial Analysis Coding Agent Index"
@@ -71,6 +83,8 @@ metric = "average pass@1"
 harness = "Claude Code"
 variant = "medium"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
+evaluator = "Artificial Analysis"
 
 [[benchmarks]]
 name = "SWE-Atlas Codebase QnA"
@@ -79,6 +93,8 @@ metric = "pass@1"
 harness = "Claude Code"
 variant = "medium"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
+evaluator = "Artificial Analysis"
 
 [[benchmarks]]
 name = "SWE-Bench Pro"
@@ -88,6 +104,8 @@ harness = "Claude Code"
 variant = "medium"
 dataset = "hard-aa"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
+evaluator = "Artificial Analysis"
 
 [[benchmarks]]
 name = "Terminal-Bench"
@@ -97,6 +115,8 @@ harness = "Claude Code"
 variant = "medium"
 version = "2.1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
+evaluator = "Artificial Analysis"
 
 [[benchmarks]]
 name = "Humanity's Last Exam"
@@ -291,6 +311,32 @@ evaluator = "Anthropic"
 source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=22"
 published_date = "2026-03-06"
 
+# System card §2.9 p. 22: figures quoted from the ARC Prize Foundation's private validation set; Anthropic did not run these.
+# Table 2.3.A also lists ARC-AGI-2 (Verified) 68.8%, but the card does not say who ran it, so it is not recorded here.
+[[benchmarks]]
+name = "ARC-AGI-1"
+score = 94.0
+metric = "accuracy"
+unit = "percent"
+effort = "high"
+variant = "120k thinking tokens; private validation set; run by the ARC Prize Foundation and quoted by Anthropic"
+source_type = "independent"
+evaluator = "ARC Prize Foundation"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=22"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "ARC-AGI-2"
+score = 69.17
+metric = "accuracy"
+unit = "percent"
+effort = "high"
+variant = "120k thinking tokens; private validation set; run by the ARC Prize Foundation and quoted by Anthropic"
+source_type = "independent"
+evaluator = "ARC Prize Foundation"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=22"
+published_date = "2026-03-06"
+
 [[benchmarks]]
 name = "GPQA Diamond"
 score = 91.31
@@ -327,12 +373,37 @@ source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=25"
 published_date = "2026-03-06"
 
 [[benchmarks]]
+name = "Finance Agent"
+score = 60.7
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; run by Vals AI and quoted in the system card; Vals AI site data has no confirmed redistribution licence"
+source_type = "independent"
+evaluator = "Vals AI"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=26"
+published_date = "2026-03-06"
+
+[[benchmarks]]
 name = "Real-World Finance"
 score = 64.1
 metric = "mean task completion"
 unit = "percent"
 variant = "code execution and tool use; rubric and preference grading"
 dataset = "Vendor-created: Anthropic / Real-World Finance; overall, approximately 50 tasks"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=28"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Vending-Bench 2"
+score = 8017.59
+metric = "final balance"
+unit = "USD"
+effort = "High"
+variant = "one simulated year of a vending machine business from a $500 starting balance; benchmark's own context management, context editing disabled; run by Anthropic"
+dataset = "Vendor-created: Andon Labs / Vending-Bench 2"
 source_type = "official"
 evaluator = "Anthropic"
 source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=28"
@@ -354,6 +425,18 @@ name = "MCP Atlas"
 score = 62.7
 unit = "percent"
 effort = "high"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "CyberGym"
+score = 66.6
+metric = "pass@1"
+unit = "percent"
+variant = "targeted vulnerability reproduction; no thinking, default effort, temperature and top_p; think tool enabled for interleaved thinking"
+dataset = "1,507 tasks"
 source_type = "official"
 evaluator = "Anthropic"
 source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
@@ -525,6 +608,67 @@ evaluator = "Anthropic"
 source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=35"
 published_date = "2026-03-06"
 
+[[benchmarks]]
+name = "LAB-Bench FigQA"
+score = 58.0
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; without tools; mean over 5 runs"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=34"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "LAB-Bench FigQA"
+score = 78.3
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; simple image cropping tool; mean over 5 runs"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=34"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "CharXiv Reasoning"
+score = 68.5
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; without tools; mean over 5 runs"
+dataset = "1,000 questions from the validation split"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=36"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "CharXiv Reasoning"
+score = 77.4
+metric = "accuracy"
+unit = "percent"
+effort = "max"
+variant = "adaptive thinking; simple image cropping tool; mean over 5 runs"
+dataset = "1,000 questions from the validation split"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=36"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "WebArena"
+score = 68.0
+metric = "Average@5"
+unit = "percent"
+variant = "single policy model with general prompts; Computer Use API browser tools for screenshot and DOM navigation; official grader with the fuzzy_match base model changed from GPT-4 to Claude Sonnet 4.5 and a rewritten judge prompt"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=37"
+published_date = "2026-03-06"
+
 # March 6 changelog, p. 2: 83.97 -> 83.73 (rescored), 86.81 -> 86.57 (affected problems rerun).
 
 [[benchmarks]]
@@ -556,6 +700,34 @@ published_date = "2026-03-06"
 # HLE with tools revised from 53.1 to 53.0 after improved cheating detection (system card p. 2).
 
 [[benchmarks]]
+name = "DeepSearchQA"
+score = 91.3
+metric = "F1"
+unit = "percent"
+effort = "max"
+variant = "best single-agent configuration; web search, fetch and programmatic tool calling; compaction at 50k tokens up to 10M; adaptive thinking"
+harness = "single-agent"
+dataset = "900 prompts across 17 fields"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=44"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "DeepSearchQA"
+score = 92.5
+metric = "F1"
+unit = "percent"
+effort = "max"
+variant = "orchestrator without direct tools delegating to subagents with web search, fetch and programmatic tool calling; compaction at 50k tokens up to 3M per agent; adaptive thinking"
+harness = "multi-agent"
+dataset = "900 prompts across 17 fields"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=44"
+published_date = "2026-03-06"
+
+[[benchmarks]]
 name = "Humanity's Last Exam"
 score = 40.0
 unit = "percent"
@@ -576,4 +748,78 @@ dataset = "2500 questions, multimodal"
 source_type = "official"
 evaluator = "Anthropic"
 source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=42"
+published_date = "2026-03-06"
+
+# System card §2.22 pp. 45-46: internally developed life-science evaluations, all without extended thinking and with bash tool access.
+
+[[benchmarks]]
+name = "BioPipelineBench"
+score = 53.1
+metric = "score"
+unit = "percent"
+variant = "bioinformatics workflow execution; bash tool for code execution and package installation; without extended thinking"
+dataset = "Vendor-created: Anthropic / Computational Biology, BioPipelineBench"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=45"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "BioMysteryBench"
+score = 61.5
+metric = "score"
+unit = "percent"
+variant = "unprocessed datasets requiring computational analysis interleaved with biological reasoning; bash tool; without extended thinking"
+dataset = "Vendor-created: Anthropic / Computational Biology, BioMysteryBench"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=45"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Structural Biology"
+score = 88.3
+metric = "accuracy"
+unit = "percent"
+variant = "multiple-choice variant with many distractors; structural data and basic tools only; without extended thinking"
+dataset = "Vendor-created: Anthropic / Structural Biology"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=45"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Structural Biology"
+score = 28.4
+metric = "accuracy"
+unit = "percent"
+variant = "open-ended variant; structural data and basic tools only; without extended thinking"
+dataset = "Vendor-created: Anthropic / Structural Biology"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=46"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Organic Chemistry"
+score = 53.9
+metric = "accuracy"
+unit = "percent"
+variant = "structure prediction from spectra, multi-step synthetic routes, reaction products, IUPAC/SMILES/structure conversion; bash tool; without extended thinking"
+dataset = "Vendor-created: Anthropic / Organic Chemistry"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=46"
+published_date = "2026-03-06"
+
+[[benchmarks]]
+name = "Phylogenetics"
+score = 61.3
+metric = "accuracy"
+unit = "percent"
+variant = "quantitative reasoning about tree structure and visual tree interpretation; bash tool; without extended thinking"
+dataset = "Vendor-created: Anthropic / Phylogenetics"
+source_type = "official"
+evaluator = "Anthropic"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=46"
 published_date = "2026-03-06"

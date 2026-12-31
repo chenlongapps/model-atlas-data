@@ -1568,6 +1568,20 @@ source = "https://artificialanalysis.ai/models/gpt-6-2-sol"
 version = "5.0.1"
 
 [[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Artificial Analysis Intelligence Index"
+score = 64.0
+cost = 6.13
+cost_unit = "USD/task"
+evaluator = "Artificial Analysis"
+metric = "index score"
+source = "https://openai.com/index/introducing-gpt-6-3-astra/"
+source_type = "independent"
+variant = "score and cost per task as published by OpenAI; this is the 5.0.2 snapshot, distinct from the 5.1.1 leaderboard rows above"
+version = "5.0.2"
+
+[[unranked]]
 model_id = "openai/gpt-oss-120b"
 [unranked.result]
 name = "Artificial Analysis Intelligence Index"

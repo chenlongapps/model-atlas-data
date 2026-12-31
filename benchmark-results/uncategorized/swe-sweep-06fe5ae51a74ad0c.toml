@@ -2,6 +2,17 @@
 groups = []
 
 [[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "SWE-sweep"
+score = 13.1
+evaluator = "DeepSeek"
+harness = "Claude Code"
+metric = "subtask-weighted reward"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+source_type = "official"
+
+[[unranked]]
 model_id = "google/gemini-4-hydrogen"
 [unranked.result]
 name = "SWE-sweep"

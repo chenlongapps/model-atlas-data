@@ -6,18 +6,22 @@ model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "SWE-Atlas Test Writing"
 score = 36.67
+evaluator = "Scale Labs"
 harness = "Claude Code"
 metric = "score"
 source = "https://labs.scale.com/leaderboard/sweatlas-tw"
+source_type = "independent"
 
 [[unranked]]
 model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "SWE-Atlas Test Writing"
 score = 36.08
+evaluator = "Scale Labs"
 harness = "Mini-SWE-Agent"
 metric = "score"
 source = "https://labs.scale.com/leaderboard/sweatlas-tw"
+source_type = "independent"
 
 [[unranked]]
 model_id = "anthropic/claude-sonnet-4-6"

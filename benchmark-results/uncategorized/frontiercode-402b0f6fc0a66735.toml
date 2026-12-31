@@ -255,6 +255,19 @@ source = "https://cognition.com/frontiercode"
 version = "2.0"
 
 [[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "FrontierCode"
+score = 48.4
+cost = 7.78
+cost_unit = "USD/task"
+evaluator = "Artificial Analysis"
+source = "https://openai.com/index/introducing-gpt-6-3-astra/"
+source_type = "independent"
+variant = "AA-suffixed column; evaluator and metric label not stated in the launch table"
+version = "2.0"
+
+[[unranked]]
 model_id = "tencent/hy4"
 [unranked.result]
 name = "FrontierCode"

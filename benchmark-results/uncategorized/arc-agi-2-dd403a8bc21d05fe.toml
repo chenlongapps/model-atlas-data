@@ -2,6 +2,20 @@
 groups = []
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "ARC-AGI-2"
+score = 69.17
+effort = "high"
+evaluator = "ARC Prize Foundation"
+metric = "accuracy"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=22"
+source_type = "independent"
+unit = "percent"
+variant = "120k thinking tokens; private validation set; run by the ARC Prize Foundation and quoted by Anthropic"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-5"
 [unranked.result]
 name = "ARC-AGI-2"

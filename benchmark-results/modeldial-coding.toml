@@ -21,8 +21,10 @@ score = 75.46
 cost = 108.002576
 cost_unit = "USD/evaluation"
 effort = "max"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
 variant = "candidate_id=codex-local:gpt-6.3-astra:max"
 version = "V3"
 
@@ -34,8 +36,10 @@ score = 75.24
 cost = 49.194738
 cost_unit = "USD/evaluation"
 effort = "xhigh"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
 variant = "candidate_id=codex-local:gpt-6.3-astra:xhigh"
 version = "V3"
 
@@ -47,8 +51,10 @@ score = 74.7
 cost = 53.456608
 cost_unit = "USD/evaluation"
 effort = "high"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
 variant = "candidate_id=codex-local:gpt-6.3-astra:high"
 version = "V3"
 
@@ -60,8 +66,10 @@ score = 74.2
 cost = 21.611079
 cost_unit = "USD/evaluation"
 effort = "medium"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
 variant = "candidate_id=codex-local:gpt-6.3-astra:medium"
 version = "V3"
 
@@ -125,8 +133,10 @@ score = 70.6
 cost = 16.743086
 cost_unit = "USD/evaluation"
 effort = "low"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
 variant = "candidate_id=codex-local:gpt-6.3-astra:low"
 version = "V3"
 
@@ -639,8 +649,10 @@ score = 54.45
 cost = 2.088064
 cost_unit = "USD/evaluation"
 effort = "max"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
 variant = "candidate_id=deepseek:deepseek-v4.1-flash-1214:max"
 version = "V3"
 

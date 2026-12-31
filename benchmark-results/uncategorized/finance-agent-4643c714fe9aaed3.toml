@@ -15,6 +15,20 @@ source = "https://www.vals.ai/models/alibaba_qwen4-max"
 version = "2.1"
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "Finance Agent"
+score = 60.7
+effort = "max"
+evaluator = "Vals AI"
+metric = "accuracy"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=26"
+source_type = "independent"
+unit = "percent"
+variant = "adaptive thinking; run by Vals AI and quoted in the system card; Vals AI site data has no confirmed redistribution licence"
+
+[[unranked]]
 model_id = "google/gemini-3.8-flash"
 [unranked.result]
 name = "Finance Agent"

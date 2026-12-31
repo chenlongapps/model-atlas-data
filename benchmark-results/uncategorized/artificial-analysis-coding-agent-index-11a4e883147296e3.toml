@@ -6,9 +6,11 @@ model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "Artificial Analysis Coding Agent Index"
 score = 51.3
+evaluator = "Artificial Analysis"
 harness = "Claude Code"
 metric = "average pass@1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
 variant = "medium"
 
 [[unranked]]

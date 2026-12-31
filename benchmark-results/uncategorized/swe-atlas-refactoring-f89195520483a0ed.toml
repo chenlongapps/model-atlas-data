@@ -6,9 +6,11 @@ model_id = "anthropic/claude-opus-4-6"
 [unranked.result]
 name = "SWE-Atlas Refactoring"
 score = 35.58
+evaluator = "Scale Labs"
 harness = "Claude Code"
 metric = "score"
 source = "https://labs.scale.com/leaderboard/sweatlas-refactoring"
+source_type = "independent"
 
 [[unranked]]
 model_id = "anthropic/claude-opus-4-7"

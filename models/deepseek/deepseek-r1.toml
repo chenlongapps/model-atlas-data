@@ -123,6 +123,17 @@ source = "https://arxiv.org/pdf/2501.12948v2#page=41"
 published_date = "2026-01-04"
 
 [[benchmarks]]
+# Metric label conflicts between the two official publications: arXiv Table 8 lists MMLU (EM), the Hugging Face card lists MMLU (Pass@1) for the same 90.8. Omitted until resolved.
+name = "MMLU"
+score = 90.8
+unit = "percent"
+variant = "max generation 32768 tokens; simple-evals prompt"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://arxiv.org/pdf/2501.12948v2#page=41"
+published_date = "2026-01-04"
+
+[[benchmarks]]
 name = "MMLU-Redux"
 score = 92.9
 metric = "EM"

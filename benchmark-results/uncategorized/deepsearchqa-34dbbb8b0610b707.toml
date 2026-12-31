@@ -2,6 +2,38 @@
 groups = []
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "DeepSearchQA"
+score = 91.3
+dataset = "900 prompts across 17 fields"
+effort = "max"
+evaluator = "Anthropic"
+harness = "single-agent"
+metric = "F1"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=44"
+source_type = "official"
+unit = "percent"
+variant = "best single-agent configuration; web search, fetch and programmatic tool calling; compaction at 50k tokens up to 10M; adaptive thinking"
+
+[[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "DeepSearchQA"
+score = 92.5
+dataset = "900 prompts across 17 fields"
+effort = "max"
+evaluator = "Anthropic"
+harness = "multi-agent"
+metric = "F1"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=44"
+source_type = "official"
+unit = "percent"
+variant = "orchestrator without direct tools delegating to subagents with web search, fetch and programmatic tool calling; compaction at 50k tokens up to 3M per agent; adaptive thinking"
+
+[[unranked]]
 model_id = "anthropic/claude-opus-5"
 [unranked.result]
 name = "DeepSearchQA"

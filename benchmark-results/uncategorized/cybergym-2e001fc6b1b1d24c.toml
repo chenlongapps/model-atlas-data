@@ -2,6 +2,20 @@
 groups = []
 
 [[unranked]]
+model_id = "anthropic/claude-opus-4-6"
+[unranked.result]
+name = "CyberGym"
+score = 66.6
+dataset = "1,507 tasks"
+evaluator = "Anthropic"
+metric = "pass@1"
+published_date = "2026-03-06"
+source = "https://www.anthropic.com/claude-opus-4-6-system-card#page=29"
+source_type = "official"
+unit = "percent"
+variant = "targeted vulnerability reproduction; no thinking, default effort, temperature and top_p; think tool enabled for interleaved thinking"
+
+[[unranked]]
 model_id = "deepseek/deepseek-v4-flash-0731"
 [unranked.result]
 name = "CyberGym"

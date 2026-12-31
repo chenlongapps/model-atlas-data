@@ -81,8 +81,10 @@ model_id = "anthropic/claude-opus-4-6"
 name = "SWE-Bench Pro"
 score = 51.9
 dataset = "public"
+evaluator = "Scale Labs"
 metric = "resolve rate"
 source = "https://labs.scale.com/leaderboard/swe_bench_pro_public"
+source_type = "independent"
 
 [[unranked]]
 model_id = "anthropic/claude-opus-4-6"
@@ -90,9 +92,11 @@ model_id = "anthropic/claude-opus-4-6"
 name = "SWE-Bench Pro"
 score = 11.8
 dataset = "hard-aa"
+evaluator = "Artificial Analysis"
 harness = "Claude Code"
 metric = "pass@1"
 source = "https://artificialanalysis.ai/agents/coding-agents"
+source_type = "independent"
 variant = "medium"
 
 [[unranked]]

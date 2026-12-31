@@ -66,8 +66,10 @@ model_id = "openai/gpt-6.3-astra"
 name = "ModelDial Writing"
 score = 88.23058712121212
 effort = "max"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+source_type = "independent"
 variant = "model_id=gpt-6.3-astra; configuration_id=sha256:038bcecd7d026e4d74bc6dd56fc8d89384547138d2580b75ae9f65d18dfc0aa0"
 
 [[results]]
@@ -236,8 +238,10 @@ model_id = "deepseek/deepseek-v4.1-flash-1214"
 name = "ModelDial Writing"
 score = 77.58380681818183
 effort = "max"
+evaluator = "ModelDial"
 metric = "overall score"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+source_type = "independent"
 variant = "model_id=deepseek-v4.1-flash-1214; configuration_id=sha256:ffcb01c766bbde71ec8fa3c0ce8ec9a8c028eaa2e3d1c95b4011750e7e668498; local_sol_max_review"
 
 [[results]]

@@ -318,6 +318,17 @@ variant = "pass@1 averaged over three repeats"
 version = "0.1.0"
 
 [[unranked]]
+model_id = "deepseek/deepseek-v4.1-flash-1214"
+[unranked.result]
+name = "Terminal-Bench-Science"
+score = 46.5
+evaluator = "DeepSeek"
+harness = "Claude Code"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+source_type = "official"
+version = "0.1"
+
+[[unranked]]
 model_id = "fireworks/ember-1"
 [unranked.result]
 name = "Terminal-Bench-Science"
@@ -1090,6 +1101,17 @@ metric = "task resolution rate"
 source = "https://www.vals.ai/benchmarks/terminal-bench-science"
 variant = "single-run pass@1; infrastructure/provider-error retries only; eight-hour task limit"
 version = "0.1.0"
+
+[[unranked]]
+model_id = "openai/gpt-6.3-astra"
+[unranked.result]
+name = "Terminal-Bench-Science"
+score = 78.9
+cost = 10.28
+cost_unit = "USD/task"
+source = "https://openai.com/index/introducing-gpt-6-3-astra/"
+variant = "score and cost per task as published by OpenAI; the post does not say who ran it or which metric is shown"
+version = "0.1"
 
 [[unranked]]
 model_id = "reflection/beam-1.0-501b-a23b"

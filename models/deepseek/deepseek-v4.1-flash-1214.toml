@@ -45,6 +45,8 @@ version = "5.1.1"
 effort = "Max"
 score = 39.5650351114304
 source = "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+source_type = "independent"
+evaluator = "Artificial Analysis"
 cost = 1.1724037547535622
 cost_unit = "USD/weighted task"
 
@@ -55,6 +57,8 @@ version = "5.1.1"
 effort = "High"
 score = 37.4344274081691
 source = "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high"
+source_type = "independent"
+evaluator = "Artificial Analysis"
 cost = 1.1384999229271155
 cost_unit = "USD/weighted task"
 
@@ -68,6 +72,8 @@ dataset = "all 66 tasks"
 effort = "max"
 harness = "Claude Code"
 source = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+source_type = "independent"
+evaluator = "Terminal-Bench / Harbor"
 cost = 68.69
 cost_unit = "USD/evaluation"
 
@@ -81,6 +87,8 @@ metric = "performance score"
 version = "2.3"
 effort = "max"
 source = "https://www.vals.ai/_astro/benchmark_view_vals_index.BIUUkKz-.json"
+source_type = "independent"
+evaluator = "Vals AI"
 
 [[benchmarks]]
 name = "ModelDial Coding"
@@ -92,6 +100,8 @@ variant = "candidate_id=deepseek:deepseek-v4.1-flash-1214:max"
 cost = 2.088064
 cost_unit = "USD/evaluation"
 source = "https://modeldial.com/data/overview.json"
+source_type = "independent"
+evaluator = "ModelDial"
 
 [[benchmarks]]
 name = "ModelDial Writing"
@@ -100,3 +110,47 @@ metric = "overall score"
 effort = "max"
 variant = "model_id=deepseek-v4.1-flash-1214; configuration_id=sha256:ffcb01c766bbde71ec8fa3c0ce8ec9a8c028eaa2e3d1c95b4011750e7e668498; local_sol_max_review"
 source = "https://modeldial.com/data/writing-leaderboard.json"
+source_type = "independent"
+evaluator = "ModelDial"
+
+# Hugging Face model card table, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214.
+# Coding-agent rows use the Claude Code harness per the card. The card reports Terminal-Bench 4.1 as 61.1, while the
+# Terminal-Bench leaderboard run kept above is 56.97 with no stated configuration difference; that value is not
+# duplicated here until the divergence is explained. Competitor columns are not copied to those models.
+
+[[benchmarks]]
+name = "Terminal-Bench-Science"
+score = 46.5
+version = "0.1"
+harness = "Claude Code"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+
+[[benchmarks]]
+name = "SWE-sweep"
+score = 13.1
+metric = "subtask-weighted reward"
+harness = "Claude Code"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+
+[[benchmarks]]
+name = "OSWorld"
+score = 83.3
+version = "2.1"
+variant = "official offline subset without internet access"
+dataset = "V2.1 offline subset, 82 tasks"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+
+[[benchmarks]]
+name = "THU-ResearchMath"
+score = 65.7
+variant = "private Tsinghua University benchmark; scoring protocol not disclosed"
+dataset = "Vendor-created: Tsinghua University / THU-ResearchMath; 65 research-level mathematics problems"
+source_type = "official"
+evaluator = "DeepSeek"
+source = "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
