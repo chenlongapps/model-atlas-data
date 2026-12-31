@@ -23,6 +23,17 @@ open_weights = true
 release_date = "2026-12-03"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+total_billion = 31.4
+sources = ["https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/blob/7afe5258479f60e3a1f00d44070fd8ced82f3bb4/README.md"]
+notes = "Official approximate full-model total includes the audio encoder and projector. Does not include the separate companion reasoning router. No per-token active count disclosed."
+
+[[metadata.modelatlas.parameters.components]]
+name = "SwiGLU audio projector"
+total_billion = 0.053
+sources = ["https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/blob/7afe5258479f60e3a1f00d44070fd8ced82f3bb4/README.md"]
+notes = "Official approximate 53M projector parameters within the full model; excludes the separate rank-8 Whisper LoRA."
+
 [modalities]
 input = ["text", "audio"]
 output = ["text"]

@@ -24,6 +24,15 @@ open_weights = true
 release_date = "2026-12-17"
 license = "Apache-2.0"
 
+[metadata.modelatlas.parameters]
+notes = "Only the unmerged rank-64 LoRA adapter is published by Paper Instruments. Full-model and per-token active parameter counts are not independently disclosed for this release; the base model's nominal specification is not treated as the adapter-inclusive total."
+
+[[metadata.modelatlas.parameters.components]]
+name = "Unmerged LoRA adapter"
+total_billion = 8.36
+sources = ["https://huggingface.co/paperinstruments/Ultramarine-1.5-Flash-LoRA/blob/043ef7fa7145f058cbfd9dc9a34834879efaae20/README.md"]
+notes = "Official reported trainable parameter count for the unmerged adapter; not the complete model or per-token activated parameter count."
+
 [modalities]
 input = ["text", "image/png", "image/jpeg"]
 output = ["text"]
