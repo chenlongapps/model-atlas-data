@@ -106,10 +106,11 @@ function pagination(total, s, update) {
 }
 function listing(kind) {
   const isModel = kind === 'models', s = state[kind];
-  const collection = isModel ? data.models : data.benchmarks;
+  const collection = isModel ? data.models : (data.selectedBenchmarks ?? data.benchmarks);
   const output = el('div');
   const update = () => {
-    let items = isModel ? filterModels(collection, s) : filterBenchmarks(collection, s);
+    let items = isModel ? filterModels(collection, s)
+      : filterBenchmarks(collection, { ...s, preserveOrder: !!data.selectedBenchmarks });
     const values = isModel ? {
       name: ([id, item]) => item.name || id, lab: ([id]) => modelLab(id), release: ([, item]) => item.release_date,
       weights: ([, item]) => typeof item.open_weights === 'boolean' ? (item.open_weights ? 'open' : 'closed') : undefined,

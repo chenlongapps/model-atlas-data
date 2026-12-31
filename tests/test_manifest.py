@@ -27,6 +27,7 @@ class ManifestTests(unittest.TestCase):
                  "-c", "commit.gpgsign=false", "commit", "-qm", "fixture")
         self.write(self.output / "models.json", b'{"model": 1}\n')
         self.write(self.output / "benchmarks.json", b'{}\n')
+        self.write(self.output / "benchmark-selection.json", b'[]\n')
         self.write(self.output / "benchmark-results.json", b'{"benchmarks":{},"uncategorized":{}}\n')
         self.write(self.output / "i18n/zh-CN.json", '"中文"\n'.encode())
         self.write(self.output / "LICENSE.models-dev", b"license\n")

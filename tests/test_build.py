@@ -100,6 +100,33 @@ class BuildTests(unittest.TestCase):
         self.assertFalse((self.output / "benchmarks.json").exists())
         return stderr
 
+    def test_selection_uses_numeric_versions_and_preserves_full_catalog(self):
+        for version in ("1.9", "1.10"):
+            self.write(f"benchmarks/bench-{version}.toml",
+                       DEFINITION.replace("example-bench", f"bench-{version}").replace("1.0", version))
+        self.write("config/benchmark-selection.toml", '''
+[[benchmarks]]
+name = "Example Bench"
+version = "latest"
+[[benchmarks]]
+id = "example-bench"
+''')
+        code, _, stderr = self.run_build()
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(self.read_json("benchmark-selection.json"), ["bench-1.10", "example-bench"])
+        self.assertEqual(len(self.read_json("benchmarks.json")), 3)
+
+    def test_invalid_selection_fails_before_writing(self):
+        latest = '[[benchmarks]]\nname = "Example Bench"\nversion = "latest"\n'
+        self.write("config/benchmark-selection.toml", '[[benchmarks]]\nid = "missing"')
+        self.assert_failure("unknown ID missing")
+        self.write("config/benchmark-selection.toml", latest + '[[benchmarks]]\nid = "example-bench"')
+        self.assert_failure("duplicate ID example-bench")
+        self.write("config/benchmark-selection.toml", latest)
+        self.write("benchmarks/other.toml", DEFINITION.replace("example-bench", "other")
+                   .replace("1.0", "1.0.0").replace("accuracy", "score"))
+        self.assert_failure("ambiguous latest")
+
     def test_builds_direct_id_maps_and_separate_localization(self):
         code, stdout, stderr = self.run_build()
         self.assertEqual(code, 0, stderr)
@@ -110,6 +137,7 @@ class BuildTests(unittest.TestCase):
         definition = tomllib.loads(DEFINITION)
         del definition["id"]
         self.assertEqual(self.read_json("benchmarks.json"), {"example-bench": definition})
+        self.assertEqual(self.read_json("benchmark-selection.json"), [])
         self.assertEqual(self.read_json("i18n/zh-CN.json"), tomllib.loads(LOCALE))
         raw = (self.output / "i18n/zh-CN.json").read_bytes()
         self.assertIn("模型描述。".encode(), raw)

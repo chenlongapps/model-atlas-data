@@ -42,6 +42,7 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 | --- | --- |
 | [models.json](https://chenlongapps.github.io/model-atlas-data/models.json) | 模型 ID → 档案及逐条成绩 |
 | [benchmarks.json](https://chenlongapps.github.io/model-atlas-data/benchmarks.json) | 评测 ID → 定义 |
+| [benchmark-selection.json](https://chenlongapps.github.io/model-atlas-data/benchmark-selection.json) | Web 精选评测 ID 数组，按展示顺序排列 |
 | [benchmark-results.json](https://chenlongapps.github.io/model-atlas-data/benchmark-results.json) | 评测 ID → 按分数排列的成绩，含未分类评测 |
 | [i18n/zh-CN.json](https://chenlongapps.github.io/model-atlas-data/i18n/zh-CN.json) | 简体中文描述 |
 | [logos.json](https://chenlongapps.github.io/model-atlas-data/logos.json) | [Logo 预览](https://chenlongapps.github.io/model-atlas-data/#/logos)、模型/家族解析结果、家族覆盖统计与追溯、主分类、相对路径、格式、大小和 SHA-256 |
@@ -55,6 +56,12 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos.json` 的 `rights` 字段记录每个素材的权利状态（`clear` / `unconfirmed` / `restricted`），`restricted` 表示条款明确禁止或须审批而未获批准、仅按描述性识别使用，收到权利人异议即撤除。SVG 采用无固定显示尺寸的正方形 viewBox；客户端按比例负责最终尺寸，保留官方安全区域。详见 [Logo 资源规范](docs/logos.md)。
 
 ## 维护数据
+
+Web 的 `#/benchmarks` 列表、计数和分类筛选由 [config/benchmark-selection.toml](config/benchmark-selection.toml) 控制。按展示顺序添加 `[[benchmarks]]`，用 `id` 固定定义，或用正式 `name` 和 `version = "latest"` 跟随仓库内最新版本。构建按数字分段比较版本号（允许 `v` / `V` 前缀，忽略末尾的零段），不参与比较的版本可用 ID 指定。无匹配、最高版本有多个定义或选择重复时构建失败。
+
+修改配置后运行 `python3 scripts/build.py`。要恢复全部展示，可将文件内容替换为 `benchmarks = []`。全局搜索、详情页和全量数据保持不变。
+
+`model-sync` 的默认评测轮查也使用此配置。配置为空时暂停默认评测轮查；可明确指定其他评测或要求同步全部已收录评测。参数同步独立执行。
 
 修改前阅读 [AGENTS.md](AGENTS.md)，具体格式见[数据规范](docs/data-format.md)。成绩只在模型 TOML 的 `[[benchmarks]]` 中维护，修改后运行构建并提交生成的 TOML。未知项省略，保留有效来源、原始精度及条件。可靠的 Benchmark 定义、别名、版本与翻译已授权自动维护。
 

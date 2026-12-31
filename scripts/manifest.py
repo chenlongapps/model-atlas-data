@@ -19,7 +19,7 @@ else:
 
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE_PATHS = ("models", "benchmarks", "archive/benchmarks", "i18n", "scripts/build.py",
+SOURCE_PATHS = ("models", "benchmarks", "config/benchmark-selection.toml", "archive/benchmarks", "i18n", "scripts/build.py",
                 "scripts/benchmark_results.py", "scripts/manifest.py", "LICENSE.models-dev",
                 "logos", "docs/third-party-notices.txt", "scripts/logo_resources.py")
 
@@ -59,7 +59,7 @@ def create_manifest(root, output):
     actual_json = {p.relative_to(output).as_posix() for p in output.rglob("*.json")
                    if p.relative_to(output).as_posix() != "manifest.json"}
     # Android's v1 manifest reader only accepts its known files and locale paths.
-    expected_json = (paths - {"LICENSE.models-dev"}) | {JSON_FILE}
+    expected_json = (paths - {"LICENSE.models-dev"}) | {JSON_FILE, "benchmark-selection.json"}
     logo_files = output_files(root, output)
     if logo_files:
         expected_json.add("logos.json")

@@ -72,12 +72,14 @@ export function filterModels(models, { query = '', lab = '', weights = '', sort 
   });
 }
 
-export function filterBenchmarks(definitions, { query = '', category = '' } = {}) {
+export function filterBenchmarks(definitions, { query = '', category = '', preserveOrder = false } = {}) {
   const term = query.trim().toLowerCase();
-  return Object.entries(definitions || {}).filter(([id, d]) =>
+  const matches = Object.entries(definitions || {}).filter(([id, d]) =>
     `${id} ${d.name || ''} ${d.category || ''} ${d.organization || ''} ${d.full_name || ''} ${(d.aliases || []).join(' ')} ${(d.capabilities || []).join(' ')}`.toLowerCase().includes(term) &&
     (!category || d.category === category || d.capabilities?.includes(category))
-  ).sort(([a, x], [b, y]) => {
+  );
+  if (preserveOrder) return matches;
+  return matches.sort(([a, x], [b, y]) => {
     // Editorial display priority, not a benchmark result; missing values stay last.
     const hasX = Number.isFinite(x.popularity) && x.popularity >= 0 && x.popularity <= 1;
     const hasY = Number.isFinite(y.popularity) && y.popularity >= 0 && y.popularity <= 1;
@@ -163,10 +165,14 @@ export async function loadData(fetcher = fetch) {
     if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
     return response.json();
   }
-  const [models, benchmarks, locale, manifest, logos] = await Promise.all([
+  const [models, benchmarks, locale, manifest, logos, selection] = await Promise.all([
     json('./models.json'), json('./benchmarks.json'),
     json('./i18n/zh-CN.json').catch(() => ({})), json('./manifest.json').catch(() => null),
     json('./logos.json').catch(() => null),
+    json('./benchmark-selection.json').catch(() => null),
   ]);
-  return { models, benchmarks, locale, manifest, logos, index: buildIndex(models, benchmarks) };
+  const selectedBenchmarks = Array.isArray(selection) && selection.length
+    ? Object.fromEntries(selection.filter(id => Object.hasOwn(benchmarks, id)).map(id => [id, benchmarks[id]]))
+    : null;
+  return { models, benchmarks, selectedBenchmarks, locale, manifest, logos, index: buildIndex(models, benchmarks) };
 }

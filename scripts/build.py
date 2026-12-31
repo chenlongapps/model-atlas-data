@@ -281,8 +281,48 @@ def check_references(models, definitions, locales):
     return warnings
 
 
+def benchmark_selection(root, definitions):
+    path = root / "config/benchmark-selection.toml"
+    require(not path.is_symlink(), f"{path}: symlink not allowed")
+    if not path.exists():
+        return []
+    with path.open("rb") as source:
+        config = tomllib.load(source)
+    require(set(config) == {"benchmarks"} and isinstance(config["benchmarks"], list),
+            f"{path.name}: expected [[benchmarks]]")
+    selected = []
+    for n, entry in enumerate(config["benchmarks"], 1):
+        label = f"{path.name}: benchmarks #{n}"
+        fields(entry, {"id": str, "name": str, "version": str}, label)
+        if set(entry) == {"id"}:
+            identifier = entry["id"]
+            require(identifier in definitions, f"{label}: unknown ID {identifier}")
+        else:
+            require(set(entry) == {"name", "version"} and entry["version"] == "latest",
+                    f"{label}: expected id or name with version = 'latest'")
+            name = entry["name"]
+            versions = {}
+            for key, definition in definitions.items():
+                if definition["name"] != name:
+                    continue
+                version = definition.get("version", "")
+                if re.fullmatch(r"[vV]?[0-9]+(?:\.[0-9]+)*", version):
+                    parts = [int(p) for p in version.lstrip("vV").split(".")]
+                    while len(parts) > 1 and parts[-1] == 0:
+                        parts.pop()
+                    versions.setdefault(tuple(parts), []).append(key)
+            require(versions, f"{label}: no numeric version for {name}")
+            latest = versions[max(versions)]
+            require(len(latest) == 1, f"{label}: ambiguous latest for {name}; specify id: {latest}")
+            identifier = latest[0]
+        require(identifier not in selected, f"{label}: duplicate ID {identifier}")
+        selected.append(identifier)
+    return selected
+
+
 def build(root, output, *, write_results=True):
     models, definitions, locales = load_sources(root)
+    selection = benchmark_selection(root, definitions)
     index = benchmark_results.definition_index(definitions.items())
     for selector, ids in benchmark_results.selector_conflicts(index):
         if any(selector[0] != definitions[i]["name"] or selector[2] != definitions[i]["metric"]
@@ -291,6 +331,7 @@ def build(root, output, *, write_results=True):
     results, warnings = benchmark_results.collect_results(models, definitions)
     warnings.extend(check_references(models, definitions, locales))
     documents = {Path("models.json"): models, Path("benchmarks.json"): definitions,
+                 Path("benchmark-selection.json"): selection,
                  Path(benchmark_results.JSON_FILE): results}
     documents.update({Path("i18n") / f"{language}.json": data for language, data in locales.items()})
     logo_index, logo_files = logo_resources.load(root, models)

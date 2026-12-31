@@ -65,6 +65,7 @@ python3 scripts/preview.py
 ```text
 models.json
 benchmarks.json
+benchmark-selection.json
 benchmark-results.json
 logos.json
 logos/models/{id}.svg 或 .png
@@ -90,7 +91,7 @@ llms.txt
 | `files` | JSON 与许可文件的相对路径 → 实际字节的 `sha256`（小写十六进制）、`size`（字节）；不含 manifest 自身 |
 | `data_version` | `sha256:` 加规范化 `files` 对象的 SHA-256 |
 
-`files` 包含 `models.json`、`benchmarks.json`、所有构建的 `i18n/*.json` 和 `LICENSE.models-dev`。Android 的 v1 清单校验仅接受这些路径，因此 `benchmark-results.json` 随发布包提供，独立于 `files` 和 `data_version`。规范化使用 UTF-8 JSON、按键排序、不转义非 ASCII、无多余空格、不添加末尾换行，参见 `json.dumps(files, ensure_ascii=False, sort_keys=True, separators=(",", ":"))`。同一清单及内容得到同一数据版本，不受 Git 提交或生成时间影响。哈希检测一致性，不提供签名或真实性保证。
+`files` 包含 `models.json`、`benchmarks.json`、所有构建的 `i18n/*.json` 和 `LICENSE.models-dev`。Android 的 v1 清单校验仅接受这些路径，因此 `benchmark-results.json` 和 `benchmark-selection.json` 随发布包提供，独立于 `files` 和 `data_version`。规范化使用 UTF-8 JSON、按键排序、不转义非 ASCII、无多余空格、不添加末尾换行，参见 `json.dumps(files, ensure_ascii=False, sort_keys=True, separators=(",", ":"))`。同一清单及内容得到同一数据版本，不受 Git 提交或生成时间影响。哈希检测一致性，不提供签名或真实性保证。
 
 有 Logo 源文件时，manifest 另含 `logo_files`（索引、资产及 third-party-notices.txt 的 SHA-256 与 size）和 `logo_version`（其规范化 SHA-256）。旧 v1 的 files/data_version 原样兼容；新客户端独立按 logo_version 缓存。详见 [Logo 规范](logos.md)。
 

@@ -298,7 +298,7 @@ test('optional manifest and locale failures do not block the page; required erro
   const calls = [];
   const fetcher = async path => {
     calls.push(path);
-    if (path.includes('manifest') || path.includes('logos')) throw new Error('offline');
+    if (path.includes('manifest') || path.includes('logos') || path.includes('selection')) throw new Error('offline');
     if (path.includes('i18n')) return { ok: false, status: 404 };
     return { ok: true, json: async () => ({}) };
   };
@@ -307,7 +307,8 @@ test('optional manifest and locale failures do not block the page; required erro
   assert.deepEqual(loaded.locale, {});
   assert.equal(loaded.index.byModel.size, 0);
   assert.equal(loaded.logos, null);
-  assert.equal(calls.length, 5);
+  assert.equal(loaded.selectedBenchmarks, null);
+  assert.equal(calls.length, 6);
   await assert.rejects(loadData(async () => ({ ok: false, status: 500 })), /models.json/);
 });
 test('language preference overrides browser languages; unsupported languages fall back', () => {
@@ -387,7 +388,8 @@ test('detail pages preserve results, optional prices and parameter provenance', 
     location: { hash: '#/benchmarks/b1' },
     navigator: { languages: ['en'] },
     localStorage: { getItem: () => null },
-    fetch: async path => ({ ok: true, json: async () => path === './models.json' ? fixture : path === './benchmarks.json' ? defs : null }),
+    fetch: async path => ({ ok: true, json: async () => path === './models.json' ? fixture : path === './benchmarks.json' ? defs
+      : path === './benchmark-selection.json' ? ['b2', 'b1', 'b4'] : null }),
   };
   const previous = new Map(Object.keys(globals).map(key => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
   const find = (node, tag) => node.tag === tag ? node : node.children.filter(child => child instanceof Element).map(child => find(child, tag)).find(Boolean);
@@ -397,20 +399,20 @@ test('detail pages preserve results, optional prices and parameter provenance', 
     for (const [key, value] of Object.entries(globals)) Object.defineProperty(globalThis, key, { configurable: true, writable: true, value });
     await import('../web/app.mjs');
     await ready;
-    await t.test('benchmark listing defaults to popularity and allows manual model-count sorting including zero', () => {
+    await t.test('benchmark listing follows selection order and allows manual model-count sorting including zero', () => {
       globals.location.hash = '#/benchmarks';
       handlers.hashchange();
       const headers = find(resultTable(), 'thead').children[0].children;
       assert.equal(headers[5].textContent, 'Included models ↕');
       const counts = () => find(resultTable(), 'tbody').children.map(row => cells(row)[5]);
-      assert.deepEqual(counts(), ['2', '1', '0', '0']);
+      assert.deepEqual(counts(), ['0', '2', '1']);
       assert.deepEqual(find(resultTable(), 'tbody').children.map(row => find(row.children[0], 'a').attributes.href),
-        ['#/benchmarks/b1', '#/benchmarks/b4', '#/benchmarks/b2', '#/benchmarks/b3']);
+        ['#/benchmarks/b2', '#/benchmarks/b1', '#/benchmarks/b4']);
       find(headers[5], 'button').handlers.click();
-      assert.deepEqual(counts(), ['0', '0', '1', '2']);
+      assert.deepEqual(counts(), ['0', '1', '2']);
       assert.equal(find(resultTable(), 'thead').children[0].children[5].attributes['aria-sort'], 'ascending');
       find(find(resultTable(), 'thead').children[0].children[5], 'button').handlers.click();
-      assert.deepEqual(counts(), ['2', '1', '0', '0']);
+      assert.deepEqual(counts(), ['2', '1', '0']);
       assert.equal(find(resultTable(), 'thead').children[0].children[5].attributes['aria-sort'], 'descending');
       globals.location.hash = '#/benchmarks/b1';
       handlers.hashchange();

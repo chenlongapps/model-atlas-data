@@ -53,6 +53,7 @@ git diff --check
 dist/
   models.json              # { "<lab>/<model-id>": { ...模型字段... } }
   benchmarks.json          # { "<benchmark-id>": { ...定义字段... } }
+  benchmark-selection.json # 按展示顺序排列的精选评测 ID 数组
   benchmark-results.json   # { "benchmarks": { ... }, "uncategorized": { ... } }
   logos.json               # 静态图标索引、主分类与最终模型映射
   logos/                   # 分类 SVG / PNG；根目录另含旧路径兼容别名

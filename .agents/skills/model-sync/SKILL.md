@@ -1,6 +1,6 @@
 ---
 name: model-sync
-description: 同步 ModelAtlas 模型数据。默认联合更新已收录 Benchmark 的正式版本、成绩、成本及开放权重模型的总参数量、每 token 激活量、组件参数量和台账。新增或更新开放权重模型时核验参数。支持增量、全量、机构/家族/模型筛选、只读预览、评测或参数专项、未披露复查及 Artificial Analysis（AA）Intelligence Index 快照对比与导入。
+description: 同步 ModelAtlas 模型数据。默认按 config/benchmark-selection.toml 更新精选 Benchmark 的正式版本、成绩和成本，独立更新开放权重模型的总参数量、每 token 激活量、组件参数量和台账。新增或更新开放权重模型时核验参数。支持增量、全量、机构/家族/模型筛选、只读预览、评测或参数专项、未披露复查及 Artificial Analysis（AA）Intelligence Index 快照对比与导入。
 ---
 
 # 模型数据同步

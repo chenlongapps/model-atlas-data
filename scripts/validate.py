@@ -24,8 +24,9 @@ def main(root: Path = ROOT, *, check_results=False, check_logo_render=False) -> 
         for path in (root / directory).rglob("*.toml")
         if path.is_file()
     )
-    if (root / logo_resources.LOGO_SPEC).exists():
-        files.append(root / logo_resources.LOGO_SPEC)
+    for spec in (logo_resources.LOGO_SPEC, "config/benchmark-selection.toml"):
+        if (root / spec).exists():
+            files.append(root / spec)
     if not files:
         print(f"未找到 TOML 文件（{', '.join(DATA_DIRS)}）。", file=sys.stderr)
         return 1
