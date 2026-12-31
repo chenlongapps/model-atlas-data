@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 import unittest
 
+from scripts.build import build
 from scripts.manifest import create_manifest, main
 
 
@@ -54,6 +55,25 @@ class ManifestTests(unittest.TestCase):
         canonical = json.dumps(manifest["files"], sort_keys=True, ensure_ascii=False,
                                separators=(",", ":")).encode("utf-8")
         self.assertEqual(manifest["data_version"], "sha256:" + hashlib.sha256(canonical).hexdigest())
+
+    def test_lab_rename_updates_v1_model_hash_and_data_version(self):
+        self.write(self.root / "models/lab/model.toml", b'schema = 2\nname = "Model"\n')
+        def release(name):
+            self.write(self.root / "config/labs.toml", f'[display_names]\nlab="{name}"'.encode())
+            with self.assertRaisesRegex(ValueError, "uncommitted"):
+                create_manifest(self.root, self.output)
+            self.git("add", ".")
+            self.git("-c", "user.name=Test", "-c", "user.email=test@example.com",
+                     "-c", "commit.gpgsign=false", "commit", "-qm", name)
+            build(self.root, self.output, write_results=False)
+            return create_manifest(self.root, self.output)
+
+        first = release("Lab")
+        second = release("Lab AI")
+        self.assertEqual(second["schema_version"], 1)
+        self.assertEqual(set(first["files"]), set(second["files"]))
+        self.assertNotEqual(first["files"]["models.json"]["sha256"], second["files"]["models.json"]["sha256"])
+        self.assertNotEqual(first["data_version"], second["data_version"])
 
     def test_version_changes_with_content_but_not_commit_or_time(self):
         first = create_manifest(self.root, self.output)

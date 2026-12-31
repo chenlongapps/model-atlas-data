@@ -7,6 +7,7 @@
 | 路径 | 内容 |
 | --- | --- |
 | `models/<lab>/<model-id>.toml` | 一个模型一个文件，成绩的唯一人工维护来源 |
+| `config/labs.toml` | `[display_names]` 以 LAB ID 为键，集中维护研发机构品牌名 |
 | `benchmarks/*.toml` | Benchmark 定义，不重复维护成绩 |
 | `i18n/<语言>.toml` | 模型和评测描述翻译 |
 | `dist/` | 构建生成的 JSON，不直接修改、不提交 Git |
@@ -16,6 +17,27 @@
 新增前核对上游机构、规范 ID 和确切版本。Preview、正式版、日期后缀及不同检查点不能仅凭名称相近合并。区分模型固有属性与 Provider 能力、价格、缓存和推理配置；不从上下文窗口推算最大输入长度。未知可选字段省略，不填零或默认布尔值。
 
 本仓库的基础检查不是完整上游严格 Schema 校验。已核实资料不足的档案可能缺少上游要求的能力字段；严格消费者应补齐核实资料或拒绝不完整档案，不能把缺失视为 `false`。
+
+## 研发机构品牌名
+
+`models.json` 每条模型记录通过 `metadata.modelatlas.lab_display_name` 提供研发机构（LAB）的品牌显示名称。构建按 canonical model ID 第一个 `/` 前的原始 LAB ID 区分大小写查询 `config/labs.toml`，同一机构的所有模型共用一个名称。例如 `moonshotai = "Moonshot AI"` 的发布结果（节选）：
+
+```json
+{
+  "moonshotai/kimi-k2.5": {
+    "schema": 2,
+    "name": "Kimi K2.5",
+    "metadata": {
+      "modelatlas": { "lab_display_name": "Moonshot AI" }
+    }
+  }
+}
+```
+
+- 这是 ModelAtlas 的构建派生字段，使用现有 `metadata` 扩展点。模型 TOML 中禁止手填。`modelatlas` 对象可以只含品牌名，`parameters` 等其他字段仍独立可选。
+- 新发布数据保证非空。兼容旧缓存时按可选字符串解码；字段缺失、空白或无效时显示原始 LAB ID。保留品牌大小写、空格和标点，不套用标题大小写或翻译。
+- 显示名称可变、可重名（例如 `runway` 和 `runwayml`）。分组、筛选、持久化和 Logo 查询继续使用原 ID。Logo 资源名可能含历史说明，部分 LAB 也没有 Logo。Provider 是服务商，独立于 LAB；不得从服务商或 Logo 推导研发机构名称。
+- 模型 `schema = 2` 和 manifest `schema_version = 1` 保持不变。名称随 `models.json` 参与文件哈希及 `data_version`，无独立下载或缓存版本。
 
 ## 模型参数量
 

@@ -46,6 +46,8 @@ class OfficialTests(unittest.TestCase):
             for row in rows:
                 data += '[[benchmarks]]\n' + ''.join(f'{k}={json.dumps(v)}\n' for k, v in row.items())
             (root / "models/lab/model.toml").write_text(data)
+            (root / "config").mkdir()
+            (root / "config/labs.toml").write_text('[display_names]\nlab="Lab"')
             build(root, root / "dist")
             view = json.loads((root / "dist/benchmark-results.json").read_text())
             self.assertEqual([r["result"] for r in view["benchmarks"]["b"]["results"]], rows[1::-1])

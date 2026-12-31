@@ -68,6 +68,7 @@ class BuildTests(unittest.TestCase):
         self.root = self.base / "repo"
         self.output = self.root / "dist"
         self.write("models/lab/example.toml", MODEL + RESULT)
+        self.write("config/labs.toml", '[display_names]\nlab = "Lab.AI"')
         self.write("benchmarks/filename-need-not-match-id.toml", DEFINITION)
         self.write("i18n/zh-CN.toml", LOCALE)
 
@@ -99,6 +100,23 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(old.read_bytes(), b"old models\n")
         self.assertFalse((self.output / "benchmarks.json").exists())
         return stderr
+
+    def test_lab_registry_is_required_and_exact(self):
+        (self.root / "config/labs.toml").unlink()
+        self.assert_failure("config/labs.toml")
+        for entry in ('', 'lab = ""', 'lab = "  "', 'lab = " A"', 'lab = "a\\nb"',
+                      'lab = 1', 'lab = {}', 'lab = "A"\nlab = "B"', '"bad/id" = "A"',
+                      'lab = "A"\nprovider = "B"', 'Lab = "A"'):
+            with self.subTest(entry=entry):
+                self.write("config/labs.toml", "[display_names]\n" + entry)
+                self.assert_failure("config/labs.toml")
+        self.write("config/labs.toml", '[display_names]\nlab = "Lab.AI"')
+        self.write("models/new/model.toml", MODEL)
+        self.assert_failure("missing LAB IDs ['new']")
+
+    def test_model_cannot_override_lab_name(self):
+        self.write("models/lab/example.toml", MODEL + '\n[metadata.modelatlas]\nlab_display_name="Override"')
+        self.assert_failure("generated from config/labs.toml")
 
     def test_selection_uses_numeric_versions_and_preserves_full_catalog(self):
         for version in ("1.9", "1.10"):
@@ -133,6 +151,7 @@ id = "example-bench"
         self.assertIn("1 个模型，1 个 Benchmark 定义，1 个语言文件", stdout)
         self.assertEqual(stderr, "")
         model = tomllib.loads(MODEL + RESULT)
+        model["metadata"] = {"modelatlas": {"lab_display_name": "Lab.AI"}}
         self.assertEqual(self.read_json("models.json"), {"lab/example": model})
         definition = tomllib.loads(DEFINITION)
         del definition["id"]
@@ -259,6 +278,7 @@ model_id = "source extension"
         self.write("models/lab/example.toml", content)
         self.assertEqual(self.run_build()[0], 0)
         model = self.read_json("models.json")["lab/example"]
+        self.assertEqual(model.pop("metadata"), {"modelatlas": {"lab_display_name": "Lab.AI"}})
         self.assertEqual(model, tomllib.loads(content))
         self.assertNotIn("input", model["limit"])
         self.assertNotIn("i18n", model)
@@ -287,7 +307,9 @@ model_id = "source extension"
                 content += '\nsources = ["https://example.com/model-card"]\n'
                 self.write("models/lab/example.toml", content)
                 self.assertEqual(self.run_build()[0], 0)
-                self.assertEqual(self.read_json("models.json")["lab/example"], tomllib.loads(content))
+                actual = self.read_json("models.json")["lab/example"]
+                self.assertEqual(actual["metadata"]["modelatlas"].pop("lab_display_name"), "Lab.AI")
+                self.assertEqual(actual, tomllib.loads(content))
 
     def test_parameter_metadata_rejects_invalid_counts_sources_and_shapes(self):
         from scripts.build import validate_parameter_metadata
@@ -330,6 +352,7 @@ sources = ["https://example.com/language"]
                 self.write("models/lab/example.toml", content)
                 self.assertEqual(self.run_build()[0], 0)
                 actual = self.read_json("models.json")["lab/example"]
+                self.assertEqual(actual["metadata"]["modelatlas"].pop("lab_display_name"), "Lab.AI")
                 self.assertEqual(actual, tomllib.loads(content))
                 if not prefix:
                     self.assertNotIn("total_billion", actual["metadata"]["modelatlas"]["parameters"])
@@ -436,7 +459,9 @@ sources = ["https://example.com/language"]
 
     def test_sorts_map_keys_but_not_source_arrays(self):
         self.write("models/aaa/z.toml", MODEL)
+        self.write("config/labs.toml", '[display_names]\nlab = "Lab.AI"\naaa = "A & B"')
         self.assertEqual(self.run_build()[0], 0)
+        self.assertEqual(self.read_json("models.json")["aaa/z"]["metadata"]["modelatlas"]["lab_display_name"], "A & B")
         self.assertEqual(list(self.read_json("models.json")), ["aaa/z", "lab/example"])
         self.assertEqual(self.read_json("models.json")["lab/example"]["modalities"]["input"],
                          ["text", "image/png"])

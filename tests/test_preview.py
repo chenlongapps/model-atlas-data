@@ -14,6 +14,8 @@ class PreviewTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
+        (self.root / "config").mkdir()
+        (self.root / "config/labs.toml").write_text('[display_names]\nlab="Lab"')
         model = self.root / "models/lab/example.toml"
         model.parent.mkdir(parents=True)
         model.write_text('schema = 2\nname = "Example"\n', encoding="utf-8")

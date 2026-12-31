@@ -7,6 +7,7 @@ ModelAtlas Data 是 [ModelAtlas Android](https://github.com/chenlongapps/model-a
 ## 目录
 
 - `models/<lab>/<model-id>.toml`：一个模型一个文件，成绩的唯一人工维护来源。
+- `config/labs.toml`：新增 LAB 的首个模型时同步登记 `[display_names]`，按官方品牌或发布署名核实并附来源；移除最后一个模型时删除对应项。`metadata.modelatlas.lab_display_name` 由构建生成，不写入模型源文件。见[维护说明](docs/development.md#维护研发机构品牌名)。
 - `benchmarks/`：Benchmark 定义，一个评测一个 TOML，不重复维护成绩。
 - `benchmark-results/`：构建生成并随仓库提交的成绩汇总。按 Benchmark ID 写 TOML，未能唯一匹配定义的成绩按原评测名称写入 `uncategorized/`，全部从模型源文件派生。
 - `logos/`：`logos/logos.toml` 统一索引及 `models/`、`organizations/`、`benchmarks/` 三个分类资源目录。

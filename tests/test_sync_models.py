@@ -147,6 +147,7 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(update["after"], hashlib.sha256(target.read_bytes()).hexdigest())
 
     def test_verified_sync_can_rebuild_results_including_preserved_local_scores(self):
+        self.write(self.root, "config/labs.toml", b'[display_names]\nlab="Lab"')
         existing = self.write(self.root, "models/lab/existing.toml", MODEL + LOCAL_RESULTS)
         self.write(self.root, "benchmarks/example.toml",
                    DEFINITION_TOML + b'category = "reasoning"\nunit = "percent"\nhigher_is_better = true\n')

@@ -76,6 +76,7 @@ class MaintenanceTests(unittest.TestCase):
         state["name:Unknown"]["retry"] = "2000-01-01"
         self.assertEqual(["name:Unknown"], maintenance.select(tasks, state, "incremental"))
         self.assertFalse((self.root / "temp").exists())
+        write("config/labs.toml", '[display_names]\nlab="Lab"')
         build.build(self.root, self.root / "dist")
         output = json.loads((self.root / "dist/benchmarks.json").read_text())
         self.assertEqual("Intro", output["exam"]["description"])

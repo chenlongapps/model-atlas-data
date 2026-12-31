@@ -7,11 +7,11 @@ import tomllib
 
 if __package__:
     from . import benchmark_results, logo_resources
-    from .build import load_sources, validate_definition
+    from .build import lab_names, load_sources, validate_definition
 else:
     import benchmark_results
     import logo_resources
-    from build import load_sources, validate_definition
+    from build import lab_names, load_sources, validate_definition
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIRS = ("models", "benchmarks", "archive/benchmarks", "i18n", benchmark_results.DIRECTORY)
@@ -45,6 +45,14 @@ def main(root: Path = ROOT, *, check_results=False, check_logo_render=False) -> 
     print(f"检查 {len(files)} 个 TOML 文件：成功 {len(files) - failed}，失败 {failed}。")
     if failed:
         return 1
+    labs = {path.parent.name for path in (root / "models").glob("*/*.toml")}
+    if labs or (root / "config/labs.toml").exists():
+        try:
+            lab_names(root, labs)
+        except (OSError, ValueError) as error:
+            print(f"LAB 校验失败：{error}", file=sys.stderr)
+            return 1
+        print(f"LAB 显示名称校验通过：{len(labs)} 个研发机构。")
     if (root / logo_resources.LOGO_SPEC).exists() or (root / "logos").exists():
         try:
             models, _, _ = load_sources(root)

@@ -113,6 +113,8 @@ def validate_model(data):
                   "capabilities": dict, "limit": dict, "metadata": dict,
                   "links": list, "weights": list, "benchmarks": list}, "model")
     validate_parameter_metadata(data)
+    require("lab_display_name" not in data.get("metadata", {}).get("modelatlas", {}),
+            "metadata.modelatlas.lab_display_name is generated from config/labs.toml")
     for key, values in data.get("modalities", {}).items():
         if key in ("input", "output"):
             require(isinstance(values, list) and all(text(v) for v in values),
@@ -256,6 +258,26 @@ def load_sources(root):
     return models, definitions, locales
 
 
+def lab_names(root, labs):
+    path = root / "config/labs.toml"
+    require(not path.parent.is_symlink() and not path.is_symlink(), "config/labs.toml: symlink not allowed")
+    with path.open("rb") as source:
+        try:
+            data = tomllib.load(source)
+        except ValueError as error:
+            raise ValueError(f"config/labs.toml: {error}") from error
+    require(set(data) == {"display_names"} and isinstance(data["display_names"], dict),
+            "config/labs.toml: expected [display_names]")
+    names = data["display_names"]
+    for lab, name in names.items():
+        require(SLUG.fullmatch(lab), f"config/labs.toml: invalid LAB ID {lab!r}")
+        require(text(name) and name == name.strip() and name.isprintable(),
+                f"config/labs.toml: invalid display name for {lab}")
+    require(names.keys() == labs, f"config/labs.toml: missing LAB IDs {sorted(labs - names.keys())}, "
+            f"unknown LAB IDs {sorted(names.keys() - labs)}")
+    return names
+
+
 def check_references(models, definitions, locales):
     warnings = []
     for language, data in locales.items():
@@ -322,6 +344,10 @@ def benchmark_selection(root, definitions):
 
 def build(root, output, *, write_results=True):
     models, definitions, locales = load_sources(root)
+    names = lab_names(root, {key.split("/")[0] for key in models})
+    for key, model in models.items():
+        atlas = model.setdefault("metadata", {}).setdefault("modelatlas", {})
+        atlas["lab_display_name"] = names[key.split("/")[0]]
     selection = benchmark_selection(root, definitions)
     index = benchmark_results.definition_index(definitions.items())
     for selector, ids in benchmark_results.selector_conflicts(index):

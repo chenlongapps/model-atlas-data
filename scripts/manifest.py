@@ -19,7 +19,8 @@ else:
 
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE_PATHS = ("models", "benchmarks", "config/benchmark-selection.toml", "archive/benchmarks", "i18n", "scripts/build.py",
+SOURCE_PATHS = ("models", "benchmarks", "config/benchmark-selection.toml", "config/labs.toml",
+                "archive/benchmarks", "i18n", "scripts/build.py",
                 "scripts/benchmark_results.py", "scripts/manifest.py", "LICENSE.models-dev",
                 "logos", "docs/third-party-notices.txt", "scripts/logo_resources.py")
 

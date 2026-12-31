@@ -43,6 +43,12 @@ git diff --check
 
 **构建成功不等于资料已核实。** 修改数据后还需对照来源、实验条件和模型版本；修改本地化后还需检查译文与原文一致。区分历史警告和本次新增问题，不为消除警告编造数据或新增定义。
 
+## 维护研发机构品牌名
+
+新增机构的首个模型时，在 `config/labs.toml` 的 `[display_names]` 下按目录名添加一行，例如 `inclusionai = "inclusionAI" # https://huggingface.co/inclusionAI`。核对官网、模型卡或发布账号的拼写，附来源注释。个人或社区作者可沿用公开署名。仅变更品牌时只更新此表；删除某个 LAB 的最后一个模型时同步移除条目。
+
+`validate.py` 和 `build.py` 要求映射与实际模型的 LAB ID 集合完全一致。漏填、多余、重复、非法 ID、非字符串、空白、首尾空格和不可打印字符均会失败。Models.dev 自动同步遇到未登记机构会在构建时停止发布；核实并将首个模型与品牌条目一起提交后再续跑。CI 和 Pages 监听 `config/labs.toml`，正式清单生成前也检查该文件的 Git 状态。见[客户端契约](data-format.md#研发机构品牌名)。
+
 ## 构建产物
 
 `build.py` 默认刷新仓库根目录的 `benchmark-results/`，其中 TOML 随源文件提交。构建会移除不再对应现有定义或成绩的生成 TOML，并保留其他文件。需要仅构建 JSON 时使用 `--json-only`。见[成绩汇总规范](data-format.md#benchmark-成绩汇总)。

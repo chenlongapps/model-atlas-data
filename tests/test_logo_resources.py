@@ -50,6 +50,7 @@ class LogoTests(unittest.TestCase):
             self.write(self.root / f"models/{key}.toml",
                        f'schema = 2\nname = "{key}"\n' + (f'family = "{family}"\n' if family else ""))
         self.write(self.root / "logos/logos.toml", SPEC)
+        self.write(self.root / "config/labs.toml", '[display_names]\nlab="Lab"\nother="Other"')
         self.write(self.root / "logos/organizations/lab.svg", SVG)
         self.write(self.root / "logos/models/brand.svg", SVG.replace(b"#112233", b"#334455"))
         self.write(self.root / "logos/models/brand-dark.svg", SVG.replace(b"#112233", b"#ffffff"))
@@ -193,6 +194,7 @@ inst = "institute"
         self.assertEqual(index["missing"]["families"], [])
 
     def test_family_true_missing_uniform_overrides_and_brand_reuse(self):
+        self.write(self.root / "config/labs.toml", '[display_names]\nlab="Lab"\nother="Other"\norphan="Orphan"')
         for mid, fam in [("orphan/a", "solo"), ("other/m1", "brand"), ("other/m2", "brand")]:
             self.write(self.root / f"models/{mid}.toml",
                        f'schema = 2\nname = "{mid}"\nfamily = "{fam}"\n')

@@ -40,7 +40,7 @@ ModelDial 编程能力与中文理解与写作成绩来源：[ModelDial Radar](h
 
 | 端点 | 内容 |
 | --- | --- |
-| [models.json](https://chenlongapps.github.io/model-atlas-data/models.json) | 模型 ID → 档案及逐条成绩 |
+| [models.json](https://chenlongapps.github.io/model-atlas-data/models.json) | 模型 ID → 档案、[研发机构品牌名](docs/data-format.md#研发机构品牌名)（`metadata.modelatlas.lab_display_name`）及逐条成绩 |
 | [benchmarks.json](https://chenlongapps.github.io/model-atlas-data/benchmarks.json) | 评测 ID → 定义 |
 | [benchmark-selection.json](https://chenlongapps.github.io/model-atlas-data/benchmark-selection.json) | Web 精选评测 ID 数组，按展示顺序排列 |
 | [benchmark-results.json](https://chenlongapps.github.io/model-atlas-data/benchmark-results.json) | 评测 ID → 按分数排列的成绩，含未分类评测 |

@@ -26,7 +26,15 @@ class ValidateTests(unittest.TestCase):
             code = main(self.root, **options)
         return code, stdout.getvalue(), stderr.getvalue()
 
+    def test_new_lab_requires_display_name_without_logo(self):
+        self.write("models/new/model.toml", b'schema=2\nname="Example"')
+        self.write("config/labs.toml", b'[display_names]\n')
+        code, _, error = self.validate()
+        self.assertEqual(code, 1)
+        self.assertIn("missing LAB IDs ['new']", error)
+
     def test_valid_files_in_all_source_directories(self):
+        self.write("config/labs.toml", b'[display_names]\nlab="Lab"')
         self.write("models/lab/model.toml", b'''schema = 2
 [[benchmarks]]
 name = "Example"
@@ -65,6 +73,7 @@ variant = "without tools"
         self.assertIn("line 2", stderr)
 
     def test_check_results_rejects_missing_edited_and_stale_files(self):
+        self.write("config/labs.toml", b'[display_names]\nlab="Lab"')
         self.write("models/lab/model.toml", b'''schema = 2
 name = "Example model"
 [[benchmarks]]
