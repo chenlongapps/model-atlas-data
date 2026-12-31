@@ -14,11 +14,30 @@ let T = messages[language];
 
 const main = document.querySelector('#main');
 const footer = document.querySelector('#data-info');
+const pageScroll = document.querySelector('.page-scroll');
+const backToTop = document.querySelector('#back-to-top');
+function updateBackToTop() {
+  backToTop.hidden = !(pageScroll.scrollTop > 400);
+}
+pageScroll.addEventListener('scroll', updateBackToTop, { passive: true });
+backToTop.addEventListener('click', () => {
+  const reduceMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  pageScroll.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  main.focus({ preventScroll: true });
+});
+updateBackToTop();
 let data;
 let loadError;
-const state = { models: { query: '', lab: '', weights: '', sort: 'newest', page: 1, sortField: '', direction: 'asc' }, benchmarks: { query: '', category: '', page: 1, sortField: '', direction: 'asc' } };
+const state = { models: { query: '', lab: '', weights: '', sort: 'newest', page: 1, sortField: '', direction: 'asc' }, benchmarks: { query: '', category: '', page: 1, sortField: '', direction: 'asc', all: false } };
 const pageSize = 50;
 const chartStates = new Map();
+let listingObserver, activeListing;
+function disconnectListingObserver() {
+  activeListing = undefined;
+  if (!listingObserver) return;
+  listingObserver.disconnect();
+  listingObserver = undefined;
+}
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
@@ -97,28 +116,36 @@ function search(placeholder, current, change) {
   return el('div', { class: 'search-wrap' }, el('span', { class: 'search-icon', 'aria-hidden': 'true' }, '⌕'), input,
     el('button', { type: 'button', 'aria-label': T.clear, onclick: () => { input.value = ''; change(''); input.focus(); } }, '×'));
 }
-function pagination(total, s, update) {
-  const pages = Math.max(1, Math.ceil(total / pageSize));
-  s.page = Math.min(s.page, pages);
-  return el('div', { class: 'pagination' }, el('span', { 'aria-live': 'polite' }, `${T.countResults(total.toLocaleString(language))} · ${s.page} / ${pages}`),
-    el('div', {}, el('button', { type: 'button', ...(s.page === 1 ? { disabled: '' } : {}), onclick: () => { s.page--; update(); } }, T.previous),
-      el('button', { type: 'button', ...(s.page === pages ? { disabled: '' } : {}), onclick: () => { s.page++; update(); } }, T.next)));
-}
 function listing(kind) {
   const isModel = kind === 'models', s = state[kind];
-  const collection = isModel ? data.models : (data.selectedBenchmarks ?? data.benchmarks);
+  const featured = !isModel && !!data.selectedBenchmarks;
+  const showingAll = () => !featured || s.all;
+  const collection = () => (isModel ? data.models : showingAll() ? data.benchmarks : data.selectedBenchmarks);
   const output = el('div');
+  const countNode = el('span', { class: 'count' });
+  const sentinel = el('div', { class: 'load-more', role: 'status', 'aria-live': 'polite' });
+  const token = {};
+  activeListing = token;
+  let allToggle, totalCount = 0;
   const update = () => {
-    let items = isModel ? filterModels(collection, s)
-      : filterBenchmarks(collection, { ...s, preserveOrder: !!data.selectedBenchmarks });
+    if (activeListing !== token) return;
+    const items0 = collection();
+    if (allToggle) {
+      allToggle.textContent = showingAll() ? T.showFeaturedBenchmarks : T.showAllBenchmarks;
+      allToggle.setAttribute('aria-pressed', String(showingAll()));
+    }
+    countNode.textContent = (isModel ? T.countModels : T.countBenchmarks)(Object.keys(items0).length.toLocaleString(language));
+    let items = isModel ? filterModels(items0, s)
+      : filterBenchmarks(items0, { ...s, preserveOrder: !showingAll() });
     const values = isModel ? {
       name: ([id, item]) => item.name || id, lab: ([id]) => modelLab(id), release: ([, item]) => item.release_date,
       weights: ([, item]) => typeof item.open_weights === 'boolean' ? (item.open_weights ? 'open' : 'closed') : undefined,
       context: ([, item]) => item.limit?.context, results: ([id]) => (data.index.byModel.get(id) || []).length,
     } : { name: ([id, item]) => item.name || id, version: ([, item]) => item.version, category: ([, item]) => item.category, metric: ([, item]) => item.metric, unit: ([, item]) => item.unit, models: ([id]) => data.index.modelCountByBenchmark.get(id) };
     if (s.sortField && values[s.sortField]) items = sortEntries(items, values[s.sortField], s.direction);
-    const pager = pagination(items.length, s, update);
-    const rows = items.slice((s.page - 1) * pageSize, s.page * pageSize).map(([id, item]) => isModel ? [
+    totalCount = items.length;
+    const shown = Math.min(items.length, s.page * pageSize);
+    const rows = items.slice(0, shown).map(([id, item]) => isModel ? [
       el('div', {}, internal('models', id, item.name || id, 'primary'), el('span', { class: 'sub mono' }, id)),
       labLabel(id), item.release_date, badge(item.open_weights), renderModalities(item.modalities?.input, T.modalityLabels), renderModalities(item.modalities?.output, T.modalityLabels), compact(item.limit?.context), (data.index.byModel.get(id) || []).length,
     ] : [
@@ -130,16 +157,41 @@ function listing(kind) {
       s.direction = s.sortField === field && s.direction === 'asc' ? 'desc' : 'asc'; s.sortField = field; s.page = 1; update();
       output.querySelector(`[data-sort="${field}"]`)?.focus({ preventScroll: true });
     } };
-    output.replaceChildren(table(isModel ? [T.model, T.organization, T.release, T.weights, T.input, T.output, T.context, T.results] : [T.benchmark, T.version, T.category, T.metric, T.unit, T.includedModels, T.description], rows, '', sorting), pager);
+    output.replaceChildren(table(isModel ? [T.model, T.organization, T.release, T.weights, T.input, T.output, T.context, T.results] : [T.benchmark, T.version, T.category, T.metric, T.unit, T.includedModels, T.description], rows, '', sorting), sentinel);
+    const more = shown < items.length;
+    sentinel.hidden = !items.length || (!more && shown <= pageSize);
+    sentinel.textContent = items.length ? (more ? T.scrollForMore(items.length.toLocaleString(language)) : T.allResultsShown(items.length.toLocaleString(language))) : '';
+    if (more && typeof IntersectionObserver === 'function') {
+      if (!listingObserver) {
+        listingObserver = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) revealMore();
+        }, { root: document.querySelector('.page-scroll'), rootMargin: '600px 0px' });
+      }
+      // Re-observing re-checks the sentinel when the list is still shorter than the viewport.
+      listingObserver.unobserve(sentinel);
+      listingObserver.observe(sentinel);
+    } else listingObserver?.unobserve(sentinel);
   };
+  function revealMore() {
+    if (activeListing !== token || s.page * pageSize >= totalCount) return;
+    s.page++;
+    update();
+  }
   const change = field => value => { s[field] = value; if (field === 'sort') s.sortField = ''; s.page = 1; update(); };
-  const choices = isModel ? [...new Set(Object.keys(collection).map(modelLab))].sort() : [...new Set(Object.values(collection).flatMap(d => [d.category, ...(d.capabilities || [])]).filter(Boolean))].sort();
+  const definitions = isModel ? data.models : data.benchmarks;
+  const choices = isModel ? [...new Set(Object.keys(definitions).map(modelLab))].sort() : [...new Set(Object.values(definitions).flatMap(d => [d.category, ...(d.capabilities || [])]).filter(Boolean))].sort();
   const controls = [search(isModel ? T.searchModels : T.searchBenchmarks, s.query, change('query'))];
   if (isModel) controls.push(createSelect(T.organization, [['', T.allLabs], ...choices.map(v => [v, v])], s.lab, change('lab')),
     createSelect(T.weights, [['', T.allWeights], ['open', T.open], ['closed', T.closed], ['unknown', T.unknown]], s.weights, change('weights')),
     createSelect(T.release, [['newest', T.newest], ['oldest', T.oldest]], s.sort, change('sort')));
-  else controls.push(createSelect(T.category, [['', T.allCategories], ...choices.map(v => [v, v])], s.category, change('category')));
-  main.replaceChildren(heading(isModel ? T.models : T.benchmarks, isModel ? T.modelIntro : T.benchmarkIntro, (isModel ? T.countModels : T.countBenchmarks)(Object.keys(collection).length.toLocaleString(language))), el('div', { class: 'toolbar' }, controls), output);
+  else {
+    controls.push(createSelect(T.category, [['', T.allCategories], ...choices.map(v => [v, v])], s.category, change('category')));
+    if (featured) {
+      allToggle = el('button', { type: 'button', class: 'toolbar-button', 'aria-pressed': String(showingAll()), onclick: () => { s.all = !s.all; s.page = 1; update(); } });
+      controls.push(allToggle);
+    }
+  }
+  main.replaceChildren(heading(isModel ? T.models : T.benchmarks, isModel ? T.modelIntro : T.benchmarkIntro, countNode), el('div', { class: 'toolbar' }, controls), output);
   update();
 }
 function resultTable(entries, forModel) {
@@ -231,6 +283,7 @@ function updateLogoHash(category, familyStatus) {
 }
 function render(scroll = true) {
   if (!data) return;
+  disconnectListingObserver();
   const route = parseRoute(location.hash);
   document.querySelectorAll('[data-nav]').forEach(link => {
     const active = link.dataset.nav === route.kind;

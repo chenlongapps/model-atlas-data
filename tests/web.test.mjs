@@ -417,6 +417,79 @@ test('detail pages preserve results, optional prices and parameter provenance', 
       globals.location.hash = '#/benchmarks/b1';
       handlers.hashchange();
     });
+    await t.test('benchmark listing offers a button to switch between featured and all definitions', () => {
+      globals.location.hash = '#/benchmarks';
+      handlers.hashchange();
+      const toolbarButton = () => select('#main').children
+        .find(node => node.tag === 'div' && node.className === 'toolbar')
+        .children.flatMap(node => node instanceof Element && node.tag === 'button' ? [node] : [])
+        .find(node => node.attributes['aria-pressed'] !== undefined);
+      const hrefs = () => find(resultTable(), 'tbody').children.map(row => find(row.children[0], 'a').attributes.href);
+      const count = () => find(select('#main').children[0], 'span').textContent;
+      assert.equal(count(), '3 benchmarks');
+      assert.equal(toolbarButton().textContent, messages.en.showAllBenchmarks);
+      assert.equal(toolbarButton().attributes['aria-pressed'], 'false');
+      assert.ok(!hrefs().includes('#/benchmarks/b3'));
+
+      toolbarButton().handlers.click();
+      assert.equal(count(), '4 benchmarks');
+      assert.equal(toolbarButton().textContent, messages.en.showFeaturedBenchmarks);
+      assert.equal(toolbarButton().attributes['aria-pressed'], 'true');
+      assert.deepEqual(new Set(hrefs()), new Set(['#/benchmarks/b1', '#/benchmarks/b2', '#/benchmarks/b3', '#/benchmarks/b4']));
+
+      toolbarButton().handlers.click();
+      assert.equal(count(), '3 benchmarks');
+      assert.ok(!hrefs().includes('#/benchmarks/b3'));
+      globals.location.hash = '#/benchmarks/b1';
+      handlers.hashchange();
+    });
+    await t.test('long listings reveal more rows on scroll instead of paginating', () => {
+      const bulk = Array.from({ length: 60 }, (_, i) => [`zz/bulk-${String(i).padStart(2, '0')}`, { name: `Bulk ${i}`, release_date: '2020-01-01' }]);
+      for (const [id, model] of bulk) fixture[id] = model;
+      const previousObserver = globalThis.IntersectionObserver;
+      let observer;
+      globalThis.IntersectionObserver = class {
+        constructor(callback) { this.callback = callback; this.targets = new Set(); observer = this; }
+        observe(target) { this.targets.add(target); }
+        unobserve(target) { this.targets.delete(target); }
+        disconnect() { this.targets.clear(); }
+      };
+      try {
+        globals.location.hash = '#/models';
+        handlers.hashchange();
+        const rowCount = () => find(resultTable(), 'tbody').children.length;
+        const status = () => select('#main').children[2].children[1].textContent;
+        assert.equal(rowCount(), 50);
+        assert.equal(status(), messages.en.scrollForMore('63'));
+        observer.callback([...observer.targets].map(target => ({ isIntersecting: true, target })));
+        assert.equal(rowCount(), 63);
+        assert.equal(status(), messages.en.allResultsShown('63'));
+      } finally {
+        if (previousObserver === undefined) delete globalThis.IntersectionObserver; else globalThis.IntersectionObserver = previousObserver;
+        for (const [id] of bulk) delete fixture[id];
+        globals.location.hash = '#/benchmarks/b1';
+        handlers.hashchange();
+      }
+    });
+    await t.test('back-to-top button follows the scroll position and returns to the top', () => {
+      const scroller = select('.page-scroll');
+      const button = select('#back-to-top');
+      const originalScrollTo = scroller.scrollTo;
+      const calls = [];
+      scroller.scrollTo = (...args) => { calls.push(args); };
+      scroller.scrollTop = 0;
+      scroller.handlers.scroll();
+      assert.equal(button.hidden, true);
+      scroller.scrollTop = 900;
+      scroller.handlers.scroll();
+      assert.equal(button.hidden, false);
+      button.handlers.click();
+      assert.deepEqual(calls.at(-1), [{ top: 0, behavior: 'smooth' }]);
+      scroller.scrollTop = 0;
+      scroller.handlers.scroll();
+      assert.equal(button.hidden, true);
+      scroller.scrollTo = originalScrollTo;
+    });
     assert.deepEqual(cells(find(resultTable(), 'thead').children[0]), ['Model', 'Score', 'Effort', 'Metric', 'Version', 'Test conditions', 'Source']);
     const rows = find(resultTable(), 'tbody').children;
     assert.deepEqual(cells(rows[0]).slice(0, 5), ['Beta', '20.0', 'Adaptive/Max', 'accuracy', '1']);

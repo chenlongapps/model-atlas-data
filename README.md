@@ -59,7 +59,7 @@ Logo 文件随静态发布包提供，无需依赖第三方图标服务；`logos
 
 Web 的 `#/benchmarks` 列表、计数和分类筛选由 [config/benchmark-selection.toml](config/benchmark-selection.toml) 控制。按展示顺序添加 `[[benchmarks]]`，用 `id` 固定定义，或用正式 `name` 和 `version = "latest"` 跟随仓库内最新版本。构建按数字分段比较版本号（允许 `v` / `V` 前缀，忽略末尾的零段），不参与比较的版本可用 ID 指定。无匹配、最高版本有多个定义或选择重复时构建失败。
 
-修改配置后运行 `python3 scripts/build.py`。要恢复全部展示，可将文件内容替换为 `benchmarks = []`。全局搜索、详情页和全量数据保持不变。
+列表默认显示精选评测，可用“显示全部评测”按钮切换为全量；精选为空或加载失败时直接显示全部。修改配置后运行 `python3 scripts/build.py`。要恢复全部展示，可将文件内容替换为 `benchmarks = []`。全局搜索、详情页和全量数据保持不变。
 
 `model-sync` 的默认评测轮查也使用此配置。配置为空时暂停默认评测轮查；可明确指定其他评测或要求同步全部已收录评测。参数同步独立执行。
 
