@@ -92,6 +92,10 @@ version = "V3"
 effort = "max"
 variant = "candidate_id=glm:glm-5.4:max"
 source = "https://modeldial.com/data/overview.json"
+# ModelDial snapshot overall-abfa7a369e9615040d7883db, 2027-01-02: previous cost coverage partial; now complete.
+# Published reference API cost, not an actual invoice. CC BY 4.0; https://modeldial.com/leaderboard/coding
+cost = 34.128776
+cost_unit = "USD/evaluation"
 
 [[benchmarks]]
 name = "ModelDial Writing"
